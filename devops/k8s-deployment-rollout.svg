@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1542" height="2878" viewBox="-70.1 -130.8 1542 2878">
+<rect x="-70.1" y="-130.8" width="1542" height="2878" fill="#ffffff"/>
+<rect x="819.5" y="0.5" width="234" height="86" fill="#2563eb" stroke="#143681" stroke-width="1"/>
+<text x="839.465" y="26.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Change pod template</tspan></text>
+<text x="832.681" y="42.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">New image, env var or config in </tspan></text>
+<text x="839.121" y="57.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">spec.template. Changing only </tspan></text>
+<text x="834.941" y="72.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">replicas does not start a rollout</tspan></text>
+<rect x="634.5" y="157.5" width="242" height="105" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="647.863" y="183.527" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Deployment makes new </tspan></text>
+<text x="707.551" y="202.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">ReplicaSet</tspan></text>
+<text x="652.868" y="217.993" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One ReplicaSet per distinct pod </tspan></text>
+<text x="649.266" y="233.125" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">template. The old one is kept for </tspan></text>
+<text x="729.935" y="248.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">rollback</tspan></text>
+<rect x="507.5" y="333.5" width="250" height="86" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="522.191" y="359.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Scale up new ReplicaSet</tspan></text>
+<text x="520.696" y="375.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Adds pods while total pods stay at </tspan></text>
+<text x="534.616" y="390.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">or below replicas + maxSurge </tspan></text>
+<text x="588.044" y="405.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">(default 25%)</tspan></text>
+<rect x="596.5" y="490.5" width="235" height="71" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="650.215" y="516.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Start new pod</tspan></text>
+<text x="609.267" y="532.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Image pulled, container started, </tspan></text>
+<text x="671.614" y="547.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">probes begin</tspan></text>
+<rect x="0.5" y="661.5" width="244" height="86" fill="#059669" stroke="#03533a" stroke-width="1"/>
+<text x="13.676" y="687.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Readiness probe passes</tspan></text>
+<text x="24.695" y="703.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Pod is Ready and gets Service </tspan></text>
+<text x="18.151" y="718.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">traffic. Counts as Available after </tspan></text>
+<text x="62.756" y="733.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">minReadySeconds</tspan></text>
+<rect x="127.5" y="818.5" width="246" height="105" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="182.586" y="844.527" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Scale down old </tspan></text>
+<text x="202.551" y="863.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">ReplicaSet</tspan></text>
+<text x="140.562" y="878.993" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Removes old pods while available </tspan></text>
+<text x="148.055" y="894.125" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">pods stay at or above replicas - </tspan></text>
+<text x="151.6" y="909.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">maxUnavailable (default 25%)</tspan></text>
+<rect x="406.5" y="1166.5" width="236" height="101" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="458.441" y="1192.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Old pod drains</tspan></text>
+<text x="429.063" y="1208.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">SIGTERM, preStop hook, then </tspan></text>
+<text x="482.555" y="1223.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">SIGKILL after </tspan></text>
+<text x="419.862" y="1238.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">terminationGracePeriodSeconds </tspan></text>
+<text x="486.22" y="1253.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">(default 30)</tspan></text>
+<rect x="587.5" y="2363.5" width="245" height="86" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="633.34" y="2389.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Rollout complete</tspan></text>
+<text x="600.376" y="2405.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Every pod runs one template: the </tspan></text>
+<text x="609.26" y="2420.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">new one, or the old one after a </tspan></text>
+<text x="684.435" y="2435.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">rollback</tspan></text>
+<rect x="297.5" y="661.5" width="247" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="323.887" y="687.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Readiness probe fails</tspan></text>
+<text x="311.757" y="703.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Pod stays Running but not Ready: </tspan></text>
+<text x="312.569" y="718.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">removed from Service endpoints, </tspan></text>
+<text x="378.496" y="733.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">not restarted</tspan></text>
+<rect x="581.5" y="661.5" width="224" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="603.359" y="687.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Liveness probe fails</tspan></text>
+<text x="594.81" y="703.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">kubelet kills the container and </tspan></text>
+<text x="601.053" y="718.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">restarts it. A too-strict probe </tspan></text>
+<text x="624.276" y="733.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">restarts healthy pods</tspan></text>
+<rect x="1117.5" y="661.5" width="244" height="86" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="1157.891" y="687.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Container crashes</tspan></text>
+<text x="1134.983" y="703.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Bad config or bad code: process </tspan></text>
+<text x="1130.949" y="718.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">exits, CrashLoopBackOff, restarts </tspan></text>
+<text x="1177.817" y="733.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">with growing delay</tspan></text>
+<rect x="842.5" y="661.5" width="238" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="892.035" y="687.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Image pull fails</tspan></text>
+<text x="855.872" y="703.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Wrong tag or no registry access: </tspan></text>
+<text x="856.469" y="718.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">ImagePullBackOff, the container </tspan></text>
+<text x="922.271" y="733.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">never starts</tspan></text>
+<rect x="734.5" y="994.5" width="221" height="101" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="785.828" y="1020.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Rollout stalls</tspan></text>
+<text x="755.628" y="1036.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Unready new pods hold the </tspan></text>
+<text x="747.681" y="1051.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">maxSurge slots, so the rollout </tspan></text>
+<text x="751.353" y="1066.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">waits. Old pods keep serving </tspan></text>
+<text x="825.84" y="1081.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">traffic</tspan></text>
+<rect x="647.5" y="1338.5" width="251" height="120" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="691.406" y="1364.461" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Progress deadline </tspan></text>
+<text x="729.941" y="1383.086" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">exceeded</tspan></text>
+<text x="671.114" y="1398.926" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">After progressDeadlineSeconds </tspan></text>
+<text x="653.775" y="1414.059" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">(default 600) the Deployment shows </tspan></text>
+<text x="668.184" y="1429.192" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Progressing=False. Nothing rolls </tspan></text>
+<text x="729.614" y="1444.325" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">back by itself</tspan></text>
+<rect x="692.5" y="1558.5" width="252" height="86" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="705.23" y="1584.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Pick undo or fix forward?</tspan></text>
+<text x="711.218" y="1600.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Undo when users are hit now. Fix </tspan></text>
+<text x="710.209" y="1615.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">forward when the fix is quick and </tspan></text>
+<text x="804.843" y="1630.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">safe</tspan></text>
+<rect x="683.5" y="1744.5" width="240" height="101" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="696.562" y="1770.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Check schema and data</tspan></text>
+<text x="721.761" y="1786.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Undo resets only the pod </tspan></text>
+<text x="702.188" y="1801.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">template. Database migrations </tspan></text>
+<text x="704.788" y="1816.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">and data stay, so the old code </tspan></text>
+<text x="708.279" y="1831.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">must run on the new schema</tspan></text>
+<rect x="680.5" y="1945.5" width="237" height="132" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="707.398" y="1971.641" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">kubectl rollout undo</tspan></text>
+<text x="734.025" y="1987.481" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">kubectl rollout undo </tspan></text>
+<text x="705.61" y="2002.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">deployment/web goes to the </tspan></text>
+<text x="726.957" y="2017.747" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">previous revision. Add </tspan></text>
+<text x="693.369" y="2032.879" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">--to-revision=N for an older one; </tspan></text>
+<text x="705.899" y="2048.012" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">list them with kubectl rollout </tspan></text>
+<text x="776.644" y="2063.145" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">history</tspan></text>
+<rect x="669.5" y="2177.5" width="254" height="86" fill="#0d9488" stroke="#07514b" stroke-width="1"/>
+<text x="725.445" y="2203.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Rollback rollout</tspan></text>
+<text x="682.563" y="2219.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">The old ReplicaSet scales up under </tspan></text>
+<text x="716.615" y="2234.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">the same maxSurge and </tspan></text>
+<text x="726.073" y="2249.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">maxUnavailable rules</tspan></text>
+<rect x="278.5" y="592.5" width="65" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="292.516" y="616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">ready</tspan></text>
+<rect x="396.5" y="592.5" width="110" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="412.313" y="616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">never ready</tspan></text>
+<rect x="543.5" y="592.5" width="162" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="561.163" y="616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">later, while running</tspan></text>
+<rect x="979.5" y="592.5" width="59" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="993.528" y="616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">exits</tspan></text>
+<rect x="851.5" y="592.5" width="91" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="866.592" y="616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">no image</tspan></text>
+<rect x="373.5" y="1026.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="388.45" y="1050" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">SIGTERM</tspan></text>
+<rect x="444.5" y="506.5" width="100" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="459.683" y="530" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">next batch</tspan></text>
+<rect x="202.5" y="1026.5" width="134" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="219.154" y="1050" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">no old pods left</tspan></text>
+<rect x="742.5" y="592.5" width="72" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="756.832" y="616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">restart</tspan></text>
+<rect x="1075.5" y="592.5" width="72" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1089.832" y="616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">restart</tspan></text>
+<rect x="551.5" y="852.5" width="155" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="568.862" y="876" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">no new pod Ready</tspan></text>
+<rect x="987.5" y="852.5" width="155" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1004.862" y="876" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">no new pod Ready</tspan></text>
+<rect x="795.5" y="852.5" width="155" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="812.862" y="876" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">no new pod Ready</tspan></text>
+<rect x="691.5" y="1190.5" width="207" height="54" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="779.623" y="1214.434" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">after </tspan></text>
+<text x="710.789" y="1229.567" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">progressDeadlineSeconds</tspan></text>
+<rect x="750.5" y="1489.5" width="77" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="764.885" y="1513" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">you act</tspan></text>
+<rect x="766.5" y="1675.5" width="85" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="781.369" y="1699" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">roll back</tspan></text>
+<rect x="742.5" y="1876.5" width="117" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="758.563" y="1900" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">if compatible</tspan></text>
+<rect x="736.5" y="2108.5" width="123" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="752.862" y="2132" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">rolling update</tspan></text>
+<rect x="696.5" y="2294.5" width="107" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="712.139" y="2318" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">pods Ready</tspan></text>
+<rect x="1048.5" y="190.5" width="101" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1064.072" y="214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">fix forward</tspan></text>
+<rect x="0.5" y="2540.5" width="149" height="31" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="52.583" y="2560.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Trigger</tspan></text>
+<rect x="162.5" y="2540.5" width="149" height="31" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="214.542" y="2560.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Rollout</tspan></text>
+<rect x="324.5" y="2540.5" width="149" height="31" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="353.173" y="2560.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Health checks</tspan></text>
+<rect x="486.5" y="2540.5" width="149" height="31" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="538.605" y="2560.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Stalled</tspan></text>
+<rect x="648.5" y="2540.5" width="149" height="31" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="695.74" y="2560.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Rollback</tspan></text>
+<rect x="810.5" y="2540.5" width="149" height="31" fill="#374151" stroke="#1e242d" stroke-width="1"/>
+<text x="827.078" y="2552.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">key idea = darker </tspan></text>
+<text x="873.25" y="2568.067" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">box</tspan></text>
+<rect x="972.5" y="2540.5" width="149" height="31" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1028.636" y="2560.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">pitfall</tspan></text>
+<rect x="1134.5" y="2540.5" width="149" height="31" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1181.023" y="2560.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">example</tspan></text>
+<rect x="0.5" y="2584.5" width="149" height="31" fill="#b45309" stroke="#632e05" stroke-width="1"/>
+<text x="40.215" y="2604.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">loops back</tspan></text>
+<path d="M897.254 87 C897.023 118.836 779.518 121.714 758.649 148.314" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<polygon points="755.5,157 756.42,142.554 766.922,148.108" fill="#2563eb"/>
+<path d="M755.5 263 C755.046 294.787 653.55 297.705 635.294 324.192" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<polygon points="632.5,333 632.663,318.526 643.441,323.523" fill="#2563eb"/>
+<path d="M674.418 420 C674.04 451.637 706.686 454.677 712.963 480.818" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="714,490 706.017,477.926 717.743,476.017" fill="#059669"/>
+<path d="M625.502 562 C626 580 311 574 311 592" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M311 631 C311 646.833 164.759 644.097 129.895 655.46" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="122.5,661 131.596,649.74 136.96,660.341" fill="#059669"/>
+<path d="M655 562 C655 580 452 574 451.5 592" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M451.5 631 C451.896 645.248 432.555 644.459 424.475 652.438" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="421,661 422.715,646.627 432.895,652.752" fill="#059669"/>
+<path d="M684.502 562 C685 580 625 574 624.5 592" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M624.5 631 C624.896 645.243 644.388 644.459 652.471 652.429" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="655.924,661 644.037,652.741 654.222,646.626" fill="#059669"/>
+<path d="M773 562 C773 580 1009 574 1009 592" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M1009 631 C1009 646.842 1156.168 644.094 1191.177 655.478" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="1198.584,661 1184.124,660.362 1189.472,649.754" fill="#059669"/>
+<path d="M743.502 562 C744 580 897 574 897 592" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M897 631 C897 645.791 940.887 644.377 956.26 653.389" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="961.5,661 947.883,656.092 956.142,647.553" fill="#059669"/>
+<path d="M122.5 748 C122.046 779.802 228.507 782.708 247.591 809.229" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="250.5,818 239.4,808.71 250.092,803.531" fill="#059669"/>
+<path d="M291.75 924 C292 975 418 975 417.5 1026" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M417.5 1065 C417.968 1111.794 476.682 1114.794 484.144 1156.792" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="484.92,1166 477.424,1153.617 489.217,1152.177" fill="#059669"/>
+<path d="M564.08 1166 C564 1106 488 1106 488 1045" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M488 1045 C488 958 400 958 400 871" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M400 871 C400 788 271 788 271 704" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M271 704 C271 658 370 658 370 612" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M370 612 C370 578 494 578 494.5 545" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M494.5 506 C494.034 465.954 577.266 463.203 589.174 428.281" fill="none" stroke="#b45309" stroke-width="2"/>
+<polygon points="590.582,420 593.046,432.926 582.542,430.417" fill="#b45309"/>
+<path d="M209.25 924 C210 975 270 975 269.5 1026" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M269.5 1065 C270 1141 380 1141 380 1217" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M380 1217 C380 1308 482 1308 482 1398" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M482 1398 C482 1454 548 1454 548 1508" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M548 1508 C548 1555 589 1555 589 1602" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M589 1602 C589 1648 613 1648 613 1694" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M613 1694 C613 1745 626 1745 626 1795" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M626 1795 C626 1845 634 1845 634 1896" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M634 1896 C634 1954 638 1954 638 2012" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M638 2012 C638 2070 641 2070 641 2128" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M641 2128 C641 2174 643 2174 643 2220" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M643 2220 C643 2267 670 2267 670 2314" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M670 2314 C670 2334.608 669.263 2337.521 669.002 2353.76" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="668.917,2363 663.133,2349.731 675.012,2349.871" fill="#059669"/>
+<path d="M731.076 661 C731 643 779 649 778.5 631" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M778.5 592 C778.919 576.913 733.325 578.686 718.555 569.057" fill="none" stroke="#b45309" stroke-width="2"/>
+<polygon points="714,562 726.192,566.951 718.381,574.408" fill="#b45309"/>
+<path d="M1280.416 661 C1280 643 1112 649 1111.5 631" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1111.5 592 C1111.955 575.623 856.206 579.113 809.708 566.319" fill="none" stroke="#b45309" stroke-width="2"/>
+<polygon points="802.502,562 815.654,561.58 811.539,571.565" fill="#b45309"/>
+<path d="M421 748 C421 800 629 800 629 852" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<path d="M629 891 C629 938.854 769.867 941.806 787.661 984.946" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="789.5,994 780.14,982.959 791.556,979.672" fill="#ea580c"/>
+<path d="M1239.5 748 C1240 800 1065 800 1065 852" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<path d="M1065 891 C1065 938.845 919.782 941.805 902.229 984.922" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="900.5,994 898.316,979.691 909.761,982.875" fill="#ea580c"/>
+<path d="M961.5 748 C962 800 873 800 873 852" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<path d="M873 891 C873 938.787 848.417 941.798 845.319 984.765" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="845,994 839.723,980.521 851.589,981.112" fill="#ea580c"/>
+<path d="M845 1096 C845 1143 795 1143 795 1190" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M795 1245 C795 1287.771 775.98 1290.773 773.31 1328.766" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<polygon points="773,1338 767.704,1324.529 779.57,1325.102" fill="#7c3aed"/>
+<path d="M773 1459 C773 1477 789 1471 789 1489" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M789 1528 C789 1541.961 781.781 1541.484 778.19 1548.967" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<polygon points="776.248,1558 774.325,1543.653 785.71,1547.046" fill="#7c3aed"/>
+<path d="M818.5 1645 C819 1663 809 1657 809 1675" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<path d="M809 1714 C809 1727.862 806.035 1727.49 804.443 1734.808" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<polygon points="803.5,1744 799.422,1730.111 811.191,1731.737" fill="#0d9488"/>
+<path d="M803.5 1846 C804 1864 801 1858 801 1876" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<path d="M801 1915 C801 1928.834 799.819 1928.492 799.272 1935.764" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<polygon points="799,1945 793.641,1931.554 805.51,1932.071" fill="#0d9488"/>
+<path d="M799 2078 C799 2096 798 2090 798 2108" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<path d="M798 2147 C798 2160.832 796.819 2160.492 796.499 2167.76" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<polygon points="796.5,2177 790.743,2163.719 802.621,2163.883" fill="#0d9488"/>
+<path d="M796.5 2264 C796 2282 750 2276 750 2294" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<path d="M750 2333 C750 2346.833 750.591 2346.492 750.902 2353.762" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<polygon points="751.083,2363 744.792,2349.964 756.667,2349.646" fill="#0d9488"/>
+<path d="M860.752 1558 C861 1533 865 1533 865 1508" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M865 1508 C865 1454 925 1454 925 1398" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M925 1398 C925 1308 998 1308 998 1217" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M998 1217 C998 1131 1097 1131 1097 1045" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1097 1045 C1097 958 1224 958 1224 871" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1224 871 C1224 788 1388 788 1388 704" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1388 704 C1388 658 1327 658 1327 612" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1327 612 C1327 569 1275 569 1275 526" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1275 526 C1275 451 1208 451 1208 376" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1208 376 C1208 303 1099 303 1099 229" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M1099 190 C1099 141.882 988.621 139.163 976.77 95.337" fill="none" stroke="#b45309" stroke-width="2"/>
+<polygon points="975.746,87 983.217,97.832 972.593,99.776" fill="#b45309"/>
+</svg>

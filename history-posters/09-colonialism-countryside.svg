@@ -1,0 +1,981 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4840" height="4593" viewBox="-220 -208.75 4840 4593">
+<rect x="-220" y="-208.75" width="4840" height="4593" fill="#ffffff"/>
+<rect x="0.5" y="354.5" width="4399" height="457" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="391.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9f1239" font-size="34" font-weight="bold">KEY DATES</tspan></text>
+<text x="6" y="414.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">in time order, not to scale · bold = year · grey = why it matters</tspan></text>
+<rect x="0.5" y="884.5" width="4399" height="641" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="921.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9f1239" font-size="34" font-weight="bold">THE STORY IN 8 BLOCKS</tspan></text>
+<text x="6" y="944.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">NCERT section order · bold = keywords · arrow = what leads to what</tspan></text>
+<rect x="0.5" y="1598.5" width="1412" height="1235" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#1d4ed8" font-size="34" font-weight="bold">SOURCE BOXES</tspan></text>
+<text x="6" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">BLUE · primary-source extracts: 4-mark question material</tspan></text>
+<rect x="1493.5" y="1598.5" width="1412" height="1235" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1499" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#6d28d9" font-size="34" font-weight="bold">OTHER NCERT BOXES</tspan></text>
+<text x="1499" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">PURPLE · Box items and Discuss... prompts</tspan></text>
+<rect x="2987.5" y="1598.5" width="1412" height="1235" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2993" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#0f766e" font-size="34" font-weight="bold">PICTURE QUESTIONS</tspan></text>
+<text x="2993" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">TEAL · NCERT figures: identify it, give 3 facts</tspan></text>
+<rect x="0.5" y="2906.5" width="969" height="1194" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="2943.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#334155" font-size="34" font-weight="bold">3-MARK ANSWERS</tspan></text>
+<text x="6" y="2966.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">three points, one line each: about 60-80 words</tspan></text>
+<rect x="1030.5" y="2906.5" width="1260" height="1194" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1036" y="2943.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9d174d" font-size="34" font-weight="bold">8-MARK ANSWERS</tspan></text>
+<text x="1036" y="2966.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">intro line, 5-6 evidence points, conclusion: about 250 words</tspan></text>
+<rect x="2351.5" y="2906.5" width="969" height="1194" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2357" y="2943.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#a16207" font-size="34" font-weight="bold">RAPID-FIRE MCQ</tspan></text>
+<text x="2357" y="2966.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">one-mark facts: read these last</tspan></text>
+<rect x="3381.5" y="2906.5" width="1018" height="461" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3387" y="2943.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="34" font-weight="bold">TERMS AND PEOPLE</tspan></text>
+<text x="3387" y="2966.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">use these words in answers: examiners look for them</tspan></text>
+<rect x="3381.5" y="3392.5" width="1018" height="708" fill="#fff1f2" stroke="#8c8585" stroke-width="1"/>
+<text x="3387" y="3429.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#b91c1c" font-size="34" font-weight="bold">TRAPS</tspan></text>
+<text x="3387" y="3452.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">where marks are lost</tspan></text>
+<rect x="0.5" y="0.5" width="1759" height="201" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<text x="6" y="32.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">CHAPTER 9   ·   PART III   ·   MODERN</tspan></text>
+<text x="6" y="43.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="6"> </tspan></text>
+<text x="6" y="102.675" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="62" font-weight="bold">Colonialism and the Countryside</tspan></text>
+<text x="6" y="145.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="30">Exploring Official Archives</tspan></text>
+<text x="6" y="161.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="10"> </tspan></text>
+<text x="6" y="186.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">c. 1765-1878</tspan></text>
+<rect x="1840.5" y="0.5" width="1479" height="201" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="1846" y="57.759" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#a16207" font-size="18" font-weight="bold">THE BIG IDEA</tspan></text>
+<text x="1846" y="65.717" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1846" y="91.722" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">Colonial revenue laws remade rural life unevenly: Bengal zamindars, Paharias and Santhals, Deccan ryots. </tspan></text>
+<text x="1846" y="123.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">The Fifth Report, Buchanan and the Deccan Riots Report are official sources with a purpose: read them </tspan></text>
+<text x="1846" y="154.582" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">critically.</tspan></text>
+<rect x="3400.5" y="0.5" width="999" height="201" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3406" y="22.708" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">HOW IT IS ASKED</tspan></text>
+<text x="3406" y="30.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3406" y="47.389" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">8-markers: why zamindaris were auctioned / how zamindars survived; Paharias vs Santhals; Civil War, cotton and </tspan></text>
+<text x="3406" y="67.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">Deccan debt; problems of official sources. 4-mark source Qs: Sources 1, 2, 5, 7-10; Figs 9.8-9.14. Map yes.</tspan></text>
+<text x="3406" y="78.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="8"> </tspan></text>
+<text x="3406" y="97.208" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">LINKS TO OTHER CHAPTERS</tspan></text>
+<text x="3406" y="116.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 8  </tspan><tspan fill="#0f172a" font-size="16">Compare Mughal zamindars and peasants with colonial zamindars and ryots (NCERT Discuss in 1.6)</tspan></text>
+<text x="3406" y="134.93" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 10  </tspan><tspan fill="#0f172a" font-size="16">Officials saw the 'spectre of 1857' in 1875; Santhal revolt (1855-56) just before 1857</tspan></text>
+<text x="3406" y="153.555" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 11  </tspan><tspan fill="#0f172a" font-size="16">Great Depression of the 1930s, which broke the zamindars, frames Civil Disobedience</tspan></text>
+<rect x="0.5" y="226.5" width="4399" height="55" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="260.578" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#1d4ed8" font-size="19" font-weight="bold">■ BLUE</tspan><tspan fill="#0f172a" font-size="19"> = NCERT Source box        </tspan><tspan fill="#6d28d9" font-size="19" font-weight="bold">■ PURPLE</tspan><tspan fill="#0f172a" font-size="19"> = other NCERT box / Discuss...        </tspan><tspan fill="#0f766e" font-size="19" font-weight="bold">■ TEAL</tspan><tspan fill="#0f172a" font-size="19"> = picture        </tspan><tspan fill="#15803d" font-size="19" font-weight="bold">✓</tspan><tspan fill="#0f172a" font-size="19"> = matched with NCERT-derived text        </tspan><tspan fill="#b45309" font-size="19" font-weight="bold">?</tspan><tspan fill="#0f172a" font-size="19"> = recalled: confirm in your book        </tspan><tspan fill="#0f172a" font-size="19" font-weight="bold">→ BLOCK n</tspan><tspan fill="#0f172a" font-size="19"> = which story card it belongs to</tspan></text>
+<rect x="56.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="62" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1765</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="62" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Company acquires the Diwani of Bengal</tspan></text>
+<text x="62" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Start of Company control over Bengal's revenue (NCERT </tspan></text>
+<text x="62" y="543.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">timeline)</tspan></text>
+<rect x="256.5" y="661.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="262" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1770 (famine of 1769-70)</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="262" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Great Bengal famine</tspan></text>
+<text x="262" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ NCERT: by the 1770s recurrent famines, falling output </tspan></text>
+<text x="262" y="737.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">put Bengal's economy in crisis</tspan></text>
+<rect x="524.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="530" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1780s</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="530" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Santhals begin to enter Bengal; Cleveland's </tspan></text>
+<text x="530" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pacification of Paharias</tspan></text>
+<text x="530" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ British later turn to Santhals after failing to tame </tspan></text>
+<text x="530" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">Paharias</tspan></text>
+<rect x="794.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="800" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1793</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="800" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Permanent Settlement in Bengal (Governor </tspan></text>
+<text x="800" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">General Cornwallis)</tspan></text>
+<text x="800" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Revenue fixed for ever with zamindars; Sunset Law</tspan></text>
+<rect x="1062.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1068" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1797</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1068" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Auction of Burdwan raja's estates; over 95% </tspan></text>
+<text x="1068" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">fictitious</tspan></text>
+<text x="1068" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Raja's own agents bought them back: shows zamindar </tspan></text>
+<text x="1068" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">tactics</tspan></text>
+<rect x="1332.5" y="661.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1338" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">c. 1800</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1338" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Santhals move into the Rajmahal foothills</tspan></text>
+<text x="1338" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Displace Paharias; NCERT timeline: 1800s</tspan></text>
+<rect x="1600.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1606" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Winter 1810-11</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1606" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Buchanan travels through the Rajmahal hills</tspan></text>
+<text x="1606" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ His journal is the main source on Paharias and Santhals</tspan></text>
+<rect x="1870.5" y="661.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1876" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1813</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1876" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Fifth Report submitted to British Parliament</tspan></text>
+<text x="1876" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Documents Bengal's changes; written to criticise </tspan></text>
+<text x="1876" y="737.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">Company misrule</tspan></text>
+<rect x="2138.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2144" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1818 (text: 1820s)</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2144" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">First revenue settlement in the Bombay Deccan</tspan></text>
+<text x="2144" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Timeline says 1818, text says 1820s; demand very high</tspan></text>
+<rect x="2408.5" y="661.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2414" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1832</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2414" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Damin-i-Koh demarcated as the Santhals' land</tspan></text>
+<text x="2414" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Boundary pillars; one-tenth to be cleared within ten </tspan></text>
+<text x="2414" y="737.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">years</tspan></text>
+<rect x="2676.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2682" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1832-34</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2682" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Prices fall after 1832; famine in the Deccan</tspan></text>
+<text x="2682" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ A third of cattle and half the people died; debts to </tspan></text>
+<text x="2682" y="543.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">moneylenders rise</tspan></text>
+<rect x="2946.5" y="661.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2952" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1855-56</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2952" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Santhal revolt (Sidhu Manjhi)</tspan></text>
+<text x="2952" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Followed by the Santhal Pargana, 5,500 sq miles</tspan></text>
+<rect x="3214.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3220" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1859</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3220" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Limitation Law; Manchester Cotton Company </tspan></text>
+<text x="3220" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">formed</tspan></text>
+<text x="3220" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Bonds valid 3 years; moneylenders made ryots sign </tspan></text>
+<text x="3220" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">new bonds</tspan></text>
+<rect x="3484.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3490" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1861-65</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3490" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">American Civil War: Deccan cotton boom, then </tspan></text>
+<text x="3490" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bust</tspan></text>
+<text x="3490" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ US supply under 3% of normal; acreage doubles </tspan></text>
+<text x="3490" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">1860-64; credit dries 1865</tspan></text>
+<rect x="3752.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3758" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">12 May 1875</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3758" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Supa (Poona): ryots burn moneylenders' account </tspan></text>
+<text x="3758" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">books</tspan></text>
+<text x="3758" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Spreads to Ahmednagar, 6,500 sq km, 951 arrested</tspan></text>
+<rect x="3956.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3962" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1878</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3962" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Deccan Riots Commission report presented to </tspan></text>
+<text x="3962" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Parliament</tspan></text>
+<text x="3962" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Blamed moneylenders; Relief Act of 1879 followed </tspan></text>
+<text x="3962" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">(recalled)</tspan></text>
+<rect x="56.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="62" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 1</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.1 An auction in Burdwan; 1.2 Unpaid revenue</tspan></text>
+<text x="62" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Permanent Settlement and the </tspan></text>
+<text x="62" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Burdwan auction</tspan></text>
+<text x="62" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="62" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Permanent Settlement began in 1793 under Governor </tspan></text>
+<text x="62" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">General Cornwallis: Company fixed each zamindar's </tspan></text>
+<text x="62" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenue; estates of defaulters were to be auctioned.</tspan></text>
+<text x="62" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ By the 1770s Bengal's rural economy was in crisis </tspan></text>
+<text x="62" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(recurrent famines, falling output); officials wanted </tspan></text>
+<text x="62" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">investment in agriculture by securing property and fixing </tspan></text>
+<text x="62" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenue.</tspan></text>
+<text x="62" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Made with rajas and taluqdars, now zamindars: </tspan></text>
+<text x="62" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenue collectors of the state, not village landowners; </tspan></text>
+<text x="62" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">up to 400 villages each; one zamindari = one revenue </tspan></text>
+<text x="62" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">estate.</tspan></text>
+<text x="62" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1797 Burdwan auction: raja's estates sold for huge </tspan></text>
+<text x="62" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">arrears, but buyers were his own servants and agents; </tspan></text>
+<text x="62" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">over 95 per cent of the sale was fictitious.</tspan></text>
+<text x="62" y="1322.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Over 75 per cent of zamindaris changed hands after </tspan></text>
+<text x="62" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Permanent Settlement.</tspan></text>
+<text x="62" y="1362.213" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1377.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Permanent Settlement</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">zamindar</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="62" y="1394.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">taluqdar</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Burdwan 1797</tspan></text>
+<rect x="606.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="612" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 2</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.3 Why zamindars defaulted on payments</tspan></text>
+<text x="612" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Why zamindars defaulted</tspan></text>
+<text x="612" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="612" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ First: initial demand pegged very high, since a fixed </tspan></text>
+<text x="612" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">demand meant the Company could never share later </tspan></text>
+<text x="612" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rises in income as prices and cultivation grew.</tspan></text>
+<text x="612" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Second: imposed in the 1790s when produce prices </tspan></text>
+<text x="612" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">were depressed, so ryots could not pay rent to the </tspan></text>
+<text x="612" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindar, nor he the Company.</tspan></text>
+<text x="612" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Third: revenue was invariable whatever the harvest; </tspan></text>
+<text x="612" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">by the Sunset Law an estate could be auctioned if </tspan></text>
+<text x="612" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">payment missed sunset of the due date.</tspan></text>
+<text x="612" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Fourth: zamindars' power curbed: troops disbanded, </tspan></text>
+<text x="612" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">customs duties abolished, cutcheries (courts) put under </tspan></text>
+<text x="612" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Collector; collectorate became a rival authority.</tspan></text>
+<text x="612" y="1262.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1276.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rent collection was a perennial problem: bad harvests, </tspan></text>
+<text x="612" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ryots delaying deliberately, jotedars and mandals </tspan></text>
+<text x="612" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">gleeful; Burdwan alone had over 30,000 arrears suits in </tspan></text>
+<text x="612" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1798.</tspan></text>
+<text x="612" y="1336.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1351.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Sunset Law</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">cutcheries</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Collector</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="612" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">amlah</tspan></text>
+<rect x="1157.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1163" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 3</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.4 Rise of the jotedars; 1.5 Zamindars resist</tspan></text>
+<text x="1163" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Jotedars rise; zamindars resist</tspan></text>
+<text x="1163" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1163" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Jotedars: rich peasants who consolidated as zamindars </tspan></text>
+<text x="1163" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">faltered; by early 1800s held thousands of acres, </tspan></text>
+<text x="1163" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">controlled trade and moneylending (Buchanan, </tspan></text>
+<text x="1163" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dinajpur).</tspan></text>
+<text x="1163" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sharecroppers (adhiyars, bargadars) tilled their land </tspan></text>
+<text x="1163" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">with own ploughs and gave half the produce; jotedars </tspan></text>
+<text x="1163" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">lived in villages, so their power beat the urban </tspan></text>
+<text x="1163" y="1175.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindars'.</tspan></text>
+<text x="1163" y="1182.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ They resisted a higher jama, blocked zamindari </tspan></text>
+<text x="1163" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">officials, mobilised ryots, delayed revenue, bought </tspan></text>
+<text x="1163" y="1232.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">auctioned estates; strongest in North Bengal (also </tspan></text>
+<text x="1163" y="1250.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">haoladars, mandals).</tspan></text>
+<text x="1163" y="1257.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Zamindar tactics: fictitious sale (Burdwan raja gave </tspan></text>
+<text x="1163" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">land to his mother; agents bought lots, never paid, </tspan></text>
+<text x="1163" y="1307.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">repeat); benami buys Rs 30 lakh 1793-1801; lathyals.</tspan></text>
+<text x="1163" y="1314.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ After 1800 prices recovered and rules eased; </tspan></text>
+<text x="1163" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindars regained strength, collapsing only in the </tspan></text>
+<text x="1163" y="1364.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Great Depression of the 1930s, when jotedars </tspan></text>
+<text x="1163" y="1381.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">consolidated.</tspan></text>
+<text x="1163" y="1388.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1403.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">jotedar</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">benami</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">lathyal</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">fictitious </tspan></text>
+<text x="1163" y="1421.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">sale</tspan></text>
+<rect x="1708.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1714" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 4</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.6 The Fifth Report</tspan></text>
+<text x="1714" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">The Fifth Report</tspan></text>
+<text x="1714" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1714" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Submitted to the British Parliament in 1813: fifth of a </tspan></text>
+<text x="1714" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">series of reports on the Company's administration, by a </tspan></text>
+<text x="1714" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Select Committee; 1002 pages, over 800 of appendices.</tspan></text>
+<text x="1714" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Appendices: petitions of zamindars and ryots, </tspan></text>
+<text x="1714" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">collectors' reports, statistical tables on revenue, notes </tspan></text>
+<text x="1714" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">on revenue and judicial administration of Bengal and </tspan></text>
+<text x="1714" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Madras.</tspan></text>
+<text x="1714" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Context: from the 1760s critics wanted the Company's </tspan></text>
+<text x="1714" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">India-China trade monopoly ended; private traders, </tspan></text>
+<text x="1714" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">industrialists wanted the market; Parliament forced </tspan></text>
+<text x="1714" y="1232.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">reports.</tspan></text>
+<text x="1714" y="1239.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shaped views of rural Bengal for 150 years, but intent </tspan></text>
+<text x="1714" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">on criticising Company misrule it exaggerated the </tspan></text>
+<text x="1714" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">collapse of zamindari power and land losses.</tspan></text>
+<text x="1714" y="1297.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Fifth Report</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Select Committee</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="1714" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">monopoly</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">appendices</tspan></text>
+<rect x="2258.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2264" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 5</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2. The Hoe and the Plough; 2.1-2.2</tspan></text>
+<text x="2264" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Paharias and Santhals: hoe and </tspan></text>
+<text x="2264" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">plough</tspan></text>
+<text x="2264" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2264" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Paharias (Rajmahal): hunters, gatherers (mahua, </tspan></text>
+<text x="2264" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cocoons, resin, charcoal), hoe-based shifting cultivators; </tspan></text>
+<text x="2264" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the hills were their land and identity; raided plains.</tspan></text>
+<text x="2264" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Peace broke late 1700s as British encouraged </tspan></text>
+<text x="2264" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">clearance: 1770s extermination; 1780s Cleveland </tspan></text>
+<text x="2264" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Bhagalpur Collector) gave chiefs allowances; acceptors </tspan></text>
+<text x="2264" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">lost authority.</tspan></text>
+<text x="2264" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Santhals: arrived from the 1780s, hired by zamindars, </tspan></text>
+<text x="2264" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">invited by British as ideal settlers; in Rajmahal c. 1800; </tspan></text>
+<text x="2264" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Damin-i-Koh 1832 (a tenth to be cleared in ten years).</tspan></text>
+<text x="2264" y="1248.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Santhal villages grew from 40 (1838) to 1,473 (1851), </tspan></text>
+<text x="2264" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">population 3,000 to over 82,000; revenue rose; Paharias </tspan></text>
+<text x="2264" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">were pushed to the barren upper hills, impoverished.</tspan></text>
+<text x="2264" y="1305.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1320.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Land slipped away: heavy tax, dikus' high interest, </tspan></text>
+<text x="2264" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindars; revolt 1855-56 (Sidhu Manjhi); Santhal </tspan></text>
+<text x="2264" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Pargana, 5,500 sq miles from Bhagalpur and Birbhum, </tspan></text>
+<text x="2264" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">created.</tspan></text>
+<text x="2264" y="1379.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1394.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Paharias</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Santhals</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Damin-i-Koh</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="2264" y="1412.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Santhal Pargana</tspan></text>
+<rect x="2808.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2814" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 6</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2.3 The accounts of Buchanan</tspan></text>
+<text x="2814" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Buchanan's accounts</tspan></text>
+<text x="2814" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2814" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Francis Buchanan, physician (Bengal Medical Service </tspan></text>
+<text x="2814" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1794-1815), surveyed districts for the Bengal </tspan></text>
+<text x="2814" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">government; crossed Rajmahal in 1810-11; hill people </tspan></text>
+<text x="2814" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">were hostile.</tspan></text>
+<text x="2814" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ A Company employee: travel costs borne by the </tspan></text>
+<text x="2814" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Company, specific instructions, an army of </tspan></text>
+<text x="2814" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">draughtsmen, surveyors and bearers; villagers saw him </tspan></text>
+<text x="2814" y="1175.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">as an agent of the sarkar.</tspan></text>
+<text x="2814" y="1182.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ He recorded rocks, strata, iron ore, mica, granite, </tspan></text>
+<text x="2814" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">saltpetre, salt-making; described how landscapes could </tspan></text>
+<text x="2814" y="1232.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">be made productive (Sources 3-5: Santhals clever </tspan></text>
+<text x="2814" y="1250.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">clearers).</tspan></text>
+<text x="2814" y="1257.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Bias: his priorities came from the Company's </tspan></text>
+<text x="2814" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">commercial concerns and Western notions of progress; </tspan></text>
+<text x="2814" y="1307.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">critical of forest dwellers, wanted forests turned into </tspan></text>
+<text x="2814" y="1324.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">farmland.</tspan></text>
+<text x="2814" y="1331.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Buchanan</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Buchanan-Hamilton</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="2814" y="1364.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">journal</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">progress</tspan></text>
+<rect x="3359.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="3365" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 7</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3.1 Account books are burnt; 3.2-3.3</tspan></text>
+<text x="3365" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Supa revolt; ryotwari; revenue </tspan></text>
+<text x="3365" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">and debt</tspan></text>
+<text x="3365" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3365" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Supa, a market village in Poona district: on 12 May </tspan></text>
+<text x="3365" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1875 ryots attacked shopkeepers, demanded bahi </tspan></text>
+<text x="3365" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">khatas and bonds, burnt them, looted grain shops, </tspan></text>
+<text x="3365" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">torched some houses.</tspan></text>
+<text x="3365" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Spread to Ahmednagar, 6,500 sq km, 30+ villages in </tspan></text>
+<text x="3365" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">two months; sahukars fled; officials saw the 'spectre of </tspan></text>
+<text x="3365" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1857'; police posts, troops; 951 arrested.</tspan></text>
+<text x="3365" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Permanent Settlement rarely extended: after 1810 </tspan></text>
+<text x="3365" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">prices rose and the state could not share the gain; </tspan></text>
+<text x="3365" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ricardo's 'average rent' ideas shaped 1820s </tspan></text>
+<text x="3365" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Maharashtra policy.</tspan></text>
+<text x="3365" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Ryotwari: revenue settled directly with the ryot on </tspan></text>
+<text x="3365" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">estimated soil income; resurvey every 30 years, so not </tspan></text>
+<text x="3365" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">permanent. Recalled: Munro (Madras); Mahalwari </tspan></text>
+<text x="3365" y="1332.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(North-West).</tspan></text>
+<text x="3365" y="1340.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ First Deccan settlement (1820s) so high that peasants </tspan></text>
+<text x="3365" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">fled; prices fell after 1832; famine 1832-34; revenue </tspan></text>
+<text x="3365" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">paid only by borrowing; alarming debt by the 1840s.</tspan></text>
+<text x="3365" y="1397.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1412.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">ryotwari</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">sahukar</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">bahi khata</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3365" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Ricardo</tspan></text>
+<rect x="3910.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="3916" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 8</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3.4-3.6; 4. The Deccan Riots Commission</tspan></text>
+<text x="3916" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Cotton boom, bonds and the </tspan></text>
+<text x="3916" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Commission</tspan></text>
+<text x="3916" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3916" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1861 Civil War cut US cotton to under 3% of normal </tspan></text>
+<text x="3916" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(2,000,000+ bales in 1861 to 55,000 in 1862); advances </tspan></text>
+<text x="3916" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">via sahukars, Rs 100 per acre; acreage doubled </tspan></text>
+<text x="3916" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1860-64.</tspan></text>
+<text x="3916" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ By 1862 over 90% of Britain's cotton came from India; </tspan></text>
+<text x="3916" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rich peasants gained, most sank into debt. 1865: war </tspan></text>
+<text x="3916" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ended, credit dried up, revenue demand rose 50-100%.</tspan></text>
+<text x="3916" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Custom: interest never above principal; broken (over </tspan></text>
+<text x="3916" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rs 2,000 interest on Rs 100). Limitation Law 1859 </tspan></text>
+<text x="3916" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(bonds valid 3 years) evaded by new bonds every 3 </tspan></text>
+<text x="3916" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">years.</tspan></text>
+<text x="3916" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Forged accounts, no receipts, thumb impressions, </tspan></text>
+<text x="3916" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">deeds of hire: bonds became symbols of oppression; </tspan></text>
+<text x="3916" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">British wanted legally enforceable contracts, not </tspan></text>
+<text x="3916" y="1332.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">informal trust.</tspan></text>
+<text x="3916" y="1340.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Commission (Bombay govt reluctant; India govt </tspan></text>
+<text x="3916" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pressed, fearing 1857): report to Parliament 1878; </tspan></text>
+<text x="3916" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">statements, statistics; held moneylenders, not revenue </tspan></text>
+<text x="3916" y="1407.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">demand, to blame.</tspan></text>
+<text x="3916" y="1414.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Limitation Law</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">bonds and deeds</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3916" y="1446.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Civil War</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Commission 1878</tspan></text>
+<rect x="48.5" y="1694.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 1   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The jotedars of Dinajpur</tspan></text>
+<text x="54" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Buchanan: landlords dislike jotedars yet need them. They pay only a few rupees </tspan></text>
+<text x="54" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and fall in arrears each kist, hold more land than their pottahs allow, complain at </tspan></text>
+<text x="54" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the thana and munsiff's court if summoned to the cutcherry, and incite petty ryots </tspan></text>
+<text x="54" y="1810.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">not to pay.</tspan></text>
+<text x="54" y="1818.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Jotedars were defiant village powers who used courts and police against </tspan></text>
+<text x="54" y="1851.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindars and rallied ryots, weakening zamindari authority.</tspan></text>
+<text x="54" y="1858.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1873.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Describe the ways in which the jotedars resisted the authority of the </tspan></text>
+<text x="54" y="1890.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">zamindars.</tspan></text>
+<text x="54" y="1899.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1914.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 1. How did the jotedars of Dinajpur resist the </tspan></text>
+<text x="54" y="1931.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindars? Why was their power more effective than the zamindars'?</tspan></text>
+<rect x="726.5" y="1694.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 2   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">From the Fifth Report</tspan></text>
+<text x="732" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Revenue not paid punctually; lands periodically sold. 1796-97: land advertised at </tspan></text>
+<text x="732" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">jumma Rs 28,70,061, sold Rs 14,18,756. 1797-98: advertised 26,66,191, sold </tspan></text>
+<text x="732" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">22,74,076. Defaulters included old families: rajas of Nuddea, Rajeshaye, </tspan></text>
+<text x="732" y="1810.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Bishenpore.</tspan></text>
+<text x="732" y="1818.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Alarmed tone: stresses ruin of old families, serving the report's case against </tspan></text>
+<text x="732" y="1851.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Company; two years' figures cannot prove a long-term trend.</tspan></text>
+<text x="732" y="1858.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1873.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What is the report's attitude to the facts? Any problem in generalising </tspan></text>
+<text x="732" y="1890.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">from two years' figures?</tspan></text>
+<text x="732" y="1899.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1914.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 2. What does it show about revenue collection </tspan></text>
+<text x="732" y="1931.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">after 1793? Why must the Fifth Report be used with caution?</tspan></text>
+<rect x="48.5" y="1980.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 5   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2021.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">On clearance and settled cultivation</tspan></text>
+<text x="54" y="2029.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2044.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Buchanan admires the lower Rajmahal valleys with rice fields but says they lack </tspan></text>
+<text x="54" y="2061.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">progress and need vastly extended, improved cultivation. Asan and palas </tspan></text>
+<text x="54" y="2079.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">plantations (tassar, lac) should replace woods; the rest be cleared, unfit land for </tspan></text>
+<text x="54" y="2096.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">palmyra and mahua.</tspan></text>
+<text x="54" y="2104.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2119.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">His 'development' means forest cleared, settled and commercial agriculture: </tspan></text>
+<text x="54" y="2137.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Company interest, blind to forest dwellers' needs.</tspan></text>
+<text x="54" y="2144.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2159.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What does it tell us of Buchanan's ideas of development? How would a </tspan></text>
+<text x="54" y="2176.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">Paharia have reacted?</tspan></text>
+<text x="54" y="2185.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2200.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 5. What did Buchanan mean by progress? Why </tspan></text>
+<text x="54" y="2217.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">would the Paharias have opposed his ideas?</tspan></text>
+<rect x="726.5" y="1980.5" width="639" height="198" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 6   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2021.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">On that day in Supa</tspan></text>
+<text x="732" y="2029.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2044.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Poona District Magistrate, 16 May 1875: at Supa one moneylender's house burnt, </tspan></text>
+<text x="732" y="2061.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">about a dozen gutted; account papers, bonds, grain, cloth burnt in the street; 50 </tspan></text>
+<text x="732" y="2079.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">arrested; loss over Rs 25,000, moneylenders claim over 1 lakh.</tspan></text>
+<text x="732" y="2087.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2102.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Official eyewitness record: targets were moneylenders' papers and </tspan></text>
+<text x="732" y="2119.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">property; official and moneylender loss estimates differ.</tspan></text>
+<text x="732" y="2128" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2143.103" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 6. What happened at Supa in May 1875? What </tspan></text>
+<text x="732" y="2160.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">does the report show about what the rioters targeted?</tspan></text>
+<rect x="726.5" y="2209.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2228.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 7   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2250.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">A newspaper report</tspan></text>
+<text x="732" y="2258.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2273.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Native Opinion, 6 June 1876, 'The ryot and the moneylender': ryots post spies at </tspan></text>
+<text x="732" y="2290.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">village boundaries against officers, assemble, go to creditors' houses, demand </tspan></text>
+<text x="732" y="2308.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">surrender of bonds, threaten assault and plunder; spies warn, offenders disperse.</tspan></text>
+<text x="732" y="2316.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2331.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Shows organised action, but 'spies' and 'offenders' reveal the writer's </tspan></text>
+<text x="732" y="2348.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">prejudice against the ryots.</tspan></text>
+<text x="732" y="2356.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2370.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Pick out terms showing the writer's prejudice. How would a ryot </tspan></text>
+<text x="732" y="2388.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">describe the situation?</tspan></text>
+<text x="732" y="2396.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2411.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 7. Pick two terms that show the writer's prejudice </tspan></text>
+<text x="732" y="2429.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and say how a ryot might describe the same events.</tspan></text>
+<rect x="48.5" y="2266.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2285.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 8   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2307.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">A ryot petitions</tspan></text>
+<text x="54" y="2315.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2330.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ryot of Mirajgaon, Karjat taluka, to the Collector, Ahmednagar (Deccan Riots </tspan></text>
+<text x="54" y="2347.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Commission): sowkars oppress; ryots beg money, clothes, grain on hard bond </tspan></text>
+<text x="54" y="2365.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">terms; goods cost 25-50% above cash rates; produce taken, not entered in </tspan></text>
+<text x="54" y="2382.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">accounts; no receipts.</tspan></text>
+<text x="54" y="2390.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2405.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Moneylenders manipulated prices and accounts; ryots dependent and </tspan></text>
+<text x="54" y="2423.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">without proof: a grievance of injustice and broken custom.</tspan></text>
+<text x="54" y="2430.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2445.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Explain the complaints. Why was the harvest not credited and no </tspan></text>
+<text x="54" y="2462.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">receipts given? Give a moneylender's reasons.</tspan></text>
+<text x="54" y="2471.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2486.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 8. State three complaints of the ryot. Why did </tspan></text>
+<text x="54" y="2503.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">moneylenders refuse receipts?</tspan></text>
+<rect x="726.5" y="2477.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2496.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 9   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2518.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Deeds of hire</tspan></text>
+<text x="732" y="2526.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2541.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Deed signed in November 1873 (Commission records): peasant sells two iron-axled </tspan></text>
+<text x="732" y="2558.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">carriages and four bullocks for debt, hires the same back at Rs 4 a month, gets a </tspan></text>
+<text x="732" y="2576.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">receipt in the creditor's hand; without receipt he cannot claim hire was paid.</tspan></text>
+<text x="732" y="2584.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2599.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Debt stripped peasants of their own assets and made them pay hire on </tspan></text>
+<text x="732" y="2616.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">them; deeds were court-enforceable, favouring the moneylender.</tspan></text>
+<text x="732" y="2624.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2638.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">List the peasant's commitments. What does the deed tell of </tspan></text>
+<text x="732" y="2656.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">peasant-moneylender relations?</tspan></text>
+<text x="732" y="2664.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2679.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 9. What commitments does the peasant make? </tspan></text>
+<text x="732" y="2697.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">How did such deeds change his relation to his bullocks?</tspan></text>
+<rect x="48.5" y="2552.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2571.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 10   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2593.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">How debts mounted</tspan></text>
+<text x="54" y="2601.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2616.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Petition to the Commission: sowkar lends Rs 100 on bond at Rs 3-2 annas per cent </tspan></text>
+<text x="54" y="2633.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">per month; new bonds for principal plus interest are taken after each period; after </tspan></text>
+<text x="54" y="2651.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">12 years interest on Rs 1000 amounts to Rs 2028-10-3 (NCERT's printed figures).</tspan></text>
+<text x="54" y="2659.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2674.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Renewing bonds every 3 years (after the 1859 Limitation Law) compounded </tspan></text>
+<text x="54" y="2691.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">interest beyond the principal, breaking custom.</tspan></text>
+<text x="54" y="2699.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2713.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Calculate the rate of interest that the ryot was paying over the years.</tspan></text>
+<text x="54" y="2722.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2737.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 10. How did new bonds multiply a ryot's debt? </tspan></text>
+<text x="54" y="2754.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Why did the Limitation Law fail to check it?</tspan></text>
+<rect x="1541.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: WHO WAS BUCHANAN?   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Francis Buchanan (Buchanan-Hamilton)</tspan></text>
+<text x="1547" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Physician, Bengal Medical Service 1794-1815; surgeon to Lord Wellesley; </tspan></text>
+<text x="1547" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">organised the Calcutta Alipore Zoo; surveyed Company areas for the Government </tspan></text>
+<text x="1547" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of Bengal; took mother's name Hamilton.</tspan></text>
+<rect x="2219.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: RAJA/TALUQDAR/RYOT   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Short meanings</tspan></text>
+<text x="2225" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Raja: term often used for powerful zamindars. Taluqdar: one who holds a taluq (a </tspan></text>
+<text x="2225" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">connection), later a territorial unit. Ryot: British spelling of raiyat; Bengal ryots </tspan></text>
+<text x="2225" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">often leased land to under-ryots.</tspan></text>
+<rect x="1541.5" y="1841.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: BENAMI, LATHYAL   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Short meanings</tspan></text>
+<text x="1547" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Benami: transaction in the name of a fictitious or insignificant person; the real </tspan></text>
+<text x="1547" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">beneficiary stays unnamed. Lathyal: one who wields the lathi, a strongman of the </tspan></text>
+<text x="1547" y="1940.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindar.</tspan></text>
+<rect x="2219.5" y="1841.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: RENTIER, SAHUKAR   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Short meanings</tspan></text>
+<text x="2225" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rentier: person living on rental income from property (Bengal zamindars seemed </tspan></text>
+<text x="2225" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">to be rentiers to officials). Sahukar: someone who acted as both moneylender and </tspan></text>
+<text x="2225" y="1940.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">trader.</tspan></text>
+<rect x="1541.5" y="1988.5" width="639" height="99" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="2007.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">DISCUSS: ZAMINDARS, CH 8   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="2029.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Compare with Chapter 8 (not for evaluation)</tspan></text>
+<text x="1547" y="2037.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="2052.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Compare the account of the zamindars in this chapter with that in Chapter 8 </tspan></text>
+<text x="1547" y="2069.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Mughal zamindars, Peasants, Zamindars and the State).</tspan></text>
+<rect x="2219.5" y="1988.5" width="639" height="99" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="2007.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">DISCUSS: INTEREST RATES   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="2029.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Rates of interest today (not for evaluation)</tspan></text>
+<text x="2225" y="2037.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="2052.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Check rates of interest where you live, whether they changed in 50 years, whether </tspan></text>
+<text x="2225" y="2069.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">different groups pay different rates, and why.</tspan></text>
+<rect x="3035.5" y="1694.5" width="639" height="230" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.3   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Charles Cornwallis, painted by Thomas Gainsborough, 1785</tspan></text>
+<text x="3041" y="1742.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1756.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Formal portrait: European man in red coat, powdered hair, caption names </tspan></text>
+<text x="3041" y="1774.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gainsborough, 1785</tspan></text>
+<text x="3041" y="1781.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1796.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Cornwallis (1738-1805) commanded British forces in the American War of </tspan></text>
+<text x="3041" y="1814.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Independence</tspan></text>
+<text x="3041" y="1831.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Governor General of Bengal when the Permanent Settlement was introduced in </tspan></text>
+<text x="3041" y="1848.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1793</tspan></text>
+<text x="3041" y="1866.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Settlement with rajas and taluqdars as zamindars; revenue fixed in perpetuity</tspan></text>
+<text x="3041" y="1874.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="1889.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the person in Fig. 9.3 and state his role in rural Bengal's </tspan></text>
+<text x="3041" y="1907.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenue arrangements.</tspan></text>
+<rect x="3712.5" y="1694.5" width="639" height="251" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.5   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Power in rural Bengal: flow chart Company, zamindar, </tspan></text>
+<text x="3718" y="1755.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">jotedar/ryot, under-ryots</tspan></text>
+<text x="3718" y="1763.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1777.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Boxes joined by arrows: Company, Zamindar, Jotedar or Ryot, Under-ryot, </tspan></text>
+<text x="3718" y="1795.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">with notes on duties</tspan></text>
+<text x="3718" y="1802.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1817.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Zamindar paid revenue to the Company and distributed the jama over villages</tspan></text>
+<text x="3718" y="1834.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Every village ryot, big or small, paid rent to the zamindar; jotedar = rich ryot, </tspan></text>
+<text x="3718" y="1852.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">trader, moneylender</tspan></text>
+<text x="3718" y="1869.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Jotedars lent to ryots and sold produce; ryots sublet to under-ryots, who paid </tspan></text>
+<text x="3718" y="1887.369" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rent to ryots</tspan></text>
+<text x="3718" y="1895.547" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="1910.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Using Fig. 9.5, trace the flow of revenue, rent, loans and produce from </tspan></text>
+<text x="3718" y="1928.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the village to the Company.</tspan></text>
+<rect x="3035.5" y="1955.5" width="639" height="269" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1974.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.8   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1995.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A view of a hill village in Rajmahal, painted by William </tspan></text>
+<text x="3041" y="2016.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Hodges, 1782</tspan></text>
+<text x="3041" y="2024.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2038.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Colour aquatint: thatched hut, forested hills, sunlit haze, a small seated </tspan></text>
+<text x="3041" y="2056.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">figure: a 'picturesque' idyll</tspan></text>
+<text x="3041" y="2063.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2078.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Hodges sailed with Cook (1772-75); in 1782 went with Cleveland, Bhagalpur </tspan></text>
+<text x="3041" y="2095.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Collector, to the Jangal Mahals</tspan></text>
+<text x="3041" y="2113.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Picturesque (Romanticism): nature as idyll, roughness, irregularity, play of light </tspan></text>
+<text x="3041" y="2130.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and shade</tspan></text>
+<text x="3041" y="2148.369" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Officials found it wild and dangerous; Hodges paints it exotic, idyllic (Fig. 9.9 </tspan></text>
+<text x="3041" y="2165.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">stresses remoteness)</tspan></text>
+<text x="3041" y="2174.008" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2189.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How does Fig. 9.8 reflect the traditions of the picturesque? How does it </tspan></text>
+<text x="3041" y="2206.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">differ from officials' view of the hills?</tspan></text>
+<rect x="3712.5" y="1976.5" width="639" height="216" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1995.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.10   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2016.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Hill village in Santhal country, Illustrated London News, 23 </tspan></text>
+<text x="3718" y="2037.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">February 1856</tspan></text>
+<text x="3718" y="2045.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2059.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Black-and-white engraving: thatched huts under large trees; a calm </tspan></text>
+<text x="3718" y="2077.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">village</tspan></text>
+<text x="3718" y="2084.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2099.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sketched by Walter Sherwill in the early 1850s in the lower Rajmahal hills</tspan></text>
+<text x="3718" y="2116.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Village looks peaceful, calm and idyllic, unaffected by the outside world</tspan></text>
+<text x="3718" y="2134.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Contrast with Fig. 9.12: after the revolt Santhals appear violent and savage</tspan></text>
+<text x="3718" y="2142.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2157.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Contrast the Santhal village in Fig. 9.10 with Fig. 9.12. What changed in </tspan></text>
+<text x="3718" y="2175.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the British perception of the Santhals?</tspan></text>
+<rect x="3712.5" y="2223.5" width="639" height="251" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2242.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.12   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2263.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Santhals fight the sepoys of the British Raj, ILN, 23 February </tspan></text>
+<text x="3718" y="2284.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">1856</tspan></text>
+<text x="3718" y="2292.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2306.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Engraving: Santhal archers with bows, some fallen, palms and village </tspan></text>
+<text x="3718" y="2324.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">behind</tspan></text>
+<text x="3718" y="2331.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2346.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Published in the Illustrated London News for readers in England</tspan></text>
+<text x="3718" y="2363.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rebellion changed British perception: calm villages (Fig. 9.10) now seen as </tspan></text>
+<text x="3718" y="2381.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">places of violent and savage deeds</tspan></text>
+<text x="3718" y="2398.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shows the 1855-56 revolt against zamindars, moneylenders and the colonial </tspan></text>
+<text x="3718" y="2416.369" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">state</tspan></text>
+<text x="3718" y="2424.547" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2439.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How does Fig. 9.12 show the changed British image of the Santhals </tspan></text>
+<text x="3718" y="2457.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">after the 1855-56 revolt?</tspan></text>
+<rect x="3035.5" y="2255.5" width="639" height="251" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2274.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.14   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2295.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Santhal prisoners being taken away, Illustrated London </tspan></text>
+<text x="3041" y="2316.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">News, 1856</tspan></text>
+<text x="3041" y="2324.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2338.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Elephant with officials at the centre; officer on horse smoking a hookah; </tspan></text>
+<text x="3041" y="2356.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">chained prisoners, soldiers</tspan></text>
+<text x="3041" y="2363.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2378.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ British officials triumphantly ride an elephant at the centre</tspan></text>
+<text x="3041" y="2395.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ An officer on a horse smokes a hookah: the time of trouble is over, rebellion </tspan></text>
+<text x="3041" y="2413.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">crushed</tspan></text>
+<text x="3041" y="2430.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rebels in chains, escorted and surrounded by Company soldiers on the way to </tspan></text>
+<text x="3041" y="2448.369" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">jail</tspan></text>
+<text x="3041" y="2456.547" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2471.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What political message does Fig. 9.14 convey to readers of the </tspan></text>
+<text x="3041" y="2489.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Illustrated London News?</tspan></text>
+<rect x="3712.5" y="2505.5" width="639" height="251" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2524.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.15   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2545.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">The cotton boom: graph of the rise and fall in cotton prices, </tspan></text>
+<text x="3718" y="2566.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">1860-69</tspan></text>
+<text x="3718" y="2574.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2588.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Red line on index 0-500 (years 1860-1868): sharp rise, peak, fall, small </tspan></text>
+<text x="3718" y="2606.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">recovery</tspan></text>
+<text x="3718" y="2613.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2628.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Line rises from about 100 (1860) to a peak near 480 around 1863 (read off the </tspan></text>
+<text x="3718" y="2645.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">graph)</tspan></text>
+<text x="3718" y="2663.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Falls to about 170 by 1867 as Civil War ends and American cotton returns</tspan></text>
+<text x="3718" y="2680.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Boom: US supply cut off 1861; slump left ryots in debt as credit dried up (1865)</tspan></text>
+<text x="3718" y="2689.086" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2704.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What does Fig. 9.15 show? Link its rise and fall to the American Civil </tspan></text>
+<text x="3718" y="2721.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">War and the Deccan ryots.</tspan></text>
+<rect x="3035.5" y="2537.5" width="639" height="251" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2556.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 9.17   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2577.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Transporting cotton before the railway era, ILN, 20 April 1861</tspan></text>
+<text x="3041" y="2585.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2599.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Three panels: bullock carts on a rough road, a boat piled with bales, </tspan></text>
+<text x="3041" y="2617.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">collapsing bullocks</tspan></text>
+<text x="3041" y="2624.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2639.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ With US cotton cut off, Britain hoped India would supply all it needed</tspan></text>
+<text x="3041" y="2657.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Britain assessed supply, quality of cotton, methods of production and marketing: </tspan></text>
+<text x="3041" y="2674.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ILN reflected this</tspan></text>
+<text x="3041" y="2691.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Panels: bullocks collapsing under load, boulders on the road, huge bale pile on a </tspan></text>
+<text x="3041" y="2709.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">boat</tspan></text>
+<text x="3041" y="2717.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2732.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What do the panels of Fig. 9.17 suggest about moving cotton in India, </tspan></text>
+<text x="3041" y="2750.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and why did Britain care?</tspan></text>
+<rect x="48.5" y="3002.5" width="873" height="148" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3020.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3040.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why were many zamindaris auctioned after the Permanent Settlement? Explain.</tspan></text>
+<text x="54" y="3047.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3062.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Initial demand pegged very high, since a fixed demand meant no share of later rises in income.</tspan></text>
+<text x="54" y="3080.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Imposed in the 1790s when prices were depressed: ryots could not pay rent, zamindars could not pay the </tspan></text>
+<text x="54" y="3097.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Company.</tspan></text>
+<text x="54" y="3115.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Revenue was invariable, and under the Sunset Law an estate was auctioned if payment missed sunset of the </tspan></text>
+<text x="54" y="3132.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">due date.</tspan></text>
+<rect x="48.5" y="3173.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3191.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3211.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">How did zamindars manage to retain control over their zamindaris?</tspan></text>
+<text x="54" y="3218.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3233.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Fictitious sales: Burdwan raja gave land to his mother; his agents kept buying auctioned lots, not paying, until </tspan></text>
+<text x="54" y="3251.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the estate sold cheap.</tspan></text>
+<text x="54" y="3268.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Benami purchases (Rs 30 lakh, 1793-1801); lathyals attacked outsiders' agents; ryots loyal to the zamindar </tspan></text>
+<text x="54" y="3286.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">resisted new owners.</tspan></text>
+<text x="54" y="3303.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">After the 1790s prices recovered and rules of payment became flexible, so survivors consolidated their power.</tspan></text>
+<rect x="48.5" y="3361.5" width="873" height="148" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3379.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3399.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why was the jotedar a powerful figure in many areas of rural Bengal?</tspan></text>
+<text x="54" y="3406.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Held vast lands (sometimes thousands of acres) worked by sharecroppers who gave half the produce; </tspan></text>
+<text x="54" y="3439.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">controlled trade and moneylending.</tspan></text>
+<text x="54" y="3456.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Lived in villages and directly controlled many poor villagers, unlike zamindars who lived in towns.</tspan></text>
+<text x="54" y="3474.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Resisted higher jama, obstructed zamindari officials, mobilised ryots, delayed revenue, and often bought </tspan></text>
+<text x="54" y="3491.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">auctioned estates.</tspan></text>
+<rect x="48.5" y="3532.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3550.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3570.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">How did the Paharias respond to the coming of outsiders?</tspan></text>
+<text x="54" y="3577.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3592.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Saw the hills as their land and identity, resisted intrusion, raided the plains, took tribute from zamindars and </tspan></text>
+<text x="54" y="3610.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">tolls from traders.</tspan></text>
+<text x="54" y="3627.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">As settled agriculture spread they raided more; the British answered with extermination (1770s), then </tspan></text>
+<text x="54" y="3645.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pacification with allowances (1780s).</tspan></text>
+<text x="54" y="3662.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Many chiefs refused allowances; they withdrew into the hills, distrusted Buchanan, and were pushed back </tspan></text>
+<text x="54" y="3679.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">further by Santhal settlers.</tspan></text>
+<rect x="48.5" y="3720.5" width="873" height="148" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3738.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3758.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why did the Santhals rebel against British rule in 1855-56?</tspan></text>
+<text x="54" y="3765.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3780.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">The land they had cleared slipped away: the state levied heavy taxes on it.</tspan></text>
+<text x="54" y="3798.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Moneylenders (dikus) charged high interest and seized land for unpaid debts; zamindars asserted control over </tspan></text>
+<text x="54" y="3815.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Damin area.</tspan></text>
+<text x="54" y="3833.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">They wanted an ideal world where they would rule; after the revolt the Santhal Pargana (5,500 sq miles) was </tspan></text>
+<text x="54" y="3850.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">created to conciliate them.</tspan></text>
+<rect x="48.5" y="3891.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3909.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3929.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">How did the American Civil War affect the lives of ryots in India?</tspan></text>
+<text x="54" y="3936.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3951.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">US cotton to Britain fell below 3% of normal (1861); Bombay merchants and sahukars gave easy credit, Rs 100 </tspan></text>
+<text x="54" y="3969.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">advance per acre.</tspan></text>
+<text x="54" y="3986.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Cotton acreage doubled 1860-64; by 1862 over 90% of Britain's imports came from India, but only rich </tspan></text>
+<text x="54" y="4004.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">peasants gained; most sank into debt.</tspan></text>
+<text x="54" y="4021.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">In 1865 the war ended, prices fell, credit dried up while revenue demand rose 50 to 100 per cent; anger </tspan></text>
+<text x="54" y="4038.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">followed in 1875.</tspan></text>
+<rect x="1078.5" y="3002.5" width="1164" height="226" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3020.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3041.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Examine the Permanent Settlement in Bengal: its aims, why zamindars defaulted and how they survived.</tspan></text>
+<text x="1084" y="3048.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3063.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Aim: after the 1770s crisis (famines, falling output) officials wanted regular revenue and investment by a loyal class of landowners.</tspan></text>
+<text x="1084" y="3070.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3084.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Terms (1793, Cornwallis): rajas and taluqdars made zamindars, revenue fixed in perpetuity; a zamindar was a revenue collector, not village owner.</tspan></text>
+<text x="1084" y="3091.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3105.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Defaults: very high demand; depressed prices in the 1790s; invariable revenue under the Sunset Law; Collector and courts curbed zamindar power.</tspan></text>
+<text x="1084" y="3112.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3126.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Result: over 75% of zamindaris changed hands; over 30,000 arrears suits in Burdwan (1798); the Fifth Report stressed the ruin of old families.</tspan></text>
+<text x="1084" y="3133.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3147.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Survival: fictitious sales (Burdwan 1797, over 95% fictitious), benami buys of Rs 30 lakh (1793-1801), lathyals, loyal ryots.</tspan></text>
+<text x="1084" y="3153.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3168.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Jotedars: rich village peasants resisted the jama and bought auctioned estates, weakening zamindars, especially in North Bengal.</tspan></text>
+<text x="1084" y="3174.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3189.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">After 1800 prices rose and rules eased; zamindars regained strength until the Great Depression of the 1930s.</tspan></text>
+<text x="1084" y="3195.871" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3210.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Fixed revenue brought insecurity, not investment: zamindars survived by evasion while jotedars held the real village power.</tspan></text>
+<rect x="1078.5" y="3251.5" width="1164" height="226" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3269.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3290.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Compare the livelihoods of the Paharias and the Santhals. How did Santhal settlement lead to the 1855-56 </tspan></text>
+<text x="1084" y="3310.958" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">revolt?</tspan></text>
+<text x="1084" y="3318.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3333.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Paharias: hunters, gatherers and hoe-based shifting cultivators; pulses and millets on burnt patches; mahua, cocoons, resin, charcoal; chiefs, raids.</tspan></text>
+<text x="1084" y="3340.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3354.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Santhals: plough cultivators who cleared forests, grew rice, cotton and market crops, and dealt with traders and moneylenders.</tspan></text>
+<text x="1084" y="3361.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3375.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Clash: British encouraged clearance for revenue; 1770s extermination, 1780s Cleveland's allowances; Paharias retreated into the hills.</tspan></text>
+<text x="1084" y="3382.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3396.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Santhals were invited by the British and zamindars; Damin-i-Koh (1832); villages 40 to 1,473 (1838-51); population 3,000 to over 82,000.</tspan></text>
+<text x="1084" y="3402.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3417.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Betrayal: heavy tax, dikus' high interest and land seizure, zamindars in Damin; revolt of 1855-56 under Sidhu Manjhi.</tspan></text>
+<text x="1084" y="3423.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3438.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Outcome: Santhal Pargana (5,500 sq miles) with special laws; ILN images (Figs 9.12-9.14) recast Santhals as savage rebels.</tspan></text>
+<text x="1084" y="3444.871" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3459.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">The same push for settled agriculture displaced the Paharias, then turned against the Santhals it had welcomed.</tspan></text>
+<rect x="1078.5" y="3500.5" width="1164" height="239" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3518.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3539.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">How did the ryotwari system, the cotton boom and the moneylenders lead to the Deccan riots of 1875?</tspan></text>
+<text x="1084" y="3546.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3561.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Ryotwari: revenue settled with each ryot, resurvey every 30 years; the first 1820s settlement was so high that peasants deserted villages.</tspan></text>
+<text x="1084" y="3568.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3582.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Prices fell after 1832; famine of 1832-34 killed a third of cattle and half the people; ryots borrowed to pay revenue; debt alarming by the 1840s.</tspan></text>
+<text x="1084" y="3589.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3603.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Cotton boom: Civil War cut US supply (1861); acreage doubled 1860-64; Rs 100 per acre advances; rich peasants gained, most sank into debt.</tspan></text>
+<text x="1084" y="3610.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3624.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Slump: war ended 1865, credit dried up, revenue demand rose 50 to 100%, moneylenders refused loans.</tspan></text>
+<text x="1084" y="3631.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3645.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Injustice: interest above principal broke custom; Limitation Law (1859) evaded by new 3-yearly bonds; forged accounts, no receipts, deeds of hire.</tspan></text>
+<text x="1084" y="3651.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3666.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Revolt: Supa, 12 May 1875; bahi khatas and bonds burnt; spread to Ahmednagar over 6,500 sq km; Commission (1878) blamed moneylenders, not </tspan></text>
+<text x="1084" y="3684.056" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenue.</tspan></text>
+<text x="1084" y="3690.378" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3705.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Revenue pressure and falling prices created debt; legalised moneylender exploitation made it unjust, so anger fell on bonds and account </tspan></text>
+<text x="1084" y="3722.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">books.</tspan></text>
+<rect x="1078.5" y="3762.5" width="1164" height="260" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3780.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3801.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">What are the problems of using official sources to write the history of peasants? Illustrate with the Fifth Report, </tspan></text>
+<text x="1084" y="3821.958" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Buchanan and the Deccan Riots Report.</tspan></text>
+<text x="1084" y="3829.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3844.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Official records reflect official concerns: written to administer, tax and enquire, so they show what the state wanted to know.</tspan></text>
+<text x="1084" y="3851.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3865.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Fifth Report (1813; 1002 pages): written to criticise Company misrule, so it exaggerated the collapse of zamindari power and land losses.</tspan></text>
+<text x="1084" y="3872.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3886.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Its Source 2 figures cover two years only; zamindar archives and district records show zamindars often kept their estates.</tspan></text>
+<text x="1084" y="3893.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3907.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Buchanan: Company-funded survey with instructions; eye on minerals, revenue, Western progress; critical of forest dwellers (Sources 3, 5).</tspan></text>
+<text x="1084" y="3913.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3928.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Deccan Riots Commission: asked if revenue demand caused the revolt, it blamed moneylenders: official reluctance to admit discontent stemmed </tspan></text>
+<text x="1084" y="3946.056" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">from state action.</tspan></text>
+<text x="1084" y="3952.378" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3967.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Remedy: read with care against newspapers (Source 7), unofficial accounts, legal records, oral sources, and ryot petitions (Sources 8-10); still </tspan></text>
+<text x="1084" y="3984.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">invaluable.</tspan></text>
+<text x="1084" y="3990.792" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="4005.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Official reports are invaluable but never neutral: ask who wrote them and why, then cross-check.</tspan></text>
+<rect x="2399.5" y="3002.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3021.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">In which year did the Permanent Settlement come into operation in Bengal?</tspan></text>
+<text x="2405" y="3039.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">1793 (Cornwallis)</tspan></text>
+<rect x="2399.5" y="3079.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3098.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">What share of the 1797 Burdwan auction sale was fictitious (NCERT)?</tspan></text>
+<text x="2405" y="3116.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Over 95 per cent</tspan></text>
+<rect x="2399.5" y="3156.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3175.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">The report submitted to the British Parliament in 1813 is known as?</tspan></text>
+<text x="2405" y="3193.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">The Fifth Report (1002 pages)</tspan></text>
+<rect x="2399.5" y="3233.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3252.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Land demarcated in 1832 as the territory of the Santhals?</tspan></text>
+<text x="2405" y="3270.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Damin-i-Koh</tspan></text>
+<rect x="2399.5" y="3310.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3329.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">On what date did the Deccan revolt begin at Supa?</tspan></text>
+<text x="2405" y="3347.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">12 May 1875</tspan></text>
+<rect x="2399.5" y="3387.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3406.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">By 1862 what share of Britain's cotton imports came from India?</tspan></text>
+<text x="2405" y="3424.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Over 90 per cent</tspan></text>
+<rect x="2399.5" y="3464.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3483.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">The 1859 law that limited loan bonds to three years of validity?</tspan></text>
+<text x="2405" y="3501.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Limitation Law</tspan></text>
+<rect x="2399.5" y="3541.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3560.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">In the ryotwari settlement, with whom was revenue settled and how often resurveyed?</tspan></text>
+<text x="2405" y="3578.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Directly with the ryot; every 30 years</tspan></text>
+<rect x="3429.5" y="3002.5" width="922" height="329" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3435" y="3021.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Permanent Settlement</tspan><tspan fill="#0f172a">  —  1793 (Cornwallis): revenue fixed for ever with zamindars, who paid it to the Company</tspan></text>
+<text x="3435" y="3029.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3044.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Zamindar</tspan><tspan fill="#0f172a">  —  Rajas and taluqdars made revenue collectors of the state; sometimes up to 400 villages</tspan></text>
+<text x="3435" y="3051.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3066.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Sunset Law</tspan><tspan fill="#0f172a">  —  If revenue was not paid by sunset of the due date, the zamindari could be auctioned</tspan></text>
+<text x="3435" y="3073.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3088.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Jotedar</tspan><tspan fill="#0f172a">  —  Rich village peasant, trader and moneylender, strongest in North Bengal; also haoladar, mandal</tspan></text>
+<text x="3435" y="3095.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3110.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Benami</tspan><tspan fill="#0f172a">  —  Purchase in a fictitious or insignificant name; zamindars' trick at auctions</tspan></text>
+<text x="3435" y="3117.643" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3132.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Paharias</tspan><tspan fill="#0f172a">  —  Hill folk of Rajmahal: hoe cultivators, hunters, gatherers; raided the plains</tspan></text>
+<text x="3435" y="3139.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3154.626" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Damin-i-Koh</tspan><tspan fill="#0f172a">  —  Land marked out in 1832 for settled Santhals, enclosed by boundary pillars</tspan></text>
+<text x="3435" y="3161.877" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3176.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Santhal Pargana</tspan><tspan fill="#0f172a">  —  Created after the 1855-56 revolt: 5,500 sq miles from Bhagalpur and Birbhum</tspan></text>
+<text x="3435" y="3183.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3198.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Sidhu Manjhi</tspan><tspan fill="#0f172a">  —  Leader of the Santhal rebellion (Fig. 9.11); brother Kanhu and the term 'hool' are recalled</tspan></text>
+<text x="3435" y="3206.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3220.978" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Francis Buchanan</tspan><tspan fill="#0f172a">  —  Company physician and surveyor (Buchanan-Hamilton); Rajmahal journey 1810-11</tspan></text>
+<text x="3435" y="3228.229" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3243.095" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Ryotwari</tspan><tspan fill="#0f172a">  —  Bombay Deccan system: revenue settled directly with the ryot; resurveyed every 30 years</tspan></text>
+<text x="3435" y="3250.346" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3265.212" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Sahukar</tspan><tspan fill="#0f172a">  —  Moneylender-cum-trader of the Deccan; target of the 1875 revolt</tspan></text>
+<text x="3435" y="3272.463" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3287.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Limitation Law (1859)</tspan><tspan fill="#0f172a">  —  Bonds valid for 3 years only; moneylenders got new bonds signed every 3 years</tspan></text>
+<text x="3435" y="3294.58" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3309.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mahalwari</tspan><tspan fill="#0f172a">  —  Village-wise settlement of the North-West (recalled); not in the NCERT chapter</tspan></text>
+<text x="3435" y="3316.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<rect x="3429.5" y="3488.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3507.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Do not swap: over 95% of Burdwan sale fictitious; over 15% of 1793-1801 auction sales fictitious; over 75% of </tspan></text>
+<text x="3435" y="3525.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindaris changed hands.</tspan></text>
+<rect x="3429.5" y="3565.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3584.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Permanent Settlement: with zamindars (rajas, taluqdars), not ryots. Ryotwari (Bombay Deccan): with the ryot, </tspan></text>
+<text x="3435" y="3602.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">resurveyed every 30 years, not permanent.</tspan></text>
+<rect x="3429.5" y="3642.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3661.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Hoe = Paharias (shifting cultivation); plough = Santhals. Damin-i-Koh (1832) came before the revolt; the Santhal </tspan></text>
+<text x="3435" y="3679.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Pargana only after 1855-56.</tspan></text>
+<rect x="3429.5" y="3719.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3738.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Dates clash: Deccan first settlement 1820s in text, 1818 in timeline; Santhals arrive 1780s, Rajmahal c. 1800; Fifth </tspan></text>
+<text x="3435" y="3756.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Report 1813 (some say 1812).</tspan></text>
+<rect x="3429.5" y="3796.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3815.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Commission (1878) blamed moneylenders, not revenue demand. Limitation Law (1859): bonds valid 3 years. Relief </tspan></text>
+<text x="3435" y="3833.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Act 1879 is recalled, not in NCERT.</tspan></text>
+<rect x="3429.5" y="3873.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3892.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Fifth Report and Buchanan are not neutral: one attacks Company misrule, the other serves its commercial needs. Say </tspan></text>
+<text x="3435" y="3910.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">so in every source answer.</tspan></text>
+<rect x="0.5" y="4131.5" width="4399" height="43" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="4158.193" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="15">Study aid built from the NCERT chapter structure. ? items were recalled, not matched with the book: confirm them in your NCERT. Sources/figures: NCERT Themes in Indian History.</tspan></text>
+<rect x="48.5" y="467.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="248.5" y="661.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="516.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="786.5" y="661.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1054.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1324.5" y="661.5" width="7" height="78" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1592.5" y="467.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1862.5" y="661.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2130.5" y="467.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2400.5" y="661.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2668.5" y="467.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2938.5" y="661.5" width="7" height="78" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3206.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3476.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3744.5" y="465.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3948.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="48.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="598.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1149.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1700.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2250.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2800.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3351.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3902.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="40.5" y="1694.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1694.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="1980.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1980.5" width="7" height="198" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2209.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2266.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2477.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2552.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="1533.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1841.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1841.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1988.5" width="7" height="99" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1988.5" width="7" height="99" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="3027.5" y="1694.5" width="7" height="230" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1694.5" width="7" height="251" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="1955.5" width="7" height="269" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1976.5" width="7" height="216" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2223.5" width="7" height="251" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2255.5" width="7" height="251" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2505.5" width="7" height="251" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2537.5" width="7" height="251" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="40.5" y="3002.5" width="7" height="148" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3173.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3361.5" width="7" height="148" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3532.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3720.5" width="7" height="148" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3891.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="1070.5" y="3002.5" width="7" height="226" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3251.5" width="7" height="226" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3500.5" width="7" height="239" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3762.5" width="7" height="260" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="2391.5" y="3002.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3079.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3156.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3233.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3310.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3387.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3464.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3541.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="3421.5" y="3002.5" width="7" height="329" fill="#475569" stroke="#272f3a" stroke-width="1"/>
+<rect x="3421.5" y="3488.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3565.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3642.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3719.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3796.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3873.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="172.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="442.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="710.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="980.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1248.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1518.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1786.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2056.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2324.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2594.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2862.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3132.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3400.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3670.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3938.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="4208.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<path d="M48 611 C2193.695 611 2199.982 611 4333.141 611" fill="none" stroke="#9f1239" stroke-width="7"/>
+<polygon points="4352,611 4325,623.15 4325,598.85" fill="#9f1239"/>
+<path d="M182 611 C182 586 182 586 182 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M452 611 C452 636 452 636 452 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M720 611 C720 586 720 586 720 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M990 611 C990 636 990 636 990 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1258 611 C1258 586 1258 586 1258 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1528 611 C1528 636 1528 636 1528 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1796 611 C1796 586 1796 586 1796 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2066 611 C2066 636 2066 636 2066 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2334 611 C2334 586 2334 586 2334 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2604 611 C2604 636 2604 636 2604 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2872 611 C2872 586 2872 586 2872 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3142 611 C3142 636 3142 636 3142 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3410 611 C3410 586 3410 586 3410 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3680 611 C3680 636 3680 636 3680 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3948 611 C3948 586 3948 586 3948 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M4218 611 C4218 636 4218 636 4218 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M498 1020.163 C547.436 1020.163 551.614 1020.163 593.4 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="606,1020.163 588,1028.263 588,1012.063" fill="#9f1239"/>
+<path d="M1048 1020.163 C1097.939 1020.163 1102.118 1020.163 1144.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="1157,1020.163 1139,1028.263 1139,1012.063" fill="#9f1239"/>
+<path d="M1599 1020.163 C1648.939 1020.163 1653.118 1020.163 1695.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="1708,1020.163 1690,1028.263 1690,1012.063" fill="#9f1239"/>
+<path d="M2150 1020.163 C2199.436 1020.163 2203.614 1020.163 2245.4 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="2258,1020.163 2240,1028.263 2240,1012.063" fill="#9f1239"/>
+<path d="M2700 1020.163 C2749.436 1020.163 2753.614 1020.163 2795.4 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="2808,1020.163 2790,1028.263 2790,1012.063" fill="#9f1239"/>
+<path d="M3250 1020.163 C3299.939 1020.163 3304.118 1020.163 3346.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="3359,1020.163 3341,1028.263 3341,1012.063" fill="#9f1239"/>
+<path d="M3801 1020.163 C3850.939 1020.163 3855.118 1020.163 3897.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="3910,1020.163 3892,1028.263 3892,1012.063" fill="#9f1239"/>
+</svg>

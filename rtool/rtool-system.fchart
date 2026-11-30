@@ -1,0 +1,1196 @@
+fastchart 1
+# built by kit/fc.py from rtool-system.html. Edit the HTML and rebuild: hand edits here are lost.
+box id=1 x=0 y=0 w=8370 h=6510.75 fill=#fafaf7 bw=0 lock=1
+box id=2 x=90 y=79.5 w=8190 h=153 fill=#00000000 color=#1c1917 size=150 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="rTool: the whole system on one phone"
+box id=3 x=90 y=247 w=7000 h=100 fill=#00000000 color=#57534e size=40 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="rTool is the owner's own system on a Pixel 8 Pro ([m]husky[/m]) in place of Android: an own Linux kernel, three rTool programs (core, home, hubd), services in a Debian 13 chroot, a Debian 14 desktop, Android apps through Waydroid. Read left to right: a box is started by something to its left. Read down: four purposes. Every state word is the docs' own, at\ncommit d5dfff9 (2026-11-27, 23:48 IST)."
+box id=4 x=90 y=426.1 w=2500 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]HOW TO READ[/b][/color][/size] · arrow colours and state words"
+box id=5 x=90 y=481.8 w=824 h=81.19 fill=#ffffff radius=12 bw=2 border=#d6d3d1 group=1
+box id=6 x=106 y=524.98 w=792 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=1 text="The left box starts the right one as a process, or loads it."
+box id=7 x=106 y=493.2 w=792 h=31.2 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=1 text="Black, thick: starts"
+box id=8 x=928 y=481.8 w=824 h=81.19 fill=#ffffff radius=12 bw=2 border=#d6d3d1 group=2
+box id=9 x=944 y=524.98 w=792 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=2 text="A request: a line to the core, a request on the hub channel, a switch flip."
+box id=10 x=944 y=493.2 w=792 h=31.2 fill=#00000000 color=#c2410c size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=2 text="Orange: asks"
+box id=11 x=1766 y=481.8 w=824 h=81.19 fill=#ffffff radius=12 bw=2 border=#d6d3d1 group=3
+box id=12 x=1782 y=524.98 w=792 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=3 text="Reads a file the other side writes. Never writes it."
+box id=13 x=1782 y=493.2 w=792 h=31.2 fill=#00000000 color=#1d4ed8 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=3 text="Blue: reads"
+box id=14 x=90 y=576.98 w=824 h=81.19 fill=#ffffff radius=12 bw=2 border=#d6d3d1 group=4
+box id=15 x=106 y=620.17 w=792 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=4 text="Sound, DNS, network state or files handed to another system."
+box id=16 x=106 y=588.38 w=792 h=31.2 fill=#00000000 color=#0f766e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=4 text="Teal: gives"
+box id=17 x=928 y=576.98 w=824 h=81.19 fill=#ffffff radius=12 bw=2 border=#d6d3d1 group=5
+box id=18 x=944 y=620.17 w=792 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=5 text="A path over Wi-Fi, the LAN or the internet."
+box id=19 x=944 y=588.38 w=792 h=31.2 fill=#00000000 color=#64748b size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=5 text="Grey: network"
+box id=20 x=1766 y=576.98 w=824 h=81.19 fill=#ffffff radius=12 bw=2 border=#d6d3d1 group=6
+box id=21 x=1782 y=620.17 w=792 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=6 text="A rule that blocks or protects."
+box id=22 x=1782 y=588.38 w=792 h=31.2 fill=#00000000 color=#b91c1c size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=6 text="Red: guard"
+box id=23 x=90 y=672.17 w=824 h=50 fill=#ffffff radius=12 bw=2 border=#d6d3d1 lock=1
+box id=24 x=106 y=687.17 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=25 x=114 y=688.17 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=26 x=185.55 y=685.17 w=433.72 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="proven on the phone or by the named test."
+box id=27 x=928 y=672.17 w=824 h=50 fill=#ffffff radius=12 bw=2 border=#d6d3d1 lock=1
+box id=28 x=944 y=687.17 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=29 x=1211.86 y=687.17 w=82.72 h=22 fill=#fee2e2 radius=7 bw=0
+box id=30 x=952 y=688.17 w=58.06 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=31 x=1023.41 y=685.17 w=183.09 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="some of it proven."
+box id=32 x=1219.86 y=688.17 w=67.72 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#b91c1c][b]broken[/b][/color][/size]"
+box id=33 x=1300.92 y=685.17 w=94 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="fails now."
+box id=34 x=1766 y=672.17 w=824 h=50 fill=#ffffff radius=12 bw=2 border=#d6d3d1 lock=1
+box id=35 x=1782 y=687.17 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=36 x=1974.41 y=687.17 w=82.58 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=37 x=1790 y=688.17 w=74.89 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]missing[/b][/color][/size]"
+box id=38 x=1878.23 y=685.17 w=90.82 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="not built."
+box id=39 x=1982.41 y=688.17 w=67.57 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]parked[/b][/color][/size]"
+box id=40 x=2063.33 y=685.17 w=224.65 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="stopped by the owner."
+box id=41 x=90 y=742.17 w=2500 h=149.63 fill=#ffffff radius=14 bw=5 border=#1c1917 group=7
+box id=42 x=113 y=759.12 w=2454 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=7 text="THE RULE OF THE WHOLE PROJECT · OWNER'S REQUIREMENT, plan-background.md SECTION 3"
+box id=43 x=113 y=782.19 w=2454 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=7 text="Every system is optional and separate"
+box id=44 x=113 y=816.82 w=2454 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=7 text="One folder in the repo, one folder on the phone, one doc folder, one off-switch. A system uses another only through a contract. Removing a system leaves the others working, with less function. The owner: \"None of the feature in full rTool\nsystem (including core) is necessity.\""
+box id=45 x=2650 y=426.1 w=5630 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]WHAT THE OWNER ASKED FOR[/b][/color][/size] · the requirement, top to bottom = highest to lowest priority · state from plan.md (2026-11-26) and, where newer, each system's Now table (2026-11-27) · orange codes: the boxes below that serve it"
+box id=46 x=2650 y=481.8 w=787.14 h=197.02 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=47 x=2668 y=493.24 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="0 · ADDED BY THE TEAM"
+box id=48 x=2668 y=517.83 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Battery is safe"
+box id=49 x=3219.31 y=557.06 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=50 x=2786.97 y=584.25 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=51 x=2668 y=555.06 w=545.95 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Charge limit by voltage: off at 4.10 V, on below 3.90 V"
+box id=52 x=3227.31 y=558.06 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=53 x=3292.52 y=555.06 w=60.32 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". Low-"
+box id=54 x=2668 y=582.25 w=113.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="voltage cut"
+box id=55 x=2794.97 y=585.25 w=58.06 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=56 x=2860.03 y=582.25 w=438.49 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": host test PASS, not seen on the phone. [color=#c2410c][b]C5[/b][/color]"
+box id=57 x=3457.14 y=481.8 w=787.14 h=197.02 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=58 x=3475.14 y=493.24 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1"
+box id=59 x=3475.14 y=517.83 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Minimal battery on standby"
+box id=60 x=3779.86 y=557.06 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=61 x=4056.47 y=611.44 w=82.72 h=22 fill=#fee2e2 radius=7 bw=0
+box id=62 x=3475.14 y=555.06 w=299.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Deep sleep on the own kernel"
+box id=63 x=3787.86 y=558.06 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=64 x=3853.06 y=555.06 w=331.94 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". Core only, unplugged: 14.7 mA;"
+box id=65 x=3475.14 y=582.25 w=722.67 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="after ALL OFF a normal boot sleeps at 22.9 mA, and the 8 mA gap is not"
+box id=66 x=3475.14 y=609.44 w=575.97 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="the kernel, not the cable, not the Wi-Fi driver. In daily use"
+box id=67 x=4064.47 y=612.44 w=67.72 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#b91c1c][b]broken[/b][/color][/size]"
+box id=68 x=4139.19 y=609.44 w=26.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": 0"
+box id=69 x=3475.14 y=636.63 w=283.41 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="suspends while services say"
+box id=70 x=3763.91 y=636.63 w=256.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]awake=always[/m]. [color=#c2410c][b]C4 S0 C9[/b][/color]"
+box id=71 x=4264.28 y=481.8 w=787.14 h=197.02 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=72 x=4282.28 y=493.24 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="2"
+box id=73 x=4282.28 y=517.83 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Minimal battery web server"
+box id=74 x=4282.28 y=584.25 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=75 x=4676.92 y=584.25 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=76 x=4282.28 y=555.06 w=615.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Wi-Fi, SSH, Caddy, tunnel, Next.js, FastAPI, Django, deploy by"
+box id=77 x=4902.75 y=555.06 w=97.33 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]git push[/m]"
+box id=78 x=4290.28 y=585.25 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=79 x=4355.48 y=582.25 w=316.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". Suspend with Wi-Fi associated"
+box id=80 x=4684.92 y=585.25 w=58.06 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=81 x=4749.98 y=582.25 w=281.07 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": a 30 min run, no hour-long"
+box id=82 x=4282.28 y=609.44 w=185.94 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="run yet. [color=#c2410c][b]S1 S3 O2[/b][/color]"
+box id=83 x=5071.42 y=481.8 w=787.14 h=197.02 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=84 x=5089.42 y=493.24 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="3"
+box id=85 x=5089.42 y=517.83 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Max quality music player"
+box id=86 x=5089.42 y=557.06 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=87 x=5097.42 y=558.06 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=88 x=5162.63 y=555.06 w=677.54 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": calibrated speakers, bit-perfect DAC to 192 kHz. The sound server"
+box id=89 x=5089.42 y=582.25 w=213.81 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="idles after 5 s. [color=#c2410c][b]S2 X5[/b][/color]"
+box id=90 x=5878.56 y=481.8 w=787.14 h=197.02 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=91 x=5896.56 y=493.24 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="4"
+box id=92 x=5896.56 y=517.83 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Very low battery screen on"
+box id=93 x=5896.56 y=557.06 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=94 x=5904.56 y=558.06 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=95 x=5969.77 y=555.06 w=583.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="; 469 mW idle is a stock-kernel number of 2026-11-13. [color=#c2410c][b]C1[/b][/color]"
+box id=96 x=6685.7 y=481.8 w=787.14 h=197.02 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=97 x=6703.7 y=493.24 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="5"
+box id=98 x=6703.7 y=517.83 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Low battery browser"
+box id=99 x=6703.7 y=557.06 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=100 x=6711.7 y=558.06 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=101 x=6776.91 y=555.06 w=654.03 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": Firefox ESR 153 on the GPU. Chromium as second browser: +22"
+box id=102 x=6703.7 y=582.25 w=365.78 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="% Speedometer, about 1 W less. [color=#c2410c][b]O4[/b][/color]"
+box id=103 x=7492.84 y=481.8 w=787.16 h=197.02 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=104 x=7510.84 y=493.24 w=751.16 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="6"
+box id=105 x=7510.84 y=517.83 w=751.16 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="HDMI output, optional remote desktop"
+box id=106 x=7980.06 y=557.06 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=107 x=7680.52 y=584.25 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=108 x=7510.84 y=555.06 w=463.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Monitor 3840x2160 60 Hz over the USB-C hub"
+box id=109 x=7988.06 y=558.06 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=110 x=8053.27 y=555.06 w=140.54 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=", in a TV boot."
+box id=111 x=7510.84 y=582.25 w=164.32 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Remote desktop"
+box id=112 x=7688.52 y=585.25 w=58.06 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=113 x=7753.58 y=582.25 w=117.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". [color=#c2410c][b]X4 O7 H8[/b][/color]"
+box id=114 x=2650 y=698.81 w=787.14 h=169.83 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=115 x=2668 y=710.25 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="7"
+box id=116 x=2668 y=734.84 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Run Android apps"
+box id=117 x=3027.63 y=774.08 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=118 x=2886.92 y=801.27 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=119 x=3114.8 y=801.27 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=120 x=2668 y=772.08 w=354.27 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Swap to GrapheneOS on the phone"
+box id=121 x=3035.63 y=775.08 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=122 x=3100.83 y=772.08 w=279.97 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": there in 38 s, back in 19 s."
+box id=123 x=2668 y=799.27 w=213.56 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Waydroid on the GPU"
+box id=124 x=2894.92 y=802.27 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=125 x=2960.13 y=799.27 w=149.31 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". Banking apps"
+box id=126 x=3122.8 y=802.27 w=74.89 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]missing[/b][/color][/size]"
+box id=127 x=3204.69 y=799.27 w=78.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". [color=#c2410c][b]F6 O5[/b][/color]"
+box id=128 x=3457.14 y=698.81 w=787.14 h=169.83 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=129 x=3475.14 y=710.25 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="8"
+box id=130 x=3475.14 y=734.84 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Desktop workstation"
+box id=131 x=3475.14 y=774.08 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=132 x=3475.14 y=801.27 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=133 x=3483.14 y=775.08 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=134 x=3548.34 y=772.08 w=641.71 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": VS Code, Sublime, GitHub Desktop, terminal, Docker. Gestures"
+box id=135 x=3483.14 y=802.27 w=74.89 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]missing[/b][/color][/size]"
+box id=136 x=3565.03 y=799.27 w=81.92 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". [color=#c2410c][b]O3 O4[/b][/color]"
+box id=137 x=4264.28 y=698.81 w=787.14 h=169.83 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=138 x=4282.28 y=710.25 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="9"
+box id=139 x=4282.28 y=734.84 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="A virtual machine for fun"
+box id=140 x=4282.28 y=774.08 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=141 x=4290.28 y=775.08 w=58.06 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=142 x=4355.34 y=772.08 w=478.05 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": boots on the laptop, not run on the phone. [color=#c2410c][b]O6[/b][/color]"
+box id=143 x=5071.42 y=698.81 w=787.14 h=169.83 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=144 x=5089.42 y=710.25 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="10"
+box id=145 x=5089.42 y=734.84 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Global Quick Ball, through the hub"
+box id=146 x=5089.42 y=774.08 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=147 x=5097.42 y=775.08 w=58.06 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=148 x=5162.48 y=772.08 w=630.82 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": on hub pages, C1 apps and Firefox sessions; not in Debian 14"
+box id=149 x=5089.42 y=799.27 w=341.89 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="sessions, not on a monitor. [color=#c2410c][b]P4 H9[/b][/color]"
+box id=150 x=5878.56 y=698.81 w=787.14 h=169.83 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=151 x=5896.56 y=710.25 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="EXTRA"
+box id=152 x=5896.56 y=734.84 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Common folder and sync"
+box id=153 x=5896.56 y=774.08 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=154 x=5904.56 y=775.08 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=155 x=5969.77 y=772.08 w=217.9 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": a laptop file reaches"
+box id=156 x=6193.03 y=772.08 w=324.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/rt/shared[/m] in 10 s. [color=#c2410c][b]H11[/b][/color]"
+box id=157 x=6685.7 y=698.81 w=787.14 h=169.83 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=158 x=6703.7 y=710.25 w=751.14 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="FEATURES"
+box id=159 x=6703.7 y=734.84 w=751.14 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Feature-Switch app; \"Sleep now\""
+box id=160 x=6850.77 y=774.08 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=161 x=7302.52 y=801.27 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=162 x=6703.7 y=772.08 w=141.71 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Switch engine"
+box id=163 x=6858.77 y=775.08 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=164 x=6923.97 y=772.08 w=515.09 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": 29 switches in 5 groups. A sleep request exists on"
+box id=165 x=6703.7 y=799.27 w=593.46 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="the hub channel; plan.md of 2026-11-26 lists the button as"
+box id=166 x=7310.52 y=802.27 w=74.89 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]missing[/b][/color][/size]"
+box id=167 x=7392.41 y=799.27 w=44.37 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". [color=#c2410c][b]H4[/b][/color]"
+box id=168 x=6703.7 y=826.45 w=66.6 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#c2410c][b]P5 H2[/b][/color]"
+box id=169 x=7492.84 y=698.81 w=787.16 h=169.83 fill=#ffffff radius=14 bw=2 border=#1c1917 lock=1
+box id=170 x=7510.84 y=710.25 w=751.16 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="THREE OSES"
+box id=171 x=7510.84 y=734.84 w=751.16 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Debian 13, Debian 14, a third OS"
+box id=172 x=7619.91 y=774.08 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=173 x=7814.89 y=774.08 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=174 x=7510.84 y=801.27 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=175 x=7510.84 y=772.08 w=103.71 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Debian 13"
+box id=176 x=7627.91 y=775.08 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=177 x=7693.11 y=772.08 w=116.42 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=", Debian 14"
+box id=178 x=7822.89 y=775.08 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=179 x=7894.44 y=772.08 w=360.44 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="and runs without Debian 13, Fedora"
+box id=180 x=7518.84 y=802.27 w=74.89 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]missing[/b][/color][/size]"
+box id=181 x=7600.73 y=799.27 w=119.21 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". [color=#c2410c][b]O1 O3 O8[/b][/color]"
+box id=182 x=90 y=971.8 w=8190 h=174.8 fill=#1c1917 bw=0 group=8
+box id=183 x=90 y=977.8 w=8190 h=168.8 fill=#fafaf7 bw=0 group=8
+box id=184 x=90 y=991.8 w=8190 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 group=8 text="The running phone"
+box id=185 x=90 y=1104.9 w=8190 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=8 text="Columns: who is started first. Rows: what the part is for. The core is the one column that crosses every row."
+box id=186 x=90 y=1325.74 w=900 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="1 · Flashed"
+box id=187 x=90 y=1401.19 w=900 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="What the bootloader loads. Changed only by a flash. sys-kernel, sys-core"
+box id=188 x=1430 y=1325.74 w=1080 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="2 · The core"
+box id=189 x=1430 y=1401.19 w=1080 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="One program that must work alone: no network, no service, no OS. sys-core"
+box id=190 x=2950 y=1295.74 w=1120 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="3 · Started by the core"
+box id=191 x=2950 y=1372.19 w=311.17 h=28 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 text="Programs and services on"
+box id=192 x=3267.81 y=1372.19 w=748.69 h=28 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store[/m]. Changed by a push, no flash. sys-home, sys-hub, sys-"
+box id=193 x=2950 y=1402.19 w=212.23 h=28 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 text="services, sys-web"
+box id=194 x=4510 y=1226.44 w=1120 h=138.6 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="4 · Control layer and host\nduties"
+box id=195 x=4510 y=1371.19 w=1120 h=60 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="Started by one service. How everything else is asked, switched and kept cool. sys-hub, sys-\nos"
+box id=196 x=6070 y=1325.74 w=1120 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="5 · The OSes"
+box id=197 x=6070 y=1401.19 w=1120 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="Whole systems in their own folders. sys-services, sys-os, sys-android"
+box id=198 x=7590 y=1325.74 w=870 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="6 · Outside"
+box id=199 x=7590 y=1401.19 w=870 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="What the phone is plugged into or reached from."
+box id=200 x=1040 y=1451.19 w=280 h=132 fill=#00000000 color=#57534e size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Screen,\napps,\ndesktop"
+box id=201 x=1040 y=2412.91 w=280 h=88 fill=#00000000 color=#57534e size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Control:\nask, switch"
+box id=202 x=1040 y=3525.13 w=280 h=132 fill=#00000000 color=#57534e size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Network,\nweb, sound,\nfiles"
+box id=203 x=1040 y=4577.81 w=280 h=132 fill=#00000000 color=#57534e size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Power,\nheat, host\nduties"
+box id=204 x=1400 y=1501.19 w=1140 h=3940.19 fill=#f1f5f9 radius=30 bw=6 border=#1c1917
+box id=205 x=90 y=1541.19 w=900 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=9
+box id=206 x=110 y=1555.14 w=860 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=9 text="F1 · sys-kernel · shared/device-facts.md"
+box id=207 x=110 y=1578.2 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=9 text="Bootloader, unlocked"
+box id=208 x=110 y=1614.44 w=104.44 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=9 text="Pixel 8 Pro"
+box id=209 x=219.8 y=1614.44 w=723.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=9 text="[m]husky[/m], Tensor G3. Unlocked since 2026-11-08. OEM unlocking stays ON:"
+box id=210 x=110 y=1641.63 w=506.22 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=9 text="with it ON, any mistake can be fixed by reflashing."
+box id=211 x=90 y=1764.81 w=900 h=250.19 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=212 x=268.64 y=1778.81 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=213 x=110 y=1779.81 w=153.72 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="F2 · sys-kernel ·"
+box id=214 x=276.64 y=1779.81 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=215 x=110 y=1801.83 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Own kernel, set k4"
+box id=216 x=110 y=1838.06 w=510.11 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="GrapheneOS kernel source 6.1 with the own config"
+box id=217 x=625.47 y=1838.06 w=300 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]fast[/m] and 4 patches. k4 sits in"
+box id=218 x=110 y=1865.25 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]boot_a[/m],"
+box id=219 x=194.97 y=1865.25 w=285.81 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]vendor_kernel_boot_a[/m] and"
+box id=220 x=486.14 y=1865.25 w=335.28 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]vendor_dlkm_a[/m]; after a hub flash"
+box id=221 x=110 y=1892.44 w=255.27 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]tools/flash.sh[/m] writes a"
+box id=222 x=370.61 y=1892.44 w=589.28 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]vbmeta_a[/m] that fits it. Standby cost of the kernel itself: 14.7"
+box id=223 x=110 y=1919.63 w=375.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="mA core only, against 14.8 mA stock."
+box id=224 x=110 y=1953.76 w=860 h=44.2 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Off-switch: swap to the stock set k0. Costs: no namespaces, no Docker, no Debian 14 sessions, no\n4K60 patch."
+box id=225 x=90 y=2095 w=900 h=250.19 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=226 x=250.08 y=2109 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=227 x=110 y=2110 w=135.17 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="F3 · sys-core ·"
+box id=228 x=258.08 y=2110 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=229 x=329.19 y=2110 w=215.36 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· core/architecture.md"
+box id=230 x=110 y=2132.01 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="vendor_boot: the image that holds the core"
+box id=231 x=110 y=2168.25 w=727.8 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="The Pixel 8 Pro has no recovery partition: the recovery ramdisk is part of"
+box id=232 x=110 y=2195.44 w=405.39 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]vendor_boot[/m]. In recovery mode Android"
+box id=233 x=520.73 y=2195.44 w=112.54 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]init[/m] starts"
+box id=234 x=638.63 y=2195.44 w=323.68 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/system/bin/recovery[/m] as root,"
+box id=235 x=110 y=2222.63 w=841.78 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="and the image replaces that binary with rTool. On the phone: build d25f since 2026-"
+box id=236 x=110 y=2249.81 w=164.27 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="11-27 19:23 IST."
+box id=237 x=110 y=2285 w=88.73 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="Way back:"
+box id=238 x=203.14 y=2285 w=690.45 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="[m]VIA=adb sh tools/flash.sh work/d25e[/m], the build before. Off-switch: the stock"
+box id=239 x=110 y=2307.09 w=150.98 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="[m]vendor_boot[/m] and"
+box id=240 x=265.39 y=2307.09 w=67.83 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="[m]vbmeta[/m]."
+box id=241 x=90 y=2425.19 w=900 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=10
+box id=242 x=110 y=2439.14 w=860 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=10 text="F4 · sys-core · shared/safety-and-recovery.md RULE 4"
+box id=243 x=110 y=2462.2 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=10 text="Supervisor"
+box id=244 x=110 y=2498.44 w=855.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=10 text="The first process of rTool. It forks the core and starts it again when it ends. If the core"
+box id=245 x=110 y=2525.63 w=521.7 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=10 text="cannot run, it restarts it twice and then falls back to"
+box id=246 x=637.06 y=2525.63 w=49.17 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=10 text="[m]exec[/m]"
+box id=247 x=110 y=2552.81 w=320.44 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=10 text="[m]/system/bin/recovery.stock[/m]."
+box id=248 x=90 y=2676 w=900 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=11
+box id=249 x=110 y=2689.95 w=860 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=11 text="F5 · sys-core · core/boot-modes.md"
+box id=250 x=110 y=2713.01 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=11 text="Two boot modes, one image"
+box id=251 x=110 y=2747.65 w=860 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=11 text="[b]Recovery boot[/b] (default, a plain reboot): USB-C is a device, the phone suspends. [b]TV[/b]\n[b]boot[/b] (a normal-mode boot): USB host and DisplayPort, USB keyboard, mouse and\nDAC, and it never suspends: screen off = awake, 259 mW."
+box id=252 x=90 y=2926.81 w=900 h=258.38 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=253 x=448.58 y=2940.81 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=254 x=602.3 y=2940.81 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=255 x=110 y=2941.81 w=333.66 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="F6 · sys-kernel, sys-android · swap"
+box id=256 x=456.58 y=2941.81 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=257 x=527.69 y=2941.81 w=69.69 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· guard"
+box id=258 x=610.3 y=2941.81 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=259 x=110 y=2963.83 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="The way out: stock set k0 and GrapheneOS"
+box id=260 x=110 y=2998.46 w=860 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[m]kswap.sh k0 go[/m] on the phone writes the stock kernel set back, 2-3 s per swap, no\nPC. Then GRAPHENEOS boots Android at full speed with rTool off. GrapheneOS in 38\ns, back in 19 s."
+box id=261 x=110 y=3087.63 w=376.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Guard: both GrapheneOS buttons run"
+box id=262 x=492.02 y=3087.63 w=463.34 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]kstate.sh guard[/m] first and refuse unless k0 is"
+box id=263 x=110 y=3114.81 w=860.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="in all four kernel places. On the phone only the refusal on k4 was seen; the PASS path"
+box id=264 x=110 y=3142 w=226.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="ran only in a host test."
+box id=265 x=90 y=3265.19 w=900 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=266 x=268.64 y=3279.19 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=267 x=110 y=3280.19 w=153.72 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="F7 · sys-kernel ·"
+box id=268 x=276.64 y=3280.19 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=269 x=110 y=3302.2 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Backup and restore"
+box id=270 x=110 y=3338.44 w=99.95 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Backup of"
+box id=271 x=215.31 y=3338.44 w=711 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store[/m] to the external disk: VERIFY OK, one part restored exact on the"
+box id=272 x=110 y=3365.63 w=739.59 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="laptop; no restore on the phone yet. Originals of every release are kept in"
+box id=273 x=854.95 y=3365.63 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]factory/[/m]."
+box id=274 x=90 y=3488.81 w=900 h=285.56 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=12
+box id=275 x=110 y=3502.76 w=860 h=22.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=12 text="F8 · EVERY AGENT · shared/hardware-rules.md RULE 1"
+box id=276 x=110 y=3525.83 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=12 text="Never, in any case"
+box id=277 x=110 y=3562.06 w=315.39 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="[m]fastboot flashing lock[/m], any"
+box id=278 x=430.75 y=3562.06 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="[m]erase[/m],"
+box id=279 x=503.69 y=3562.06 w=100.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="[m]format[/m] or"
+box id=280 x=609.13 y=3562.06 w=320.14 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="[m]-w[/m], or a write to the bootloader,"
+box id=281 x=110 y=3589.25 w=147.25 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="radio, modem,"
+box id=282 x=262.61 y=3589.25 w=43.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="[m]efs[/m],"
+box id=283 x=311.45 y=3589.25 w=634.22 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="[m]persist[/m] and the other firmware partitions. Those can brick the"
+box id=284 x=110 y=3616.44 w=830.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="phone for good. The owner's limit: \"do whatever but don't do permanent hardware"
+box id=285 x=110 y=3643.63 w=98.25 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=12 text="damage\"."
+box id=286 x=110 y=3675.21 w=860 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=12 text="Also: never stress the phone below 3.6 V; heavy phone work only under\n[m]os/bench/guard.sh[/m]; never disable a thermal zone, a trip point or a cooling device;\nnever touch charger settings or the charge limit."
+box id=287 x=90 y=3854.38 w=900 h=143.63 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=13
+box id=288 x=110 y=3868.33 w=860 h=22.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=13 text="F10 · sys-kernel · AT RISK · kernel/README.md \"Boot tries\""
+box id=289 x=110 y=3891.39 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=13 text="Boot tries after a fastboot flash: 2 left"
+box id=290 x=110 y=3927.63 w=801.63 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=13 text="A guess from the count: the TV boot of 2026-11-26 22:58 IST used one of the 3."
+box id=291 x=110 y=3954.81 w=543.72 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=13 text="Recovery boots do not count. Refill only by the owner:"
+box id=292 x=659.06 y=3954.81 w=284.32 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=13 text="[m]fastboot --set-active=a[/m]."
+box id=293 x=90 y=4078 w=900 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=14
+box id=294 x=110 y=4091.95 w=860 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=14 text="F9 · sys-core · core/README.md \"Use\""
+box id=295 x=110 y=4115.01 w=860 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=14 text="From the laptop: build, push, flash"
+box id=296 x=110 y=4151.25 w=122.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="Core image:"
+box id=297 x=238.05 y=4151.25 w=472.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="[m]CORE=1 sh tools/app_image.sh[/m], flashed with"
+box id=298 x=716.02 y=4151.25 w=205.7 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="[m]sh tools/flash.sh[/m]"
+box id=299 x=110 y=4178.44 w=248.17 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="[m]work/dNN[/m] under the lock"
+box id=300 x=363.53 y=4178.44 w=240.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="[m]phone[/m]. Home and hubd:"
+box id=301 x=609.72 y=4178.44 w=343.47 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="[m]sh tools/split_push.sh[/m] pushes"
+box id=302 x=110 y=4205.63 w=821.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="them over adb: no flash. Kernel flashes are prepared by sys-kernel and run by the"
+box id=303 x=110 y=4232.81 w=67.33 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=14 text="owner."
+box id=304 x=1430 y=1541.19 w=1080 h=170.81 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=15
+box id=305 x=1450 y=1555.14 w=1040 h=22.1 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=15 text="C0 · core/architecture.md \"Start\""
+box id=306 x=1450 y=1578.2 w=1040 h=30.16 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=15 text="The core starts"
+box id=307 x=1450 y=1614.44 w=239.19 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="Loads modules, mounts"
+box id=308 x=1694.53 y=1614.44 w=153.36 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="[m]/metadata[/m] and"
+box id=309 x=1853.25 y=1614.44 w=608.78 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="[m]/store[/m], loads the settings, takes the display (DRM), sets the"
+box id=310 x=1450 y=1641.63 w=750.77 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="backlight and the charge limit, opens the input devices, draws, then loops."
+box id=311 x=2206.13 y=1641.63 w=241.98 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="[m]/store[/m] holds all of rTool"
+box id=312 x=1450 y=1668.81 w=59.58 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="under"
+box id=313 x=1514.94 y=1668.81 w=299.06 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="[m]/store/rt/[/m] and Debian 13 in"
+box id=314 x=1819.34 y=1668.81 w=163.91 h=24 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=15 text="[m]/store/debian[/m]."
+box id=315 x=1430 y=1738 w=1080 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=16
+box id=316 x=1450 y=1751.95 w=1040 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=16 text="C1 · contracts/split-programs.md \"Rules\""
+box id=317 x=1450 y=1775.01 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=16 text="Display, touch, keys"
+box id=318 x=1450 y=1809.65 w=1040 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=16 text="The core is the DRM master and owns the backlight. POWER always stays in the core. Who has the\nscreen: a C1 app if one runs, else home, else the core's minimal screen. The core draws nothing while\nhome or an app has it."
+box id=319 x=1430 y=1934.81 w=1080 h=204 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=320 x=1495.61 y=1951.81 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=321 x=1453 y=1952.81 w=37.69 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="C2 ·"
+box id=322 x=1503.61 y=1952.81 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=323 x=1574.72 y=1952.81 w=287.33 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/split-programs.md"
+box id=324 x=1453 y=1974.83 w=1034 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Parent of home, hubd and every app"
+box id=325 x=1453 y=2009.46 w=1034 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Each one is forked into its own group and dies with the core, and the core talks to home and to hubd\nover one socket pair each: that is how a volume key reaches hubd. Home or hubd ends = started\nagain. 3 home ends in 60 s = the minimal screen: clock, battery, START HOME, RESTART, REBOOT,\nPOWER OFF, STOCK RECOVERY. POWER held 2 s kills the program in front of the user."
+box id=326 x=2950 y=1541.19 w=1120 h=234.09 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=327 x=3125.28 y=1558.19 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=328 x=2973 y=1559.19 w=147.36 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="P2 · sys-home ·"
+box id=329 x=3133.28 y=1559.19 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=330 x=3204.39 y=1559.19 w=328.14 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· home/README.md, core/split.md"
+box id=331 x=2973 y=1581.2 w=1074 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="home: what the owner sees and taps"
+box id=332 x=2973 y=1617.44 w=1045.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/rt/home/home[/m]. The tile grid with folders (80 home cells, 12 folders of 40 tiles), the LAUNCH row"
+box id=333 x=2973 y=1644.63 w=1067.16 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="(Debian, Waydroid, GrapheneOS, Web, Music), Settings and every built-in app. It owns no hardware: every"
+box id=334 x=2973 y=1671.81 w=379.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="sysfs write is refused. The core tells it"
+box id=335 x=3357.44 y=1671.81 w=86.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]show 0[/m] /"
+box id=336 x=3449.14 y=1671.81 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]show 1[/m],"
+box id=337 x=3534.11 y=1671.81 w=402 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]fire[/m] and keys; home draws only after a"
+box id=338 x=3941.47 y=1671.81 w=99.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]show 1[/m]. A"
+box id=339 x=2973 y=1699 w=556.05 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="home change is a push and a restart of home, no flash."
+box id=340 x=2973 y=1733.14 w=1074 h=22.1 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Off-switch: kill home; the core starts it again. Costs: every tile and built-in app."
+box id=341 x=2950 y=1801.28 w=547 h=333.94 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=17
+box id=342 x=2970 y=1815.23 w=507 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=17 text="P3 · sys-hub · contracts/launch.md"
+box id=343 x=2970 y=1838.3 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=17 text="Tiles: C1 apps"
+box id=344 x=2970 y=1874.53 w=348.11 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="A tile is a folder with one program,"
+box id=345 x=2970 y=1901.72 w=436.39 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="[m]/store/rt/apps/NAME/NAME[/m]. An empty file"
+box id=346 x=3411.75 y=1901.72 w=37.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="[m]drm[/m]"
+box id=347 x=2970 y=1928.91 w=462.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="beside it gives the program the whole display."
+box id=348 x=2970 y=1956.09 w=500.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="Removing the folder removes the tile and nothing"
+box id=349 x=2970 y=1983.28 w=503.84 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="else changes. The DEB tile is a shell script. On the"
+box id=350 x=2970 y=2010.47 w=468.14 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="phone on 2026-11-27 11:33 IST: calc, controls,"
+box id=351 x=2970 y=2037.66 w=483.17 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="deb, energy, ff, ffg, gallery, music, power, rules,"
+box id=352 x=2970 y=2064.84 w=477.17 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="sound, status, switch, tasks, terminal, vid, web,"
+box id=353 x=2970 y=2092.03 w=79.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=17 text="webcfg."
+box id=354 x=3523 y=1801.28 w=547 h=252.38 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=355 x=3678.64 y=1815.28 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=356 x=3543 y=1816.28 w=130.72 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="P4 · sys-hub ·"
+box id=357 x=3686.64 y=1816.28 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=358 x=3757.61 y=1816.28 w=239.94 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/quick-ball.md"
+box id=359 x=3543 y=1838.3 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Quick Ball"
+box id=360 x=3543 y=1874.53 w=356.3 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Painted by each program built from"
+box id=361 x=3904.64 y=1874.53 w=84.55 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]np.c[/m], so"
+box id=362 x=3543 y=1901.72 w=465.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="home and every C1 app keep their own ball. A"
+box id=363 x=3543 y=1928.91 w=503.03 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Debian 14 session on the panel has none yet, and"
+box id=364 x=3543 y=1956.09 w=497.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="on a monitor the hub cannot read the mouse: the"
+box id=365 x=3543 y=1983.28 w=455.77 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="plugin of each display system must draw and"
+box id=366 x=3543 y=2010.47 w=126.25 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="report input."
+box id=367 x=4510 y=1541.19 w=1120 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=368 x=4739.95 y=1555.19 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=369 x=4530 y=1556.19 w=205.03 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H9 · sys-hub, sys-os ·"
+box id=370 x=4747.95 y=1556.19 w=58.07 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=371 x=4530 y=1578.2 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Bigger systems on the channel"
+box id=372 x=4530 y=1614.44 w=139.81 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]launch list[/m],"
+box id=373 x=4675.17 y=1614.44 w=888.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]launch status|start|stop deb|waydroid[/m]: starting Waydroid waits up to 120 s for the"
+box id=374 x=4530 y=1641.63 w=52.38 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="boot."
+box id=375 x=4587.73 y=1641.63 w=997.93 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]ball menu[/m] gives a desktop session the ball's 6 items to draw itself; the Debian 14 bar button is not"
+box id=376 x=4530 y=1668.81 w=93.41 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="seen yet."
+box id=377 x=4510 y=1738 w=1120 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=378 x=4652.83 y=1752 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=379 x=4530 y=1753 w=117.91 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H8 · sys-os ·"
+box id=380 x=4660.83 y=1753 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=381 x=4530 y=1775.01 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="4K60 clock floor"
+box id=382 x=4530 y=1811.25 w=237.5 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]husky-dpfloor[/m] profiles"
+box id=383 x=4772.86 y=1811.25 w=91.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]all-top[/m],"
+box id=384 x=4869.88 y=1811.25 w=67.57 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]cheap[/m],"
+box id=385 x=4942.81 y=1811.25 w=644.94 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]auto[/m]; default cheap. The owner's pick and the cost compare are"
+box id=386 x=4530 y=1838.44 w=57.28 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="open."
+box id=387 x=6070 y=1541.19 w=1120 h=206.91 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=388 x=6216.05 y=1558.19 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=389 x=6093 y=1559.19 w=118.13 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O3 · sys-os ·"
+box id=390 x=6224.05 y=1559.19 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=391 x=6295.16 y=1559.19 w=158.25 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· os/README.md"
+box id=392 x=6093 y=1581.2 w=1074 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Debian 14 slot: the workstation"
+box id=393 x=6093 y=1617.44 w=1057.06 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/rt/os/forky[/m]. Entered in namespaces ([m]slotns[/m]: mount, PID, IPC, UTS; no net) on the same kernel"
+box id=394 x=6093 y=1644.63 w=559.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="with the GPU inside, so no speed cost by design. It sees"
+box id=395 x=6658.22 y=1644.63 w=201 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store[/m] read-only at"
+box id=396 x=6864.58 y=1644.63 w=220.87 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/mnt/store[/m]. Sessions"
+box id=397 x=7090.81 y=1644.63 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]lean[/m],"
+box id=398 x=6093 y=1671.81 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]desk[/m],"
+box id=399 x=6153.89 y=1671.81 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]hdmi[/m],"
+box id=400 x=6214.78 y=1671.81 w=279.24 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]xfce[/m]; the desktop runs as a"
+box id=401 x=6499.36 y=1671.81 w=412.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]deb-session@[/m] unit with a logind session."
+box id=402 x=6093 y=1705.95 w=1074 h=22.1 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Off-switch: remove the tile folder. The slot is one folder."
+box id=403 x=6070 y=1774.09 w=547 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=404 x=6213.05 y=1788.09 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=405 x=6090 y=1789.09 w=118.13 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O4 · sys-os ·"
+box id=406 x=6221.05 y=1789.09 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=407 x=6090 y=1811.11 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Workstation apps"
+box id=408 x=6090 y=1847.34 w=474.84 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="VS Code on the GPU, Sublime, GitHub Desktop,"
+box id=409 x=6090 y=1874.53 w=497.94 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="terminal, Docker ([m]dockerctl[/m]). Firefox ESR 153 on"
+box id=410 x=6090 y=1901.72 w=367.33 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="the GPU: Speedometer 3.1 = 3.61 in"
+box id=411 x=6462.69 y=1901.72 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]balanced[/m]."
+box id=412 x=6090 y=1928.91 w=317.91 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Hardware video decode in mpv."
+box id=413 x=6643 y=1774.09 w=547 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=414 x=6838.05 y=1788.09 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=415 x=6663 y=1789.09 w=170.14 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O5 · sys-android ·"
+box id=416 x=6846.05 y=1789.09 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=417 x=6663 y=1811.11 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Waydroid"
+box id=418 x=6663 y=1845.74 w=507 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="LineageOS 20 on the real GPU (Mesa PanVK-kbase\n+ Zink), inside the Debian 14 slot. Boot 12-14 s,\nscroll median 7-8 ms. No measurable idle cost.\nFirefox 161 and YouTube play after the codec fix."
+box id=419 x=6070 y=1998.09 w=547 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=420 x=6324.02 y=2012.09 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=421 x=6090 y=2013.09 w=229.11 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O6 · sys-os, sys-kernel ·"
+box id=422 x=6332.02 y=2013.09 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=423 x=6090 y=2035.11 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Virtual machine"
+box id=424 x=6090 y=2069.74 w=507 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[m]rt-vm[/m]: on the laptop an Alpine 3.24 ISO boots to\nits login prompt; not on the phone. KVM is in the\nown kernel's config; a guest boot was not re-run\nsince the stock kernel."
+box id=425 x=6643 y=1998.09 w=547 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=426 x=6786.05 y=2012.09 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=427 x=6663 y=2013.09 w=118.13 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O7 · sys-os ·"
+box id=428 x=6794.05 y=2013.09 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=429 x=6663 y=2035.11 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Remote desktop"
+box id=430 x=6663 y=2071.34 w=438.97 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]rt-vnc[/m] (wayvnc): default off, password and"
+box id=431 x=6663 y=2098.53 w=482.72 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="encryption; the laptop test is ALL OK, the phone"
+box id=432 x=6663 y=2125.72 w=318.64 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="run is not done. It asks the core"
+box id=433 x=6987 y=2125.72 w=141.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]keep N[/m] so the"
+box id=434 x=6663 y=2152.91 w=253.33 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="phone does not suspend."
+box id=435 x=6070 y=2222.09 w=547 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=436 x=6213.05 y=2236.09 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=437 x=6090 y=2237.09 w=118.13 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O8 · sys-os ·"
+box id=438 x=6221.05 y=2237.09 w=74.89 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#475569]missing[/color]"
+box id=439 x=6090 y=2259.11 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Fedora, the third OS"
+box id=440 x=6090 y=2295.34 w=39.34 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Slot"
+box id=441 x=6134.69 y=2295.34 w=397.04 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/os/fedora[/m], the same recipe as"
+box id=442 x=6090 y=2322.53 w=477.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Debian 14: bootstrap from the arm64 container"
+box id=443 x=6090 y=2349.72 w=279.95 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="image, the same enter tool."
+box id=444 x=7590 y=1541.19 w=870 h=172.81 fill=#f8fafc radius=14 bw=3 border=#64748b lock=1
+box id=445 x=7654.23 y=1556.19 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=446 x=7611 y=1557.19 w=38.31 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="X4 ·"
+box id=447 x=7662.23 y=1557.19 w=58.21 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=448 x=7733.34 y=1557.19 w=158.25 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· os/README.md"
+box id=449 x=7611 y=1579.2 w=828 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Monitor, keyboard, mouse"
+box id=450 x=8230.98 y=1644.63 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=451 x=7611 y=1615.44 w=777.81 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="3840x2160 60 Hz over the USB-C hub, in a TV boot. It needs the kernel patch"
+box id=452 x=8394.17 y=1615.44 w=37.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]dp-[/m]"
+box id=453 x=7611 y=1642.63 w=614.64 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]reprobe-modes[/m]. Docked desktop left alone at screen timeout"
+box id=454 x=8238.98 y=1645.63 w=58.07 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=455 x=8304.05 y=1642.63 w=103.09 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": built into"
+box id=456 x=7611 y=1669.81 w=265.38 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="d25f, not checked docked."
+box id=457 x=1430 y=2502.91 w=1080 h=291.56 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=458 x=1495.61 y=2519.91 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=459 x=1453 y=2520.91 w=37.69 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="C7 ·"
+box id=460 x=1503.61 y=2520.91 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=461 x=1574.72 y=2520.91 w=440.94 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/split-programs.md \"Request lines\""
+box id=462 x=1453 y=2542.92 w=1034 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Request line: the one way to ask the core"
+box id=463 x=1453 y=2579.16 w=108.77 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="One line in"
+box id=464 x=1567.13 y=2579.16 w=918.64 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/dev/rtool_svc_req[/m], then SIGURG to the core. One slot: a writer links its line in only while"
+box id=465 x=1453 y=2606.34 w=634.03 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="the slot is empty, tries for 500 ms, and then the line is lost (log"
+box id=466 x=2092.38 y=2606.34 w=159.67 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]request lost[/m])."
+box id=467 x=1453 y=2639.53 w=92.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Services:"
+box id=468 x=1550.44 y=2639.53 w=127.78 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]start NAME[/m],"
+box id=469 x=1683.58 y=2639.53 w=115.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]stop NAME[/m],"
+box id=470 x=1804.67 y=2639.53 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]allon[/m],"
+box id=471 x=1877.61 y=2639.53 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]alloff[/m],"
+box id=472 x=1962.58 y=2639.53 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]allawake[/m],"
+box id=473 x=2071.63 y=2639.53 w=43.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]low[/m],"
+box id=474 x=2120.47 y=2639.53 w=271.92 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]svcscan[/m]. Screen and apps:"
+box id=475 x=2397.75 y=2639.53 w=37.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]app[/m]"
+box id=476 x=1453 y=2666.72 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]NAME[/m],"
+box id=477 x=1513.89 y=2666.72 w=139.81 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]switch NAME[/m],"
+box id=478 x=1659.06 y=2666.72 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]home[/m],"
+box id=479 x=1719.95 y=2666.72 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]bright N[/m],"
+box id=480 x=1829 y=2666.72 w=151.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]bright raw N[/m],"
+box id=481 x=1986.22 y=2666.72 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]volume N[/m],"
+box id=482 x=2095.27 y=2666.72 w=115.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]set KEY V[/m],"
+box id=483 x=2216.36 y=2666.72 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]hold 0|1[/m],"
+box id=484 x=2325.41 y=2666.72 w=103.68 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]keys 0|1[/m],"
+box id=485 x=1453 y=2693.91 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]qbpop[/m],"
+box id=486 x=1525.94 y=2693.91 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]qboff[/m],"
+box id=487 x=1598.88 y=2693.91 w=196.43 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]touchreset[/m]. Sleep:"
+box id=488 x=1800.67 y=2693.91 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]sleep[/m],"
+box id=489 x=1873.61 y=2693.91 w=115.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]screenoff[/m],"
+box id=490 x=1994.7 y=2693.91 w=115.74 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]deepsleep[/m],"
+box id=491 x=2115.8 y=2693.91 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]wake[/m],"
+box id=492 x=2176.69 y=2693.91 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]alarm MS[/m],"
+box id=493 x=2285.73 y=2693.91 w=167.3 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]keep N[/m]. System:"
+box id=494 x=1453 y=2721.09 w=790.03 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]sys reboot|bootloader|poweroff|restart|recovery|grapheneos|tvboot[/m],"
+box id=495 x=2248.39 y=2721.09 w=212.06 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]time YYYYMMDDHHMM[/m],"
+box id=496 x=1453 y=2748.28 w=151.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]dpfloor next[/m]."
+box id=497 x=1430 y=2820.47 w=1080 h=237.19 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=498 x=1495.61 y=2837.47 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=499 x=1453 y=2838.47 w=37.69 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="C8 ·"
+box id=500 x=1503.61 y=2838.47 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=501 x=1574.58 y=2838.47 w=178.11 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· core/README.md"
+box id=502 x=1453 y=2860.48 w=1034 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="State file: the one way to read the core"
+box id=503 x=1453 y=2895.12 w=1034 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[m]/dev/rtool_state[/m]: key=value, written whole by the core, read only for everyone else. build, screen,\nbright, volume, charging, plugged, batt_mv, batt_ma, low_mv, store_frozen. In d25f it is not written at\na screen change: fixed in the repo, not on the phone."
+box id=504 x=1453 y=2984.28 w=554.77 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Settings go the other way: the core is the only writer of"
+box id=505 x=2013.13 y=2984.28 w=405.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]settings.txt[/m]; home reads it and sends"
+box id=506 x=2424.22 y=2984.28 w=37.12 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]set[/m]"
+box id=507 x=1453 y=3011.47 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]KEY V[/m]."
+box id=508 x=2950 y=2502.91 w=547 h=336.91 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=509 x=3277.19 y=2516.91 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=510 x=2970 y=2517.91 w=302.28 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="P1 · sys-hub, built by sys-core ·"
+box id=511 x=3285.19 y=2517.91 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=512 x=2970 y=2539.92 w=507 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="hubd: the volume card and the\nGlobal Popup"
+box id=513 x=2970 y=2606.31 w=477.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/rt/hub/hubd[/m]. Volume keys go to hubd."
+box id=514 x=2970 y=2633.5 w=213.81 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="The core tells it keys,"
+box id=515 x=3189.17 y=2633.5 w=266.16 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]screen on|off[/m] and which"
+box id=516 x=2970 y=2660.69 w=353.63 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="program is in front; it asks the core"
+box id=517 x=3328.98 y=2660.69 w=121.43 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]bright raw[/m]"
+box id=518 x=2970 y=2687.88 w=19.41 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]N[/m],"
+box id=519 x=2994.77 y=2687.88 w=67.57 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]sleep[/m],"
+box id=520 x=3067.7 y=2687.88 w=139.82 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]start music[/m],"
+box id=521 x=3212.88 y=2687.88 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]home[/m],"
+box id=522 x=3273.77 y=2687.88 w=159.92 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]switch NAME[/m]. It"
+box id=523 x=2970 y=2715.06 w=488.59 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="freezes the front program, draws its card over it,"
+box id=524 x=2970 y=2742.25 w=479.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="and continues it at close. 3 hubd ends in 60 s ="
+box id=525 x=2970 y=2769.44 w=478.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="no hubd until START HOME or RESTART; without"
+box id=526 x=2970 y=2796.63 w=358.05 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="hubd the core steps the brightness."
+box id=527 x=3523 y=2502.91 w=547 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=528 x=3695.28 y=2516.91 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=529 x=3543 y=2517.91 w=147.36 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="P5 · sys-home ·"
+box id=530 x=3703.28 y=2517.91 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=531 x=3774.25 y=2517.91 w=208.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/switch.md"
+box id=532 x=3543 y=2539.92 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="SWITCH: the Feature-Switch app"
+box id=533 x=3543 y=2576.16 w=145.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="A C1 program,"
+box id=534 x=3694.17 y=2576.16 w=334.41 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]app_switch.c[/m]. It is only a screen"
+box id=535 x=3543 y=2603.34 w=317.88 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="over the switch engine: it reads"
+box id=536 x=3866.23 y=2603.34 w=165.41 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]swctl list[/m] and"
+box id=537 x=3543 y=2630.53 w=447.88 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="flips. The owner's rule: at most 20 items in a"
+box id=538 x=3543 y=2657.72 w=390.91 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="group, each group can be switched off."
+box id=539 x=4510 y=2502.91 w=1120 h=289.38 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=540 x=4670.41 y=2519.91 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=541 x=4533 y=2520.91 w=132.48 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H2 · sys-hub ·"
+box id=542 x=4678.41 y=2520.91 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=543 x=4749.52 y=2520.91 w=264.75 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/hub-channel.md"
+box id=544 x=4533 y=2542.92 w=1074 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Hub channel: one way for every system and every OS to ask"
+box id=545 x=4533 y=2579.16 w=1065.64 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="A caller opens one Unix socket, writes ONE line of words, reads text lines until the hub closes; the last line"
+box id=546 x=4533 y=2606.34 w=16.98 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="is"
+box id=547 x=4555.34 y=2606.34 w=234.82 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]rc=N[/m]. Path in every OS:"
+box id=548 x=4795.52 y=2606.34 w=427.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/run/rtool/hub.sock[/m], which is the host's"
+box id=549 x=5228.59 y=2606.34 w=356.27 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/dev/rtool_run/hub.sock[/m]. Server"
+box id=550 x=4533 y=2633.53 w=146.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]hostctld[/m] with"
+box id=551 x=4684.48 y=2633.53 w=189.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]handler.sh[/m], client"
+box id=552 x=4878.92 y=2633.53 w=277.46 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]hub WORDS[/m], from the laptop"
+box id=553 x=5161.73 y=2633.53 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]hub/rhub[/m]."
+box id=554 x=4533 y=2666.72 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]ping[/m],"
+box id=555 x=4593.89 y=2666.72 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]mode[/m],"
+box id=556 x=4654.78 y=2666.72 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]docker[/m],"
+box id=557 x=4739.75 y=2666.72 w=43.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]svc[/m],"
+box id=558 x=4788.59 y=2666.72 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]switch[/m],"
+box id=559 x=4873.56 y=2666.72 w=91.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]dpfloor[/m],"
+box id=560 x=4970.58 y=2666.72 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]launch[/m],"
+box id=561 x=5055.55 y=2666.72 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]kernel[/m],"
+box id=562 x=5140.52 y=2666.72 w=67.57 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]state[/m],"
+box id=563 x=5213.45 y=2666.72 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]charge[/m],"
+box id=564 x=5298.42 y=2666.72 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]bright[/m],"
+box id=565 x=5383.39 y=2666.72 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]volume[/m],"
+box id=566 x=5468.36 y=2666.72 w=43.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]set[/m],"
+box id=567 x=5517.2 y=2666.72 w=43.49 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]app[/m],"
+box id=568 x=4533 y=2693.91 w=127.78 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]screen off[/m],"
+box id=569 x=4666.14 y=2693.91 w=115.74 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]sleep now[/m],"
+box id=570 x=4787.23 y=2693.91 w=55.54 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]ball[/m],"
+box id=571 x=4848.13 y=2693.91 w=67.57 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]watch[/m],"
+box id=572 x=4921.06 y=2693.91 w=287.49 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]keep[/m]. Anything else answers"
+box id=573 x=5213.91 y=2693.91 w=177.43 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]bad request[/m] and"
+box id=574 x=5396.7 y=2693.91 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]rc=2[/m]."
+box id=575 x=4533 y=2729.09 w=133.67 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="Off-switch: stop"
+box id=576 x=4671.08 y=2729.09 w=923.15 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="[m]hostctld[/m] ([m]/dev/rtool_hostctl.pid[/m]); the core runs on. Costs: no CONTROLS, SWITCH, ball menu, DEB tool"
+box id=577 x=4533 y=2751.19 w=202.95 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="requests, launch family."
+box id=578 x=4510 y=2882.28 w=410 h=389.22 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=579 x=4667.41 y=2896.28 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=580 x=4530 y=2897.28 w=132.48 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H3 · sys-hub ·"
+box id=581 x=4675.41 y=2897.28 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=582 x=4530 y=2919.3 w=370 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="[m]np_req.sh[/m]: a queue in\nfront of one slot"
+box id=583 x=4530 y=2984.09 w=370 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="The core has no socket and ONE\nrequest slot. This helper waits for an\nempty slot, puts the line in, and\nwaits until the core took it, so a\ncaller gets a real answer."
+box id=584 x=5220 y=2882.28 w=410 h=389.22 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=585 x=5380.41 y=2899.28 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=586 x=5243 y=2900.28 w=132.48 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H4 · sys-hub ·"
+box id=587 x=5388.41 y=2900.28 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=588 x=5459.52 y=2900.28 w=7.48 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="·"
+box id=589 x=5243 y=2922.38 w=195.67 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="contracts/switch.md"
+box id=590 x=5243 y=2944.47 w=207.88 h=30 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="Switch engine"
+box id=591 x=5458.92 y=2944.47 w=79.28 h=30 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[m]swctl[/m]"
+box id=592 x=5243 y=2980.63 w=355.02 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="A system offers a switch by putting"
+box id=593 x=5243 y=3007.81 w=204.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="one small script into"
+box id=594 x=5243 y=3035 w=350.2 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/rt/switch.d/GROUP/NAME[/m]"
+box id=595 x=5243 y=3062.19 w=39.27 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="([m]on[/m],"
+box id=596 x=5287.63 y=3062.19 w=43.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]off[/m],"
+box id=597 x=5336.47 y=3062.19 w=261.59 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]status[/m]). It never changes"
+box id=598 x=5243 y=3089.38 w=363 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="the hub or the app. 29 switches in 5"
+box id=599 x=5243 y=3116.56 w=311.92 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="groups: Network, Performance,"
+box id=600 x=5243 y=3143.75 w=262.2 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Sound, System, Web. Also"
+box id=601 x=5510.56 y=3143.75 w=91.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]all-off[/m],"
+box id=602 x=5243 y=3170.94 w=362.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="core only, a reboot switch, and a try"
+box id=603 x=5243 y=3198.13 w=350.28 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="that sets the old value back unless"
+box id=604 x=5243 y=3225.31 w=51.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="kept."
+box id=605 x=4510 y=3361.5 w=1120 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=606 x=4667.41 y=3375.5 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=607 x=4530 y=3376.5 w=132.48 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H5 · sys-hub ·"
+box id=608 x=4675.41 y=3376.5 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=609 x=4530 y=3398.51 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="RULES engine"
+box id=610 x=5465.72 y=3436.75 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=611 x=4530 y=3434.75 w=116.2 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="The service"
+box id=612 x=4651.56 y=3434.75 w=808.8 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]rules[/m] ([m]awake=never[/m]) with 2 example rules, both OFF. RULES with the screen off:"
+box id=613 x=5473.72 y=3437.75 w=74.89 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]missing[/b][/color][/size]"
+box id=614 x=5555.61 y=3434.75 w=7.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=","
+box id=615 x=4530 y=3461.94 w=285.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="parked until an awake mode"
+box id=616 x=4820.84 y=3461.94 w=204.21 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]awake=sleep[/m] exists."
+box id=617 x=7590 y=2502.91 w=870 h=172.81 fill=#f8fafc radius=14 bw=3 border=#64748b group=18
+box id=618 x=7611 y=2517.86 w=828 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=18 text="X1 · THE OWNER'S LAPTOP"
+box id=619 x=7611 y=2540.92 w=828 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=18 text="Laptop"
+box id=620 x=7611 y=2577.16 w=176.64 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="SSH with a key to"
+box id=621 x=7793 y=2577.16 w=326.17 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="[m]rtool.local[/m]; the channel client"
+box id=622 x=8124.52 y=2577.16 w=305.9 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="[m]hub/rhub[/m]; Syncthing pair; adb"
+box id=623 x=7611 y=2604.34 w=632.02 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="over the cable. Every build happens here. Without the services"
+box id=624 x=8248.38 y=2604.34 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="[m]wifi[/m],"
+box id=625 x=8309.27 y=2604.34 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="[m]dhcp[/m],"
+box id=626 x=8370.16 y=2604.34 w=49.17 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="[m]sshd[/m]"
+box id=627 x=7611 y=2631.53 w=371.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=18 text="there is no way in but the USB cable."
+box id=628 x=1430 y=3615.13 w=1080 h=204 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=629 x=1495.61 y=3632.13 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=630 x=1453 y=3633.13 w=37.69 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="C3 ·"
+box id=631 x=1503.61 y=3633.13 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=632 x=1574.72 y=3633.13 w=214.66 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/service.md"
+box id=633 x=1453 y=3655.14 w=1034 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Services supervisor"
+box id=634 x=1453 y=3691.38 w=201.05 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Autostart right after"
+box id=635 x=1659.41 y=3691.38 w=815.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store[/m] is mounted. Each service is forked into its own session, its output goes to"
+box id=636 x=1453 y=3718.56 w=24.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="its"
+box id=637 x=1483.19 y=3718.56 w=982.56 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]log[/m], and after its end the core kills what is left of its group. A service must stay in the foreground."
+box id=638 x=1453 y=3745.75 w=997.28 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="At most 32 services. A crashed core child is started again; a restart in one boot keeps charging and"
+box id=639 x=1453 y=3772.94 w=117 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="deep sleep."
+box id=640 x=2950 y=3615.13 w=1120 h=206.91 fill=#ffffff radius=14 bw=5 border=#1c1917 group=19
+box id=641 x=2973 y=3632.08 w=1074 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=19 text="S0 · sys-services · contracts/service.md, STATE.md"
+box id=642 x=2973 y=3655.22 w=165.86 h=30 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="A service ="
+box id=643 x=3146.91 y=3655.22 w=78.81 h=30 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]run[/m] +"
+box id=644 x=3233.77 y=3655.22 w=141.89 h=30 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]NAME.conf[/m]"
+box id=645 x=2973 y=3691.38 w=487.89 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]/store/rt/services/NAME/run[/m] and three keys:"
+box id=646 x=3466.25 y=3691.38 w=163.91 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]autostart=0|1[/m],"
+box id=647 x=3635.52 y=3691.38 w=320.43 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]awake=never|plugged|always[/m],"
+box id=648 x=2973 y=3718.56 w=1046.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]with=OTHER[/m]. On the phone (STATE.md of 2026-11-27 11:33 IST, build d25d): 19 services, 16 running, 11"
+box id=649 x=2973 y=3745.75 w=126.97 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="running with"
+box id=650 x=3105.33 y=3745.75 w=563.84 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]awake=always[/m]: those keep the phone out of deep sleep."
+box id=651 x=2973 y=3780.94 w=305.03 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="Off-switch: per service, its switch or"
+box id=652 x=3282.42 y=3780.94 w=129.86 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]stop NAME[/m]; all:"
+box id=653 x=3416.69 y=3780.94 w=67.83 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 group=19 text="[m]alloff[/m]."
+box id=654 x=2950 y=3848.03 w=1120 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=655 x=2970 y=3861.98 w=1080 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="S1 · sys-services · GROUP Network"
+box id=656 x=2970 y=3885.05 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Network services"
+box id=657 x=3346.03 y=3923.28 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=658 x=3064.83 y=3950.47 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=659 x=3545.45 y=3950.47 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=660 x=3840.34 y=3950.47 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=661 x=3193.23 y=3977.66 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=662 x=2970 y=3921.28 w=370.67 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]wifi[/m] (bcmdhd4398, wpa_supplicant)"
+box id=663 x=3354.03 y=3924.28 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=664 x=3419.23 y=3921.28 w=337.4 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="; the radio goes off when it stops."
+box id=665 x=3761.98 y=3921.28 w=257.88 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]dhcp[/m] (udhcpc and a route"
+box id=666 x=2970 y=3948.47 w=89.47 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="watcher)"
+box id=667 x=3072.83 y=3951.47 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=668 x=3138.03 y=3948.47 w=7.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="."
+box id=669 x=3150.75 y=3948.47 w=389.34 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]sshd[/m] (key only, with a hang watchdog)"
+box id=670 x=3553.45 y=3951.47 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=671 x=3618.66 y=3948.47 w=7.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="."
+box id=672 x=3631.38 y=3948.47 w=203.6 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]mdns[/m] ([m]rtool.local[/m])"
+box id=673 x=3848.34 y=3951.47 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=674 x=3913.55 y=3948.47 w=7.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="."
+box id=675 x=3926.27 y=3948.47 w=49.17 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]sync[/m]"
+box id=676 x=2970 y=3975.66 w=217.88 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="(Syncthing, LAN only)"
+box id=677 x=3201.23 y=3978.66 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=678 x=3266.44 y=3975.66 w=7.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="."
+box id=679 x=2950 y=4044.84 w=1120 h=173.72 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=680 x=2970 y=4058.79 w=1080 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="S3 · sys-web · GROUP Web"
+box id=681 x=2970 y=4081.86 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Web services"
+box id=682 x=3085.5 y=4147.28 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=683 x=3601.75 y=4147.28 w=89.89 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=684 x=2970 y=4118.09 w=292.78 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]caddy[/m] (Caddy 2.11.9 on :80),"
+box id=685 x=3268.14 y=4118.09 w=161.38 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]pyapp[/m] (FastAPI),"
+box id=686 x=3434.88 y=4118.09 w=182.54 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]nextapp[/m] (Next.js),"
+box id=687 x=3622.78 y=4118.09 w=172.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]djapp[/m] (Django at"
+box id=688 x=3800.8 y=4118.09 w=63.34 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/dj/[/m]),"
+box id=689 x=3869.5 y=4118.09 w=164.42 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]tunnel[/m] (HTTP/2,"
+box id=690 x=2970 y=4145.28 w=110.14 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="4 links): all"
+box id=691 x=3093.5 y=4148.28 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=692 x=3158.7 y=4145.28 w=79.85 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". Switch"
+box id=693 x=3243.91 y=4145.28 w=352.48 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]web/way_in[/m]: tunnel or ipv6; ipv6 is"
+box id=694 x=3609.75 y=4148.28 w=74.89 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]missing[/b][/color][/size]"
+box id=695 x=3691.64 y=4145.28 w=318.95 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=", the router drops inbound IPv6."
+box id=696 x=2970 y=4179.42 w=1080 h=22.1 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Off-switch: group Web. The public sites go down, nothing else depends on them."
+box id=697 x=2950 y=4244.56 w=1120 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=698 x=2970 y=4258.51 w=1080 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="S2 · sys-services · GROUP Sound"
+box id=699 x=2970 y=4281.58 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Sound services"
+box id=700 x=3443.36 y=4319.81 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=701 x=3800.27 y=4319.81 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=702 x=2970 y=4347 w=82.58 h=22 fill=#e2e8f0 radius=7 bw=0
+box id=703 x=2970 y=4317.81 w=468 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]audio[/m] (PulseAudio, speaker EQ, idles after 5 s)"
+box id=704 x=3451.36 y=4320.81 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=705 x=3516.56 y=4317.81 w=7.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="."
+box id=706 x=3529.28 y=4317.81 w=265.63 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]music[/m] (mpv with a socket)"
+box id=707 x=3808.27 y=4320.81 w=58.2 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=708 x=3873.47 y=4317.81 w=7.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="."
+box id=709 x=3886.19 y=4317.81 w=109.37 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]bluetooth[/m]"
+box id=710 x=2978 y=4348 w=67.58 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#475569][b]parked[/b][/color][/size]"
+box id=711 x=3052.58 y=4345 w=432.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": off by default, the chip is blocked at boot."
+box id=712 x=2950 y=4414.19 w=1120 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=713 x=3147.7 y=4428.19 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=714 x=2970 y=4429.19 w=172.8 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="S5 · sys-services ·"
+box id=715 x=3155.7 y=4429.19 w=58.07 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=716 x=3226.67 y=4429.19 w=211.96 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/wifi-ctl.md"
+box id=717 x=2970 y=4451.2 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Joining Wi-Fi from the home"
+box id=718 x=2970 y=4487.44 w=129.94 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="The program"
+box id=719 x=3105.3 y=4487.44 w=940.92 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]wifi/ctl[/m] scans (14-19 networks in 4-6 s) and joins; the WI-FI app is its screen. A join was not"
+box id=720 x=2970 y=4514.63 w=231.72 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="tried on the phone yet."
+box id=721 x=4510 y=3615.13 w=1120 h=176.81 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=722 x=4724.52 y=3632.13 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=723 x=4533 y=3633.13 w=186.61 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H10 · sys-services ·"
+box id=724 x=4732.52 y=3633.13 w=58.06 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#a16207]partly[/color]"
+box id=725 x=4803.48 y=3633.13 w=231.46 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/run-rtool.md"
+box id=726 x=4533 y=3655.14 w=1074 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="[m]/run/rtool[/m]: sound and network for every OS"
+box id=727 x=4533 y=3691.38 w=152.16 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="The host folder"
+box id=728 x=4690.5 y=3691.38 w=271.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/dev/rtool_run[/m], bound at"
+box id=729 x=4967.59 y=3691.38 w=562.74 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/run/rtool[/m] in every slot. Inside: the PulseAudio socket,"
+box id=730 x=4533 y=3718.56 w=139.81 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]resolv.conf[/m],"
+box id=731 x=4678.17 y=3718.56 w=884.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]net[/m] (one line: up or down), the music socket, the hub socket. A slot never starts a DHCP"
+box id=732 x=4533 y=3745.75 w=915.88 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="client and never opens the sound card. No folder = no sound and no DNS; the OS still runs."
+box id=733 x=4510 y=3817.94 w=1120 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=734 x=4721.52 y=3831.94 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=735 x=4530 y=3832.94 w=186.61 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H11 · sys-services ·"
+box id=736 x=4729.52 y=3832.94 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=737 x=4800.63 y=3832.94 w=273.5 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· contracts/shared-folder.md"
+box id=738 x=4530 y=3854.95 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Shared folder"
+box id=739 x=4530 y=3891.19 w=407.23 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/rt/shared[/m], mode 1777, seen at"
+box id=740 x=4942.58 y=3891.19 w=622.4 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/shared[/m] in Debian 13 and in every OS slot. Syncthing syncs it"
+box id=741 x=4530 y=3918.38 w=352.59 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="with the laptop, LAN only. Switches"
+box id=742 x=4887.95 y=3918.38 w=349.39 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]net/sync_with[/m] (none, laptop) and"
+box id=743 x=5242.7 y=3918.38 w=275.24 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]net/sync_size[/m] (small, all)."
+box id=744 x=6070 y=3615.13 w=1120 h=176.81 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=745 x=6272.92 y=3632.13 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=746 x=6093 y=3633.13 w=175 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O1 · sys-services ·"
+box id=747 x=6280.92 y=3633.13 w=58.21 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=748 x=6352.03 y=3633.13 w=215.11 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· services/README.md"
+box id=749 x=6093 y=3655.14 w=1074 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Debian 13 chroot: the services' home"
+box id=750 x=6093 y=3689.78 w=1074 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[m]/store/debian[/m] (trixie arm64). The programs behind the services live here: wpa_supplicant, PulseAudio,\nmpv, Syncthing, Caddy and the web apps. The owner: \"Keep Debian 13 as it is, make Debian 14 separate\nwithout making it slower.\""
+box id=751 x=6070 y=3817.94 w=1120 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=752 x=6230.66 y=3831.94 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=753 x=6090 y=3832.94 w=135.73 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="O2 · sys-web ·"
+box id=754 x=6238.66 y=3832.94 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=755 x=6309.77 y=3832.94 w=175.84 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· web/README.md"
+box id=756 x=6090 y=3854.95 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Web stack and deploy"
+box id=757 x=6090 y=3891.19 w=135.63 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="In the chroot:"
+box id=758 x=6230.98 y=3891.19 w=139.82 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/etc/caddy/[/m],"
+box id=759 x=6376.16 y=3891.19 w=175.93 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/srv/apps/NAME[/m],"
+box id=760 x=6557.45 y=3891.19 w=103.69 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/srv/www[/m],"
+box id=761 x=6666.5 y=3891.19 w=307.3 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/srv/git/web.git[/m]. Deploy by"
+box id=762 x=6979.16 y=3891.19 w=190.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]git push[/m]: validate"
+box id=763 x=6090 y=3918.38 w=1004.67 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Caddy, restart changed apps, check routes, go back on failure. LAN-only routes answer 403 through"
+box id=764 x=6090 y=3945.56 w=365.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Cloudflare. The code is its own repo,"
+box id=765 x=6460.81 y=3945.56 w=151.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]../rtool-web[/m]."
+box id=766 x=7590 y=3615.13 w=870 h=145.63 fill=#f8fafc radius=14 bw=3 border=#64748b group=20
+box id=767 x=7611 y=3630.08 w=828 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=20 text="X2"
+box id=768 x=7611 y=3653.14 w=828 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=20 text="Wi-Fi router and LAN"
+box id=769 x=7611 y=3689.38 w=188.98 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=20 text="The phone joins as"
+box id=770 x=7805.34 y=3689.38 w=575.94 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=20 text="[m]wlan0[/m]. In suspend the firmware filter lets no broadcast or"
+box id=771 x=7611 y=3716.56 w=812.72 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=20 text="multicast wake it: 103 unicast wakes in 35 min, 6 of 6 laptop requests answered."
+box id=772 x=7590 y=3786.75 w=870 h=145.63 fill=#f8fafc radius=14 bw=3 border=#64748b group=21
+box id=773 x=7611 y=3801.7 w=828 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=21 text="X3"
+box id=774 x=7611 y=3824.76 w=828 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=21 text="Internet, through Cloudflare"
+box id=775 x=7611 y=3859.4 w=828 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=21 text="The public way in is the tunnel: HTTP/2, 4 links, idle radio 86 -> 36 mW. The other\nway, the public IPv6 address behind Cloudflare's proxy, waits for the router."
+box id=776 x=7590 y=3958.38 w=870 h=118.44 fill=#f8fafc radius=14 bw=3 border=#64748b group=22
+box id=777 x=7611 y=3973.33 w=828 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=22 text="X5"
+box id=778 x=7611 y=3996.39 w=828 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=22 text="Speakers and USB DAC"
+box id=779 x=7611 y=4031.03 w=828 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=22 text="Calibrated speakers in both boot modes. The USB DAC only in a TV boot."
+box id=780 x=1430 y=4667.81 w=1080 h=204 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=781 x=1453 y=4684.76 w=1034 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="C4 · contracts/split-programs.md, core/README.md"
+box id=782 x=1453 y=4707.83 w=1034 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Screen off, sleep, wake"
+box id=783 x=2270.7 y=4746.06 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=784 x=1453 y=4744.06 w=812.34 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Screen off = SIGSTOP to hubd, the app and home. Deep sleep in a recovery boot"
+box id=785 x=2278.7 y=4747.06 w=58.21 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#15803d][b]works[/b][/color][/size]"
+box id=786 x=2343.91 y=4744.06 w=121.31 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=". The awake"
+box id=787 x=1453 y=4771.25 w=608.42 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="rule: the phone suspends only when no running service says"
+box id=788 x=2066.78 y=4771.25 w=405.72 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]awake=always[/m]: 0 suspends with 13 such"
+box id=789 x=1453 y=4798.44 w=916.52 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="services, by design (the d25a phone test, 2026-11-26). Around each suspend the core calls"
+box id=790 x=1453 y=4825.63 w=237.64 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]NAME/suspend pre[/m] and"
+box id=791 x=1696 y=4825.63 w=293.34 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]post[/m]; home's alarms wake it."
+box id=792 x=1994.7 y=4825.63 w=366.74 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]keep N[/m] = no suspend for N minutes."
+box id=793 x=1430 y=4897.81 w=527 h=204 fill=#ffffff radius=14 bw=5 border=#1c1917 lock=1
+box id=794 x=1495.61 y=4914.81 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=795 x=1453 y=4915.81 w=37.69 h=20 fill=#00000000 color=#15803d size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#57534e]C5 ·[/color]"
+box id=796 x=1503.61 y=4915.81 w=58.2 h=20 fill=#00000000 color=#15803d size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="works"
+box id=797 x=1453 y=4937.83 w=481 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Charge limit by voltage"
+box id=798 x=1571.97 y=5030.44 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=799 x=1453 y=4974.06 w=481.14 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="Charging off at 4.10 V, on again below 3.90 V. A"
+box id=800 x=1453 y=5001.25 w=481.27 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="3.90 -> 4.10 V charge takes about 20 min. Low-"
+box id=801 x=1453 y=5028.44 w=113.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="voltage cut"
+box id=802 x=1579.97 y=5031.44 w=58.06 h=20 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#a16207][b]partly[/b][/color][/size]"
+box id=803 x=1645.03 y=5028.44 w=289.05 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text=": host test PASS, not seen on"
+box id=804 x=1453 y=5055.63 w=109.13 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="the phone."
+box id=805 x=1983 y=4897.81 w=527 h=306.75 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=806 x=2045.61 y=4911.81 w=73.06 h=22 fill=#fef3c7 radius=7 bw=0
+box id=807 x=2003 y=4912.81 w=37.69 h=20 fill=#00000000 color=#a16207 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#57534e]C6 ·[/color]"
+box id=808 x=2053.61 y=4912.81 w=58.06 h=20 fill=#00000000 color=#a16207 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="partly"
+box id=809 x=2003 y=4934.83 w=487 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Heat cut"
+box id=810 x=2003 y=4969.46 w=487 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Skin throttle from 39 C, power off at skin 55 C\nor battery 60 C. In d25f also: charging off at\nbattery 45 C or charge_therm / usb_pwr_therm\n55 C; those lines were not seen on the phone\nyet. The owner: \"I never cared about skin\ntemps, I only want safe temp to prevent\npermanent damage to components like SOC,\nbattery, charging IC, etc\"."
+box id=811 x=1430 y=5230.56 w=1080 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=812 x=1492.61 y=5244.56 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=813 x=1450 y=5245.56 w=37.69 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="C9 ·"
+box id=814 x=1500.61 y=5245.56 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=815 x=1571.72 y=5245.56 w=212 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· plan-background.md"
+box id=816 x=1450 y=5267.58 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Core only mode"
+box id=817 x=1450 y=5303.81 w=274.31 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="One top switch, the marker"
+box id=818 x=1729.67 y=5303.81 w=734.11 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]/store/rt/switch.d/.core[/m]: while it exists no service starts at boot and"
+box id=819 x=1450 y=5331 w=947.36 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="no OS runs. It survives a reboot. The owner: \"no network, no background services\". Standby is"
+box id=820 x=1450 y=5358.19 w=237.8 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="measured in this mode."
+box id=821 x=2950 y=4667.81 w=1120 h=143.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=23
+box id=822 x=2970 y=4681.76 w=1080 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=23 text="S4 · sys-hub, sys-os, sys-services · GROUP System"
+box id=823 x=2970 y=4704.83 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=23 text="System services"
+box id=824 x=2970 y=4741.06 w=242.86 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="[m]kbind[/m]: the boot service."
+box id=825 x=3218.22 y=4741.06 w=259.44 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="[m]rules[/m]: the RULES engine."
+box id=826 x=3483.02 y=4741.06 w=55.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="[m]zram[/m],"
+box id=827 x=3543.91 y=4741.06 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="[m]mfc_fw[/m],"
+box id=828 x=3628.88 y=4741.06 w=115.73 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="[m]heartbeat[/m],"
+box id=829 x=3749.97 y=4741.06 w=79.61 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="[m]docker[/m],"
+box id=830 x=3834.94 y=4741.06 w=180.14 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="[m]dockervm[/m]. Cost of"
+box id=831 x=2970 y=4768.25 w=1076.97 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=23 text="each service awake, screen off: none above the noise, about 5 mW; the awake floor itself is about 360 mW."
+box id=832 x=4510 y=4667.81 w=1120 h=261.28 fill=#ffffff radius=14 bw=5 border=#1c1917 group=24
+box id=833 x=4533 y=4684.76 w=1074 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=24 text="H1 · sys-os · os/boot.sh"
+box id=834 x=4533 y=4707.83 w=1074 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=24 text="[m]boot.sh[/m]: the host comes up"
+box id=835 x=4533 y=4744.06 w=436.83 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]/store/rt/os/boot.sh[/m] is what the service"
+box id=836 x=4975.19 y=4744.06 w=251.79 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]kbind[/m] runs. In this order:"
+box id=837 x=5232.34 y=4744.06 w=329.38 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]kbind.sh start wifi[/m] binds the"
+box id=838 x=4533 y=4771.25 w=509.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="signed Wi-Fi/BT modules and asks the core to start"
+box id=839 x=5047.44 y=4771.25 w=479.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]wifi[/m]; the last crash log is copied from pstore to"
+box id=840 x=4533 y=4798.44 w=273.77 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]/store/rt/os/crash/[/m] and"
+box id=841 x=4812.13 y=4798.44 w=227.65 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]crashwatch.sh[/m] starts;"
+box id=842 x=5045.14 y=4798.44 w=434.05 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]hostctld[/m] starts in the background through"
+box id=843 x=5484.55 y=4798.44 w=104.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]start.sh[/m];"
+box id=844 x=4533 y=4825.63 w=489.8 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]husky-tune[/m] applies the kept tuning; the last line"
+box id=845 x=5028.16 y=4825.63 w=558.06 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]exec[/m]s the heat governor, which stays the foreground of"
+box id=846 x=4533 y=4852.81 w=118.19 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="the service."
+box id=847 x=4533 y=4888 w=233.28 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="Off-switch: stop the service"
+box id=848 x=4770.69 y=4888 w=376.22 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]kbind[/m]. The heat governor stops (safe caps);"
+box id=849 x=5151.31 y=4888 w=157.69 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 group=24 text="[m]hostctld[/m] runs on."
+box id=850 x=4510 y=5019.09 w=547 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=851 x=4652.83 y=5033.09 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=852 x=4530 y=5034.09 w=117.91 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H6 · sys-os ·"
+box id=853 x=4660.83 y=5034.09 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=854 x=4530 y=5056.11 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Modes"
+box id=855 x=4530 y=5092.34 w=392.67 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]husky-mode perf|balanced|battery[/m]."
+box id=856 x=4928.03 y=5092.34 w=104.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]balanced[/m]:"
+box id=857 x=4530 y=5119.53 w=453.34 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="big core up to 2556 MHz, mid 1836, GPU 723"
+box id=858 x=4530 y=5146.72 w=231.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="MHz, governor at 72 C."
+box id=859 x=4766.89 y=5146.72 w=269.16 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[m]perf[/m]: no caps, governor at"
+box id=860 x=4530 y=5173.91 w=454.2 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="80 C. Heat safety is the same in every mode."
+box id=861 x=5083 y=5019.09 w=547 h=198 fill=#ffffff radius=14 bw=2 border=#d6d3d1 lock=1
+box id=862 x=5225.83 y=5033.09 w=73.2 h=22 fill=#dcfce7 radius=7 bw=0
+box id=863 x=5103 y=5034.09 w=117.91 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="H7 · sys-os ·"
+box id=864 x=5233.83 y=5034.09 w=58.2 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="[color=#15803d]works[/color]"
+box id=865 x=5304.94 y=5034.09 w=267.95 h=20 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 text="· shared/hardware-rules.md"
+box id=866 x=5103 y=5056.11 w=507 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 text="Heat governor"
+box id=867 x=5103 y=5090.74 w=507 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[m]husky-thermal[/m]. The core protects the skin only,\nwhich is too slow for the chip: at full speed zone\nBIG went 57 -> 96 C in 2 s. So the governor (72 C\n/ 80 C) runs in the modes."
+box id=868 x=7590 y=4667.81 w=870 h=200 fill=#f8fafc radius=14 bw=3 border=#64748b group=25
+box id=869 x=7611 y=4682.76 w=828 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=25 text="X6 · sys-power · power/README.md"
+box id=870 x=7611 y=4705.83 w=828 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=25 text="The power lab"
+box id=871 x=7611 y=4740.46 w=828 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=25 text="It only measures: it reads the core's state file (C8), the core's power log and the\nrails. The role that owns the code fixes what it finds. Awake floor about 360 mW;\nstandby after ALL OFF 29.4 mA median with the cable in. Not measured yet: the\nstandby hour unplugged, core only."
+box id=872 x=90 y=5481.38 w=8190 h=408.66 fill=#1c1917 bw=0 lock=1
+box id=873 x=90 y=5487.38 w=8190 h=402.66 fill=#fafaf7 bw=0
+box id=874 x=90 y=5501.38 w=8190 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Six walks"
+box id=875 x=90 y=5638.48 w=8190 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Follow the arrows. Each arrow in a walk is on the chart above."
+box id=876 x=90 y=5704.17 w=1345 h=185.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=26
+box id=877 x=112 y=5719.61 w=1301 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=26 text="WALK 1"
+box id=878 x=112 y=5744.68 w=1301 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=26 text="Power on to the home screen"
+box id=879 x=112 y=5783.87 w=1301 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=26 text="F1 → F2 → F3 → F4 → C0, then C2 → P2"
+box id=880 x=112 y=5817.06 w=1301 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=26 text="The bootloader loads the own kernel; init runs rTool in place of the stock recovery; the supervisor forks the core; the core mounts\nthe store, takes the display and starts home and hubd from it."
+box id=881 x=1459 y=5704.17 w=1345 h=185.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=27
+box id=882 x=1481 y=5719.61 w=1301 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=27 text="WALK 2"
+box id=883 x=1481 y=5744.68 w=1301 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=27 text="Tap the DEB tile"
+box id=884 x=1481 y=5783.87 w=1301 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=27 text="P2 → C7, then C2 → P3 → O3"
+box id=885 x=1481 y=5818.66 w=451.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=27 text="Home owns no hardware, so it sends the line"
+box id=886 x=1937.94 y=5818.66 w=828.19 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=27 text="[m]app NAME[/m]. The core starts the tile's program and stops home while it runs. The tile"
+box id=887 x=1481 y=5845.84 w=54.97 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=27 text="has a"
+box id=888 x=1541.33 y=5845.84 w=671.84 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=27 text="[m]drm[/m] file, so it gets the whole display and enters the Debian 14 slot."
+box id=889 x=2828 y=5704.17 w=1345 h=185.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=28
+box id=890 x=2850 y=5719.61 w=1301 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=28 text="WALK 3"
+box id=891 x=2850 y=5744.68 w=1301 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=28 text="Switch Wi-Fi off in the SWITCH app"
+box id=892 x=2850 y=5783.87 w=1301 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=28 text="P5 → H4 → H3 → C7, then C3 → S0"
+box id=893 x=2850 y=5817.06 w=1301 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=28 text="The app flips a switch file. The switch asks the core to stop the service through the queue, because the core has one slot. The\ncore stops the service; the radio goes off with it."
+box id=894 x=4197 y=5704.17 w=1345 h=185.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=29
+box id=895 x=4219 y=5719.61 w=1301 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=29 text="WALK 4"
+box id=896 x=4219 y=5744.68 w=1301 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=29 text="A page request from the internet"
+box id=897 x=4219 y=5783.87 w=1301 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=29 text="X3 → O2"
+box id=898 x=4219 y=5818.66 w=436.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=29 text="It comes in over the 4 links that the service"
+box id=899 x=4661.02 y=5818.66 w=839.53 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=29 text="[m]tunnel[/m] ([color=#c2410c][b]S3[/b][/color]) keeps open. Caddy in the Debian 13 chroot routes it to FastAPI, Next.js"
+box id=900 x=4219 y=5845.84 w=400.25 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=29 text="or Django. LAN-only routes answer 403."
+box id=901 x=5566 y=5704.17 w=1345 h=185.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=30
+box id=902 x=5588 y=5719.61 w=1301 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=30 text="WALK 5"
+box id=903 x=5588 y=5744.68 w=1301 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=30 text="The desktop plays a sound"
+box id=904 x=5588 y=5783.87 w=1301 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=30 text="S2 → H10 → O3"
+box id=905 x=5588 y=5818.66 w=518.42 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=30 text="Debian 14 never opens the sound card. The service"
+box id=906 x=6111.78 y=5818.66 w=257.08 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=30 text="[m]audio[/m] puts its socket into"
+box id=907 x=6374.22 y=5818.66 w=510.06 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=30 text="[m]/run/rtool[/m], and the slot's programs connect to it."
+box id=908 x=5588 y=5845.84 w=510.84 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=30 text="With the services off the OS runs silent and offline."
+box id=909 x=6935 y=5704.17 w=1345 h=185.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=31
+box id=910 x=6957 y=5719.61 w=1301 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=31 text="WALK 6"
+box id=911 x=6957 y=5745.28 w=68.84 h=30 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 group=31 text="Type"
+box id=912 x=7033.91 y=5745.28 w=574.4 h=30 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 group=31 text="[m]hub mode battery[/m] in a desktop terminal"
+box id=913 x=6957 y=5783.87 w=1301 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=31 text="O3 → H2 → H6"
+box id=914 x=6957 y=5818.66 w=1041.7 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=31 text="The client finds the hub socket inside the slot, sends one line, and prints the answer; its exit code is the"
+box id=915 x=8004.06 y=5818.66 w=248.78 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=31 text="[m]rc=N[/m] of the last line. The"
+box id=916 x=6957 y=5845.84 w=127.75 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=31 text="handler runs"
+box id=917 x=7090.11 y=5845.84 w=247.77 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=31 text="[m]husky-mode[/m] on the host."
+box id=918 x=90 y=5970.03 w=8190 h=440.72 fill=#1c1917 bw=0 lock=1
+box id=919 x=90 y=5976.03 w=8190 h=434.72 fill=#fafaf7 bw=0
+box id=920 x=90 y=5990.03 w=8190 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Who owns what"
+box id=921 x=90 y=6127.13 w=8190 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="One role session per system folder; roles stay, the session or model behind a role may change. Nothing an agent needs may live only in a session or in memory."
+box id=922 x=90 y=6192.83 w=1345 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=32
+box id=923 x=110 y=6206.78 w=1305 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=32 text="lead"
+box id=924 x=110 y=6229.84 w=1305 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=32 text="The Director"
+box id=925 x=110 y=6266.08 w=1265.33 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=32 text="Order of work, the phone plan, conflicts, questions across roles, the budget level. Since 2026-11-27 about 23:00 IST approval-"
+box id=926 x=110 y=6293.27 w=1212.44 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=32 text="only mode: every role sends a plan and starts only on the owner's APPROVED. The phone: an agent changes it only after"
+box id=927 x=1327.8 y=6293.27 w=85.29 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=32 text="[m]lock.sh[/m]"
+box id=928 x=110 y=6320.45 w=359.09 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=32 text="[m]take phone[/m]; the owner comes first,"
+box id=929 x=474.45 y=6320.45 w=525.16 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=32 text="[m]lock.sh claim phone owner[/m] stops every take until"
+box id=930 x=1004.97 y=6320.45 w=91.66 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=32 text="[m]unclaim[/m]."
+box id=931 x=1459 y=6192.83 w=1345 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=33
+box id=932 x=1479 y=6206.78 w=1305 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=33 text="sys-kernel · sys-android"
+box id=933 x=1479 y=6229.84 w=1305 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=33 text="Kernel; Android apps"
+box id=934 x=1479 y=6264.48 w=1305 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=33 text="Own kernel and its sets, boot chain, flashing, backup and restore. Waydroid on the GPU, GrapheneOS."
+box id=935 x=2828 y=6192.83 w=1345 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=34
+box id=936 x=2848 y=6206.78 w=1305 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=34 text="sys-core · sys-power"
+box id=937 x=2848 y=6229.84 w=1305 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=34 text="The core; the power lab"
+box id=938 x=2848 y=6264.48 w=1305 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=34 text="Boot, screen, touch, keys, sleep, charge limit, heat cut. One place and one method for every battery number: the lab measures,\nthe role that owns the code fixes."
+box id=939 x=4197 y=6192.83 w=1345 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=35
+box id=940 x=4217 y=6206.78 w=1305 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=35 text="sys-hub · sys-home"
+box id=941 x=4217 y=6229.84 w=1305 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=35 text="Hub; home"
+box id=942 x=4217 y=6264.48 w=1305 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=35 text="hubd, switches, the hub channel, Quick Ball, the RULES engine. The home program, tiles, built-in and C1 apps, icons, UI rules."
+box id=943 x=5566 y=6192.83 w=1345 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=36
+box id=944 x=5586 y=6206.78 w=1305 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=36 text="sys-services · sys-web · sys-os"
+box id=945 x=5586 y=6229.84 w=1305 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=36 text="Services; web; OS"
+box id=946 x=5586 y=6264.48 w=1305 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="Wi-Fi, DHCP, SSH, mDNS, sound, Bluetooth, music in Debian 13. Caddy, web apps, tunnel, deploy. Modes, heat governor,\n[m]boot.sh[/m], the Debian 14 and Fedora slots, the desktop."
+box id=947 x=6935 y=6192.83 w=1345 h=170.81 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=37
+box id=948 x=6955 y=6206.78 w=1305 h=22.1 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=37 text="sys-docs"
+box id=949 x=6955 y=6229.84 w=1305 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=37 text="Docs and team tools"
+box id=950 x=6955 y=6266.08 w=862.25 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="The doc system for agents: 279 pages, 0 FAIL at 23:48 IST. Facts live in each system's"
+box id=951 x=7822.61 y=6266.08 w=140.2 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="[m]facts.jsonl[/m];"
+box id=952 x=7968.17 y=6266.08 w=253.22 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="[m]sh tools/kb[/m] finds them."
+box id=953 x=6955 y=6293.27 w=57.03 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="Locks"
+box id=954 x=7017.39 y=6293.27 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="[m]phone[/m],"
+box id=955 x=7090.33 y=6293.27 w=67.58 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="[m]build[/m],"
+box id=956 x=7163.27 y=6293.27 w=31.45 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="[m]np[/m]."
+box id=957 x=7200.08 y=6293.27 w=369.47 h=24 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 group=37 text="[m]STATE.md[/m] is generated, never typed."
+box id=958 x=90 y=6388.64 w=3213.42 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="Sources: 62 pages of the rTool docs frozen at commit d5dfff9 (docs_v2 system pages, contracts, shared pages, plan.md, STATE.md, the owner's requirement). Each card names the page it is taken from. State words are the docs' own on that commit; the phone may have moved on. Nothing here was read from the phone: the live numbers are those of STATE.md, generated by"
+box id=959 x=3307.83 y=6388.64 w=1414 h=20 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 text="[m]sh tools/state.sh[/m] on 2026-11-27 11:33 IST. Checked on 2026-11-28 by the rTool docs agent (sys-docs): 10 fixes, 3 missing arrows and 8 missing items, all applied."
+box id=960 x=479.73 y=1714.26 w=51.27 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="loads"
+box id=961 x=361 y=2034.68 w=170 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="runs the ramdisk\nof"
+box id=962 x=436.84 y=2374.64 w=94.16 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="init starts"
+box id=963 x=866.97 y=2058.05 w=137.53 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="forks, restarts"
+box id=964 x=2517.14 y=1980.09 w=141.3 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="starts, talks to"
+box id=965 x=2528 y=2061.43 w=141.29 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="starts, talks to"
+box id=966 x=2732.92 y=1921.38 w=170 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="starts on app\nNAME"
+box id=967 x=2543.34 y=3689.81 w=145.95 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="starts each run"
+box id=968 x=4128.9 y=4712.31 w=102.2 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="kbind runs"
+box id=969 x=5496.5 y=4640.14 w=140.5 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="starts hostctld"
+box id=970 x=4917.64 y=4941.05 w=143.36 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="execs, last line"
+box id=971 x=4919.36 y=4629.77 w=142.64 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="asks: start wifi"
+box id=972 x=5784.61 y=1584.64 w=130.77 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="launch ... deb"
+box id=973 x=3241.5 y=2157.44 w=170 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="the DEB tile\nenters the slot"
+box id=974 x=7145.09 y=1748.32 w=51.91 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="holds"
+box id=975 x=2526.24 y=2119.34 w=170 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="asks: app, set,\nalarm"
+box id=976 x=2842.41 y=2685.8 w=43.02 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="asks"
+box id=977 x=4816.65 y=2804.84 w=142.5 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="svc, sleep, ball"
+box id=978 x=5213.07 y=2804.84 w=87.25 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="switch ..."
+box id=979 x=4990.96 y=3050.56 w=158.08 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="service switches"
+box id=980 x=4323.45 y=3050.56 w=168.55 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="one line at a time"
+box id=981 x=3659.56 y=2718.13 w=128.94 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="lists and flips"
+box id=982 x=4892 y=2445.03 w=170 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="launch, ball\nmenu"
+box id=983 x=5088 y=1479.32 w=170 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="launch start\nwaydroid"
+box id=984 x=5672.4 y=2674.03 w=78.39 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="mode ..."
+box id=985 x=5653.6 y=2169.71 w=170 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="hub WORDS from\ninside a slot"
+box id=986 x=7484.66 y=2562.99 w=87.34 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="hub/rhub"
+box id=987 x=1242 y=2602.82 w=170 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="sys grapheneos:\nguard first"
+box id=988 x=82 y=2871.92 w=170 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="swaps k4 for k0:\nwrites partitions"
+box id=989 x=2762 y=3733.01 w=170 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="awake=always\nblocks suspend"
+box id=990 x=2878.31 y=1681.87 w=53.69 h=19.55 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="reads"
+box id=991 x=4322 y=2601.73 w=170 h=39.1 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="state, charge\nread"
+box id=992 x=3528 y=3553.25 w=170 h=39.1 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="most run their\nprogram in"
+box id=993 x=4090.4 y=3887.57 w=170 h=39.1 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="dhcp writes DNS\nand net"
+box id=994 x=4088 y=4270.52 w=170 h=39.1 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="audio, music:\nsockets"
+box id=995 x=5672 y=3645.67 w=170 h=39.1 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="sound, DNS, hub\nsocket"
+box id=996 x=5691.19 y=3861.02 w=71.98 h=19.55 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="/shared"
+box id=997 x=4088 y=4085.82 w=170 h=39.1 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="are these\nprograms"
+box id=998 x=7228.6 y=1609.11 w=122.8 h=19.55 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="4K60 picture"
+box id=999 x=7405 y=3642.07 w=170 h=39.1 fill=#00000000 color=#64748b size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="wlan0: SSH, sync,\nLAN pages"
+box id=1000 x=7400.4 y=3813.7 w=170 h=39.1 fill=#00000000 color=#64748b size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="public requests\nby the tunnel"
+box id=1001 x=7208 y=3717.96 w=170 h=39.1 fill=#00000000 color=#64748b size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="PulseAudio and\nmpv play"
+arrow p0=540,1684.82 c0=540,1711.48 c1=540,1738.15 p1=540,1764.81 color=#1c1917 width=6 heads=end
+arrow p0=540,2015 c0=540,2041.67 c1=540,2068.33 p1=540,2095 color=#1c1917 width=6 heads=end
+arrow p0=540,2345.19 c0=540,2371.86 c1=540,2398.52 p1=540,2425.19 color=#1c1917 width=6 heads=end
+arrow p0=990,2510.6 c0=993.92,2510.6 c1=997.83,2510.6 p1=1001.75,2510.6 color=#1c1917 width=6 heads=none group=41
+arrow p0=1001.75,2510.6 c0=1008.24,2510.6 c1=1013.5,2505.34 p1=1013.5,2498.85 color=#1c1917 width=6 heads=none group=41
+arrow p0=1013.5,2498.85 c0=1013.5,2214.1 c1=1013.5,1929.35 p1=1013.5,1644.6 color=#1c1917 width=6 heads=none group=41
+arrow p0=1013.5,1644.6 c0=1013.5,1634.66 c1=1021.56,1626.6 p1=1031.5,1626.6 color=#1c1917 width=6 heads=none group=41
+arrow p0=1031.5,1626.6 c0=1164.33,1626.6 c1=1297.17,1626.6 p1=1430,1626.6 color=#1c1917 width=6 heads=end group=41
+arrow p0=2510,2018.41 c0=2556.48,2018.41 c1=2602.96,2018.41 p1=2649.44,2018.41 color=#1c1917 width=6 heads=none group=42
+arrow p0=2649.44,2018.41 c0=2659.38,2018.41 c1=2667.44,2010.35 p1=2667.44,2000.41 color=#1c1917 width=6 heads=none group=42
+arrow p0=2667.44,2000.41 c0=2667.44,1886.22 c1=2667.44,1772.03 p1=2667.44,1657.84 color=#1c1917 width=6 heads=none group=42
+arrow p0=2667.44,1657.84 c0=2667.44,1647.9 c1=2675.5,1639.84 p1=2685.44,1639.84 color=#1c1917 width=6 heads=none group=42
+arrow p0=2685.44,1639.84 c0=2773.63,1639.84 c1=2861.81,1639.84 p1=2950,1639.84 color=#1c1917 width=6 heads=end group=42
+arrow p0=2510,2055.21 c0=2599.41,2055.21 c1=2688.83,2055.21 p1=2778.24,2055.21 color=#1c1917 width=6 heads=none group=43
+arrow p0=2778.24,2055.21 c0=2788.18,2055.21 c1=2796.24,2063.27 p1=2796.24,2073.21 color=#1c1917 width=6 heads=none group=43
+arrow p0=2796.24,2073.21 c0=2796.24,2263.53 c1=2796.24,2453.85 p1=2796.24,2644.17 color=#1c1917 width=6 heads=none group=43
+arrow p0=2796.24,2644.17 c0=2796.24,2654.11 c1=2804.3,2662.17 p1=2814.24,2662.17 color=#1c1917 width=6 heads=none group=43
+arrow p0=2814.24,2662.17 c0=2859.49,2662.17 c1=2904.75,2662.17 p1=2950,2662.17 color=#1c1917 width=6 heads=end group=43
+arrow p0=2510,2036.81 c0=2562.61,2036.81 c1=2615.23,2036.81 p1=2667.84,2036.81 color=#1c1917 width=6 heads=none group=44
+arrow p0=2667.84,2036.81 c0=2677.78,2036.81 c1=2685.84,2028.75 p1=2685.84,2018.81 color=#1c1917 width=6 heads=none group=44
+arrow p0=2685.84,2018.81 c0=2685.84,2007.96 c1=2685.84,1997.1 p1=2685.84,1986.25 color=#1c1917 width=6 heads=none group=44
+arrow p0=2685.84,1986.25 c0=2685.84,1976.31 c1=2693.9,1968.25 p1=2703.84,1968.25 color=#1c1917 width=6 heads=none group=44
+arrow p0=2703.84,1968.25 c0=2785.89,1968.25 c1=2867.95,1968.25 p1=2950,1968.25 color=#1c1917 width=6 heads=end group=44
+arrow p0=2510,3717.13 c0=2579.59,3717.13 c1=2649.18,3717.13 p1=2718.77,3717.13 color=#1c1917 width=6 heads=none group=45
+arrow p0=2718.77,3717.13 c0=2720.91,3717.13 c1=2722.64,3715.4 p1=2722.64,3713.26 color=#1c1917 width=6 heads=none group=45
+arrow p0=2722.64,3713.26 c0=2722.64,3711.12 c1=2724.37,3709.39 p1=2726.51,3709.39 color=#1c1917 width=6 heads=none group=45
+arrow p0=2726.51,3709.39 c0=2801.01,3709.39 c1=2875.5,3709.39 p1=2950,3709.39 color=#1c1917 width=6 heads=end group=45
+arrow p0=4070,4739.63 c0=4137.33,4739.63 c1=4204.67,4739.63 p1=4272,4739.63 color=#1c1917 width=6 heads=none group=46
+arrow p0=4272,4739.63 c0=4281.94,4739.63 c1=4290,4747.69 p1=4290,4757.63 color=#1c1917 width=6 heads=none group=46
+arrow p0=4290,4757.63 c0=4290,4765.24 c1=4290,4772.84 p1=4290,4780.45 color=#1c1917 width=6 heads=none group=46
+arrow p0=4290,4780.45 c0=4290,4790.39 c1=4298.06,4798.45 p1=4308,4798.45 color=#1c1917 width=6 heads=none group=46
+arrow p0=4308,4798.45 c0=4375.33,4798.45 c1=4442.67,4798.45 p1=4510,4798.45 color=#1c1917 width=6 heads=end group=46
+arrow p0=5630,4798.45 c0=5632.67,4798.45 c1=5635.33,4798.45 p1=5638,4798.45 color=#1c1917 width=6 heads=none group=47
+arrow p0=5638,4798.45 c0=5642.42,4798.45 c1=5646,4794.87 p1=5646,4790.45 color=#1c1917 width=6 heads=none group=47
+arrow p0=5646,4790.45 c0=5646,4088.03 c1=5646,3385.62 p1=5646,2683.2 color=#1c1917 width=6 heads=none group=47
+arrow p0=5646,2683.2 c0=5646,2678.78 c1=5642.42,2675.2 p1=5638,2675.2 color=#1c1917 width=6 heads=none group=47
+arrow p0=5638,2675.2 c0=5635.33,2675.2 c1=5632.67,2675.2 p1=5630,2675.2 color=#1c1917 width=6 heads=end group=47
+arrow p0=5070,4929.09 c0=5070,4938.09 c1=5070,4947.09 p1=5070,4956.09 color=#1c1917 width=6 heads=none group=48
+arrow p0=5070,4956.09 c0=5070,4966.03 c1=5078.06,4974.09 p1=5088,4974.09 color=#1c1917 width=6 heads=none group=48
+arrow p0=5088,4974.09 c0=5171.5,4974.09 c1=5255,4974.09 p1=5338.5,4974.09 color=#1c1917 width=6 heads=none group=48
+arrow p0=5338.5,4974.09 c0=5348.44,4974.09 c1=5356.5,4982.15 p1=5356.5,4992.09 color=#1c1917 width=6 heads=none group=48
+arrow p0=5356.5,4992.09 c0=5356.5,5001.09 c1=5356.5,5010.09 p1=5356.5,5019.09 color=#1c1917 width=6 heads=end group=48
+arrow p0=5070,4667.81 c0=5070,4653.48 c1=5070,4639.15 p1=5070,4624.82 color=#c2410c width=4 heads=none group=49
+arrow p0=5070,4624.82 c0=5070,4618.19 c1=5064.63,4612.82 p1=5058,4612.82 color=#c2410c width=4 heads=none group=49
+arrow p0=5058,4612.82 c0=4289.68,4612.82 c1=3521.36,4612.82 p1=2753.04,4612.82 color=#c2410c width=4 heads=none group=49
+arrow p0=2753.04,4612.82 c0=2746.41,4612.82 c1=2741.04,4607.45 p1=2741.04,4600.82 color=#c2410c width=4 heads=none group=49
+arrow p0=2741.04,4600.82 c0=2741.04,3963.31 c1=2741.04,3325.8 p1=2741.04,2688.29 color=#c2410c width=4 heads=none group=49
+arrow p0=2741.04,2688.29 c0=2741.04,2681.66 c1=2735.67,2676.29 p1=2729.04,2676.29 color=#c2410c width=4 heads=none group=49
+arrow p0=2729.04,2676.29 c0=2656.03,2676.29 c1=2583.01,2676.29 p1=2510,2676.29 color=#c2410c width=4 heads=end group=49
+arrow p0=5630,1610.97 c0=5776.67,1610.97 c1=5923.33,1610.97 p1=6070,1610.97 color=#c2410c width=4 heads=end
+arrow p0=3223.5,2135.22 c0=3223.5,2137.89 c1=3223.5,2140.55 p1=3223.5,2143.22 color=#1c1917 width=6 heads=none group=51
+arrow p0=3223.5,2143.22 c0=3223.5,2147.64 c1=3227.08,2151.22 p1=3231.5,2151.22 color=#1c1917 width=6 heads=none group=51
+arrow p0=3231.5,2151.22 c0=4086.07,2151.22 c1=4940.63,2151.22 p1=5795.2,2151.22 color=#1c1917 width=6 heads=none group=51
+arrow p0=5795.2,2151.22 c0=5805.14,2151.22 c1=5813.2,2143.16 p1=5813.2,2133.22 color=#1c1917 width=6 heads=none group=51
+arrow p0=5813.2,2133.22 c0=5813.2,1971.27 c1=5813.2,1809.32 p1=5813.2,1647.37 color=#1c1917 width=6 heads=none group=51
+arrow p0=5813.2,1647.37 c0=5813.2,1637.43 c1=5821.26,1629.37 p1=5831.2,1629.37 color=#1c1917 width=6 heads=none group=51
+arrow p0=5831.2,1629.37 c0=5910.8,1629.37 c1=5990.4,1629.37 p1=6070,1629.37 color=#1c1917 width=6 heads=end group=51
+arrow p0=7190,1653.84 c0=7192.67,1653.84 c1=7195.33,1653.84 p1=7198,1653.84 color=#1c1917 width=6 heads=none group=52
+arrow p0=7198,1653.84 c0=7202.42,1653.84 c1=7206,1657.42 p1=7206,1661.84 color=#1c1917 width=6 heads=none group=52
+arrow p0=7206,1661.84 c0=7206,1726.52 c1=7206,1791.21 p1=7206,1855.89 color=#1c1917 width=6 heads=none group=52
+arrow p0=7206,1855.89 c0=7206,1860.31 c1=7202.42,1863.89 p1=7198,1863.89 color=#1c1917 width=6 heads=none group=52
+arrow p0=7198,1863.89 c0=7195.33,1863.89 c1=7192.67,1863.89 p1=7190,1863.89 color=#1c1917 width=6 heads=end group=52
+arrow p0=2950,1658.24 c0=2872.08,1658.24 c1=2794.16,1658.24 p1=2716.24,1658.24 color=#c2410c width=4 heads=none group=53
+arrow p0=2716.24,1658.24 c0=2709.61,1658.24 c1=2704.24,1663.61 p1=2704.24,1670.24 color=#c2410c width=4 heads=none group=53
+arrow p0=2704.24,1670.24 c0=2704.24,1983.19 c1=2704.24,2296.14 p1=2704.24,2609.09 color=#c2410c width=4 heads=none group=53
+arrow p0=2704.24,2609.09 c0=2704.24,2615.72 c1=2698.87,2621.09 p1=2692.24,2621.09 color=#c2410c width=4 heads=none group=53
+arrow p0=2692.24,2621.09 c0=2631.49,2621.09 c1=2570.75,2621.09 p1=2510,2621.09 color=#c2410c width=4 heads=end group=53
+arrow p0=2950,2680.57 c0=2896.61,2680.57 c1=2843.23,2680.57 p1=2789.84,2680.57 color=#c2410c width=4 heads=none group=54
+arrow p0=2789.84,2680.57 c0=2783.21,2680.57 c1=2777.84,2675.2 p1=2777.84,2668.57 color=#c2410c width=4 heads=none group=54
+arrow p0=2777.84,2668.57 c0=2777.84,2662.88 c1=2777.84,2657.18 p1=2777.84,2651.49 color=#c2410c width=4 heads=none group=54
+arrow p0=2777.84,2651.49 c0=2777.84,2644.86 c1=2772.47,2639.49 p1=2765.84,2639.49 color=#c2410c width=4 heads=none group=54
+arrow p0=2765.84,2639.49 c0=2680.56,2639.49 c1=2595.28,2639.49 p1=2510,2639.49 color=#c2410c width=4 heads=end group=54
+arrow p0=5060.8,2792.29 c0=5060.8,2801.24 c1=5060.8,2810.2 p1=5060.8,2819.15 color=#c2410c width=4 heads=none group=55
+arrow p0=5060.8,2819.15 c0=5060.8,2825.78 c1=5055.43,2831.15 p1=5048.8,2831.15 color=#c2410c width=4 heads=none group=55
+arrow p0=5048.8,2831.15 c0=4941.53,2831.15 c1=4834.27,2831.15 p1=4727,2831.15 color=#c2410c width=4 heads=none group=55
+arrow p0=4727,2831.15 c0=4720.37,2831.15 c1=4715,2836.52 p1=4715,2843.15 color=#c2410c width=4 heads=none group=55
+arrow p0=4715,2843.15 c0=4715,2856.19 c1=4715,2869.24 p1=4715,2882.28 color=#c2410c width=4 heads=end group=55
+arrow p0=5079.2,2792.29 c0=5079.2,2801.24 c1=5079.2,2810.2 p1=5079.2,2819.15 color=#c2410c width=4 heads=none group=56
+arrow p0=5079.2,2819.15 c0=5079.2,2825.78 c1=5084.57,2831.15 p1=5091.2,2831.15 color=#c2410c width=4 heads=none group=56
+arrow p0=5091.2,2831.15 c0=5201.53,2831.15 c1=5311.87,2831.15 p1=5422.2,2831.15 color=#c2410c width=4 heads=none group=56
+arrow p0=5422.2,2831.15 c0=5428.83,2831.15 c1=5434.2,2836.52 p1=5434.2,2843.15 color=#c2410c width=4 heads=none group=56
+arrow p0=5434.2,2843.15 c0=5434.2,2856.19 c1=5434.2,2869.24 p1=5434.2,2882.28 color=#c2410c width=4 heads=end group=56
+arrow p0=5220,3076.89 c0=5120,3076.89 c1=5020,3076.89 p1=4920,3076.89 color=#c2410c width=4 heads=end
+arrow p0=4510,3076.89 c0=3930.48,3076.89 c1=3350.96,3076.89 p1=2771.44,3076.89 color=#c2410c width=4 heads=none group=58
+arrow p0=2771.44,3076.89 c0=2764.81,3076.89 c1=2759.44,3071.52 p1=2759.44,3064.89 color=#c2410c width=4 heads=none group=58
+arrow p0=2759.44,3064.89 c0=2759.44,2933.22 c1=2759.44,2801.56 p1=2759.44,2669.89 color=#c2410c width=4 heads=none group=58
+arrow p0=2759.44,2669.89 c0=2759.44,2663.26 c1=2754.07,2657.89 p1=2747.44,2657.89 color=#c2410c width=4 heads=none group=58
+arrow p0=2747.44,2657.89 c0=2668.29,2657.89 c1=2589.15,2657.89 p1=2510,2657.89 color=#c2410c width=4 heads=end group=58
+arrow p0=3796.5,2700.91 c0=3796.5,2746.46 c1=3796.5,2792 p1=3796.5,2837.55 color=#c2410c width=4 heads=none group=59
+arrow p0=3796.5,2837.55 c0=3796.5,2844.18 c1=3801.87,2849.55 p1=3808.5,2849.55 color=#c2410c width=4 heads=none group=59
+arrow p0=3808.5,2849.55 c0=4340.27,2849.55 c1=4872.03,2849.55 p1=5403.8,2849.55 color=#c2410c width=4 heads=none group=59
+arrow p0=5403.8,2849.55 c0=5410.43,2849.55 c1=5415.8,2854.92 p1=5415.8,2861.55 color=#c2410c width=4 heads=none group=59
+arrow p0=5415.8,2861.55 c0=5415.8,2868.46 c1=5415.8,2875.37 p1=5415.8,2882.28 color=#c2410c width=4 heads=end group=59
+arrow p0=5070,2502.91 c0=5070,2239.27 c1=5070,1975.64 p1=5070,1712 color=#c2410c width=4 heads=end
+arrow p0=5070,1541.19 c0=5070,1538.52 c1=5070,1535.86 p1=5070,1533.19 color=#c2410c width=4 heads=none group=61
+arrow p0=5070,1533.19 c0=5070,1528.77 c1=5073.58,1525.19 p1=5078,1525.19 color=#c2410c width=4 heads=none group=61
+arrow p0=5078,1525.19 c0=5789.47,1525.19 c1=6500.93,1525.19 p1=7212.4,1525.19 color=#c2410c width=4 heads=none group=61
+arrow p0=7212.4,1525.19 c0=7219.03,1525.19 c1=7224.4,1530.56 p1=7224.4,1537.19 color=#c2410c width=4 heads=none group=61
+arrow p0=7224.4,1537.19 c0=7224.4,1648.22 c1=7224.4,1759.26 p1=7224.4,1870.29 color=#c2410c width=4 heads=none group=61
+arrow p0=7224.4,1870.29 c0=7224.4,1876.92 c1=7219.03,1882.29 p1=7212.4,1882.29 color=#c2410c width=4 heads=none group=61
+arrow p0=7212.4,1882.29 c0=7204.93,1882.29 c1=7197.47,1882.29 p1=7190,1882.29 color=#c2410c width=4 heads=end group=61
+arrow p0=5630,2656.8 c0=5637.47,2656.8 c1=5644.93,2656.8 p1=5652.4,2656.8 color=#c2410c width=4 heads=none group=62
+arrow p0=5652.4,2656.8 c0=5659.03,2656.8 c1=5664.4,2662.17 p1=5664.4,2668.8 color=#c2410c width=4 heads=none group=62
+arrow p0=5664.4,2668.8 c0=5664.4,3519.56 c1=5664.4,4370.33 p1=5664.4,5221.09 color=#c2410c width=4 heads=none group=62
+arrow p0=5664.4,5221.09 c0=5664.4,5227.72 c1=5659.03,5233.09 p1=5652.4,5233.09 color=#c2410c width=4 heads=none group=62
+arrow p0=5652.4,5233.09 c0=5365.43,5233.09 c1=5078.47,5233.09 p1=4791.5,5233.09 color=#c2410c width=4 heads=none group=62
+arrow p0=4791.5,5233.09 c0=4787.08,5233.09 c1=4783.5,5229.51 p1=4783.5,5225.09 color=#c2410c width=4 heads=none group=62
+arrow p0=4783.5,5225.09 c0=4783.5,5222.42 c1=4783.5,5219.76 p1=4783.5,5217.09 color=#c2410c width=4 heads=end group=62
+arrow p0=6070,1647.77 c0=5994.53,1647.77 c1=5919.07,1647.77 p1=5843.6,1647.77 color=#c2410c width=4 heads=none group=63
+arrow p0=5843.6,1647.77 c0=5836.97,1647.77 c1=5831.6,1653.14 p1=5831.6,1659.77 color=#c2410c width=4 heads=none group=63
+arrow p0=5831.6,1659.77 c0=5831.6,1975.85 c1=5831.6,2291.92 p1=5831.6,2608 color=#c2410c width=4 heads=none group=63
+arrow p0=5831.6,2608 c0=5831.6,2614.63 c1=5826.23,2620 p1=5819.6,2620 color=#c2410c width=4 heads=none group=63
+arrow p0=5819.6,2620 c0=5756.4,2620 c1=5693.2,2620 p1=5630,2620 color=#c2410c width=4 heads=end group=63
+arrow p0=7590,2589.31 c0=7267.33,2589.31 c1=6944.67,2589.31 p1=6622,2589.31 color=#c2410c width=4 heads=none group=64
+arrow p0=6622,2589.31 c0=6615.37,2589.31 c1=6610,2594.68 p1=6610,2601.31 color=#c2410c width=4 heads=none group=64
+arrow p0=6610,2601.31 c0=6610,2609.67 c1=6610,2618.04 p1=6610,2626.4 color=#c2410c width=4 heads=none group=64
+arrow p0=6610,2626.4 c0=6610,2633.03 c1=6604.63,2638.4 p1=6598,2638.4 color=#c2410c width=4 heads=none group=64
+arrow p0=6598,2638.4 c0=6275.33,2638.4 c1=5952.67,2638.4 p1=5630,2638.4 color=#c2410c width=4 heads=end group=64
+arrow p0=1430,2648.69 c0=1360.67,2648.69 c1=1291.33,2648.69 p1=1222,2648.69 color=#b91c1c width=4 heads=none group=65
+arrow p0=1222,2648.69 c0=1215.37,2648.69 c1=1210,2654.06 p1=1210,2660.69 color=#b91c1c width=4 heads=none group=65
+arrow p0=1210,2660.69 c0=1210,2788.46 c1=1210,2916.23 p1=1210,3044 color=#b91c1c width=4 heads=none group=65
+arrow p0=1210,3044 c0=1210,3050.63 c1=1204.63,3056 p1=1198,3056 color=#b91c1c width=4 heads=none group=65
+arrow p0=1198,3056 c0=1128.67,3056 c1=1059.33,3056 p1=990,3056 color=#b91c1c width=4 heads=end group=65
+arrow p0=90,3056 c0=87.33,3056 c1=84.67,3056 p1=82,3056 color=#b91c1c width=4 heads=none group=66
+arrow p0=82,3056 c0=77.58,3056 c1=74,3052.42 p1=74,3048 color=#b91c1c width=4 heads=none group=66
+arrow p0=74,3048 c0=74,2664.64 c1=74,2281.27 p1=74,1897.91 color=#b91c1c width=4 heads=none group=66
+arrow p0=74,1897.91 c0=74,1893.49 c1=77.58,1889.91 p1=82,1889.91 color=#b91c1c width=4 heads=none group=66
+arrow p0=82,1889.91 c0=84.67,1889.91 c1=87.33,1889.91 p1=90,1889.91 color=#b91c1c width=4 heads=end group=66
+arrow p0=2950,3727.79 c0=2878.21,3727.79 c1=2806.43,3727.79 p1=2734.64,3727.79 color=#b91c1c width=4 heads=none group=67
+arrow p0=2734.64,3727.79 c0=2728.01,3727.79 c1=2722.64,3733.16 p1=2722.64,3739.79 color=#b91c1c width=4 heads=none group=67
+arrow p0=2722.64,3739.79 c0=2722.64,4079.13 c1=2722.64,4418.47 p1=2722.64,4757.81 color=#b91c1c width=4 heads=none group=67
+arrow p0=2722.64,4757.81 c0=2722.64,4764.44 c1=2717.27,4769.81 p1=2710.64,4769.81 color=#b91c1c width=4 heads=none group=67
+arrow p0=2710.64,4769.81 c0=2643.76,4769.81 c1=2576.88,4769.81 p1=2510,4769.81 color=#b91c1c width=4 heads=end group=67
+arrow p0=2950,1676.64 c0=2878.21,1676.64 c1=2806.43,1676.64 p1=2734.64,1676.64 color=#1d4ed8 width=4 heads=none dash=2 group=68
+arrow p0=2734.64,1676.64 c0=2728.01,1676.64 c1=2722.64,1682.01 p1=2722.64,1688.64 color=#1d4ed8 width=4 heads=none dash=2 group=68
+arrow p0=2722.64,1688.64 c0=2722.64,2098.38 c1=2722.64,2508.13 p1=2722.64,2917.87 color=#1d4ed8 width=4 heads=none dash=2 group=68
+arrow p0=2722.64,2917.87 c0=2722.64,2924.5 c1=2717.27,2929.87 p1=2710.64,2929.87 color=#1d4ed8 width=4 heads=none dash=2 group=68
+arrow p0=2710.64,2929.87 c0=2643.76,2929.87 c1=2576.88,2929.87 p1=2510,2929.87 color=#1d4ed8 width=4 heads=end dash=2 group=68
+arrow p0=4510,2647.6 c0=4440.67,2647.6 c1=4371.33,2647.6 p1=4302,2647.6 color=#1d4ed8 width=4 heads=none dash=2 group=69
+arrow p0=4302,2647.6 c0=4295.37,2647.6 c1=4290,2652.97 p1=4290,2659.6 color=#1d4ed8 width=4 heads=none dash=2 group=69
+arrow p0=4290,2659.6 c0=4290,2751.82 c1=4290,2844.05 p1=4290,2936.27 color=#1d4ed8 width=4 heads=none dash=2 group=69
+arrow p0=4290,2936.27 c0=4290,2942.9 c1=4284.63,2948.27 p1=4278,2948.27 color=#1d4ed8 width=4 heads=none dash=2 group=69
+arrow p0=4278,2948.27 c0=3688.67,2948.27 c1=3099.33,2948.27 p1=2510,2948.27 color=#1d4ed8 width=4 heads=end dash=2 group=69
+arrow p0=3510,3615.13 c0=3510,3612.46 c1=3510,3609.8 p1=3510,3607.13 color=#0f766e width=4 heads=none group=70
+arrow p0=3510,3607.13 c0=3510,3602.71 c1=3513.58,3599.13 p1=3518,3599.13 color=#0f766e width=4 heads=none group=70
+arrow p0=3518,3599.13 c0=4297.47,3599.13 c1=5076.93,3599.13 p1=5856.4,3599.13 color=#0f766e width=4 heads=none group=70
+arrow p0=5856.4,3599.13 c0=5863.03,3599.13 c1=5868.4,3604.5 p1=5868.4,3611.13 color=#0f766e width=4 heads=none group=70
+arrow p0=5868.4,3611.13 c0=5868.4,3637.93 c1=5868.4,3664.74 p1=5868.4,3691.54 color=#0f766e width=4 heads=none group=70
+arrow p0=5868.4,3691.54 c0=5868.4,3698.17 c1=5873.77,3703.54 p1=5880.4,3703.54 color=#0f766e width=4 heads=none group=70
+arrow p0=5880.4,3703.54 c0=5943.6,3703.54 c1=6006.8,3703.54 p1=6070,3703.54 color=#0f766e width=4 heads=end group=70
+arrow p0=4070,3933.44 c0=4136.27,3933.44 c1=4202.53,3933.44 p1=4268.8,3933.44 color=#0f766e width=4 heads=none group=71
+arrow p0=4268.8,3933.44 c0=4275.43,3933.44 c1=4280.8,3928.07 p1=4280.8,3921.44 color=#0f766e width=4 heads=none group=71
+arrow p0=4280.8,3921.44 c0=4280.8,3849.74 c1=4280.8,3778.04 p1=4280.8,3706.34 color=#0f766e width=4 heads=none group=71
+arrow p0=4280.8,3706.34 c0=4280.8,3699.71 c1=4286.17,3694.34 p1=4292.8,3694.34 color=#0f766e width=4 heads=none group=71
+arrow p0=4292.8,3694.34 c0=4365.2,3694.34 c1=4437.6,3694.34 p1=4510,3694.34 color=#0f766e width=4 heads=end group=71
+arrow p0=4070,4316.38 c0=4142.4,4316.38 c1=4214.8,4316.38 p1=4287.2,4316.38 color=#0f766e width=4 heads=none group=72
+arrow p0=4287.2,4316.38 c0=4293.83,4316.38 c1=4299.2,4311.01 p1=4299.2,4304.38 color=#0f766e width=4 heads=none group=72
+arrow p0=4299.2,4304.38 c0=4299.2,4111.17 c1=4299.2,3917.95 p1=4299.2,3724.74 color=#0f766e width=4 heads=none group=72
+arrow p0=4299.2,3724.74 c0=4299.2,3718.11 c1=4304.57,3712.74 p1=4311.2,3712.74 color=#0f766e width=4 heads=none group=72
+arrow p0=4311.2,3712.74 c0=4377.47,3712.74 c1=4443.73,3712.74 p1=4510,3712.74 color=#0f766e width=4 heads=end group=72
+arrow p0=5630,3703.54 c0=5699.33,3703.54 c1=5768.67,3703.54 p1=5838,3703.54 color=#0f766e width=4 heads=none group=73
+arrow p0=5838,3703.54 c0=5844.63,3703.54 c1=5850,3698.17 p1=5850,3691.54 color=#0f766e width=4 heads=none group=73
+arrow p0=5850,3691.54 c0=5850,3020.42 c1=5850,2349.29 p1=5850,1678.17 color=#0f766e width=4 heads=none group=73
+arrow p0=5850,1678.17 c0=5850,1671.54 c1=5855.37,1666.17 p1=5862,1666.17 color=#0f766e width=4 heads=none group=73
+arrow p0=5862,1666.17 c0=5931.33,1666.17 c1=6000.67,1666.17 p1=6070,1666.17 color=#0f766e width=4 heads=end group=73
+arrow p0=5630,3887.35 c0=5711.6,3887.35 c1=5793.2,3887.35 p1=5874.8,3887.35 color=#0f766e width=4 heads=none group=74
+arrow p0=5874.8,3887.35 c0=5881.43,3887.35 c1=5886.8,3881.98 p1=5886.8,3875.35 color=#0f766e width=4 heads=none group=74
+arrow p0=5886.8,3875.35 c0=5886.8,3149.09 c1=5886.8,2422.83 p1=5886.8,1696.57 color=#0f766e width=4 heads=none group=74
+arrow p0=5886.8,1696.57 c0=5886.8,1689.94 c1=5892.17,1684.57 p1=5898.8,1684.57 color=#0f766e width=4 heads=none group=74
+arrow p0=5898.8,1684.57 c0=5955.87,1684.57 c1=6012.93,1684.57 p1=6070,1684.57 color=#0f766e width=4 heads=end group=74
+arrow p0=4070,4131.7 c0=4659.33,4131.7 c1=5248.67,4131.7 p1=5838,4131.7 color=#0f766e width=4 heads=none group=75
+arrow p0=5838,4131.7 c0=5844.63,4131.7 c1=5850,4126.33 p1=5850,4119.7 color=#0f766e width=4 heads=none group=75
+arrow p0=5850,4119.7 c0=5850,4052.38 c1=5850,3985.07 p1=5850,3917.75 color=#0f766e width=4 heads=none group=75
+arrow p0=5850,3917.75 c0=5850,3911.12 c1=5855.37,3905.75 p1=5862,3905.75 color=#0f766e width=4 heads=none group=75
+arrow p0=5862,3905.75 c0=5931.33,3905.75 c1=6000.67,3905.75 p1=6070,3905.75 color=#0f766e width=4 heads=end group=75
+arrow p0=7190,1635.44 c0=7255.36,1635.44 c1=7320.72,1635.44 p1=7386.08,1635.44 color=#0f766e width=4 heads=none group=76
+arrow p0=7386.08,1635.44 c0=7388.25,1635.44 c1=7390,1633.69 p1=7390,1631.52 color=#0f766e width=4 heads=none group=76
+arrow p0=7390,1631.52 c0=7390,1629.35 c1=7391.75,1627.6 p1=7393.92,1627.6 color=#0f766e width=4 heads=none group=76
+arrow p0=7393.92,1627.6 c0=7459.28,1627.6 c1=7524.64,1627.6 p1=7590,1627.6 color=#0f766e width=4 heads=end group=76
+arrow p0=7590,3687.95 c0=7524.4,3687.95 c1=7458.8,3687.95 p1=7393.19,3687.95 color=#64748b width=4 heads=none dash=1 group=77
+arrow p0=7393.19,3687.95 c0=7391.43,3687.95 c1=7390,3689.38 p1=7390,3691.14 color=#64748b width=4 heads=none dash=1 group=77
+arrow p0=7390,3691.14 c0=7390,3692.91 c1=7388.57,3694.34 p1=7386.81,3694.34 color=#64748b width=4 heads=none dash=1 group=77
+arrow p0=7386.81,3694.34 c0=7321.2,3694.34 c1=7255.6,3694.34 p1=7190,3694.34 color=#64748b width=4 heads=end dash=1 group=77
+arrow p0=7590,3859.57 c0=7524.27,3859.57 c1=7458.53,3859.57 p1=7392.8,3859.57 color=#64748b width=4 heads=none dash=1 group=78
+arrow p0=7392.8,3859.57 c0=7386.17,3859.57 c1=7380.8,3864.94 p1=7380.8,3871.57 color=#64748b width=4 heads=none dash=1 group=78
+arrow p0=7380.8,3871.57 c0=7380.8,3878.16 c1=7380.8,3884.76 p1=7380.8,3891.35 color=#64748b width=4 heads=none dash=1 group=78
+arrow p0=7380.8,3891.35 c0=7380.8,3897.98 c1=7375.43,3903.35 p1=7368.8,3903.35 color=#64748b width=4 heads=none dash=1 group=78
+arrow p0=7368.8,3903.35 c0=7309.2,3903.35 c1=7249.6,3903.35 p1=7190,3903.35 color=#64748b width=4 heads=end dash=1 group=78
+arrow p0=7190,3712.74 c0=7255.73,3712.74 c1=7321.47,3712.74 p1=7387.2,3712.74 color=#64748b width=4 heads=none dash=1 group=79
+arrow p0=7387.2,3712.74 c0=7393.83,3712.74 c1=7399.2,3718.11 p1=7399.2,3724.74 color=#64748b width=4 heads=none dash=1 group=79
+arrow p0=7399.2,3724.74 c0=7399.2,3818.36 c1=7399.2,3911.98 p1=7399.2,4005.6 color=#64748b width=4 heads=none dash=1 group=79
+arrow p0=7399.2,4005.6 c0=7399.2,4012.23 c1=7404.57,4017.6 p1=7411.2,4017.6 color=#64748b width=4 heads=none dash=1 group=79
+arrow p0=7411.2,4017.6 c0=7470.8,4017.6 c1=7530.4,4017.6 p1=7590,4017.6 color=#64748b width=4 heads=end dash=1 group=79

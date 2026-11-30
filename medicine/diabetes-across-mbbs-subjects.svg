@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="5914" height="3666" viewBox="-316.8 -166.65 5914 3666">
+<rect x="-316.8" y="-166.65" width="5914" height="3666" fill="#ffffff"/>
+<rect x="-47.5" y="669.5" width="495" height="1817" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="-42" y="706.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="34" font-weight="bold">8</tspan><tspan fill="#0f172a" font-size="34" font-weight="bold">  Drugs</tspan></text>
+<text x="-42" y="732.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">each beside the step it acts on</tspan></text>
+<rect x="562.5" y="669.5" width="495" height="1817" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="568" y="706.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="34" font-weight="bold">1</tspan><tspan fill="#0f172a" font-size="34" font-weight="bold">  Normal glucose </tspan></text>
+<text x="568" y="746.138" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#0f172a" font-size="34" font-weight="bold">control</tspan></text>
+<text x="568" y="771.792" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">what keeps glucose at 70-140</tspan></text>
+<rect x="1172.5" y="669.5" width="495" height="1817" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1178" y="706.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="34" font-weight="bold">2</tspan><tspan fill="#0f172a" font-size="34" font-weight="bold">  How it starts</tspan></text>
+<text x="1178" y="732.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">the routes into high glucose</tspan></text>
+<rect x="1172.5" y="0.5" width="1105" height="572" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1178" y="48.698" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="46" font-weight="bold">7</tspan><tspan fill="#0f172a" font-size="46" font-weight="bold">  Pregnancy and the newborn</tspan></text>
+<text x="1178" y="77.183" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">two patients at once</tspan></text>
+<rect x="3002.5" y="0.5" width="2325" height="572" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3008" y="48.698" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="46" font-weight="bold">3</tspan><tspan fill="#0f172a" font-size="46" font-weight="bold">  Acute emergencies</tspan></text>
+<text x="3008" y="77.183" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">hours to days: what kills quickly</tspan></text>
+<rect x="3002.5" y="669.5" width="2325" height="1817" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3008" y="717.698" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="46" font-weight="bold">4</tspan><tspan fill="#0f172a" font-size="46" font-weight="bold">  Long-term complications</tspan></text>
+<text x="3008" y="746.183" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">years: glucose damages proteins, small vessels, then organs</tspan></text>
+<rect x="1172.5" y="2583.5" width="1715" height="749" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1178" y="2631.698" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="46" font-weight="bold">6</tspan><tspan fill="#0f172a" font-size="46" font-weight="bold">  Screening, diagnosis, prevention</tspan></text>
+<text x="1178" y="2660.183" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">finding it early, in one patient and in India</tspan></text>
+<rect x="3002.5" y="2583.5" width="1105" height="749" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3008" y="2631.698" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#94a3b8" font-size="46" font-weight="bold">5</tspan><tspan fill="#0f172a" font-size="46" font-weight="bold">  Infections</tspan></text>
+<text x="3008" y="2660.183" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">the ones that point to diabetes</tspan></text>
+<rect x="-47.5" y="0.5" width="1105" height="572" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-42" y="255.049" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve"><tspan fill="#0f172a" font-size="84" font-weight="bold">Diabetes mellitus</tspan></text>
+<text x="-42" y="315.701" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve"><tspan fill="#475569" font-size="44">across the MBBS subjects</tspan></text>
+<text x="-42" y="339.073" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve"><tspan fill="#0f172a" font-size="14"> </tspan></text>
+<text x="-42" y="363.724" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve"><tspan fill="#0f172a" font-size="23">One disease read through 19 subjects: 66 facts and how they connect.</tspan></text>
+<text x="-42" y="390.498" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve"><tspan fill="#0f172a" font-size="23">Start at </tspan><tspan fill="#0f172a" font-size="23" font-weight="bold">1</tspan><tspan fill="#0f172a" font-size="23"> and follow the arrows to the right. Zoom in to read a box.</tspan></text>
+<rect x="4222.5" y="2583.5" width="1105" height="749" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="4228" y="2620.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#0f172a" font-size="34" font-weight="bold">Colour = where the fact is taught</tspan></text>
+<text x="4228" y="2646.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#64748b" font-size="19">the subject is printed at the top of every box</tspan></text>
+<rect x="4270.5" y="2687.5" width="489" height="77" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="4276" y="2724.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#1e40af" font-size="17" font-weight="bold">Pre-clinical</tspan></text>
+<text x="4276" y="2740.395" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#0f172a">Anatomy, Physiology, Biochemistry</tspan></text>
+<rect x="4790.5" y="2687.5" width="489" height="77" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="4796" y="2724.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#5b21b6" font-size="17" font-weight="bold">Para-clinical</tspan></text>
+<text x="4796" y="2740.395" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#0f172a">Pathology, Pharmacology, Microbiology, Forensic Medicine</tspan></text>
+<rect x="4270.5" y="2779.5" width="489" height="77" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="4276" y="2816.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#166534" font-size="17" font-weight="bold">Community Medicine</tspan></text>
+<text x="4276" y="2832.395" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#0f172a">Epidemiology, national programmes, prevention</tspan></text>
+<rect x="4790.5" y="2779.5" width="489" height="77" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4796" y="2816.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#92400e" font-size="17" font-weight="bold">Medicine and allied</tspan></text>
+<text x="4796" y="2832.395" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#0f172a">Medicine, Paediatrics, Psychiatry, Dermatology</tspan></text>
+<rect x="4270.5" y="2871.5" width="489" height="77" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="4276" y="2908.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#115e59" font-size="17" font-weight="bold">Surgery and allied</tspan></text>
+<text x="4276" y="2924.395" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#0f172a">Surgery, Orthopaedics, ENT, Ophthalmology, Anaesthesia, Radiology</tspan></text>
+<rect x="4790.5" y="2871.5" width="489" height="77" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="4796" y="2908.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#9d174d" font-size="17" font-weight="bold">Obstetrics</tspan></text>
+<text x="4796" y="2924.395" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#0f172a">Pregnancy and the newborn</tspan></text>
+<rect x="4270.5" y="2971.5" width="489" height="57" fill="#b45309" stroke="#632e05" stroke-width="1"/>
+<text x="4276" y="3004.847" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-weight="bold">Solid box</tspan><tspan fill="#ffffff"> = core idea: learn this one first</tspan></text>
+<rect x="4790.5" y="2971.5" width="489" height="57" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4796" y="3004.847" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#dc2626" font-weight="bold">⚠ PITFALL</tspan><tspan fill="#0f172a"> = dangerous or commonly missed</tspan></text>
+<rect x="4270.5" y="3043.5" width="1009" height="55" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4276" y="3062.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">Arrow A → B</tspan><tspan fill="#334155">: A leads to B or acts on B. The small label on an arrow says how.</tspan></text>
+<rect x="-47.5" y="2583.5" width="1105" height="749" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-42" y="2613.134" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="26" font-weight="bold">How to read it</tspan></text>
+<text x="-42" y="2626.691" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="8"> </tspan></text>
+<text x="-42" y="2644.358" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-weight="bold">Left to right is the story:</tspan><tspan fill="#475569"> normal control (1), how it fails (2), the hub of high glucose, then what it does in hours (3) and in </tspan></text>
+<text x="-42" y="2664.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569">years (4, 5).</tspan></text>
+<text x="-42" y="2675.582" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="8"> </tspan></text>
+<text x="-42" y="2693.249" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-weight="bold">Top and bottom rows</tspan><tspan fill="#475569"> are the special settings: pregnancy (7) and the public health view (6).</tspan></text>
+<text x="-42" y="2704.684" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="8"> </tspan></text>
+<text x="-42" y="2722.35" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-weight="bold">Drugs (8)</tspan><tspan fill="#475569"> stand beside the exact step of normal control that each one changes.</tspan></text>
+<text x="-42" y="2733.785" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="8"> </tspan></text>
+<text x="-42" y="2751.452" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#64748b">Cut-offs: ADA and WHO criteria. India: ICMR-INDIAB 2023, DIPSI, NP-NCD. A study aid, not a treatment protocol.</tspan></text>
+<rect x="0.5" y="807.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="6" y="829.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="834.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="6" y="853.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Alpha-glucosidase inhibitors</tspan></text>
+<text x="6" y="871.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Acarbose, voglibose. Block carbohydrate digestion at </tspan></text>
+<text x="6" y="887.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">the brush border and blunt the after-meal peak. </tspan></text>
+<text x="6" y="904.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Flatulence. Hypoglycaemia on them needs glucose, </tspan></text>
+<text x="6" y="920.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">not table sugar</tspan></text>
+<rect x="0.5" y="1024.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="6" y="1046.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="1051.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="6" y="1070.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">DPP-4 inhibitors</tspan></text>
+<text x="6" y="1088.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Sitagliptin, vildagliptin, linagliptin, teneligliptin. Protect </tspan></text>
+<text x="6" y="1104.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">the body's own incretins. Weight neutral, rarely cause </tspan></text>
+<text x="6" y="1121.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">hypoglycaemia. Linagliptin needs no dose change in </tspan></text>
+<text x="6" y="1137.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">kidney disease</tspan></text>
+<rect x="0.5" y="1241.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="6" y="1263.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="1268.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="6" y="1287.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">GLP-1 receptor agonists</tspan></text>
+<text x="6" y="1305.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Semaglutide, liraglutide, dulaglutide. Slow gastric </tspan></text>
+<text x="6" y="1321.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">emptying and reduce appetite: large weight loss, </tspan></text>
+<text x="6" y="1338.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">fewer heart attacks and strokes. Nausea. Avoid with a </tspan></text>
+<text x="6" y="1354.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">history of medullary thyroid cancer</tspan></text>
+<rect x="0.5" y="1458.5" width="399" height="112" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="6" y="1480.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="1485.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="6" y="1505.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Sulfonylureas</tspan></text>
+<text x="6" y="1522.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Glimepiride, gliclazide. Close the beta cell K-ATP </tspan></text>
+<text x="6" y="1539.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">channel, so insulin is released whatever the glucose </tspan></text>
+<text x="6" y="1555.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">level. Hypoglycaemia and weight gain</tspan></text>
+<rect x="0.5" y="1659.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="6" y="1681.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="1686.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="6" y="1705.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Insulin therapy</tspan></text>
+<text x="6" y="1723.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Rapid: lispro, aspart. Short: regular, the one given IV. </tspan></text>
+<text x="6" y="1739.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Intermediate: NPH. Long: glargine, detemir, degludec. </tspan></text>
+<text x="6" y="1756.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Basal-bolus copies the pancreas. Hypoglycaemia, </tspan></text>
+<text x="6" y="1772.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">weight gain, lipohypertrophy</tspan></text>
+<rect x="0.5" y="1876.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="6" y="1906.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="1911.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="6" y="1931.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Pioglitazone</tspan></text>
+<text x="6" y="1948.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">PPAR-gamma agonist that makes fat and muscle more </tspan></text>
+<text x="6" y="1965.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">insulin sensitive. Fluid retention, so contraindicated in </tspan></text>
+<text x="6" y="1981.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">heart failure. Weight gain, fractures</tspan></text>
+<rect x="0.5" y="2093.5" width="399" height="128" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<text x="6" y="2115.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="2120.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="6" y="2139.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Metformin</tspan></text>
+<text x="6" y="2157.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Activates AMPK and cuts hepatic glucose output. No </tspan></text>
+<text x="6" y="2173.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">hypoglycaemia, no weight gain, cheap: first-line. </tspan></text>
+<text x="6" y="2190.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Causes B12 deficiency. Lactic acidosis risk, so stop </tspan></text>
+<text x="6" y="2206.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">when eGFR falls under 30</tspan></text>
+<rect x="0.5" y="2310.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="6" y="2340.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PHARMACOLOGY</tspan></text>
+<text x="6" y="2345.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="6" y="2365.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">SGLT2 inhibitors</tspan></text>
+<text x="6" y="2382.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Empagliflozin, dapagliflozin. Pass glucose out in urine. </tspan></text>
+<text x="6" y="2399.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Slow heart failure and diabetic kidney disease beyond </tspan></text>
+<text x="6" y="2415.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">their glucose effect. Genital candida, euglycaemic DKA</tspan></text>
+<rect x="610.5" y="815.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="616" y="837.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">ANATOMY</tspan></text>
+<text x="616" y="842.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="616" y="862.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Islets of Langerhans</tspan></text>
+<text x="616" y="879.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">About 1 million islets, 1-2% of pancreatic mass, </tspan></text>
+<text x="616" y="896.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">densest in the tail. Beta cells make insulin, alpha cells </tspan></text>
+<text x="616" y="912.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">glucagon, delta cells somatostatin</tspan></text>
+<rect x="610.5" y="1032.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="616" y="1054.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">PHYSIOLOGY</tspan></text>
+<text x="616" y="1059.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="616" y="1079.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Incretins GLP-1 and GIP</tspan></text>
+<text x="616" y="1096.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Gut hormones released after a meal. They boost </tspan></text>
+<text x="616" y="1113.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">insulin release only when glucose is high. DPP-4 </tspan></text>
+<text x="616" y="1129.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">destroys them within minutes</tspan></text>
+<rect x="610.5" y="1249.5" width="399" height="112" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<text x="616" y="1271.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">PHYSIOLOGY</tspan></text>
+<text x="616" y="1276.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="616" y="1296.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Beta cell glucose sensing</tspan></text>
+<text x="616" y="1313.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Glucose enters by GLUT2, glucokinase traps it, ATP </tspan></text>
+<text x="616" y="1330.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">rises, K-ATP channels close, the cell depolarizes, </tspan></text>
+<text x="616" y="1346.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">calcium enters and insulin granules are released</tspan></text>
+<rect x="610.5" y="1458.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="616" y="1480.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">BIOCHEMISTRY</tspan></text>
+<text x="616" y="1485.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="616" y="1505.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Insulin</tspan></text>
+<text x="616" y="1522.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">51 amino acids in A and B chains, cut from proinsulin. </tspan></text>
+<text x="616" y="1539.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">C-peptide is released in equal amounts, so it measures </tspan></text>
+<text x="616" y="1555.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">the body's own insulin output</tspan></text>
+<rect x="610.5" y="1659.5" width="399" height="128" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="616" y="1689.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">PHYSIOLOGY</tspan></text>
+<text x="616" y="1694.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="616" y="1714.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">GLUT4 uptake in muscle and fat</tspan></text>
+<text x="616" y="1731.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">The insulin receptor, a tyrosine kinase, signals through </tspan></text>
+<text x="616" y="1748.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">IRS and PI3K to move GLUT4 to the cell surface. Brain, </tspan></text>
+<text x="616" y="1764.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">liver and red cells take up glucose without insulin</tspan></text>
+<rect x="610.5" y="1892.5" width="399" height="96" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="616" y="1914.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">BIOCHEMISTRY</tspan></text>
+<text x="616" y="1920.003" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="616" y="1939.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Hepatic glucose output</tspan></text>
+<text x="616" y="1956.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Glycogenolysis and gluconeogenesis. Insulin switches </tspan></text>
+<text x="616" y="1973.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">it off after a meal; glucagon switches it on in fasting</tspan></text>
+<rect x="610.5" y="2101.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="616" y="2123.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">PHYSIOLOGY</tspan></text>
+<text x="616" y="2128.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="616" y="2148.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Counter-regulatory hormones</tspan></text>
+<text x="616" y="2165.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Glucagon, adrenaline, cortisol and growth hormone </tspan></text>
+<text x="616" y="2182.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">raise glucose when it falls. Glucagon is the first </tspan></text>
+<text x="616" y="2198.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">defence against hypoglycaemia</tspan></text>
+<rect x="610.5" y="2318.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="616" y="2340.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">PHYSIOLOGY</tspan></text>
+<text x="616" y="2345.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="616" y="2365.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Renal glucose reabsorption</tspan></text>
+<text x="616" y="2382.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">SGLT2 in the early proximal tubule reclaims about 90% </tspan></text>
+<text x="616" y="2399.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">of filtered glucose. Glucose spills into urine above a </tspan></text>
+<text x="616" y="2415.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">plasma level of about 180 mg/dL</tspan></text>
+<rect x="1220.5" y="815.5" width="399" height="112" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1226" y="837.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PATHOLOGY</tspan></text>
+<text x="1226" y="842.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="862.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Type 1 diabetes</tspan></text>
+<text x="1226" y="879.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">T cells destroy beta cells. Antibodies to GAD65, IA-2, </tspan></text>
+<text x="1226" y="896.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">ZnT8 and insulin mark it; HLA-DR3 and DR4 raise the </tspan></text>
+<text x="1226" y="912.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">risk. Insulin is absent and C-peptide is low</tspan></text>
+<rect x="1220.5" y="1024.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="1226" y="1046.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="1226" y="1051.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="1070.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Secondary diabetes</tspan></text>
+<text x="1226" y="1088.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Chronic pancreatitis (fibrocalculous pancreatic </tspan></text>
+<text x="1226" y="1104.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">diabetes in India), Cushing syndrome, acromegaly, </tspan></text>
+<text x="1226" y="1121.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">haemochromatosis. Drugs: steroids, thiazides, </tspan></text>
+<text x="1226" y="1137.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">olanzapine, clozapine, tacrolimus</tspan></text>
+<rect x="1220.5" y="1241.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="1226" y="1263.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="1226" y="1268.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="1287.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">MODY</tspan></text>
+<text x="1226" y="1305.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Monogenic, autosomal dominant, onset usually before </tspan></text>
+<text x="1226" y="1321.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">25, no autoantibodies, often not obese. The HNF1A </tspan></text>
+<text x="1226" y="1338.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">type responds to low-dose sulfonylurea; the GCK type </tspan></text>
+<text x="1226" y="1354.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">is mild and needs no drugs</tspan></text>
+<rect x="1220.5" y="1458.5" width="399" height="112" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1226" y="1480.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#166534" font-size="11" font-weight="bold">COMMUNITY MEDICINE</tspan></text>
+<text x="1226" y="1485.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="1505.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Asian Indian phenotype</tspan></text>
+<text x="1226" y="1522.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">More visceral fat at the same BMI, so diabetes comes </tspan></text>
+<text x="1226" y="1539.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">younger and at lower BMI. Indian cutoffs: overweight </tspan></text>
+<text x="1226" y="1555.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">from BMI 23, waist 90 cm in men, 80 cm in women</tspan></text>
+<rect x="1220.5" y="1659.5" width="399" height="128" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<text x="1226" y="1681.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">PATHOLOGY</tspan></text>
+<text x="1226" y="1686.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="1226" y="1705.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Insulin resistance</tspan></text>
+<text x="1226" y="1723.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Visceral fat releases free fatty acids and cytokines </tspan></text>
+<text x="1226" y="1739.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">such as TNF-alpha that block insulin signalling in liver </tspan></text>
+<text x="1226" y="1756.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">and muscle. Beta cells first compensate with more </tspan></text>
+<text x="1226" y="1772.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">insulin</tspan></text>
+<rect x="1220.5" y="1876.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="1226" y="1898.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="1226" y="1903.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="1922.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Prediabetes</tspan></text>
+<text x="1226" y="1940.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Fasting 100-125 mg/dL (WHO uses 110-125), 2-hour </tspan></text>
+<text x="1226" y="1956.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">value 140-199, or HbA1c 5.7-6.4% (ADA). Lifestyle </tspan></text>
+<text x="1226" y="1973.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">change at this stage cut new diabetes by 58% in the </tspan></text>
+<text x="1226" y="1989.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Diabetes Prevention Program; metformin by 31%</tspan></text>
+<rect x="1220.5" y="2101.5" width="399" height="112" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1226" y="2123.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">PATHOLOGY</tspan></text>
+<text x="1226" y="2128.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="2148.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Type 2 diabetes</tspan></text>
+<text x="1226" y="2165.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Insulin resistance plus beta cells that slowly fail. Over </tspan></text>
+<text x="1226" y="2182.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">90% of all diabetes. Islets show amyloid made from </tspan></text>
+<text x="1226" y="2198.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">amylin</tspan></text>
+<rect x="1220.5" y="150.5" width="399" height="128" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1226" y="172.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#9d174d" font-size="11" font-weight="bold">OBSTETRICS</tspan></text>
+<text x="1226" y="177.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="196.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">DIPSI test</tspan></text>
+<text x="1226" y="214.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Indian national guideline. 75 g oral glucose whatever </tspan></text>
+<text x="1226" y="230.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">the last meal; 2-hour plasma glucose 140 mg/dL or </tspan></text>
+<text x="1226" y="247.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">more means gestational diabetes. At the first </tspan></text>
+<text x="1226" y="263.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">antenatal visit and again at 24-28 weeks</tspan></text>
+<rect x="1830.5" y="142.5" width="399" height="145" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1836" y="172.828" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#9d174d" font-size="11" font-weight="bold">OBSTETRICS</tspan></text>
+<text x="1836" y="178.207" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1836" y="197.479" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Gestational diabetes</tspan></text>
+<text x="1836" y="215.19" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Placental hormones such as human placental lactogen </tspan></text>
+<text x="1836" y="231.487" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">cause insulin resistance from mid-pregnancy. Diet first, </tspan></text>
+<text x="1836" y="247.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">then insulin; metformin is the alternative. Up to half of </tspan></text>
+<text x="1836" y="264.081" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">these mothers get type 2 diabetes later</tspan></text>
+<rect x="1220.5" y="379.5" width="399" height="145" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1226" y="409.828" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#9d174d" font-size="11" font-weight="bold">OBSTETRICS</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="1226" y="415.207" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="434.479" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Birth defects</tspan></text>
+<text x="1226" y="452.19" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Type 1 or type 2 diabetes present before conception </tspan></text>
+<text x="1226" y="468.487" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">and poorly controlled in the first 8 weeks. Heart </tspan></text>
+<text x="1226" y="484.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">defects are commonest; caudal regression is the most </tspan></text>
+<text x="1226" y="501.081" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">specific. Gestational diabetes starts after organs form</tspan></text>
+<rect x="1830.5" y="388.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="1836" y="410.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">PAEDIATRICS</tspan></text>
+<text x="1836" y="415.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1836" y="434.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Infant of diabetic mother</tspan></text>
+<text x="1836" y="452.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Maternal glucose crosses the placenta, insulin does </tspan></text>
+<text x="1836" y="468.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">not. Fetal hyperinsulinaemia: macrosomia, shoulder </tspan></text>
+<text x="1836" y="485.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">dystocia, then neonatal hypoglycaemia, respiratory </tspan></text>
+<text x="1836" y="501.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">distress, polycythaemia</tspan></text>
+<rect x="3050.5" y="138.5" width="399" height="152" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="3056" y="160.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="3056" y="166.066" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3056" y="185.338" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Hyperosmolar hyperglycaemic </tspan></text>
+<text x="3056" y="208.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">state</tspan></text>
+<text x="3056" y="226.331" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Older type 2 patients. Glucose 600 mg/dL or more, </tspan></text>
+<text x="3056" y="242.628" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">severe dehydration, high osmolality, little or no ketosis </tspan></text>
+<text x="3056" y="258.925" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">because some insulin remains. Death rate higher than </tspan></text>
+<text x="3056" y="275.222" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">in DKA</tspan></text>
+<rect x="3660.5" y="150.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="3666" y="172.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="3666" y="177.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="196.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">DKA treatment order</tspan></text>
+<text x="3666" y="214.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Saline first, then insulin infusion 0.1 unit/kg/hour, with </tspan></text>
+<text x="3666" y="230.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">potassium added early. If potassium is under 3.5 </tspan></text>
+<text x="3666" y="247.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">mmol/L, replace it before starting insulin: insulin drives </tspan></text>
+<text x="3666" y="263.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">potassium into cells and can stop the heart</tspan></text>
+<rect x="4270.5" y="150.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4276" y="172.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">PAEDIATRICS</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="4276" y="177.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4276" y="196.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Cerebral oedema in children</tspan></text>
+<text x="4276" y="214.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Main cause of death in childhood DKA. Appears 4-12 </tspan></text>
+<text x="4276" y="230.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">hours into treatment as headache and falling </tspan></text>
+<text x="4276" y="247.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">consciousness. Treat with mannitol or hypertonic </tspan></text>
+<text x="4276" y="263.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">saline</tspan></text>
+<rect x="4880.5" y="150.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4886" y="172.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="4886" y="177.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4886" y="196.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Euglycaemic DKA</tspan></text>
+<text x="4886" y="214.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Ketoacidosis with glucose under 200 mg/dL (older </tspan></text>
+<text x="4886" y="230.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">texts say 250). Seen with SGLT2 inhibitors, in </tspan></text>
+<text x="4886" y="247.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">pregnancy and in starvation. Missed because the </tspan></text>
+<text x="4886" y="263.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">glucose looks fine: check ketones</tspan></text>
+<rect x="3050.5" y="379.5" width="399" height="145" fill="#b45309" stroke="#632e05" stroke-width="1"/>
+<text x="3056" y="401.679" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="3056" y="407.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="3056" y="426.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Diabetic ketoacidosis</tspan></text>
+<text x="3056" y="444.042" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">No insulin plus high glucagon: fat breaks down to </tspan></text>
+<text x="3056" y="460.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">ketone bodies. Glucose 200 mg/dL or more (or known </tspan></text>
+<text x="3056" y="476.636" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">diabetes), ketones up, pH under 7.3 or bicarbonate </tspan></text>
+<text x="3056" y="492.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">under 18. High anion gap, Kussmaul breathing, fruity </tspan></text>
+<text x="3056" y="509.229" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">breath</tspan></text>
+<rect x="3660.5" y="388.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="3666" y="410.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">FORENSIC MEDICINE</tspan></text>
+<text x="3666" y="415.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="434.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Diabetes at autopsy</tspan></text>
+<text x="3666" y="452.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Blood glucose is unreliable after death. Vitreous </tspan></text>
+<text x="3666" y="468.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">humour glucose and beta-hydroxybutyrate support a </tspan></text>
+<text x="3666" y="485.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">diagnosis of fatal ketoacidosis. Insulin murder: high </tspan></text>
+<text x="3666" y="501.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">insulin with low C-peptide</tspan></text>
+<rect x="4270.5" y="379.5" width="399" height="145" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4276" y="401.679" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="4276" y="407.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4276" y="426.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Hypoglycaemia</tspan></text>
+<text x="4276" y="444.042" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Under 70 mg/dL is the alert level, under 54 is </tspan></text>
+<text x="4276" y="460.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">significant. Awake: 15-20 g oral glucose. Unconscious: </tspan></text>
+<text x="4276" y="476.636" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">IV dextrose or glucagon injection. Commoner with </tspan></text>
+<text x="4276" y="492.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">insulin, sulfonylureas and failing kidneys, which clear </tspan></text>
+<text x="4276" y="509.229" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">insulin slowly</tspan></text>
+<rect x="4880.5" y="388.5" width="399" height="128" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="4886" y="410.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">ANAESTHESIA · SURGERY</tspan></text>
+<text x="4886" y="415.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4886" y="434.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Perioperative glucose plan</tspan></text>
+<text x="4886" y="452.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">First case on the morning list. Stop SGLT2 inhibitors 3 </tspan></text>
+<text x="4886" y="468.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">days before, hold metformin on the day. Keep glucose </tspan></text>
+<text x="4886" y="485.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">about 100-180 mg/dL. Expect a difficult airway if the </tspan></text>
+<text x="4886" y="501.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">prayer sign is positive</tspan></text>
+<rect x="3050.5" y="1116.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="3056" y="1138.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">BIOCHEMISTRY</tspan></text>
+<text x="3056" y="1143.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3056" y="1163.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Advanced glycation end products</tspan></text>
+<text x="3056" y="1180.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Glucose binds permanently to long-lived proteins such </tspan></text>
+<text x="3056" y="1197.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">as collagen. Vessel walls stiffen and basement </tspan></text>
+<text x="3056" y="1213.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">membranes thicken</tspan></text>
+<rect x="3050.5" y="2026.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="3056" y="2048.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">BIOCHEMISTRY</tspan></text>
+<text x="3056" y="2053.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3056" y="2073.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Polyol pathway</tspan></text>
+<text x="3056" y="2090.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Aldose reductase turns excess glucose into sorbitol in </tspan></text>
+<text x="3056" y="2107.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">lens, nerve and retina, which take up glucose without </tspan></text>
+<text x="3056" y="2123.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">insulin. Sorbitol pulls in water and uses up NADPH</tspan></text>
+<rect x="3660.5" y="815.5" width="399" height="112" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3666" y="837.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">ORTHOPAEDICS · ANAESTHESIA</tspan></text>
+<text x="3666" y="842.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="862.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Stiff joints</tspan></text>
+<text x="3666" y="879.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Glycated collagen gives frozen shoulder, trigger finger </tspan></text>
+<text x="3666" y="896.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">and the prayer sign (palms cannot meet flat), which </tspan></text>
+<text x="3666" y="912.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">warns of difficult intubation</tspan></text>
+<rect x="3660.5" y="1099.5" width="399" height="145" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="3666" y="1129.828" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="3666" y="1135.207" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="1154.479" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Atherosclerotic disease</tspan></text>
+<text x="3666" y="1172.19" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Heart attack and stroke cause most deaths in </tspan></text>
+<text x="3666" y="1188.487" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">diabetes. Typical lipids: high triglycerides, low HDL, </tspan></text>
+<text x="3666" y="1204.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">small dense LDL. Leg disease affects arteries below </tspan></text>
+<text x="3666" y="1221.081" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">the knee. Risk multiplies once the kidneys are involved</tspan></text>
+<rect x="3660.5" y="1409.5" width="399" height="145" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<text x="3666" y="1431.679" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">PATHOLOGY</tspan></text>
+<text x="3666" y="1437.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="3666" y="1456.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Small vessel disease</tspan></text>
+<text x="3666" y="1474.042" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Diabetic microangiopathy. Capillary basement </tspan></text>
+<text x="3666" y="1490.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">membranes thicken and arterioles turn hyaline in the </tspan></text>
+<text x="3666" y="1506.636" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">retina, the glomerulus and the vessels that feed </tspan></text>
+<text x="3666" y="1522.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">nerves. The shared lesion behind eye, kidney and </tspan></text>
+<text x="3666" y="1539.229" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">nerve damage</tspan></text>
+<rect x="3660.5" y="1722.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="3666" y="1744.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">DERMATOLOGY</tspan></text>
+<text x="3666" y="1749.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="1768.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Skin signs</tspan></text>
+<text x="3666" y="1786.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Diabetic dermopathy, brown shin spots, is the </tspan></text>
+<text x="3666" y="1802.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">commonest. Necrobiosis lipoidica: yellow atrophic shin </tspan></text>
+<text x="3666" y="1819.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">plaques. Acanthosis nigricans on the neck marks </tspan></text>
+<text x="3666" y="1835.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">insulin resistance, not damage</tspan></text>
+<rect x="3660.5" y="2318.5" width="399" height="112" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3666" y="2340.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">OPHTHALMOLOGY</tspan></text>
+<text x="3666" y="2345.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="2365.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Cataract</tspan></text>
+<text x="3666" y="2382.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Senile cataract comes earlier. The true diabetic </tspan></text>
+<text x="3666" y="2399.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">snowflake cataract is rare, seen in young poorly </tspan></text>
+<text x="3666" y="2415.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">controlled type 1, from sorbitol in the lens</tspan></text>
+<rect x="4270.5" y="807.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4276" y="829.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="4276" y="834.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4276" y="853.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Autonomic neuropathy</tspan></text>
+<text x="4276" y="871.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Resting tachycardia, postural hypotension, </tspan></text>
+<text x="4276" y="887.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">gastroparesis, erectile dysfunction, neurogenic </tspan></text>
+<text x="4276" y="904.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">bladder, loss of hypoglycaemia warning signs, painless </tspan></text>
+<text x="4276" y="920.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">heart attack</tspan></text>
+<rect x="4270.5" y="1108.5" width="399" height="128" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<text x="4276" y="1130.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">OPHTHALMOLOGY</tspan></text>
+<text x="4276" y="1135.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="4276" y="1154.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Diabetic retinopathy</tspan></text>
+<text x="4276" y="1172.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">First change is loss of pericytes, then microaneurysms, </tspan></text>
+<text x="4276" y="1188.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">dot and blot haemorrhages, hard exudates, cotton </tspan></text>
+<text x="4276" y="1205.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">wool spots. No symptoms until late, so screening finds </tspan></text>
+<text x="4276" y="1221.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">it</tspan></text>
+<rect x="4270.5" y="1417.5" width="399" height="128" fill="#b45309" stroke="#632e05" stroke-width="1"/>
+<text x="4276" y="1439.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="4276" y="1444.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="4276" y="1463.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Diabetic kidney disease</tspan></text>
+<text x="4276" y="1481.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Hyperfiltration, then urine albumin 30 mg/g or more, </tspan></text>
+<text x="4276" y="1497.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">then falling eGFR. Kimmelstiel-Wilson nodules are the </tspan></text>
+<text x="4276" y="1514.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">specific lesion. Top cause of kidney failure. ACE </tspan></text>
+<text x="4276" y="1530.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">inhibitor or ARB plus SGLT2 inhibitor slow it</tspan></text>
+<rect x="4270.5" y="1718.5" width="399" height="135" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="4276" y="1740.335" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">OPHTHALMOLOGY</tspan></text>
+<text x="4276" y="1745.714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4276" y="1764.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Third nerve palsy with normal </tspan></text>
+<text x="4276" y="1788.268" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">pupil</tspan></text>
+<text x="4276" y="1805.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Infarct of the nerve core spares the pupil fibres on its </tspan></text>
+<text x="4276" y="1822.276" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">surface. A dilated pupil points instead to compression </tspan></text>
+<text x="4276" y="1838.573" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">by a posterior communicating artery aneurysm</tspan></text>
+<rect x="4270.5" y="2018.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4276" y="2048.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="4276" y="2053.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4276" y="2073.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Peripheral neuropathy</tspan></text>
+<text x="4276" y="2090.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">The commonest complication. Longest nerves fail first, </tspan></text>
+<text x="4276" y="2107.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">giving a glove and stocking pattern. Vibration sense </tspan></text>
+<text x="4276" y="2123.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">and ankle jerks are lost early. Burning feet at night</tspan></text>
+<rect x="4270.5" y="2310.5" width="399" height="128" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="4276" y="2332.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">ORTHOPAEDICS</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="4276" y="2337.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4276" y="2356.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Charcot foot</tspan></text>
+<text x="4276" y="2374.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Numb joints break down under repeated unnoticed </tspan></text>
+<text x="4276" y="2390.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">injury, usually in the midfoot. Hot, swollen, little pain; </tspan></text>
+<text x="4276" y="2407.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">ends as a rocker-bottom foot. Often mistaken for </tspan></text>
+<text x="4276" y="2423.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">cellulitis</tspan></text>
+<rect x="4880.5" y="807.5" width="399" height="128" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="4886" y="829.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">OPHTHALMOLOGY</tspan></text>
+<text x="4886" y="834.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4886" y="853.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Proliferative retinopathy</tspan></text>
+<text x="4886" y="871.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Ischaemic retina releases VEGF and fragile new </tspan></text>
+<text x="4886" y="887.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">vessels grow. They bleed into the vitreous and pull the </tspan></text>
+<text x="4886" y="904.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">retina off. Treated with pan-retinal laser and anti-VEGF </tspan></text>
+<text x="4886" y="920.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">injections</tspan></text>
+<rect x="4880.5" y="1108.5" width="399" height="128" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="4886" y="1130.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">OPHTHALMOLOGY</tspan></text>
+<text x="4886" y="1135.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4886" y="1154.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Diabetic macular oedema</tspan></text>
+<text x="4886" y="1172.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Leaking capillaries thicken the macula. The </tspan></text>
+<text x="4886" y="1188.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">commonest cause of vision loss in diabetes, at any </tspan></text>
+<text x="4886" y="1205.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">stage of retinopathy. Anti-VEGF injection is first-line </tspan></text>
+<text x="4886" y="1221.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">when the centre is involved</tspan></text>
+<rect x="4880.5" y="1570.5" width="399" height="128" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4886" y="1592.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="4886" y="1597.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4886" y="1616.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Yearly complication screen</tspan></text>
+<text x="4886" y="1634.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Dilated fundus exam, urine albumin-creatinine ratio </tspan></text>
+<text x="4886" y="1650.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">with eGFR, 10 g monofilament foot test, lipids, blood </tspan></text>
+<text x="4886" y="1667.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">pressure. Start at diagnosis in type 2, after 5 years in </tspan></text>
+<text x="4886" y="1683.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">type 1</tspan></text>
+<rect x="4880.5" y="2034.5" width="399" height="96" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="4886" y="2056.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#92400e" font-size="11" font-weight="bold">PSYCHIATRY</tspan></text>
+<text x="4886" y="2062.003" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="4886" y="2081.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Depression</tspan></text>
+<text x="4886" y="2098.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">About twice as common in diabetes. It lowers self-care, </tspan></text>
+<text x="4886" y="2115.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">so glucose control worsens</tspan></text>
+<rect x="4880.5" y="2310.5" width="399" height="128" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<text x="4886" y="2332.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">SURGERY</tspan></text>
+<text x="4886" y="2337.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="4886" y="2356.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Diabetic foot ulcer</tspan></text>
+<text x="4886" y="2374.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Numbness, ischaemia and infection together. </tspan></text>
+<text x="4886" y="2390.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Neuropathic ulcers are painless, punched out, under </tspan></text>
+<text x="4886" y="2407.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">the metatarsal heads, ringed by callus. Offloading with </tspan></text>
+<text x="4886" y="2423.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">a total contact cast heals them</tspan></text>
+<rect x="3050.5" y="2729.5" width="399" height="112" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="3056" y="2751.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#166534" font-size="11" font-weight="bold">COMMUNITY MEDICINE</tspan></text>
+<text x="3056" y="2756.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3056" y="2776.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Tuberculosis</tspan></text>
+<text x="3056" y="2793.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Diabetes raises TB risk 2-3 times and worsens </tspan></text>
+<text x="3056" y="2810.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">outcomes; TB in turn worsens glucose control. India's </tspan></text>
+<text x="3056" y="2826.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">TB programme screens every TB patient for diabetes</tspan></text>
+<rect x="3050.5" y="2955.5" width="399" height="112" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="3056" y="2977.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">MICROBIOLOGY</tspan></text>
+<text x="3056" y="2982.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3056" y="3002.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Impaired host defence</tspan></text>
+<text x="3056" y="3019.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">High glucose slows neutrophil chemotaxis, </tspan></text>
+<text x="3056" y="3036.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">phagocytosis and killing. With poor blood supply and </tspan></text>
+<text x="3056" y="3052.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">numb skin, infections spread fast and with little pain</tspan></text>
+<rect x="3050.5" y="3172.5" width="399" height="112" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="3056" y="3194.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">MICROBIOLOGY</tspan></text>
+<text x="3056" y="3199.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3056" y="3219.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Candida infections</tspan></text>
+<text x="3056" y="3236.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Vulvovaginal candidiasis, balanitis, oral thrush, </tspan></text>
+<text x="3056" y="3253.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">intertrigo. Glucose in urine feeds it. Recurrent candida </tspan></text>
+<text x="3056" y="3269.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">is a reason to test glucose</tspan></text>
+<rect x="3660.5" y="2721.5" width="399" height="128" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="3666" y="2743.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#5b21b6" font-size="11" font-weight="bold">MICROBIOLOGY · ENT</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="3666" y="2748.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="2767.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Mucormycosis</tspan></text>
+<text x="3666" y="2785.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Rhizopus invades vessels from nose to orbit to brain </tspan></text>
+<text x="3666" y="2801.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">and leaves black dead tissue. Broad hyphae with few </tspan></text>
+<text x="3666" y="2818.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">septa, branching at right angles. Ketoacidosis frees the </tspan></text>
+<text x="3666" y="2834.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">iron it needs. Amphotericin B plus surgery</tspan></text>
+<rect x="3660.5" y="2947.5" width="399" height="128" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3666" y="2969.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">ENT</tspan></text>
+<text x="3666" y="2974.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="2993.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Malignant otitis externa</tspan></text>
+<text x="3666" y="3011.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Pseudomonas aeruginosa in an elderly diabetic. </tspan></text>
+<text x="3666" y="3027.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Severe ear pain, granulations on the canal floor at the </tspan></text>
+<text x="3666" y="3044.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">bone-cartilage junction, then skull base osteomyelitis </tspan></text>
+<text x="3666" y="3060.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">and facial nerve palsy</tspan></text>
+<rect x="3660.5" y="3180.5" width="399" height="96" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3666" y="3202.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#115e59" font-size="11" font-weight="bold">SURGERY · RADIOLOGY</tspan></text>
+<text x="3666" y="3208.003" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="3666" y="3227.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Emphysematous pyelonephritis</tspan></text>
+<text x="3666" y="3244.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Gas-forming E. coli or Klebsiella in the kidney; about </tspan></text>
+<text x="3666" y="3261.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">90% of cases are in diabetics. CT shows the gas</tspan></text>
+<rect x="1220.5" y="2729.5" width="399" height="112" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1226" y="2751.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#166534" font-size="11" font-weight="bold">COMMUNITY MEDICINE</tspan></text>
+<text x="1226" y="2756.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="2776.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">India's diabetes burden</tspan></text>
+<text x="1226" y="2793.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">ICMR-INDIAB study, 2023: 101 million people with </tspan></text>
+<text x="1226" y="2810.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">diabetes (11.4%) and 136 million with prediabetes </tspan></text>
+<text x="1226" y="2826.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">(15.3%)</tspan></text>
+<rect x="1220.5" y="2938.5" width="399" height="145" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1226" y="2960.679" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#166534" font-size="11" font-weight="bold">COMMUNITY MEDICINE</tspan></text>
+<text x="1226" y="2966.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="2985.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">NP-NCD programme</tspan></text>
+<text x="1226" y="3003.042" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">National programme for non-communicable diseases, </tspan></text>
+<text x="1226" y="3019.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">called NPCDCS until 2023. Everyone aged 30 and over </tspan></text>
+<text x="1226" y="3035.636" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">is screened at Ayushman Arogya Mandirs (formerly </tspan></text>
+<text x="1226" y="3051.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Health and Wellness Centres); NCD clinics at CHC and </tspan></text>
+<text x="1226" y="3068.229" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">district level</tspan></text>
+<rect x="1220.5" y="3172.5" width="399" height="112" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1226" y="3194.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#166534" font-size="11" font-weight="bold">COMMUNITY MEDICINE</tspan></text>
+<text x="1226" y="3199.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1226" y="3219.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">Levels of prevention</tspan></text>
+<text x="1226" y="3236.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Primordial: stop obesity developing. Primary: lifestyle </tspan></text>
+<text x="1226" y="3253.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">change in prediabetes. Secondary: screening and early </tspan></text>
+<text x="1226" y="3269.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">treatment. Tertiary: foot care, laser, dialysis</tspan></text>
+<rect x="1830.5" y="2729.5" width="399" height="112" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="1836" y="2751.476" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">BIOCHEMISTRY</tspan></text>
+<text x="1836" y="2756.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1836" y="2776.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">HbA1c</tspan></text>
+<text x="1836" y="2793.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Glucose bound without an enzyme to the N-terminal </tspan></text>
+<text x="1836" y="2810.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">valine of the haemoglobin beta chain. Reflects the last </tspan></text>
+<text x="1836" y="2826.433" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">8-12 weeks</tspan></text>
+<rect x="1830.5" y="2947.5" width="399" height="128" fill="#b45309" stroke="#632e05" stroke-width="1"/>
+<text x="1836" y="2969.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="11" font-weight="bold">MEDICINE</tspan></text>
+<text x="1836" y="2974.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="3"> </tspan></text>
+<text x="1836" y="2993.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="20" font-weight="bold">Diagnostic thresholds</tspan></text>
+<text x="1836" y="3011.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Fasting plasma glucose 126 mg/dL or more, 2-hour </tspan></text>
+<text x="1836" y="3027.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">value after 75 g glucose 200 or more, HbA1c 6.5% or </tspan></text>
+<text x="1836" y="3044.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">more, or random 200 with symptoms. No symptoms: </tspan></text>
+<text x="1836" y="3060.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">confirm with a second test</tspan></text>
+<rect x="2440.5" y="2721.5" width="399" height="128" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="2446" y="2743.328" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#1e40af" font-size="11" font-weight="bold">BIOCHEMISTRY</tspan><tspan fill="#dc2626" font-size="11" font-weight="bold">   ⚠ PITFALL</tspan></text>
+<text x="2446" y="2748.707" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="2446" y="2767.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a" font-size="20" font-weight="bold">HbA1c misleads</tspan></text>
+<text x="2446" y="2785.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Falsely low in haemolysis, blood loss and after </tspan></text>
+<text x="2446" y="2801.987" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">transfusion. Falsely high in iron deficiency anaemia. </tspan></text>
+<text x="2446" y="2818.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">Unreliable with haemoglobin variants such as HbS and </tspan></text>
+<text x="2446" y="2834.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#0f172a">HbE. All are common in India</tspan></text>
+<rect x="2085.5" y="1488.5" width="499" height="269" fill="#0f172a" stroke="#080d17" stroke-width="1"/>
+<text x="2103.998" y="1594.028" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff" font-size="34" font-weight="bold">Chronic hyperglycaemia</tspan></text>
+<text x="2335" y="1607.616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff" font-size="6"> </tspan></text>
+<text x="2114.137" y="1623.883" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">The common end of every type. Osmotic diuresis gives </tspan></text>
+<text x="2117.719" y="1642.508" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">polyuria and thirst; lost calories give weight loss. High </tspan></text>
+<text x="2105.234" y="1661.133" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">glucose also poisons beta cells (glucotoxicity), so it feeds </tspan></text>
+<text x="2119.746" y="1679.758" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">itself. Years of it damage proteins, vessels and nerves</tspan></text>
+<rect x="446.5" y="950.5" width="118" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="456.524" y="967.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">may raise GLP-1</tspan></text>
+<rect x="473.5" y="1092.5" width="63" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="483.49" y="1109.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">protect</tspan></text>
+<rect x="448.5" y="1276.5" width="112" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="458.527" y="1293.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">mimic incretins</tspan></text>
+<rect x="460.5" y="1414.5" width="89" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="471.379" y="1431.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">close K-ATP</tspan></text>
+<rect x="470.5" y="1606.5" width="70" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="480.205" y="1623.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">replaces</tspan></text>
+<rect x="466.5" y="1819.5" width="78" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="476.101" y="1836.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">sensitizes</tspan></text>
+<rect x="475.5" y="2036.5" width="59" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="485.471" y="2053.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">lowers</tspan></text>
+<rect x="479.5" y="2362.5" width="51" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="489.08" y="2379.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">block</tspan></text>
+<rect x="1048.5" y="842.5" width="133" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1058.545" y="859.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">destroys beta cells</tspan></text>
+<rect x="1069.5" y="1309.5" width="91" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1079.144" y="1326.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">gene defect</tspan></text>
+<rect x="1086.5" y="1691.5" width="58" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1096.454" y="1708.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">blocks</tspan></text>
+<rect x="1051.5" y="1853.5" width="127" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1061.231" y="1870.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">leaves unchecked</tspan></text>
+<rect x="1790.5" y="2302.5" width="111" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1800.2" y="2319.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">spills into urine</tspan></text>
+<rect x="2181.5" y="2231.5" width="152" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2191.31" y="2248.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">glycates haemoglobin</tspan></text>
+<rect x="1692.5" y="202.5" width="64" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1702.179" y="219.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">detects</tspan></text>
+<rect x="1484.5" y="606.5" width="192" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1494.335" y="623.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">if uncontrolled at conception</tspan></text>
+<rect x="2270.5" y="632.5" width="130" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2280.278" y="649.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">often the first sign</tspan></text>
+<rect x="3204.5" y="322.5" width="90" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3214.282" y="339.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">can overlap</tspan></text>
+<rect x="4126.5" y="202.5" width="76" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4136.305" y="219.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">watch for</tspan></text>
+<rect x="3494.5" y="461.5" width="120" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3504.801" y="478.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">vitreous ketones</tspan></text>
+<rect x="4106.5" y="439.5" width="118" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4116.486" y="456.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">insulin overdose</tspan></text>
+<rect x="5044.5" y="320.5" width="72" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="5054.142" y="337.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">prevents</tspan></text>
+<rect x="4738.5" y="439.5" width="72" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4748.142" y="456.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">prevents</tspan></text>
+<rect x="4340.5" y="653.5" width="139" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4350.533" y="670.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">hides warning signs</tspan></text>
+<rect x="4756.5" y="649.5" width="158" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4766.201" y="666.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">aspiration, unstable BP</tspan></text>
+<rect x="3820.5" y="1625.5" width="80" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3830.11" y="1642.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">shin spots</tspan></text>
+<rect x="3801.5" y="2072.5" width="117" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3811.083" y="2089.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">sorbitol in nerve</tspan></text>
+<rect x="3500.5" y="2232.5" width="108" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3510.499" y="2249.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">sorbitol in lens</tspan></text>
+<rect x="4714.5" y="990.5" width="120" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4724.238" y="1007.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">ischaemia, VEGF</tspan></text>
+<rect x="4741.5" y="1159.5" width="67" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4751.419" y="1176.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">leakage</tspan></text>
+<rect x="4726.5" y="1545.5" width="98" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4736.219" y="1562.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">detects early</tspan></text>
+<rect x="4728.5" y="2069.5" width="93" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="4738.262" y="2086.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">chronic pain</tspan></text>
+<rect x="1653.5" y="2998.5" width="143" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1663.433" y="3015.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">screens from age 30</tspan></text>
+<rect x="1982.5" y="2881.5" width="96" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1992.344" y="2898.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">one criterion</tspan></text>
+<rect x="2302.5" y="2773.5" width="65" height="25" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2312.43" y="2790.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12" xml:space="preserve"><tspan fill="#334155">distorts</tspan></text>
+<path d="M400 871.5 C452 872 505 890 505.5 950" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M505.5 976 C505.028 1032.608 552.178 1052.721 601.181 1054.477" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,1054.599 597.271,1059.974 597.536,1048.637" fill="#5b21b6"/>
+<path d="M400 1088.5 C452 1088 420 1105 473 1105" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M537 1105 C586.683 1105 561.672 1119.939 601.183 1122.139" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,1122.401 597.184,1127.563 597.636,1116.232" fill="#5b21b6"/>
+<path d="M400 1305.5 C452 1306 395 1289 448 1289" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M561 1289 C611.491 1289 564.938 1274.137 601.184 1271.878" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,1271.599 597.658,1277.81 597.166,1266.481" fill="#5b21b6"/>
+<path d="M400 1514.5 C452 1514 505 1500 505 1440" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M505 1414 C505 1357.392 552.177 1340.84 601.181 1339.486" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,1339.401 597.501,1345.29 597.303,1333.952" fill="#5b21b6"/>
+<path d="M400 1723.5 C452 1724 505 1692 505.5 1632" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M505.5 1606 C505.028 1549.391 552.18 1517.707 601.183 1514.726" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,1514.5 597.641,1520.678 597.18,1509.347" fill="#5b21b6"/>
+<path d="M400 1940.5 C452 1940 505 1905 505.5 1845" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M505.5 1819 C505.028 1762.388 552.184 1728.033 601.19 1723.913" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,1723.5 597.78,1729.948 597.069,1718.631" fill="#5b21b6"/>
+<path d="M400 2157.5 C452 2158 505 2122 505 2062" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M505 2036 C505 1979.391 552.178 1944.146 601.183 1940.763" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,1940.5 597.677,1946.75 597.15,1935.422" fill="#5b21b6"/>
+<path d="M400 2374.5 C452 2374 426 2374 479 2375" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M531 2375 C580.71 2374.062 560.923 2374.004 601.181 2374.413" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="610,2374.5 597.344,2380.044 597.457,2368.704" fill="#5b21b6"/>
+<path d="M1010 905.401 C1101.985 905.013 1104.904 1249.074 1018.758 1270.551" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="1010,1271.599 1021.444,1263.857 1023.384,1275.029" fill="#1e40af"/>
+<path d="M810 1145 C810 1193.88 810 1196.813 810 1240.179" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="810,1249 804.33,1236.4 815.67,1236.4" fill="#1e40af"/>
+<path d="M810 1362 C810 1406.864 810 1409.795 810 1449.179" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="810,1458 804.33,1445.4 815.67,1445.4" fill="#1e40af"/>
+<path d="M810 1571 C810 1612.839 810 1614.049 810 1650.179" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="810,1659 804.33,1646.4 815.67,1646.4" fill="#1e40af"/>
+<path d="M1010 1514.5 C1101.992 1514.016 1104.905 1886.259 1018.738 1910.194" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="1010,1911.399 1021.273,1903.41 1023.456,1914.537" fill="#1e40af"/>
+<path d="M810 2101 C810 2048.106 810 2045.172 810 1997.821" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="810,1989 815.67,2001.6 804.33,2001.6" fill="#1e40af"/>
+<path d="M1220 871.5 C1168 872 1235 855 1182 855" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M1048 855 C998.501 855 1053.672 840.172 1018.816 837.886" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="1010,837.599 1022.842,832.502 1022.332,843.83" fill="#5b21b6"/>
+<path d="M1220 1305.5 C1168 1306 1214 1322 1161 1322" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M1069 1322 C1019.385 1322 1056.527 1336.898 1018.816 1339.129" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="1010,1339.401 1022.352,1333.21 1022.826,1344.54" fill="#92400e"/>
+<path d="M1220 1684.799 C1168 1685 1198 1704 1145 1704" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M1086 1704 C1035.371 1704 1058.582 1721.581 1018.82 1723.364" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="1010,1723.5 1022.442,1717.491 1022.749,1728.827" fill="#5b21b6"/>
+<path d="M1220 1762.201 C1168 1762 1115 1793 1115 1853" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M1115 1879 C1115 1935.609 1067.822 1966.403 1018.817 1969.368" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="1010,1969.601 1022.357,1963.419 1022.822,1974.75" fill="#5b21b6"/>
+<path d="M1420 1571 C1420 1612.839 1420 1614.049 1420 1650.179" fill="none" stroke="#166534" stroke-width="2.2"/>
+<polygon points="1420,1659 1414.33,1646.4 1425.67,1646.4" fill="#166534"/>
+<path d="M1420 1788 C1420 1829.839 1420 1831.049 1420 1867.179" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="1420,1876 1414.33,1863.4 1425.67,1863.4" fill="#5b21b6"/>
+<path d="M1420 2005 C1420 2049.864 1420 2052.795 1420 2092.179" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="1420,2101 1414.33,2088.4 1425.67,2088.4" fill="#92400e"/>
+<path d="M1620 905.401 C1849.037 905.005 1851.962 1525.833 2076.186 1541.689" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="2085,1541.998 2072.132,1547.03 2072.7,1535.704" fill="#5b21b6"/>
+<path d="M1620 1088.5 C1849.037 1088.006 1851.962 1583.107 2076.186 1595.754" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="2085,1596.001 2072.183,1601.162 2072.637,1589.832" fill="#92400e"/>
+<path d="M1620 1305.5 C1849.037 1305.994 1851.962 1641.269 2076.186 1649.832" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="2085,1649.999 2072.251,1655.326 2072.558,1643.99" fill="#92400e"/>
+<path d="M1620 2157.5 C1849.037 2157.994 1851.962 1715.523 2076.186 1704.222" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="2085,1704.002 2072.611,1710.118 2072.205,1698.786" fill="#5b21b6"/>
+<path d="M2184.997 1758 C2185 2090 1962 2315 1902 2315" fill="none" stroke="#334155" stroke-width="2.2"/>
+<path d="M1790 2315 C1730.531 2315 1348.842 2372.96 1018.828 2374.473" fill="none" stroke="#334155" stroke-width="2.2"/>
+<polygon points="1010,2374.5 1022.579,2368.783 1022.621,2380.123" fill="#334155"/>
+<path d="M2485.003 1758 C2485 2001 2258 2171 2257.5 2231" fill="none" stroke="#334155" stroke-width="2.2"/>
+<path d="M2257.5 2257 C2257.994 2316.271 2035.505 2481.911 2030.1 2720.178" fill="none" stroke="#334155" stroke-width="2.2"/>
+<polygon points="2030,2729 2024.535,2716.31 2035.873,2716.493" fill="#334155"/>
+<path d="M2585 1541.998 C2815.01 1542 2817.962 1181.435 3041.182 1172.662" fill="none" stroke="#334155" stroke-width="2.2"/>
+<polygon points="3050,1172.5 3037.559,1178.511 3037.25,1167.175" fill="#334155"/>
+<path d="M2585 1623 C2815.01 1623 2817.962 2070.295 3041.182 2082.256" fill="none" stroke="#334155" stroke-width="2.2"/>
+<polygon points="3050,2082.5 3037.19,2087.679 3037.628,2076.348" fill="#334155"/>
+<path d="M2585 1704.002 C2815.017 1704 2817.962 2977.749 3041.203 3010.844" fill="none" stroke="#334155" stroke-width="2.2"/>
+<polygon points="3050,3011.5 3036.873,3015.813 3038.067,3004.536" fill="#334155"/>
+<path d="M1620 214.5 C1672 214 1640 214 1692 215" fill="none" stroke="#9d174d" stroke-width="2.2"/>
+<path d="M1757 215 C1806.683 214.063 1781.673 214.004 1821.181 214.824" fill="none" stroke="#9d174d" stroke-width="2.2"/>
+<polygon points="1830,215 1817.288,220.414 1817.517,209.076" fill="#9d174d"/>
+<path d="M2030 288 C2030 334.873 2030 337.804 2030 379.18" fill="none" stroke="#9d174d" stroke-width="2.2"/>
+<polygon points="2030,388 2024.33,375.4 2035.67,375.4" fill="#9d174d"/>
+<path d="M1580.001 815 C1580 711 1580 692 1580.5 632" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M1580.5 606 C1580.04 550.85 1580.003 563.29 1580.001 533.821" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="1580.001,525 1585.672,537.6 1574.332,537.6" fill="#5b21b6"/>
+<path d="M1620 837.599 C1978 838 2210 645 2270 645" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M2401 645 C2459.514 645 2688.188 455.167 3041.176 452.039" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="3050,452 3037.436,457.75 3037.364,446.41" fill="#5b21b6"/>
+<path d="M3249.998 299.82 C3249.986 310.306 3249.916 303.705 3249.5 322" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="3250,291 3255.662,303.604 3244.322,303.596" fill="#92400e"/>
+<path d="M3249.5 348 C3249.916 366.295 3249.986 359.694 3249.998 370.18" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="3250,379 3244.322,366.404 3255.662,366.396" fill="#92400e"/>
+<path d="M3450 408.199 C3551.978 408.006 3554.913 225.006 3651.191 214.931" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="3660,214.5 3647.841,221.063 3647.024,209.752" fill="#92400e"/>
+<path d="M4060 214.5 C4112 214 4074 214 4126 215" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M4203 215 C4252.653 214.063 4222.436 214.004 4261.181 214.411" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4270,214.5 4257.343,220.041 4257.459,208.702" fill="#92400e"/>
+<path d="M3450 495.801 C3502 496 3441 474 3494 474" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M3615 474 C3665.468 474 3615.489 454.784 3651.182 452.678" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="3660,452.5 3647.606,458.607 3647.209,447.274" fill="#92400e"/>
+<path d="M4270 452 C4218 452 4277 452 4225 452" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M4106 452 C4056.457 452 4104.781 452 4068.819 452.408" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4060,452.5 4072.538,446.695 4072.66,458.034" fill="#92400e"/>
+<path d="M5080 388 C5080 360 5080 373 5080.5 346" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<path d="M5080.5 320 C5080.066 296.582 5080.009 303.255 5080.001 287.82" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<polygon points="5080,279 5085.674,291.598 5074.334,291.602" fill="#115e59"/>
+<path d="M4880 452.5 C4828 452 4864 452 4811 452" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<path d="M4738 452 C4689.275 452 4717.815 452 4678.821 452" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<polygon points="4670,452 4682.6,446.33 4682.6,457.67" fill="#115e59"/>
+<path d="M4349.998 807 C4350 736 4410 739 4410 679" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M4410 653 C4410 595.596 4464.919 595.858 4469.673 533.813" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4470,525 4474.99,537.884 4463.666,537.28" fill="#92400e"/>
+<path d="M4590.002 807 C4590 734 4696 662 4756 662" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M4915 662 C4971.595 662 5071.438 594.829 5079.482 525.803" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="5080,517 5084.604,530.027 5073.303,529.086" fill="#92400e"/>
+<path d="M3450 1138.599 C3551.985 1138.017 3554.913 887.059 3651.209 872.187" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="3660,871.5 3648.096,878.514 3646.855,867.242" fill="#1e40af"/>
+<path d="M3450 1172.5 C3551.975 1172.014 3554.913 1172 3651.182 1172" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="3660,1172 3647.4,1177.67 3647.4,1166.33" fill="#1e40af"/>
+<path d="M3450 1206.401 C3551.983 1206.012 3554.913 1466.368 3651.204 1481.33" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="3660,1482 3646.859,1486.267 3648.091,1474.995" fill="#1e40af"/>
+<path d="M4060 1438.199 C4162.014 1438.006 4164.915 903.74 4261.291 872.889" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="4270,871.5 4258.965,879.815 4256.458,868.755" fill="#5b21b6"/>
+<path d="M4060 1460.1 C4161.983 1460.003 4164.913 1188.312 4261.204 1173.158" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="4270,1172.5 4258.091,1179.505 4256.859,1168.233" fill="#5b21b6"/>
+<path d="M4060 1482 C4161.975 1482 4164.913 1482 4261.182 1481.542" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="4270,1481.5 4257.427,1487.23 4257.373,1475.89" fill="#5b21b6"/>
+<path d="M4060 1503.9 C4161.985 1503.997 4164.913 1770.036 4261.209 1785.316" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="4270,1786 4256.849,1790.237 4258.107,1778.967" fill="#5b21b6"/>
+<path d="M4060 1525.801 C4162.009 1525.994 4164.915 2013.962 4261.277 2042.498" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="4270,2043.799 4256.502,2046.751 4258.839,2035.654" fill="#5b21b6"/>
+<path d="M3860 1555 C3860 1597 3860 1584 3860.5 1625" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<path d="M3860.5 1651 C3860.039 1689.747 3860.003 1681.684 3860 1713.179" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="3860,1722 3854.331,1709.4 3865.671,1709.4" fill="#5b21b6"/>
+<path d="M3450 2048.599 C3655 2048 3741 2084 3801 2085" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<path d="M3919 2085 C3978.132 2084.014 4062.517 2119.937 4261.178 2121.169" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="4270,2121.201 4257.374,2126.811 4257.427,2115.472" fill="#1e40af"/>
+<path d="M3450 2116.401 C3502 2116 3555 2172 3554.5 2232" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<path d="M3554.5 2258 C3554.972 2314.612 3602.183 2368.554 3651.193 2374.045" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="3660,2374.5 3647,2379.181 3647.875,2367.875" fill="#1e40af"/>
+<path d="M4670 1133.799 C4722 1134 4775 1076 4774.5 1016" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<path d="M4774.5 990 C4774.972 933.384 4822.189 878.548 4871.202 872.123" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<polygon points="4880,871.5 4868.003,878.354 4866.914,867.066" fill="#115e59"/>
+<path d="M4670 1172.5 C4722 1172 4688 1172 4741 1172" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<path d="M4809 1172 C4858.673 1172 4831.926 1172 4871.181 1172.412" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<polygon points="4880,1172.5 4867.343,1178.041 4867.458,1166.702" fill="#115e59"/>
+<path d="M4880 1595.799 C4778.009 1595.023 4775.086 1232.693 4678.773 1212.112" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4670,1211.201 4683.301,1207.46 4681.621,1218.674" fill="#92400e"/>
+<path d="M4880 1634.5 C4828 1634 4775 1631 4775.5 1571" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M4775.5 1545 C4775.028 1488.392 4727.825 1482.521 4678.819 1481.619" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4670,1481.5 4682.688,1476.03 4682.509,1487.368" fill="#92400e"/>
+<path d="M4880 1673.201 C4778.007 1673.006 4775.086 2022.109 4678.769 2042.839" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4670,2043.799 4681.593,2036.281 4683.315,2047.49" fill="#92400e"/>
+<path d="M4670 2082.5 C4722 2082 4676 2082 4728 2082" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<path d="M4822 2082 C4870.677 2082 4833.479 2082 4871.18 2082.41" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4880,2082.5 4867.341,2088.038 4867.46,2076.699" fill="#92400e"/>
+<path d="M4470 2147 C4470 2224.987 4470 2227.888 4470 2301.18" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4470,2310 4464.33,2297.4 4475.67,2297.4" fill="#92400e"/>
+<path d="M4670 2121.201 C4771.98 2121.006 4774.913 2323.81 4871.195 2335.293" fill="none" stroke="#92400e" stroke-width="2.2"/>
+<polygon points="4880,2335.799 4866.973,2340.403 4867.914,2329.103" fill="#92400e"/>
+<path d="M4670 2374.5 C4771.975 2374.986 4774.913 2410.842 4871.182 2413.091" fill="none" stroke="#115e59" stroke-width="2.2"/>
+<polygon points="4880,2413.201 4867.305,2418.656 4867.498,2407.317" fill="#115e59"/>
+<path d="M3250 2955 C3250 2901.162 3250 2898.175 3250 2850.821" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="3250,2842 3255.67,2854.6 3244.33,2854.6" fill="#5b21b6"/>
+<path d="M3250 3068 C3250 3116.88 3250 3119.813 3250 3163.179" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="3250,3172 3244.33,3159.4 3255.67,3159.4" fill="#5b21b6"/>
+<path d="M3450 2977.599 C3551.98 2977.017 3554.913 2796.83 3651.195 2786.007" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="3660,2785.5 3647.896,2792.163 3646.986,2780.859" fill="#5b21b6"/>
+<path d="M3450 3011.5 C3551.975 3011.014 3554.913 3011 3651.182 3011.458" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="3660,3011.5 3647.373,3017.11 3647.427,3005.77" fill="#5b21b6"/>
+<path d="M3450 3045.401 C3551.978 3045.012 3554.913 3218.562 3651.191 3228.094" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="3660,3228.5 3647.043,3233.299 3647.815,3221.985" fill="#5b21b6"/>
+<path d="M1420 2214 C1420 2469.016 1420 2471.965 1420 2720.185" fill="none" stroke="#5b21b6" stroke-width="2.2"/>
+<polygon points="1420,2729 1414.33,2716.4 1425.67,2716.4" fill="#5b21b6"/>
+<path d="M1420 2842 C1420 2886.864 1420 2889.795 1420 2929.179" fill="none" stroke="#166534" stroke-width="2.2"/>
+<polygon points="1420,2938 1414.33,2925.4 1425.67,2925.4" fill="#166534"/>
+<path d="M1620 3011 C1672 3011 1600 3011 1653 3011" fill="none" stroke="#166534" stroke-width="2.2"/>
+<path d="M1797 3011 C1846.467 3011 1787.044 3011 1821.18 3011.407" fill="none" stroke="#166534" stroke-width="2.2"/>
+<polygon points="1830,3011.5 1817.338,3017.03 1817.464,3005.691" fill="#166534"/>
+<path d="M1420 3084 C1420 3125.839 1420 3127.049 1420 3163.179" fill="none" stroke="#166534" stroke-width="2.2"/>
+<polygon points="1420,3172 1414.33,3159.4 1425.67,3159.4" fill="#166534"/>
+<path d="M2030 2842 C2030 2868 2030 2855 2030.5 2881" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<path d="M2030.5 2907 C2030.066 2929.55 2030.009 2922.763 2030.001 2938.18" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="2030,2947 2024.334,2934.398 2035.674,2934.402" fill="#1e40af"/>
+<path d="M2440 2785.5 C2388 2786 2420 2786 2368 2786" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<path d="M2302 2786 C2253.256 2786 2278.322 2786 2238.82 2785.588" fill="none" stroke="#1e40af" stroke-width="2.2"/>
+<polygon points="2230,2785.5 2242.657,2779.958 2242.542,2791.298" fill="#1e40af"/>
+</svg>

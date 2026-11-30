@@ -1,0 +1,991 @@
+fastchart 1
+# built by kit/fc.py from travellers.html. Edit the HTML and rebuild: hand edits here are lost.
+box id=1 x=0 y=0 w=7480 h=16322.13 fill=#fafaf7 bw=0 lock=1
+box id=2 x=90 y=79.3 w=7300 h=173.4 fill=#00000000 color=#1c1917 size=170 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="Through the Eyes of Travellers: three outsiders, three ways of seeing"
+box id=3 x=90 y=269.39 w=6000 h=100 fill=#00000000 color=#57534e size=40 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="NCERT Class 12, Themes in Indian History Part II, theme 5 (c. tenth to seventeenth century), reprint 2026-27, pp. 115-139. Read DOWN a column to follow one traveller: who he was, why he wrote, how he made sense of India, what he saw, what historians make of it. Read ACROSS a row to\ncompare them: the black boxes between the columns are the comparisons the 8-mark answers ask for. Each traveller's exam questions sit at the foot of his column."
+box id=4 x=90 y=403.39 w=1805.5 h=102.19 fill=#ede9fe radius=16 bw=0 group=1
+box id=5 x=110 y=455.79 w=1765.5 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=1 text="Numbered as printed (Source 1 to 16). The 4-mark source question is set from these; NCERT's own question for each is printed at its end."
+box id=6 x=110 y=417.39 w=1765.5 h=39 fill=#00000000 color=#6d28d9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=1 text="Purple = NCERT Source box"
+box id=7 x=1921.5 y=403.39 w=1805.5 h=102.19 fill=#dbeafe radius=16 bw=0 group=2
+box id=8 x=1941.5 y=455.79 w=1765.5 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=2 text="The chapter's side boxes. Green = NCERT pictures, with the Fig. number and the book's question."
+box id=9 x=1941.5 y=417.39 w=1765.5 h=39 fill=#00000000 color=#1d4ed8 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=2 text="Blue = other NCERT box"
+box id=10 x=3753 y=403.39 w=1805.5 h=102.19 fill=#ffffff radius=16 bw=2 border=#d6d3d1 group=3
+box id=11 x=3775 y=457.79 w=1761.5 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=3 text="Codes: A = Al-Biruni, B = Ibn Battuta, C = Bernier, G = all travellers, X = a comparison. The exam answers use them."
+box id=12 x=3775 y=419.39 w=1761.5 h=39 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=3 text="White = what the chapter states"
+box id=13 x=5584.5 y=403.39 w=1805.5 h=102.19 fill=#fef3c7 radius=16 bw=0 group=4
+box id=14 x=5604.5 y=455.79 w=1765.5 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=4 text="Red also marks what the travellers missed. Slate = later European thinkers who built on Bernier."
+box id=15 x=5604.5 y=417.39 w=1765.5 h=39 fill=#00000000 color=#92400e size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=4 text="Yellow = historians use it · Red = historians correct it"
+box id=16 x=90 y=530.68 w=7300 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]READ THE ARROWS[/b][/color][/size] · grey: his own words or a picture prove the point · orange: one step of a traveller's story leads to the next (background, aim, method, what he saw) · thick black: this traveller's side of a comparison · green: historians build on it · red dashed: historians correct it, or the traveller missed it · slate: later thinkers built on Bernier · within a column, left and right only keep the arrows short"
+box id=17 x=90 y=652.38 w=7300 h=864 fill=#a8a29e bw=0 lock=1
+box id=18 x=90 y=656.38 w=7300 h=860 fill=#fafaf7 bw=0
+box id=19 x=90 y=686.38 w=640 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Dates"
+box id=20 x=90 y=816.38 w=640 h=234 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="To scale, 7.5 px a year. Above the axis:\nthe three travellers and their key years.\nBelow: other travellers named in the\nNCERT Timeline (p.137) and the text.\nEach column of the chart sits under its\ntraveller's century."
+box id=21 x=810 y=1086.38 w=6580 h=40 fill=#1c1917 radius=6 bw=0 group=5
+box id=22 x=1505 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1000"
+box id=23 x=2255 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1100"
+box id=24 x=3005 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1200"
+box id=25 x=3755 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1300"
+box id=26 x=4505 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1400"
+box id=27 x=5255 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1500"
+box id=28 x=6005 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1600"
+box id=29 x=6755 y=1091.98 w=80 h=28.8 fill=#00000000 color=#fafaf9 size=24 bold=1 valign=top bw=0 pad=0 wrap=0 lh=1.2 group=5 text="1700"
+box id=30 x=1342.5 y=1016.38 w=562.5 h=64 fill=#0f766e radius=10 bw=0 group=6
+box id=31 x=1356.5 y=1027.07 w=534.5 h=40.8 fill=#00000000 color=#ffffff size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=6 text="AL-BIRUNI 973-1048"
+box id=32 x=3825 y=1016.38 w=547.5 h=64 fill=#c2410c radius=10 bw=0 group=7
+box id=33 x=3839 y=1027.07 w=519.5 h=40.8 fill=#00000000 color=#ffffff size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=7 text="IBN BATTUTA 1304-77"
+box id=34 x=6195 y=1016.38 w=510 h=64 fill=#4338ca radius=10 bw=0 group=8
+box id=35 x=6209 y=1027.07 w=482 h=40.8 fill=#00000000 color=#ffffff size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=8 text="BERNIER 1620-88"
+box id=36 x=1342.5 y=706.38 w=3 h=310 fill=#1c1917 bw=0
+box id=37 x=1342.5 y=706.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=9
+box id=38 x=1355.5 y=740.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=9 text="born in Khwarizm (present-day\nUzbekistan)"
+box id=39 x=1355.5 y=714.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=9 text="973"
+box id=40 x=1672.5 y=816.38 w=3 h=200 fill=#1c1917 bw=0
+box id=41 x=1672.5 y=816.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=10
+box id=42 x=1685.5 y=850.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=10 text="Sultan Mahmud takes him to\nGhazni as a hostage"
+box id=43 x=1685.5 y=824.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=10 text="1017"
+box id=44 x=4042.5 y=706.38 w=3 h=310 fill=#1c1917 bw=0
+box id=45 x=4042.5 y=706.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=11
+box id=46 x=4055.5 y=740.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=11 text="sets off for India · reaches Sind,\nthen Delhi: qazi"
+box id=47 x=4055.5 y=714.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=11 text="1332-33 · 1333"
+box id=48 x=4110 y=806.38 w=3 h=210 fill=#1c1917 bw=0
+box id=49 x=4110 y=806.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=12
+box id=50 x=4123 y=840.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=12 text="sent to China as the Sultan's\nenvoy"
+box id=51 x=4123 y=814.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=12 text="1342"
+box id=52 x=4200 y=906.38 w=3 h=110 fill=#1c1917 bw=0
+box id=53 x=4200 y=906.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=13
+box id=54 x=4213 y=940.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=13 text="decides to return · back home,\nabout 30 years after setting out"
+box id=55 x=4213 y=914.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=13 text="1347 · 1354"
+box id=56 x=6465 y=706.38 w=3 h=310 fill=#1c1917 bw=0
+box id=57 x=6465 y=706.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=14
+box id=58 x=6478 y=740.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=14 text="twelve years in India: Dara\nShukoh, then Danishmand Khan"
+box id=59 x=6478 y=714.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=14 text="1656-68"
+box id=60 x=6570 y=806.38 w=3 h=210 fill=#1c1917 bw=0
+box id=61 x=6570 y=806.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=15
+box id=62 x=6583 y=840.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=15 text="published in France; in 5 years in\nEnglish, Dutch, German, Italian"
+box id=63 x=6583 y=814.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=15 text="1670-71"
+box id=64 x=6675 y=906.38 w=3 h=110 fill=#1c1917 bw=0
+box id=65 x=6675 y=906.38 w=320 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=16
+box id=66 x=6688 y=940.14 w=294 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=16 text="three English reprints; eight\nFrench ones 1670-1725"
+box id=67 x=6688 y=914.18 w=294 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=16 text="by 1684"
+box id=68 x=810 y=1126.38 w=3 h=20 fill=#334155 bw=0
+box id=69 x=810 y=1146.38 w=250 h=151.78 fill=#e2e8f0 radius=10 bw=0 group=17
+box id=70 x=821 y=1204.54 w=228 h=85 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=17 text="from then, Sanskrit\nastronomy, maths and\nmedicine translated into\nArabic"
+box id=71 x=821 y=1152.18 w=228 h=52.8 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=17 text="8th century (off\nthe scale)"
+box id=72 x=3450 y=1126.38 w=3 h=20 fill=#334155 bw=0
+box id=73 x=3450 y=1146.38 w=250 h=104.14 fill=#e2e8f0 radius=10 bw=0 group=18
+box id=74 x=3461 y=1178.14 w=228 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=18 text="Marco Polo, Italy: China\nand India; often compared\nwith Ibn Battuta"
+box id=75 x=3461 y=1152.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=18 text="1254-1323"
+box id=76 x=4545 y=1126.38 w=3 h=135 fill=#334155 bw=0
+box id=77 x=4545 y=1261.38 w=250 h=104.14 fill=#e2e8f0 radius=10 bw=0 group=19
+box id=78 x=4556 y=1293.14 w=228 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=19 text="Persian travelogues by\nvisitors to India; Indians\nabroad write too"
+box id=79 x=4556 y=1267.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=19 text="1400-1800"
+box id=80 x=4642.5 y=1126.38 w=3 h=20 fill=#334155 bw=0
+box id=81 x=4642.5 y=1146.38 w=250 h=104.14 fill=#e2e8f0 radius=10 bw=0 group=20
+box id=82 x=4653.5 y=1178.14 w=228 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=20 text="Abdur Razzaq\nSamarqandi, Samarqand:\nsouth India in the 1440s"
+box id=83 x=4653.5 y=1152.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=20 text="1413-82"
+box id=84 x=5040 y=1126.38 w=3 h=135 fill=#334155 bw=0
+box id=85 x=5040 y=1261.38 w=250 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=21
+box id=86 x=5051 y=1293.14 w=228 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=21 text="Afanasii Nikitin, Russia:\nyears spent in India"
+box id=87 x=5051 y=1267.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=21 text="1466-72"
+box id=88 x=5295 y=1126.38 w=3 h=20 fill=#334155 bw=0
+box id=89 x=5295 y=1146.38 w=250 h=104.14 fill=#e2e8f0 radius=10 bw=0 group=22
+box id=90 x=5306 y=1178.14 w=228 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=22 text="the Portuguese arrive;\nDuarte Barbosa visits\n1518"
+box id=91 x=5306 y=1152.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=22 text="about 1500"
+box id=92 x=5565 y=1126.38 w=3 h=135 fill=#334155 bw=0
+box id=93 x=5565 y=1261.38 w=250 h=61.64 fill=#e2e8f0 radius=10 bw=0 group=23
+box id=94 x=5576 y=1293.14 w=228 h=21.25 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=23 text="Antonio Monserrate, Spain"
+box id=95 x=5576 y=1267.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=23 text="1536-1600"
+box id=96 x=5760 y=1126.38 w=3 h=20 fill=#334155 bw=0
+box id=97 x=5760 y=1146.38 w=250 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=24
+box id=98 x=5771 y=1178.14 w=228 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=24 text="Seydi Ali Reis, Turkey: year\nof death"
+box id=99 x=5771 y=1152.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=24 text="1562"
+box id=100 x=6045 y=1126.38 w=3 h=250 fill=#334155 bw=0
+box id=101 x=6045 y=1376.38 w=250 h=104.14 fill=#e2e8f0 radius=10 bw=0 group=25
+box id=102 x=6056 y=1408.14 w=228 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=25 text="Peter Mundy, England ·\nafter 1600 more Dutch,\nEnglish, French"
+box id=103 x=6056 y=1382.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=25 text="1600-67"
+box id=104 x=6082.5 y=1126.38 w=3 h=135 fill=#334155 bw=0
+box id=105 x=6082.5 y=1261.38 w=250 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=26
+box id=106 x=6093.5 y=1293.14 w=228 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=26 text="Jean-Baptiste Tavernier,\nFrance: at least six visits"
+box id=107 x=6093.5 y=1267.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=26 text="1605-89"
+box id=108 x=6240 y=1126.38 w=3 h=20 fill=#334155 bw=0
+box id=109 x=6240 y=1146.38 w=250 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=27
+box id=110 x=6251 y=1178.14 w=228 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=27 text="Mahmud Wali Balkhi,\nBalkh: years spent in India"
+box id=111 x=6251 y=1152.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=27 text="1626-31"
+box id=112 x=7095 y=1126.38 w=3 h=135 fill=#334155 bw=0
+box id=113 x=7095 y=1261.38 w=250 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=28
+box id=114 x=7106 y=1293.14 w=228 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=28 text="Shaikh Ali Hazin in north\nIndia"
+box id=115 x=7106 y=1267.18 w=228 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=28 text="1740s"
+box id=116 x=7170 y=1126.38 w=3 h=20 fill=#334155 bw=0
+box id=117 x=7170 y=1146.38 w=220 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=29
+box id=118 x=7181 y=1178.14 w=198 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=29 text="Itisamuddin, Abu Talib\nin Europe"
+box id=119 x=7181 y=1152.18 w=198 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=29 text="after 1750"
+box id=120 x=90 y=1596.38 w=7300 h=430 fill=#a8a29e bw=0 lock=1
+box id=121 x=90 y=1600.38 w=7300 h=426 fill=#fafaf7 bw=0
+box id=122 x=90 y=1630.38 w=640 h=220 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="All of\nthem"
+box id=123 x=90 y=1870.38 w=640 h=156 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="What the chapter says about every\ntraveller: its opening and closing\nargument (pp.115-116, 136), and who\nelse wrote."
+box id=124 x=810 y=1725.42 w=880 h=205.91 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=30
+box id=125 x=830 y=1739.42 w=840 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=30 text="[size=24][color=#1c1917]G1[/color][/size] · p.116"
+box id=126 x=830 y=1770.34 w=840 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=30 text="Outsiders notice the everyday"
+box id=127 x=830 y=1804.98 w=840 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=30 text="Coming from vastly different social and cultural environments, travellers were\noften more attentive to everyday activities and practices that indigenous writers\ntook for granted as routine, not worth recording. \"It is this difference in perspective\nthat makes the accounts of travellers interesting.\""
+box id=128 x=1950 y=1711.83 w=880 h=233.09 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=31
+box id=129 x=1970 y=1725.83 w=840 h=30 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=31 text="[size=24][color=#1c1917]G2[/color][/size] · THE CONCLUSION · p.136"
+box id=130 x=1970 y=1756.75 w=840 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=31 text="But they saw through their own contexts"
+box id=131 x=1970 y=1791.38 w=840 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=31 text="Their accounts give \"a tantalising glimpse\" of the lives of men and women, but\ntheir observations were often shaped by the contexts from which they came, and\nthere were many aspects of social life they did not notice. Still relatively unknown:\nwhat men (and possibly women) from the subcontinent who travelled abroad saw\nand heard."
+box id=132 x=3090 y=1711.83 w=880 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=32
+box id=133 x=3110 y=1725.83 w=840 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=32 text="[size=24][color=#1c1917]G3[/color][/size] · p.115"
+box id=134 x=3110 y=1756.75 w=840 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=32 text="Who travelled, and who wrote it down"
+box id=135 x=3110 y=1791.38 w=840 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=32 text="Women and men travelled in search of work, to escape natural disasters, as\ntraders, merchants, soldiers, priests, pilgrims, or for adventure. Many tried to\nadapt to what was different; \"others, somewhat exceptional\", noted it carefully,\nrecording what they found unusual or remarkable. We have practically no accounts\nof travel left by women, though we know that they travelled."
+box id=136 x=4230 y=1724.97 w=880 h=206.81 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=33
+box id=137 x=4250 y=1738.97 w=840 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=33 text="[size=24][color=#1c1917]G6[/color][/size] · FIG. 5.5, 5.13, 5.14"
+box id=138 x=4250 y=1769.89 w=840 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=33 text="Pictures of travellers"
+box id=139 x=4250 y=1804.53 w=840 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=33 text="5.5 (p.121): an 18th-century painting of travellers gathered around a campfire.\n5.13 (p.136): a sculpted panel from Mathura depicting travellers. 5.14 (p.139): a\npainting of travellers at rest."
+box id=140 x=4250 y=1892.64 w=840 h=22.1 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=33 text="NCERT asks (Fig. 5.13): What are the various modes of transport that are shown?"
+box id=141 x=5370 y=1698.23 w=880 h=260.28 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=34
+box id=142 x=5390 y=1712.23 w=840 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=34 text="[size=24][color=#1c1917]G4[/color][/size] · p.115"
+box id=143 x=5390 y=1743.15 w=840 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=34 text="Accounts differ in what they look at"
+box id=144 x=5390 y=1777.79 w=840 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=34 text="Some deal with affairs of the court, others with religion, or architecture and\nmonuments: one of the most important descriptions of Vijayanagara in the 15th\ncentury comes from Abdur Razzaq Samarqandi, a diplomat from Herat. Some\ntravellers did not go to distant lands: in the Mughal Empire administrators\nsometimes travelled within the empire and recorded their observations; some\nlooked at the popular customs, folklore and traditions of their own land."
+box id=145 x=6510 y=1711.83 w=880 h=233.09 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=35
+box id=146 x=6530 y=1725.83 w=840 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=35 text="[size=24][color=#1c1917]G5[/color][/size] · BLUE BOX · p.129"
+box id=147 x=6530 y=1756.75 w=840 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=35 text="A strange nation?"
+box id=148 x=6530 y=1791.38 w=840 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=35 text="Abdur Razzaq's travelogue (1440s) is \"an interesting mixture of emotions and\nperceptions\". He disliked the port of Calicut (Kozhikode), peopled by \"a people the\nlikes of whom I had never imagined\": \"a strange nation\". Near Mangalore he\nadmired a temple (\"idol-house\") covered with cast bronze, with a gold statue\nwhose eyes were two red rubies: \"What craft and artisanship!\""
+box id=149 x=730 y=2106.38 w=1620 h=170 fill=#00000000 color=#1c1917 size=170 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Al-Biruni"
+box id=150 x=730 y=2288.13 w=1620 h=75 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="11th century · 973-1048 · from Khwarizm (present-day Uzbekistan) · Kitab-ul-Hind, in Arabic · a scholar\nwho read India through Sanskrit books"
+box id=151 x=3210 y=2106.38 w=1620 h=170 fill=#00000000 color=#1c1917 size=170 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Ibn Battuta"
+box id=152 x=3210 y=2288.13 w=1620 h=75 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="14th century · 1304-77 · from Tangier, Morocco, north-western Africa · the Rihla, in Arabic · a globe-trotter\nexcited by the unfamiliar"
+box id=153 x=5690 y=2106.38 w=1620 h=170 fill=#00000000 color=#1c1917 size=170 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="François Bernier"
+box id=154 x=5690 y=2288.13 w=1620 h=75 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="17th century · 1620-88 · from France · Travels in the Mughal Empire · a doctor who measured India against\nEurope"
+box id=155 x=90 y=2443.38 w=7300 h=391 fill=#a8a29e bw=0 lock=1
+box id=156 x=90 y=2447.38 w=7300 h=387 fill=#fafaf7 bw=0
+box id=157 x=90 y=2477.38 w=640 h=220 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="At a\nglance"
+box id=158 x=90 y=2717.38 w=640 h=117 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Each traveller in five lines, one per row\nbelow: read across for the three-way\ncomparison, then down for the evidence."
+box id=159 x=810 y=2527.33 w=1620 h=257.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=36
+box id=160 x=830 y=2541.33 w=1580 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=36 text="[size=24][color=#1c1917]AT A GLANCE[/color][/size] · AL-BIRUNI"
+box id=161 x=830 y=2572.25 w=1580 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=36 text="The scholar who read India through Sanskrit books"
+box id=162 x=830 y=2606.88 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="[b]1 Came[/b] · taken to Ghazni as a hostage (1017); years among Brahmana scholars, learning Sanskrit."
+box id=163 x=830 y=2640.07 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="[b]2 Wrote[/b] · the Kitab-ul-Hind, in Arabic, 80 chapters: a help for those who would discuss religion with the Hindus."
+box id=164 x=830 y=2673.26 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="[b]3 Method[/b] · named three barriers; leaned on Brahmanas' books; question, description, comparison."
+box id=165 x=830 y=2706.45 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="[b]4 Saw[/b] · caste through Sanskrit texts; compared it with Persia; rejected pollution."
+box id=166 x=830 y=2739.63 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="[b]Historians[/b] · a normative picture: real life was less rigid. Nothing from him in rows 5-6."
+box id=167 x=3290 y=2527.33 w=1620 h=257.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=37
+box id=168 x=3310 y=2541.33 w=1580 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=37 text="[size=24][color=#1c1917]AT A GLANCE[/color][/size] · IBN BATTUTA"
+box id=169 x=3310 y=2572.25 w=1580 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=37 text="The globe-trotter who highlighted the unfamiliar"
+box id=170 x=3310 y=2606.88 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=37 text="[b]1 Came[/b] · by choice, from Tangier; qazi of Delhi under Muhammad bin Tughlaq; envoy to China (1342)."
+box id=171 x=3310 y=2640.07 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=37 text="[b]2 Wrote[/b] · the Rihla, dictated on his ruler's order: \"curious particulars\" to educate and entertain."
+box id=172 x=3310 y=2673.26 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=37 text="[b]3 Method[/b] · highlighted the unfamiliar; likened coconut and paan to other things: date-palm, head, grape-vine, nutmeg."
+box id=173 x=3310 y=2706.45 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=37 text="[b]4-6 Saw[/b] · slaves sold and gifted; two crops a year; great cities, bazaars, trade, the postal system."
+box id=174 x=3310 y=2739.63 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=37 text="[b]Historians[/b] · use him for urban life; he took inequality as natural."
+box id=175 x=5770 y=2527.33 w=1620 h=257.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=38
+box id=176 x=5790 y=2541.33 w=1580 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=38 text="[size=24][color=#1c1917]AT A GLANCE[/color][/size] · FRANÇOIS BERNIER"
+box id=177 x=5790 y=2572.25 w=1580 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=38 text="The doctor who measured India against Europe"
+box id=178 x=5790 y=2606.88 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=38 text="[b]1 Came[/b] · for opportunity; physician to Dara Shukoh; in India 1656-68."
+box id=179 x=5790 y=2640.07 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=38 text="[b]2 Wrote[/b] · Travels in the Mughal Empire, dedicated to Louis XIV; printed and reprinted across Europe."
+box id=180 x=5790 y=2673.26 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=38 text="[b]3 Method[/b] · binary opposition: India the inverse of Europe, and ranked lower."
+box id=181 x=5790 y=2706.45 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=38 text="[b]4-6 Saw[/b] · sati; crown ownership of land, ruined peasants, no middle state, camp towns, karkhanas."
+box id=182 x=5790 y=2739.63 w=1580 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=38 text="[b]Historians[/b] · oversimplified: Mughal records and the towns say otherwise. Montesquieu and Marx built on him."
+box id=183 x=90 y=2914.38 w=7300 h=2400.41 fill=#a8a29e bw=0 lock=1
+box id=184 x=90 y=2918.38 w=7300 h=2396.41 fill=#fafaf7 bw=0
+box id=185 x=90 y=2948.38 w=640 h=220 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="1 · Who\nhe was"
+box id=186 x=90 y=3188.38 w=640 h=156 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="and how he reached India. What a\ntraveller knew before he came decided\nwhat he noticed: follow the orange arrows\ndown each column."
+box id=187 x=810 y=3015.89 w=600 h=234 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=39
+box id=188 x=830 y=3029.89 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=39 text="[size=24][color=#1c1917]A6[/color][/size] · FIG. 5.2 · p.117"
+box id=189 x=830 y=3060.81 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=39 text="Solon in an Arabic manuscript"
+box id=190 x=830 y=3095.45 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=39 text="An illustration from a 13th-century Arabic manuscript\nshows the Athenian statesman and poet Solon (6th\ncentury BCE) addressing his students. \"Notice the\nclothes they are shown in.\""
+box id=191 x=830 y=3210.75 w=560 h=22.1 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=39 text="NCERT asks: Are these clothes Greek or Arabian?"
+box id=192 x=810 y=3444.78 w=600 h=260.28 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=40
+box id=193 x=830 y=3458.78 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=40 text="[size=24][color=#1c1917]A5[/color][/size] · BLUE BOX · p.116"
+box id=194 x=830 y=3489.7 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=40 text="Translating texts, sharing ideas"
+box id=195 x=830 y=3524.34 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=40 text="His expertise in several languages allowed him to\ncompare languages and translate texts. He translated\nseveral Sanskrit works, including Patanjali's work on\ngrammar, into Arabic. For his Brahmana friends he\ntranslated the works of Euclid (a Greek mathematician)\ninto Sanskrit."
+box id=196 x=1830 y=3014.86 w=600 h=236.06 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=41
+box id=197 x=1850 y=3028.86 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=41 text="[size=24][color=#1c1917]A1[/color][/size] · §1.1 FROM KHWARIZM TO THE PUNJAB · p.116"
+box id=198 x=1850 y=3059.78 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=41 text="Born 973 in Khwarizm, a centre of\nlearning"
+box id=199 x=1850 y=3124.57 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=41 text="He received the best education available at the time\nand knew Syriac, Arabic, Persian, Hebrew and Sanskrit.\nHe did not know Greek, but had read Plato and other\nGreek philosophers in Arabic translations."
+box id=200 x=1830 y=3458.38 w=600 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=42
+box id=201 x=1850 y=3472.38 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=42 text="[size=24][color=#1c1917]A2[/color][/size] · p.116"
+box id=202 x=1850 y=3503.3 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=42 text="1017: carried off to Ghazni"
+box id=203 x=1850 y=3537.93 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=42 text="When Sultan Mahmud invaded Khwarizm he took\nseveral scholars and poets back to his capital, Ghazni;\nAl-Biruni was one of them. He arrived as a hostage,\ngradually came to like the city, and spent the rest of\nhis life there, until his death at the age of 70."
+box id=204 x=1830 y=3925.5 w=600 h=260.28 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=43
+box id=205 x=1850 y=3939.5 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=43 text="[size=24][color=#1c1917]A3[/color][/size] · p.116"
+box id=206 x=1850 y=3970.42 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=43 text="Why India? Not unusual in Ghazni"
+box id=207 x=1850 y=4005.06 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=43 text="Sanskrit works on astronomy, mathematics and\nmedicine had been translated into Arabic from the\neighth century onwards. When the Punjab became part\nof the Ghaznavid empire, contacts with the local\npopulation \"helped create an environment of mutual\ntrust and understanding\"."
+box id=208 x=1830 y=4360.95 w=600 h=236.06 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=44
+box id=209 x=1850 y=4374.95 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=44 text="[size=24][color=#1c1917]A4[/color][/size] · p.116"
+box id=210 x=1850 y=4405.87 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=44 text="Years among Brahmana priests and\nscholars"
+box id=211 x=1850 y=4470.67 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=44 text="He spent years in their company, learning Sanskrit and\nstudying religious and philosophical texts. His itinerary\nis not clear; it is likely that he travelled widely in the\nPunjab and parts of northern India."
+box id=212 x=2670 y=3662.2 w=380 h=341.84 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=45
+box id=213 x=2690 y=3676.2 w=340 h=30 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=45 text="[size=24][color=#fafaf9]X1[/color][/size] · COMPARE · pp.116, 118, 122"
+box id=214 x=2690 y=3707.12 w=340 h=30.16 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=45 text="Captive or volunteer"
+box id=215 x=2690 y=3741.76 w=340 h=244.8 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=45 text="Al-Biruni reached Ghazni as a\nhostage and learned about India\nthere and, it is likely, in the\nPunjab. Ibn Battuta set out by\nchoice and was lured to Delhi by\nthe Sultan's reputation as a\ngenerous patron. (Bernier, like\nmany others, came in search of\nopportunities.)"
+box id=216 x=3290 y=3016.34 w=600 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=46
+box id=217 x=3310 y=3030.34 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=46 text="[size=24][color=#1c1917]B4[/color][/size] · p.118"
+box id=218 x=3310 y=3061.26 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=46 text="A family of experts in Islamic law"
+box id=219 x=3310 y=3095.9 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=46 text="Born in Tangier into one of the most respectable and\neducated families, known for their expertise in Islamic\nreligious law, the shari'a. True to family tradition, he\nreceived literary and scholastic education when quite\nyoung."
+box id=220 x=3290 y=3444.78 w=600 h=260.28 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=47
+box id=221 x=3310 y=3458.78 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=47 text="[size=24][color=#1c1917]B5[/color][/size] · §2.1 AN EARLY GLOBE-TROTTER · p.118"
+box id=222 x=3310 y=3489.7 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=47 text="Experience over books"
+box id=223 x=3310 y=3524.34 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=47 text="Unlike most members of his class, he held experience\ngained through travel to be a more important source of\nknowledge than books. Before India he had made\npilgrimage trips to Mecca and travelled in Syria, Iraq,\nPersia, Yemen, Oman and trading ports on the coast of\nEast Africa."
+box id=224 x=3290 y=3911.91 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=48
+box id=225 x=3310 y=3925.91 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=48 text="[size=24][color=#1c1917]B6[/color][/size] · p.118"
+box id=226 x=3310 y=3956.83 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=48 text="1333: Sind, then Delhi"
+box id=227 x=3310 y=3991.46 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=48 text="Travelling overland through Central Asia he reached\nSind in 1333 and, lured by Sultan Muhammad bin\nTughlaq's reputation as a generous patron of arts and\nletters, went to Delhi via Multan and Uch. The Sultan,\nimpressed by his scholarship, made him qazi (judge) of\nDelhi for several years; he fell out of favour and was\nthrown into prison, then restored."
+box id=228 x=3290 y=4348.84 w=600 h=260.28 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=49
+box id=229 x=3310 y=4362.84 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=49 text="[size=24][color=#1c1917]B7[/color][/size] · pp.118-119"
+box id=230 x=3310 y=4393.76 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=49 text="1342: the Sultan's envoy to China"
+box id=231 x=3310 y=4428.4 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=49 text="Ordered to China as envoy to the Mongol ruler: to the\nMalabar coast through central India, the Maldives (18\nmonths as qazi), Sri Lanka, Malabar and the Maldives\nagain, Bengal and Assam, by ship to Sumatra, then\nZaytun (now Quanzhou) and as far as Beijing. In 1347\nhe decided to return home."
+box id=232 x=3290 y=4866.81 w=600 h=260.28 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=50
+box id=233 x=3310 y=4880.81 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=50 text="[size=24][color=#1c1917]B8[/color][/size] · pp.119-120"
+box id=234 x=3310 y=4911.73 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=50 text="Travel was slow and dangerous"
+box id=235 x=3310 y=4946.37 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=50 text="Multan to Delhi took forty days; Sind to Delhi about\nfifty; Daulatabad to Delhi forty; Gwalior to Delhi ten.\nRobbers attacked him several times. He preferred a\ncaravan, but on the way from Multan to Delhi his\ncaravan was attacked: many died, and the survivors,\nincluding him, were severely wounded."
+box id=236 x=4310 y=3387.41 w=600 h=375.03 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=51
+box id=237 x=4330 y=3401.41 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=51 text="[size=24][color=#1c1917]B1[/color][/size] · SOURCE 2 · PURPLE BOX · p.118"
+box id=238 x=4330 y=3432.33 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=51 text="The bird leaves its nest"
+box id=239 x=4330 y=3466.96 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=51 text="\"My departure from Tangier, my birthplace, took place\non Thursday ... I set out alone, having neither fellow-\ntraveller ... nor caravan whose party I might join, but\nswayed by an overmastering impulse within me and a\ndesire long-cherished in my bosom to visit these\nillustrious sanctuaries ... and forsook my home as birds\nforsake their nests ... My age at that time was twenty-\ntwo years.\""
+box id=240 x=4330 y=3690.46 w=560 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=51 text="He returned home in 1354, about 30 years after he had\nset out."
+box id=241 x=4310 y=4679.13 w=600 h=287.47 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=52
+box id=242 x=4330 y=4693.13 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=52 text="[size=24][color=#1c1917]B2[/color][/size] · BLUE BOX · p.119"
+box id=243 x=4330 y=4724.05 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=52 text="The lonely traveller"
+box id=244 x=4330 y=4758.68 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=52 text="Robbers were not the only hazard: a traveller could feel\nhomesick, or fall ill. \"I was attacked by the fever, and I\nactually tied myself on the saddle with a turban-cloth\nin case I should fall off\". At Tunis nobody greeted him,\n\"since there was none of them I knew\"; he \"wept\nbitterly\" until one of the pilgrims came up to him with a\ngreeting."
+box id=245 x=4310 y=5036.59 w=600 h=278.19 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=53
+box id=246 x=4330 y=5050.59 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=53 text="[size=24][color=#1c1917]B3[/color][/size] · FIG. 5.3 · p.118 · FIG. 5.4 · p.119"
+box id=247 x=4330 y=5081.51 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=53 text="Pictures of the road's dangers"
+box id=248 x=4330 y=5116.15 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=53 text="5.3: robbers attacking travellers, a 16th-century\nMughal painting. 5.4: a boat carrying passengers, a\nterracotta sculpture from a temple in Bengal (c. 17th-\n18th centuries)."
+box id=249 x=4330 y=5231.45 w=560 h=66.3 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=53 text="NCERT asks: How can you distinguish the travellers from\nthe robbers? Why do you think some of the passengers\nare carrying arms?"
+box id=250 x=5770 y=2948.38 w=600 h=369.03 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=54
+box id=251 x=5790 y=2962.38 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=54 text="[size=24][color=#1c1917]C3[/color][/size] · p.122"
+box id=252 x=5790 y=2993.3 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=54 text="One European among many"
+box id=253 x=5790 y=3027.93 w=560 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=54 text="The Portuguese arrived in about 1500 and wrote\ndetailed accounts of social customs and religious\npractices; the Jesuit Roberto Nobili translated Indian\ntexts into European languages; Duarte Barbosa wrote\non trade and society in south India. After 1600 came\ngrowing numbers of Dutch, English and French: the\njeweller Jean-Baptiste Tavernier (at least six visits),\nfascinated with India's trading conditions, compared\nIndia to Iran and the Ottoman empire; the Italian doctor\nManucci settled in India."
+box id=254 x=5770 y=3485.56 w=600 h=178.72 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=55
+box id=255 x=5790 y=3499.56 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=55 text="[size=24][color=#1c1917]C1[/color][/size] · §3 A DOCTOR WITH A DIFFERENCE · p.122"
+box id=256 x=5790 y=3530.48 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=55 text="Doctor, political philosopher, historian"
+box id=257 x=5790 y=3565.12 w=560 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=55 text="A Frenchman who, like many others, came to the\nMughal Empire in search of opportunities. He was in\nIndia for twelve years, from 1656 to 1668."
+box id=258 x=6790 y=3043.53 w=600 h=178.72 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=56
+box id=259 x=6810 y=3057.53 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=56 text="[size=24][color=#1c1917]C5[/color][/size] · FIG. 5.6, 5.7 · p.122"
+box id=260 x=6810 y=3088.45 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=56 text="Two Frenchmen, two costumes"
+box id=261 x=6810 y=3123.09 w=560 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=56 text="5.6: a 17th-century painting depicting Bernier in\nEuropean clothes. 5.7: a painting depicting Tavernier in\nIndian clothes."
+box id=262 x=6790 y=3458.38 w=600 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=57
+box id=263 x=6810 y=3472.38 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=57 text="[size=24][color=#1c1917]C2[/color][/size] · pp.122-123"
+box id=264 x=6810 y=3503.3 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=57 text="Close to the Mughal court"
+box id=265 x=6810 y=3537.93 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=57 text="Physician to Prince Dara Shukoh, eldest son of Emperor\nShah Jahan; later an intellectual and scientist with\nDanishmand Khan, an Armenian noble at the Mughal\ncourt. He travelled to several parts of the country, and\noften with the army."
+box id=266 x=6790 y=3832.44 w=600 h=446.41 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=58
+box id=267 x=6810 y=3846.44 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=58 text="[size=24][color=#1c1917]C4[/color][/size] · SOURCE 4 · PURPLE BOX · p.123"
+box id=268 x=6810 y=3877.36 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=58 text="Travelling with the Mughal army"
+box id=269 x=6810 y=3911.99 w=560 h=299.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=58 text="On the march to Kashmir: \"I am expected to keep two\ngood Turkoman horses, and I also take with me a\npowerful Persian camel and driver, a groom for my\nhorses, a cook and a servant to go before my horse\nwith a flask of water\". Also a tent, a carpet, a portable\nbed of canes, a pillow, a mattress, round leather table-\ncloths, napkins of dyed cloth, three small bags of\nculinary utensils, rice, sweet biscuits flavoured with\nanise, limes and sugar, and a linen bag for draining\ndahi: \"nothing being considered so refreshing in this\ncountry as lemonade and dahi.\""
+box id=270 x=6810 y=4217.61 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=58 text="NCERT asks: What are the things from Bernier's list that\nyou would take on a journey today?"
+box id=271 x=90 y=5394.78 w=7300 h=1308.28 fill=#a8a29e bw=0 lock=1
+box id=272 x=90 y=5398.78 w=7300 h=1304.28 fill=#fafaf7 bw=0
+box id=273 x=90 y=5428.78 w=640 h=220 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="2 · Why\nhe wrote"
+box id=274 x=90 y=5668.78 w=640 h=156 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="for whom, and who read it. \"Who did\nthese travellers write for? As we will see,\nthe answers vary from one instance to the\nnext.\" (p.116)"
+box id=275 x=810 y=5522.45 w=600 h=287.47 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=59
+box id=276 x=830 y=5536.45 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=59 text="[size=24][color=#1c1917]A10[/color][/size] · BLUE BOX · p.117"
+box id=277 x=830 y=5567.37 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=59 text="Hindu"
+box id=278 x=830 y=5602.01 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=59 text="From an Old Persian word, used c. 6th-5th centuries\nBCE for the region east of the river Sindhu (Indus). The\nArabs called the region \"al-Hind\" and its people \"Hindi\";\nlater the Turks called the people \"Hindu\", their land\n\"Hindustan\" and their language \"Hindavi\". None of\nthese indicated a religious identity; that sense came\nmuch later."
+box id=279 x=810 y=6041.56 w=600 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=60
+box id=280 x=830 y=6055.56 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=60 text="[size=24][color=#1c1917]A7[/color][/size] · §1.2 THE KITAB-UL-HIND · p.117"
+box id=281 x=830 y=6086.48 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=60 text="The Kitab-ul-Hind"
+box id=282 x=830 y=6121.12 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=60 text="Written in Arabic, \"simple and lucid\". A voluminous text\nin 80 chapters on religion and philosophy, festivals,\nastronomy, alchemy, manners and customs, social life,\nweights and measures, iconography, laws and\nmetrology (the science of measurement)."
+box id=283 x=810 y=6427.7 w=600 h=260.28 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=61
+box id=284 x=830 y=6441.7 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=61 text="[size=24][color=#1c1917]A13[/color][/size] · p.117"
+box id=285 x=830 y=6472.62 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=61 text="Question, description, comparison"
+box id=286 x=830 y=6507.26 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=61 text="Generally (though not always) each chapter begins\nwith a question, follows with a description based on\nSanskritic traditions, and ends with a comparison with\nother cultures. Some present-day scholars say this\n\"almost geometric structure\" owed much to his\nmathematical orientation."
+box id=287 x=1830 y=5757.66 w=600 h=256.09 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=62
+box id=288 x=1850 y=5771.66 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=62 text="[size=24][color=#1c1917]A9[/color][/size] · SOURCE 1 · PURPLE BOX · p.116"
+box id=289 x=1850 y=5802.58 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=62 text="Al-Biruni's objectives"
+box id=290 x=1850 y=5837.21 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=62 text="He described his work as \"a help to those who want to\ndiscuss religious questions with them (the Hindus), and\nas a repertory of information to those who want to\nassociate with them.\""
+box id=291 x=1850 y=5952.51 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=62 text="NCERT asks: Read Source 5 and discuss whether his work\nmet these objectives."
+box id=292 x=1830 y=6412.63 w=600 h=290.44 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=63
+box id=293 x=1850 y=6426.63 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=63 text="[size=24][color=#1c1917]A8[/color][/size] · pp.116-117"
+box id=294 x=1850 y=6457.55 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=63 text="Written for the frontier, perhaps read\nabroad"
+box id=295 x=1850 y=6522.34 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=63 text="He probably intended it for peoples living along the\nfrontiers of the subcontinent. Travel literature was\nalready an accepted part of Arabic literature, dealing\nwith lands from the Sahara to the River Volga. Few\npeople in India would have read him before 1500;\nmany outside India may have."
+box id=296 x=2670 y=5428.78 w=380 h=474.81 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=64
+box id=297 x=2690 y=5442.78 w=340 h=51.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=64 text="[size=24][color=#fafaf9]X2[/color][/size] · COMPARE · NCERT DISCUSS\np.121"
+box id=298 x=2690 y=5494.95 w=340 h=60.32 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=64 text="To inform, or to edify\nand entertain"
+box id=299 x=2690 y=5559.74 w=340 h=326.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=64 text="Al-Biruni wrote a reference work:\na help for those who would\ndiscuss religion with the Hindus\nand a repertory of information for\nthose who would associate with\nthem. Ibn Battuta dictated, on his\nruler's order, cities, rulers,\nscholars and saints, full of\n\"curious particulars\" and\n\"marvellous things\": Source 3 is\ntitled \"Education and\nentertainment\"."
+box id=300 x=3290 y=5508.86 w=600 h=314.66 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=65
+box id=301 x=3310 y=5522.86 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=65 text="[size=24][color=#1c1917]B9[/color][/size] · SOURCE 3 · PURPLE BOX · p.121"
+box id=302 x=3310 y=5553.78 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=65 text="Education and entertainment"
+box id=303 x=3310 y=5588.42 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=65 text="Ibn Juzayy, deputed to write what Ibn Battuta dictated:\nthe ruler directed that he \"should dictate an account of\nthe cities which he had seen in his travel, and of the\ninteresting events which had clung to his memory\", of\nrulers, \"their distinguished men of learning, and their\npious saints\". The narrative \"gave entertainment to the\nmind and delight to the ears and eyes, with a variety of\ncurious particulars ... and of marvellous things\"."
+box id=304 x=3290 y=5973.59 w=600 h=369.03 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=66
+box id=305 x=3310 y=5987.59 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=66 text="[size=24][color=#1c1917]B11[/color][/size] · BLUE BOX · p.121"
+box id=306 x=3310 y=6018.51 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=66 text="In the footsteps of Ibn Battuta"
+box id=307 x=3310 y=6053.15 w=560 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=66 text="Between 1400 and 1800 visitors to India wrote\ntravelogues in Persian, and Indians visiting Central\nAsia, Iran and the Ottoman empire wrote too. They\nfollowed Al-Biruni and Ibn Battuta and had sometimes\nread them: Abdur Razzaq Samarqandi (south India,\n1440s); Mahmud Wali Balkhi (1620s), who became \"a\nsort of sanyasi\" for a time; Shaikh Ali Hazin (north\nIndia, 1740s), disappointed, having expected \"a red\ncarpet treatment\". Most saw India as a land of\nwonders."
+box id=308 x=4310 y=5496.75 w=600 h=338.88 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=67
+box id=309 x=4330 y=5510.75 w=560 h=51.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=67 text="[size=24][color=#1c1917]B10[/color][/size] · §2.2 THE \"ENJOYMENT OF CURIOSITIES\" · pp.118-\n120"
+box id=310 x=4330 y=5562.92 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=67 text="The Rihla: dictated on the ruler's\norder"
+box id=311 x=4330 y=5627.71 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=67 text="When he returned to Morocco the local ruler issued\ninstructions that his stories be recorded. The Rihla,\nwritten in Arabic, gives \"extremely rich and interesting\ndetails\" of social and cultural life in the subcontinent in\nthe 14th century. \"His account is often compared with\nthat of Marco Polo\", who visited China (and also India)\nfrom Venice in the late 13th century."
+box id=312 x=5150 y=5728.38 w=380 h=314.66 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=68
+box id=313 x=5170 y=5742.38 w=340 h=30 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=68 text="[size=24][color=#fafaf9]X3[/color][/size] · COMPARE · p.123"
+box id=314 x=5170 y=5773.3 w=340 h=30.16 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=68 text="Manuscript or print"
+box id=315 x=5170 y=5807.93 w=340 h=217.6 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=68 text="Accounts in Arabic and Persian\ncirculated as manuscripts and\nwere generally not published\nbefore 1800. Bernier's were\nprinted in France in 1670-71 and\ntranslated into English, Dutch,\nGerman and Italian within five\nyears: \"in marked contrast\"."
+box id=316 x=5770 y=5534.56 w=600 h=263.25 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=69
+box id=317 x=5790 y=5548.56 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=69 text="[size=24][color=#1c1917]C6[/color][/size] · pp.122, 130"
+box id=318 x=5790 y=5579.48 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=69 text="Written to sway Europe's policy-\nmakers"
+box id=319 x=5790 y=5644.28 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=69 text="He dedicated his major writing to Louis XIV, king of\nFrance; many other works were letters to influential\nofficials and ministers. \"His idea seems to have been to\ninfluence policy-makers and the intelligentsia\" to make\nwhat he considered the \"right\" decisions."
+box id=320 x=5770 y=6041.56 w=600 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=70
+box id=321 x=5790 y=6055.56 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=70 text="[size=24][color=#1c1917]C7[/color][/size] · pp.122-123"
+box id=322 x=5790 y=6086.48 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=70 text="Printed, translated, reprinted"
+box id=323 x=5790 y=6121.12 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=70 text="Published in France in 1670-71; translated into English,\nDutch, German and Italian within five years; reprinted\neight times in French between 1670 and 1725, and\nthree times in English by 1684. His writings became\nextremely popular."
+box id=324 x=6790 y=6026.48 w=600 h=263.25 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=71
+box id=325 x=6810 y=6040.48 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=71 text="[size=24][color=#1c1917]C8[/color][/size] · BLUE BOX · p.123"
+box id=326 x=6810 y=6071.4 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=71 text="The creation and circulation of ideas\nabout India"
+box id=327 x=6810 y=6136.2 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=71 text="The printed books of European travellers helped\nproduce an image of India for Europeans. After 1750,\nIndians such as Shaikh Itisamuddin and Mirza Abu Talib\nvisited Europe, confronted this image, and tried to\ninfluence it by producing their own version."
+box id=328 x=90 y=6783.06 w=7300 h=1115 fill=#a8a29e bw=0 lock=1
+box id=329 x=90 y=6787.06 w=7300 h=1111 fill=#fafaf7 bw=0
+box id=330 x=90 y=6817.06 w=640 h=330 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="3 · How\nhe made\nsense"
+box id=331 x=90 y=7167.06 w=640 h=195 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="of an alien world. All of them compared\nwhat they saw with what they knew, but\n\"each traveller adopted distinct strategies\nto understand what they observed\"\n(p.124)."
+box id=332 x=810 y=6922.84 w=600 h=260.28 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=72
+box id=333 x=830 y=6936.84 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=72 text="[size=24][color=#1c1917]A14[/color][/size] · BLUE BOX · p.124"
+box id=334 x=830 y=6967.76 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=72 text="A language with an enormous range"
+box id=335 x=830 y=7002.4 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=72 text="\"If you want to conquer this difficulty (i.e. to learn\nSanskrit), you will not find it easy, because the\nlanguage is of an enormous range, both in words and\ninflections, something like the Arabic, calling one and\nthe same thing by various names ... and using one and\nthe same word for a variety of subjects\"."
+box id=336 x=810 y=7401.17 w=600 h=233.09 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=73
+box id=337 x=830 y=7415.17 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=73 text="[size=24][color=#1c1917]A15[/color][/size] · BLUE BOX · p.124"
+box id=338 x=830 y=7446.09 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=73 text="God knows best!"
+box id=339 x=830 y=7480.73 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=73 text="Travellers did not always believe what they were told.\nTold of a wooden idol said to have lasted 216,432\nyears, he asks: \"How, then, could wood have lasted\nsuch a length of time, and particularly in a place where\nthe air and the soil are rather wet? God knows best!\""
+box id=340 x=1830 y=6912.22 w=600 h=281.53 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=74
+box id=341 x=1850 y=6926.22 w=560 h=51.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=74 text="[size=24][color=#1c1917]A11[/color][/size] · §4.1 OVERCOMING BARRIERS TO UNDERSTANDING\n· p.124"
+box id=342 x=1850 y=6978.39 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=74 text="Three barriers to understanding"
+box id=343 x=1850 y=7013.03 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=74 text="He named them himself: (1) language: Sanskrit was so\ndifferent from Arabic and Persian that ideas and\nconcepts could not easily be translated; (2) differences\nin religious beliefs and practices; (3) the \"self-\nabsorption and consequent insularity\" of the local\npopulation."
+box id=344 x=1830 y=7358.91 w=600 h=317.63 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=75
+box id=345 x=1850 y=7372.91 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=75 text="[size=24][color=#1c1917]A12[/color][/size] · pp.124, 117"
+box id=346 x=1850 y=7403.83 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=75 text="Yet he leaned almost wholly on\nBrahmanas' books"
+box id=347 x=1850 y=7468.62 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=75 text="He depended almost exclusively on the works of\nBrahmanas, often citing the Vedas, the Puranas, the\nBhagavad Gita, the works of Patanjali and the\nManusmriti. He knew Arabic translations of Sanskrit,\nPali and Prakrit texts, from fables to astronomy and\nmedicine, but was critical of how they were written and\nwanted to improve on them."
+box id=348 x=3290 y=6873.11 w=600 h=359.75 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=76
+box id=349 x=3310 y=6887.11 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=76 text="[size=24][color=#1c1917]B12[/color][/size] · SOURCE 6 · PURPLE BOX · p.126"
+box id=350 x=3310 y=6918.03 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=76 text="Nuts like a man's head"
+box id=351 x=3310 y=6952.67 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=76 text="Coconut trees \"look exactly like date-palms\" except\nthat one bears nuts and the other dates. \"The nut of a\ncoconut tree resembles a man's head, for in it are what\nlook like two eyes and a mouth, and the inside of it\nwhen it is green looks like the brain, and attached to it\nis a fibre which looks like hair.\" Cords made from it sew\nup ships \"instead of (using) iron nails\"."
+box id=352 x=3310 y=7149.53 w=560 h=66.3 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=76 text="NCERT asks: What comparisons does he make? Are they\nappropriate? How does he convey that this fruit is\nunusual? How accurate is he?"
+box id=353 x=3290 y=7376.08 w=600 h=283.28 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=77
+box id=354 x=3310 y=7390.08 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=77 text="[size=24][color=#1c1917]B13[/color][/size] · SOURCE 7 · PURPLE BOX · p.126"
+box id=355 x=3310 y=7421 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=77 text="The paan"
+box id=356 x=3310 y=7455.63 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=77 text="\"The betel is a tree which is cultivated in the same\nmanner as the grape-vine; ... The betel has no fruit and\nis grown only for the sake of its leaves\". One first\nchews areca nut, \"like a nutmeg\", broken into pellets,\nthen the betel leaves with \"a little chalk\"."
+box id=357 x=3310 y=7598.12 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=77 text="NCERT asks: Why do you think this attracted his\nattention? What would you add?"
+box id=358 x=3290 y=7746.53 w=600 h=151.53 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=78
+box id=359 x=3310 y=7760.53 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=78 text="[size=24][color=#1c1917]B14[/color][/size] · FIG. 5.1a, 5.1b · p.115"
+box id=360 x=3310 y=7791.45 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=78 text="Paan leaves and a coconut"
+box id=361 x=3310 y=7826.09 w=560 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=78 text="\"The coconut and the paan were things that struck\nmany travellers as unusual.\""
+box id=362 x=4310 y=6817.06 w=600 h=471.84 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=79
+box id=363 x=4330 y=6831.06 w=560 h=51.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=79 text="[size=24][color=#1c1917]B15[/color][/size] · §5 THE EXCITEMENT OF THE UNFAMILIAR · pp.126,\n119"
+box id=364 x=4330 y=6883.23 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=79 text="A world of shared stories"
+box id=365 x=4330 y=6917.87 w=560 h=353.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=79 text="By the 14th century the subcontinent was part of a\nglobal network of communication from China to north-\nwest Africa and Europe. He travelled through it visiting\nsacred shrines, spending time with learned men and\nrulers, often officiating as qazi. In cosmopolitan towns\npeople speaking Arabic, Persian, Turkish and other\nlanguages shared stories of men noted for their piety,\n\"kings who could be both cruel and generous\", and the\nlives of ordinary men and women; \"anything that was\nunfamiliar was particularly highlighted\" so that the\nlistener or reader was suitably impressed. He\n\"meticulously recorded\" new cultures, peoples, beliefs\nand values."
+box id=366 x=4310 y=7386.09 w=600 h=263.25 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=80
+box id=367 x=4330 y=7400.09 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=80 text="[size=24][color=#1c1917]B16[/color][/size] · §5.1 THE COCONUT AND THE PAAN · p.126"
+box id=368 x=4330 y=7431.01 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=80 text="Coconut and paan: his \"strategies of\nrepresentation\""
+box id=369 x=4330 y=7495.81 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=80 text="\"Some of the best examples\" of how he described\nthings: two kinds of plant produce \"completely\nunfamiliar to his audience\". He likens each to\nsomething else: a date-palm, a man's head, a grape-\nvine, a nutmeg."
+box id=370 x=5150 y=6857.84 w=380 h=390.28 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=81
+box id=371 x=5170 y=6871.84 w=340 h=51.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=81 text="[size=24][color=#fafaf9]X4[/color][/size] · COMPARE · EXERCISE Q2 ·\np.130"
+box id=372 x=5170 y=6924.01 w=340 h=30.16 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=81 text="Novelty or comparison"
+box id=373 x=5170 y=6958.65 w=340 h=272 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=81 text="\"If Ibn Battuta chose to describe\neverything that impressed and\nexcited him because of its\nnovelty, François Bernier\nbelonged to a different\nintellectual tradition\": comparing\nand contrasting India with\nEurope, France in particular, and\ndwelling on situations he\nconsidered depressing."
+box id=374 x=5770 y=6909.25 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=82
+box id=375 x=5790 y=6923.25 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=82 text="[size=24][color=#1c1917]C9[/color][/size] · §6 BERNIER AND THE \"DEGENERATE\" EAST · p.130"
+box id=376 x=5790 y=6954.17 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=82 text="India as the inverse of Europe"
+box id=377 x=5790 y=6988.81 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=82 text="He constantly compared Mughal India with\ncontemporary Europe, generally emphasising the\nsuperiority of the latter. His representation works on\n\"the model of binary opposition\": India is presented as\nthe inverse of Europe, and the differences are ordered\nhierarchically, so that India appears inferior to the\nWestern world."
+box id=378 x=6790 y=6909.25 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=83
+box id=379 x=6810 y=6923.25 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=83 text="[size=24][color=#1c1917]C10[/color][/size] · §3.1 COMPARING \"EAST\" AND \"WEST\" · pp.122, 130"
+box id=380 x=6810 y=6954.17 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=83 text="Detailed, critical, and bleak"
+box id=381 x=6810 y=6988.81 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=83 text="His Travels in the Mughal Empire is marked by detailed\nobservations, critical insights and reflection, and tries\nto place Mughal history within \"some sort of a universal\nframework\". Yet in virtually every instance he\ndescribed what he saw as a bleak situation compared\nwith Europe: \"this assessment was not always\naccurate\"."
+box id=382 x=90 y=7978.06 w=7300 h=1168.88 fill=#a8a29e bw=0 lock=1
+box id=383 x=90 y=7982.06 w=7300 h=1164.88 fill=#fafaf7 bw=0
+box id=384 x=90 y=8012.06 w=640 h=330 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="4 · Caste,\nslaves,\nwomen"
+box id=385 x=90 y=8362.06 w=640 h=117 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Each wrote about inequality. What did he\nsee, what did he take for granted, and\nwhat did historians find?"
+box id=386 x=810 y=8012.06 w=600 h=550.06 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=84
+box id=387 x=830 y=8026.06 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=84 text="[size=24][color=#1c1917]A19[/color][/size] · SOURCE 5 · PURPLE BOX · p.125"
+box id=388 x=830 y=8056.98 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=84 text="The system of varnas"
+box id=389 x=830 y=8091.62 w=560 h=380.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=84 text="\"The highest caste are the Brahmana, of whom the\nbooks of the Hindus tell us that they were created from\nthe head of Brahman. And as the Brahman is only\nanother name for the force called nature, and the head\nis the highest part of the … body, the Brahmana are\nthe choice part of the whole genus. Therefore the\nHindus consider them as the very best of mankind.\"\nThe Kshatriya from \"the shoulders and hands\", \"not\nmuch below\"; the Vaishya from the thigh; the Shudra\nfrom the feet. \"Between the latter two classes there is\nno very great distance. Much, however, as these\nclasses differ from each other, they live together in the\nsame towns and villages, mixed together in the same\nhouses and lodgings.\""
+box id=390 x=830 y=8478.79 w=560 h=66.3 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=84 text="NCERT asks: Compare with Source 6, Chapter 3. Did Al-\nBiruni depend only on Sanskrit texts for his\nunderstanding of Indian society?"
+box id=391 x=810 y=8745.8 w=600 h=287.47 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=85
+box id=392 x=830 y=8759.8 w=560 h=30 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=85 text="[size=24][color=#1c1917]A18[/color][/size] · HISTORIANS · p.125"
+box id=393 x=830 y=8790.72 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=85 text="A rule-book picture, not real life"
+box id=394 x=830 y=8825.35 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=85 text="His description was deeply influenced by normative\nSanskrit texts that laid down the rules from the point of\nview of the Brahmanas. In real life the system was not\nquite as rigid: the antyaja (\"born outside the system\")\nwere often expected to provide inexpensive labour to\npeasants and zamindars: socially oppressed, yet\nincluded within economic networks."
+box id=395 x=1830 y=8119.14 w=600 h=335.91 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=86
+box id=396 x=1850 y=8133.14 w=560 h=51.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=86 text="[size=24][color=#1c1917]A16[/color][/size] · §4.2 HIS DESCRIPTION OF THE CASTE SYSTEM ·\np.124"
+box id=397 x=1850 y=8185.31 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=86 text="Caste is not unique to India"
+box id=398 x=1850 y=8219.95 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=86 text="He explained caste by looking for parallels in other\nsocieties: ancient Persia recognised four social\ncategories: knights and princes; monks, fire-priests and\nlawyers; physicians, astronomers and other scientists;\npeasants and artisans. So social divisions were not\nunique to India. At the same time he pointed out that\nwithin Islam all men were considered equal, differing\nonly in their observance of piety."
+box id=399 x=1830 y=8745.8 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=87
+box id=400 x=1850 y=8759.8 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=87 text="[size=24][color=#1c1917]A17[/color][/size] · pp.124-125"
+box id=401 x=1850 y=8790.72 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=87 text="Pollution goes against nature"
+box id=402 x=1850 y=8825.35 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=87 text="He accepted the Brahmanical description of caste but\ndisapproved of the notion of pollution: everything\nimpure strives and succeeds in regaining its purity; the\nsun cleanses the air, the salt in the sea keeps the\nwater from pollution; otherwise life on earth would be\nimpossible. Social pollution, intrinsic to caste, was\n\"contrary to the laws of nature\"."
+box id=403 x=2670 y=8063.28 w=380 h=447.63 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=88
+box id=404 x=2690 y=8077.28 w=340 h=51.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=88 text="[size=24][color=#fafaf9]X5[/color][/size] · COMPARE AL-BIRUNI WITH\nBERNIER · pp.124, 130"
+box id=405 x=2690 y=8129.45 w=340 h=60.32 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=88 text="Two uses of\ncomparison"
+box id=406 x=2690 y=8194.24 w=340 h=299.2 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=88 text="Al-Biruni set India's castes beside\nancient Persia's four social\ncategories to suggest that social\ndivisions were not unique to\nIndia, while pointing out that\nwithin Islam all men were\nconsidered equal. Bernier set\nIndia beside Europe and ordered\nthe differences hierarchically, so\nthat India appeared inferior to\nthe West."
+box id=407 x=3290 y=8156.95 w=600 h=260.28 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=89
+box id=408 x=3310 y=8170.95 w=560 h=30 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=89 text="[size=24][color=#1c1917]G7[/color][/size] · THE CHAPTER, ON ALL TRAVELLERS · p.135"
+box id=409 x=3310 y=8201.87 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=89 text="Inequality taken as \"natural\""
+box id=410 x=3310 y=8236.51 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=89 text="The travellers who left accounts were generally men,\ninterested and sometimes intrigued by the condition of\nwomen. \"Sometimes they took social inequities for\ngranted as a 'natural' state of affairs\": slaves sold in\nmarkets like any other commodity is the chapter's\nexample."
+box id=411 x=3290 y=8742.8 w=600 h=293.47 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=90
+box id=412 x=3310 y=8756.8 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=90 text="[size=24][color=#1c1917]B17[/color][/size] · SOURCE 15 · PURPLE BOX · p.135"
+box id=413 x=3310 y=8787.72 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=90 text="Slave women"
+box id=414 x=3310 y=8822.35 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=90 text="\"It is the habit of the emperor ... to keep with every\nnoble, great or small, one of his slaves who spies on\nthe nobles. He also appoints female scavengers who\nenter the houses unannounced; and to them the slave\ngirls communicate all the information they possess.\""
+box id=415 x=3310 y=8964.29 w=560 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=90 text="Most female slaves were captured in raids and\nexpeditions."
+box id=416 x=4310 y=8129.77 w=600 h=314.66 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=91
+box id=417 x=4330 y=8143.77 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=91 text="[size=24][color=#1c1917]B18[/color][/size] · p.135"
+box id=418 x=4330 y=8174.69 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=91 text="Slaves sold and given like goods"
+box id=419 x=4330 y=8209.32 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=91 text="Slaves were openly sold in markets like any other\ncommodity and regularly exchanged as gifts. In Sind he\nbought \"horses, camels and slaves\" as gifts for\nMuhammad bin Tughlaq; at Multan he gave the\ngovernor \"a slave and horse together with raisins and\nalmonds\". Pleased with a sermon, the Sultan gave the\npreacher Nasiruddin \"a hundred thousand tankas\n(coins) and two hundred slaves\"."
+box id=420 x=4310 y=8732.2 w=600 h=314.66 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=92
+box id=421 x=4330 y=8746.2 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=92 text="[size=24][color=#1c1917]B19[/color][/size] · p.135"
+box id=422 x=4330 y=8777.12 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=92 text="Slaves were not all alike"
+box id=423 x=4330 y=8811.76 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=92 text="\"Considerable differentiation among slaves\": some\nfemale slaves of the Sultan were experts in music and\ndance (he enjoyed their performance at the wedding of\nthe Sultan's sister); others kept watch on the nobles.\nMost did domestic labour; he found them indispensable\nfor carrying people in palanquins (dola). Female\ndomestic slaves were very cheap: most families who\ncould afford it kept at least one or two."
+box id=424 x=5150 y=8632.13 w=380 h=514.81 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=93
+box id=425 x=5170 y=8646.13 w=340 h=51.25 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=93 text="[size=24][color=#1c1917]X6[/color][/size] · WHAT BOTH MISSED · NCERT\nDISCUSS p.136"
+box id=426 x=5170 y=8698.3 w=340 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=93 text="Women's lives held\nmuch else"
+box id=427 x=5170 y=8763.09 w=340 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=93 text="Women's lives revolved around\nmuch else besides sati. Their\nlabour was crucial in agricultural\nand non-agricultural production;\nwomen from merchant families\ntook part in commerce,\nsometimes taking mercantile\ndisputes to court. It seems\nunlikely that women were\nconfined to their homes."
+box id=428 x=5170 y=9041.51 w=340 h=88.4 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=93 text="NCERT asks: Why did the lives of\nordinary women workers not\nattract the attention of Ibn Battuta\nand Bernier?"
+box id=429 x=5770 y=8745.8 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=94
+box id=430 x=5790 y=8759.8 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=94 text="[size=24][color=#1c1917]C11[/color][/size] · §7 WOMEN: SLAVES, SATI AND LABOURERS · p.135"
+box id=431 x=5790 y=8790.72 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=94 text="Women as the marker of difference"
+box id=432 x=5790 y=8825.35 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=94 text="European travellers and writers often highlighted the\ntreatment of women as a crucial marker of difference\nbetween Western and Eastern societies. \"Not\nsurprisingly, Bernier chose the practice of sati for\ndetailed description.\" He noted that some women\nseemed to embrace death cheerfully, while others\nwere forced to die."
+box id=433 x=6790 y=8718.61 w=600 h=341.84 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=95
+box id=434 x=6810 y=8732.61 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=95 text="[size=24][color=#1c1917]C12[/color][/size] · SOURCE 16 · PURPLE BOX · p.135"
+box id=435 x=6810 y=8763.53 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=95 text="The child sati"
+box id=436 x=6810 y=8798.17 w=560 h=244.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=95 text="\"At Lahore I saw a most beautiful young widow\nsacrificed, who could not, I think, have been more than\ntwelve years of age.\" She \"trembled and wept bitterly;\nbut three or four of the Brahmanas, assisted by an old\nwoman who held her under the arm, forced the\nunwilling victim toward the fatal spot, seated her on\nthe wood, tied her hands and feet ... and ... the\ninnocent creature was burnt alive.\" He found it hard to\nhold back \"clamorous and unavailing rage\"."
+box id=437 x=90 y=9226.94 w=7300 h=2842.41 fill=#a8a29e bw=0 lock=1
+box id=438 x=90 y=9230.94 w=7300 h=2838.41 fill=#fafaf7 bw=0
+box id=439 x=90 y=9260.94 w=640 h=330 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="5 · Land\nand\npeasants"
+box id=440 x=90 y=9610.94 w=640 h=195 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Fertile or ruined? Ibn Battuta found two\ncrops a year; Bernier blamed crown\nownership of land for ruin, and later\nEuropean thinkers built theories on his\npicture."
+box id=441 x=4310 y=11562.97 w=600 h=233.09 fill=#fef3c7 radius=14 bw=2 border=#92400e group=96
+box id=442 x=4330 y=11576.97 w=560 h=30 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=96 text="[size=24][color=#1c1917]B22[/color][/size] · HISTORIANS · p.128"
+box id=443 x=4330 y=11607.89 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=96 text="Towns lived on the villages' surplus"
+box id=444 x=4330 y=11642.53 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=96 text="He was not particularly concerned with explaining the\nprosperity of towns, but historians have used his\naccount to suggest that towns derived a significant\nportion of their wealth through the appropriation of\nsurplus from villages."
+box id=445 x=810 y=9342.95 w=1620 h=151.53 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=97
+box id=446 x=830 y=9356.95 w=1580 h=30 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=97 text="[size=24][color=#1c1917]A20[/color][/size] · CAREFUL IN MCQs"
+box id=447 x=830 y=9387.87 w=1580 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=97 text="No Al-Biruni in rows 5 and 6"
+box id=448 x=830 y=9422.51 w=1580 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=97 text="The chapter quotes Al-Biruni on his aims, language, religion and caste. Delhi, Daulatabad, the postal system, muslins and two crops a year are Ibn Battuta's;\ncrown land, the poor peasant, karkhanas and camp towns are Bernier's."
+box id=449 x=4310 y=10343.73 w=600 h=178.72 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=98
+box id=450 x=4330 y=10357.73 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=98 text="[size=24][color=#1c1917]B21[/color][/size] · p.128"
+box id=451 x=4330 y=10388.65 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=98 text="Two crops a year"
+box id=452 x=4330 y=10423.29 w=560 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=98 text="He found Indian agriculture very productive because of\nthe fertility of the soil, which allowed farmers to\ncultivate two crops a year."
+box id=453 x=5150 y=10234.98 w=380 h=396.22 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=99
+box id=454 x=5170 y=10248.98 w=340 h=30 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=99 text="[size=24][color=#fafaf9]X7[/color][/size] · COMPARE · EXERCISE Q8"
+box id=455 x=5170 y=10279.9 w=340 h=30.16 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=99 text="Fertile or ruined?"
+box id=456 x=5170 y=10314.54 w=340 h=299.2 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=99 text="Not the same time: Ibn Battuta\nsaw the 14th-century Sultanate,\nBernier the 17th-century Mughal\nEmpire. Ibn Battuta found\nagriculture very productive: two\ncrops a year. Bernier drew\nuniform ruin from crown\nownership of land (Sources 11,\n12), yet in Source 13 he himself\ncalls \"a large portion\" \"extremely\nfertile\", Bengal surpassing Egypt."
+box id=457 x=5770 y=9274.98 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=100
+box id=458 x=5790 y=9288.98 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=100 text="[size=24][color=#1c1917]C13[/color][/size] · §6.1 THE QUESTION OF LANDOWNERSHIP · p.130"
+box id=459 x=5790 y=9319.9 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=100 text="No private property in land"
+box id=460 x=5790 y=9354.54 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=100 text="For him, \"one of the fundamental differences between\nMughal India and Europe\". A firm believer in the virtues\nof private property, he thought the emperor owned all\nthe land and distributed it among his nobles, with\ndisastrous consequences for economy and society. This\nperception is found in most travellers' accounts of the\n16th and 17th centuries."
+box id=461 x=5770 y=10289.36 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=101
+box id=462 x=5790 y=10303.36 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=101 text="[size=24][color=#1c1917]C14[/color][/size] · pp.130-131"
+box id=463 x=5790 y=10334.28 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=101 text="So, he argued, ruin"
+box id=464 x=5790 y=10368.92 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=101 text="Landholders could not pass their land to their children,\nso they avoided long-term investment in production; no\nclass of \"improving\" landlords arose, as in Western\nEurope. The result, he claimed: uniform ruination of\nagriculture, excessive oppression of the peasantry, and\ncontinuous decline in the living standards of all except\nthe ruling aristocracy."
+box id=465 x=5770 y=10945.81 w=600 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=102
+box id=466 x=5790 y=10959.81 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=102 text="[size=24][color=#1c1917]C15[/color][/size] · p.131"
+box id=467 x=5790 y=10990.73 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=102 text="\"There is no middle state in India\""
+box id=468 x=5790 y=11025.37 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=102 text="As an extension, he described Indian society as\nundifferentiated masses of impoverished people,\nsubjugated by a small minority of a very rich and\npowerful ruling class, with no social group or class\nworth the name in between."
+box id=469 x=5770 y=11289.69 w=600 h=344.81 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=103
+box id=470 x=5790 y=11303.69 w=560 h=30 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=103 text="[size=24][color=#1c1917]C19[/color][/size] · HISTORIANS · pp.132-133"
+box id=471 x=5790 y=11334.61 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=103 text="Rural society was highly\ndifferentiated"
+box id=472 x=5790 y=11399.4 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=103 text="This picture \"was far from true\". In the 16th and 17th\ncenturies rural society had considerable social and\neconomic differentiation: big zamindars with superior\nrights in land at one end, \"untouchable\" landless\nlabourers at the other; in between, the big peasant\nwho used hired labour and engaged in commodity\nproduction, and the smaller peasant who could barely\nproduce for his subsistence."
+box id=473 x=5770 y=11704.5 w=600 h=364.84 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=104
+box id=474 x=5790 y=11718.5 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=104 text="[size=24][color=#1c1917]C23[/color][/size] · SOURCE 13 · PURPLE BOX · p.133"
+box id=475 x=5790 y=11749.42 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=104 text="A different socio-economic scenario"
+box id=476 x=5790 y=11784.06 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=104 text="\"A large portion is extremely fertile\"; Bengal surpasses\nEgypt in rice, corn and necessaries, and in silks, cotton\nand indigo. Where land is \"pretty well tilled\", the\nartisan, \"although naturally indolent\", is \"compelled by\nnecessity\" to make carpets, brocades, embroideries,\ngold and silver cloths, and silk and cotton goods \"used\nin the country or exported abroad\". Gold and silver\n\"come at length to be swallowed up ... in Hindustan.\""
+box id=477 x=5790 y=12008.11 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=104 text="NCERT asks: In what ways is this different from Source\n11?"
+box id=478 x=6790 y=9260.94 w=600 h=315.56 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=105
+box id=479 x=6810 y=9274.94 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=105 text="[size=24][color=#1c1917]C22[/color][/size] · SOURCE 12 · PURPLE BOX · p.132"
+box id=480 x=6810 y=9305.86 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=105 text="A warning for Europe"
+box id=481 x=6810 y=9340.49 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=105 text="If European kings followed the Mughal model, \"They\nwould soon be kings of deserts and solitudes, of\nbeggars and barbarians\"; the great cities \"rendered\nuninhabitable because of ill air\", \"the fields overspread\nwith bushes, or fill'd with pestilential marishes\". The\nchapter: all this \"because of one reason: crown\nownership of land\"."
+box id=482 x=6810 y=9537.36 w=560 h=22.1 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=105 text="NCERT asks: How does Bernier depict a scenario of doom?"
+box id=483 x=6790 y=9646.5 w=600 h=314.66 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=106
+box id=484 x=6810 y=9660.5 w=560 h=30 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=106 text="[size=24][color=#1c1917]C16[/color][/size] · HISTORIANS · p.132"
+box id=485 x=6810 y=9691.42 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=106 text="Mughal documents say otherwise"
+box id=486 x=6810 y=9726.06 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=106 text="None of the Mughal official documents suggests that\nthe state was the sole owner of land. Abu'l Fazl, Akbar's\nofficial chronicler, calls land revenue \"remunerations of\nsovereignty\": a claim for the protection the ruler gave,\nnot rent on land he owned. Europeans may have taken\nit for rent because revenue demands were often very\nhigh. It was not a rent, or even a land tax, but a tax on\nthe crop."
+box id=487 x=6790 y=10031.16 w=600 h=419.22 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=107
+box id=488 x=6810 y=10045.16 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=107 text="[size=24][color=#1c1917]C21[/color][/size] · SOURCE 11 · PURPLE BOX · p.131"
+box id=489 x=6810 y=10076.08 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=107 text="The poor peasant"
+box id=490 x=6810 y=10110.71 w=560 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=107 text="Much of Hindustan is \"little more than sand, or barren\nmountains, badly cultivated, and thinly populated\";\ngood land \"remains untilled for want of labourers\",\nmany of whom \"perish in consequence of the bad\ntreatment they experience from Governors\". Peasants\nwho cannot pay their \"rapacious lords\" lose their\nchildren, \"carried away as slaves\", and \"abandon the\ncountry\". He meant it as a warning, in Europe's\ndebates on state and society, to those who did not see\nthe \"merits\" of private property."
+box id=491 x=6810 y=10389.14 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=107 text="NCERT asks: What problems did peasants face, according\nto Bernier? Would this description strengthen his case?"
+box id=492 x=6790 y=10520.38 w=600 h=314.66 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=108
+box id=493 x=6810 y=10534.38 w=560 h=30 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=108 text="[size=24][color=#1c1917]C20[/color][/size] · BLUE BOX · p.130"
+box id=494 x=6810 y=10565.3 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=108 text="Widespread poverty"
+box id=495 x=6810 y=10599.93 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=108 text="Pelsaert, a Dutch traveller in the early decades of the\n17th century, was, like Bernier, shocked by \"poverty so\ngreat and miserable that the life of the people can be\ndepicted or accurately described only as the home of\nstark want and the dwelling place of bitter woe\". He\nblamed the state: \"So much is wrung from the\npeasants that even dry bread is scarcely left to fill their\nstomachs.\""
+box id=496 x=6790 y=10905.03 w=600 h=314.66 fill=#e2e8f0 radius=14 bw=2 border=#334155 group=109
+box id=497 x=6810 y=10919.03 w=560 h=30 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=109 text="[size=24][color=#1c1917]C17[/color][/size] · LATER READERS · p.132"
+box id=498 x=6810 y=10949.95 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=109 text="Montesquieu: oriental despotism"
+box id=499 x=6810 y=10984.59 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=109 text="Bernier's descriptions influenced Western theorists\nfrom the 18th century. The French philosopher\nMontesquieu used his account to develop the idea of\noriental despotism: rulers in Asia enjoyed absolute\nauthority over subjects kept in subjugation and\npoverty; all land belonged to the king; private property\nwas non-existent; everybody except the emperor and\nhis nobles barely managed to survive."
+box id=500 x=6790 y=11318.36 w=600 h=287.47 fill=#e2e8f0 radius=14 bw=2 border=#334155 group=110
+box id=501 x=6810 y=11332.36 w=560 h=30 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=110 text="[size=24][color=#1c1917]C18[/color][/size] · LATER READERS · p.132"
+box id=502 x=6810 y=11363.28 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=110 text="Marx: the Asiatic mode of production"
+box id=503 x=6810 y=11397.92 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=110 text="Karl Marx developed the idea further in the 19th\ncentury: in India before colonialism the state\nappropriated the surplus. This led to the emergence of\na society of many autonomous and internally\negalitarian village communities, ruled by a court that\nrespected their autonomy as long as the surplus\nflowed. It was regarded as a stagnant system."
+box id=504 x=6790 y=11797.56 w=600 h=178.72 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=111
+box id=505 x=6810 y=11811.56 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=111 text="[size=24][color=#1c1917]C24[/color][/size] · FIG. 5.11 · p.131"
+box id=506 x=6810 y=11842.48 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=111 text="An unchanging village?"
+box id=507 x=6810 y=11877.12 w=560 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=111 text="A 19th-century drawing. \"Drawings such as this ...\noften reinforced the notion of an unchanging rural\nsociety.\""
+box id=508 x=90 y=12149.34 w=7300 h=2449.69 fill=#a8a29e bw=0 lock=1
+box id=509 x=90 y=12153.34 w=7300 h=2445.69 fill=#fafaf7 bw=0
+box id=510 x=90 y=12183.34 w=640 h=330 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="6 · Towns,\ntrade,\ncrafts"
+box id=511 x=90 y=12533.34 w=640 h=195 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="Great cities or camp towns? Ibn Battuta\nsaw crowded, prosperous cities and goods\nsold across Asia; Bernier saw towns that\nlived off the court, though his own pages\nadmire the craftsmen."
+box id=512 x=4310 y=12538.72 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=112
+box id=513 x=4330 y=12552.72 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=112 text="[size=24][color=#1c1917]B23[/color][/size] · §5.2 IBN BATTUTA AND INDIAN CITIES · p.127"
+box id=514 x=4330 y=12583.64 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=112 text="Cities full of opportunity"
+box id=515 x=4330 y=12618.28 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=112 text="For those with the drive, resources and skills: densely\npopulated and prosperous, except for occasional\ndisruptions by wars and invasions, with crowded\nstreets and bright, colourful markets stacked with\ngoods. Delhi was a vast city with a great population,\nthe largest in India; Daulatabad (in Maharashtra)\n\"easily rivalled Delhi in size\"."
+box id=516 x=4310 y=13136.69 w=600 h=205.91 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=113
+box id=517 x=4330 y=13150.69 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=113 text="[size=24][color=#1c1917]B30[/color][/size] · p.128"
+box id=518 x=4330 y=13181.61 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=113 text="Bazaars: hubs of social life"
+box id=519 x=4330 y=13216.24 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=113 text="Places not only of economic transactions but of social\nand cultural activities. Most bazaars had a mosque and\na temple, and some had spaces for public\nperformances by dancers, musicians and singers."
+box id=520 x=4310 y=13519.25 w=600 h=287.47 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=114
+box id=521 x=4330 y=13533.25 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=114 text="[size=24][color=#1c1917]B24[/color][/size] · p.128"
+box id=522 x=4330 y=13564.17 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=114 text="Indian goods in demand across Asia"
+box id=523 x=4330 y=13598.81 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=114 text="The subcontinent was well integrated with inter-Asian\nnetworks of trade: Indian manufactures were in great\ndemand in West Asia and Southeast Asia, fetching\nhuge profits for artisans and merchants. Above all\ntextiles: cotton cloth, fine muslins, silks, brocade and\nsatin. Some fine muslins were so expensive that only\nnobles and the very rich could wear them."
+box id=524 x=4310 y=13904.78 w=600 h=281.53 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=115
+box id=525 x=4330 y=13918.78 w=560 h=51.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=115 text="[size=24][color=#1c1917]B31[/color][/size] · §5.3 A UNIQUE SYSTEM OF COMMUNICATION ·\np.129"
+box id=526 x=4330 y=13970.95 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=115 text="The state looked after merchants"
+box id=527 x=4330 y=14005.59 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=115 text="Almost all trade routes were supplied with inns and\nguest houses. He was amazed by the postal system,\nwhich let merchants send information and remit credit\nover long distances and dispatch goods at short notice.\nSind to Delhi took fifty days, but spies' news reports\nreached the Sultan by post in just five."
+box id=528 x=3290 y=12183.34 w=600 h=151.53 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=116
+box id=529 x=3310 y=12197.34 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=116 text="[size=24][color=#1c1917]B26[/color][/size] · FIG. 5.8, 5.9 · p.127"
+box id=530 x=3310 y=12228.26 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=116 text="Tughlakabad"
+box id=531 x=3310 y=12262.9 w=560 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=116 text="5.8: an arch in Tughlakabad, Delhi. 5.9: part of the\nfortification wall of the settlement."
+box id=532 x=3290 y=12404.88 w=600 h=555.16 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=117
+box id=533 x=3310 y=12418.88 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=117 text="[size=24][color=#1c1917]B25[/color][/size] · SOURCE 8 · PURPLE BOX · p.127"
+box id=534 x=3310 y=12449.8 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=117 text="Dehli"
+box id=535 x=3310 y=12484.43 w=560 h=408 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=117 text="\"The rampart round the city is without parallel. The\nbreadth of its wall is eleven cubits\"; inside it, houses\nfor the night sentry and gate-keepers, store-houses for\nedibles, magazines, ammunition, ballistas and siege\nmachines, and grain that lasts long \"without rotting\".\n\"In the interior of the rampart, horsemen as well as\ninfantrymen move from one end of the city to another.\"\nIt \"is pierced through by windows which open on the\nside of the city\", letting in light. The lower part is stone,\nthe upper part brick, with many towers. \"There are\ntwenty eight gates of this city which are called\ndarwaza\": the Budaun darwaza the greatest, a grain\nmarket inside the Mandwi darwaza, an orchard by the\nGul darwaza. A fine cemetery, graves with domes or\narches, flowers in all seasons."
+box id=536 x=3310 y=12898.79 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=117 text="NCERT asks: What architectural features did he note?\nCompare with Figs. 5.8 and 5.9."
+box id=537 x=3290 y=13030.03 w=600 h=419.22 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=118
+box id=538 x=3310 y=13044.03 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=118 text="[size=24][color=#1c1917]B27[/color][/size] · SOURCE 9 · PURPLE BOX · p.128"
+box id=539 x=3310 y=13074.95 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=118 text="Music in the market"
+box id=540 x=3310 y=13109.59 w=560 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=118 text="In Daulatabad, Tarababad, a market for male and\nfemale singers, \"one of the greatest and most beautiful\nbazaars\": carpeted shops, each with a door into the\nowner's house and a swing for the female singer. Every\nThursday after the dawn prayers the chief of the\nmusicians sits in a large cupola, \"accompanied by his\nservants and slaves\", while the singers sing and dance\nuntil dusk. There are mosques in the bazaar. \"One of\nthe Hindu rulers\" stopped at the cupola every time he\npassed. \"Even some Muslim rulers did the same.\""
+box id=541 x=3310 y=13388.01 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=118 text="NCERT asks: Why do you think he highlighted these\nactivities?"
+box id=542 x=3290 y=13573.63 w=600 h=178.72 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=119
+box id=543 x=3310 y=13587.63 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=119 text="[size=24][color=#1c1917]B28[/color][/size] · FIG. 5.10 · p.128"
+box id=544 x=3310 y=13618.55 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=119 text="Ikat weaving"
+box id=545 x=3310 y=13653.18 w=560 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=119 text="Ikat patterns \"were adopted and modified at several\ncoastal production centres in the subcontinent and in\nSoutheast Asia\"."
+box id=546 x=3290 y=13876.72 w=600 h=337.66 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=120
+box id=547 x=3310 y=13890.72 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=120 text="[size=24][color=#1c1917]B29[/color][/size] · SOURCE 10 · PURPLE BOX · p.129"
+box id=548 x=3310 y=13921.64 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=120 text="On horse and on foot"
+box id=549 x=3310 y=13956.28 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=120 text="\"In India the postal system is of two kinds.\" The horse-\npost, uluq: royal horses stationed every four miles. The\nfoot-post, dawa (\"one-third of a mile\"): three stations a\nmile, each by a well-populated village; a runner with a\nrod two cubits long, copper bells at the top, hands the\nletter to the next man. \"This foot-post is quicker than\nthe horse-post\"; it often carries the fruits of Khurasan."
+box id=550 x=3310 y=14153.14 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=120 text="NCERT asks: Could the foot-post have operated\nthroughout the subcontinent?"
+box id=551 x=5150 y=13040.05 w=380 h=399.19 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=121
+box id=552 x=5170 y=13054.05 w=340 h=30 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=121 text="[size=24][color=#fafaf9]X8[/color][/size] · COMPARE · EXERCISES Q3, Q7"
+box id=553 x=5170 y=13084.97 w=340 h=60.32 fill=#00000000 color=#fafaf9 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=121 text="Great cities or camp\ntowns?"
+box id=554 x=5170 y=13149.76 w=340 h=272 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=121 text="Three centuries apart. Ibn\nBattuta: Delhi the largest city in\nIndia, Daulatabad its rival,\nmarkets crowded and bright.\nBernier: Mughal cities were\n\"camp towns\" that rose and fell\nwith the court. Historians: about\n15 per cent of the 17th-century\npopulation lived in towns of every\nkind."
+box id=555 x=5770 y=12616.7 w=600 h=399.19 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=122
+box id=556 x=5790 y=12630.7 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=122 text="[size=24][color=#1c1917]C25[/color][/size] · §6.2 A MORE COMPLEX SOCIAL REALITY · p.133"
+box id=557 x=5790 y=12661.62 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=122 text="His tyranny picture, and what\nundercuts it"
+box id=558 x=5790 y=12726.42 w=560 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=122 text="\"Bernier's preoccupation with projecting the Mughal\nstate as tyrannical is obvious\", yet his descriptions\n\"occasionally hint at a more complex social reality\". He\nfelt artisans had no incentive to improve their goods,\nsince the state took the profits, so manufactures were\n\"everywhere in decline\". Yet he conceded that vast\nquantities of the world's precious metals flowed into\nIndia in exchange for exported manufactures, and he\nnoticed a prosperous merchant community engaged in\nlong-distance exchange."
+box id=559 x=5770 y=13546.44 w=600 h=233.09 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=123
+box id=560 x=5790 y=13560.44 w=560 h=30 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=123 text="[size=24][color=#1c1917]C26[/color][/size] · p.134"
+box id=561 x=5790 y=13591.36 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=123 text="Mughal cities as \"camp towns\""
+box id=562 x=5790 y=13625.99 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=123 text="Towns that owed their existence and survival to the\nimperial camp: they came up when the court moved in\nand declined rapidly when it moved out, with no viable\nsocial and economic foundations, dependent on\nimperial patronage."
+box id=563 x=5770 y=13915.41 w=600 h=260.28 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=124
+box id=564 x=5790 y=13929.41 w=560 h=30 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=124 text="[size=24][color=#1c1917]C27[/color][/size] · HISTORIANS · p.134"
+box id=565 x=5790 y=13960.33 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=124 text="An oversimplified picture"
+box id=566 x=5790 y=13994.96 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=124 text="About 15 per cent of the 17th-century population lived\nin towns: on average more than in Western Europe at\nthe time. There were manufacturing towns, trading\ntowns, port-towns, sacred centres and pilgrimage\ntowns, \"an index of the prosperity of merchant\ncommunities and professional classes\"."
+box id=567 x=5770 y=14284.38 w=600 h=314.66 fill=#fef3c7 radius=14 bw=2 border=#92400e group=125
+box id=568 x=5790 y=14298.38 w=560 h=30 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=125 text="[size=24][color=#1c1917]C28[/color][/size] · HISTORIANS · p.134"
+box id=569 x=5790 y=14329.3 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=125 text="Merchants and professionals"
+box id=570 x=5790 y=14363.93 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=125 text="Merchants had strong community or kin ties and caste-\ncum-occupational bodies: mahajans in western India,\nled by the sheth; in Ahmedabad the nagarsheth\nrepresented them all. Professional classes: physicians\n(hakim or vaid), teachers (pundit or mulla), lawyers\n(wakil), painters, architects, musicians, calligraphers:\nsome lived on imperial patronage, many on other\npatrons or on ordinary people in the bazaars."
+box id=571 x=6790 y=12183.34 w=600 h=151.53 fill=#ecfccb radius=14 bw=2 border=#3f6212 group=126
+box id=572 x=6810 y=12197.34 w=560 h=30 fill=#00000000 color=#3f6212 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=126 text="[size=24][color=#1c1917]C29[/color][/size] · FIG. 5.12 · p.133"
+box id=573 x=6810 y=12228.26 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=126 text="A gold spoon"
+box id=574 x=6810 y=12262.9 w=560 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=126 text="Studded with emeralds and rubies: \"an example of the\ndexterity of Mughal artisans\"."
+box id=575 x=6790 y=12486.44 w=600 h=392.03 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=127
+box id=576 x=6810 y=12500.44 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=127 text="[size=24][color=#1c1917]C30[/color][/size] · SOURCE 14 · PURPLE BOX · p.134"
+box id=577 x=6810 y=12531.36 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=127 text="The imperial karkhanas"
+box id=578 x=6810 y=12565.99 w=560 h=244.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=127 text="\"Bernier is perhaps the only historian\" to describe\nthese workshops in detail: halls of embroiderers under\na master, goldsmiths, painters, varnishers in lacquer-\nwork, joiners, turners, tailors and shoe-makers,\nmanufacturers of \"silk, brocade and fine muslins\".\nArtisans come every morning and go home in the\nevening: \"their time glides away; no one aspiring for\nany improvement in the condition of life wherein he\nhappens to be born.\""
+box id=579 x=6810 y=12817.23 w=560 h=44.2 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=127 text="NCERT asks: How does he convey that although there was\na great deal of activity, there was little progress?"
+box id=580 x=6790 y=13068.72 w=600 h=341.84 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=128
+box id=581 x=6810 y=13082.72 w=560 h=30 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=128 text="[size=24][color=#1c1917]C31[/color][/size] · BERNIER, IN EXERCISE Q9 · p.138"
+box id=582 x=6810 y=13113.64 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=128 text="He admires the workmanship"
+box id=583 x=6810 y=13148.28 w=560 h=244.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=128 text="\"Numerous are the instances of handsome pieces of\nworkmanship made by persons destitute of tools\"; they\nimitate European articles so perfectly \"that the\ndifference between the original and copy can hardly be\ndiscerned\"; \"the Indians make excellent muskets, and\nfowling-pieces, and such beautiful gold ornaments\"\nthat no European goldsmith may exceed them; \"I have\noften admired the beauty, softness, and delicacy of\ntheir paintings.\""
+box id=584 x=90 y=14679.03 w=7300 h=1435.91 fill=#a8a29e bw=0 lock=1
+box id=585 x=90 y=14683.03 w=7300 h=1431.91 fill=#fafaf7 bw=0
+box id=586 x=90 y=14713.03 w=640 h=220 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Exam\npaths"
+box id=587 x=90 y=14953.03 w=640 h=234 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="All the exercises (pp.138-139) and the\nDiscuss boxes, answered as paths: each\ntraveller's questions sit under his column;\nfollow the codes up that column.\nComparison questions sit between the\ncolumns."
+box id=588 x=810 y=14713.03 w=600 h=251.53 fill=#ffffff radius=14 bw=2 border=#1c1917 group=129
+box id=589 x=830 y=14726.41 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=129 text="EXERCISE Q1 · 100-150 WORDS · p.138"
+box id=590 x=830 y=14749.2 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=129 text="Write a note on the Kitab-ul-Hind."
+box id=591 x=830 y=14783.84 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=129 text="[color=#c2410c][b]A7[/b][/color] language, style, 80 chapters, subjects → [color=#c2410c][b]A13[/b][/color]\nquestion, description, comparison; the mathematical\nmind → [color=#c2410c][b]A9[/b][/color] his objectives (Source 1) → [color=#c2410c][b]A8[/b][/color] written for\nthe frontier, read outside India → [color=#c2410c][b]A12[/b][/color] built on\nBrahmanas' books, improving earlier translations.\nExample: the caste chapter, [color=#c2410c][b]A19[/b][/color]."
+box id=592 x=1830 y=14713.03 w=600 h=336.06 fill=#ffffff radius=14 bw=2 border=#1c1917 group=130
+box id=593 x=1850 y=14726.41 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=130 text="EXERCISE Q6 · 250-300 WORDS · p.138"
+box id=594 x=1850 y=14749.2 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=130 text="Discuss Al-Biruni's understanding of\nthe caste system."
+box id=595 x=1850 y=14813.99 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=130 text="[color=#c2410c][b]A11[/b][/color], [color=#c2410c][b]A12[/b][/color] barriers, and reliance on Brahmana texts →\n[color=#c2410c][b]A19[/b][/color] Source 5: four varnas from Brahman's body, the\nBrahmana \"the very best of mankind\", yet all living\nmixed together → [color=#c2410c][b]A16[/b][/color] Persia's four categories:\ndivisions not unique to India; within Islam all\nconsidered equal → [color=#c2410c][b]A17[/b][/color] pollution against the laws of\nnature → [color=#c2410c][b]A18[/b][/color] normative, not real life: the antyaja.\nContrast with Bernier in [color=#c2410c][b]X5[/b][/color]."
+box id=596 x=810 y=15285.19 w=600 h=281.69 fill=#ffffff radius=14 bw=2 border=#1c1917 group=131
+box id=597 x=830 y=15298.57 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=131 text="NCERT DISCUSS · p.125"
+box id=598 x=830 y=15321.36 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=131 text="How important is knowing the local\nlanguage for a traveller?"
+box id=599 x=830 y=15386.15 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=131 text="[color=#c2410c][b]A11[/b][/color] barrier 1 and [color=#c2410c][b]A14[/b][/color] Sanskrit's \"enormous range\" →\n[color=#c2410c][b]A4[/b][/color] he spent years learning Sanskrit → [color=#c2410c][b]A5[/b][/color] it let him\ntranslate both ways → [color=#c2410c][b]A12[/b][/color] he could cite the texts\nthemselves. The other side: [color=#c2410c][b]B15[/b][/color], the towns where\npeople speaking Arabic, Persian and Turkish shared\nstories."
+box id=600 x=1830 y=15285.19 w=600 h=227.31 fill=#ffffff radius=14 bw=2 border=#1c1917 group=132
+box id=601 x=1850 y=15298.57 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=132 text="NCERT DISCUSS · p.117"
+box id=602 x=1850 y=15321.36 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=132 text="If Al-Biruni lived today, where could\nhe easily be understood?"
+box id=603 x=1850 y=15386.15 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=132 text="Start from [color=#c2410c][b]A1[/b][/color]: Syriac, Arabic, Persian, Hebrew and\nSanskrit. The chapter does not say where these are\nspoken today: that part of the answer is your own\ngeography."
+box id=604 x=810 y=15748.66 w=600 h=366.28 fill=#ffffff radius=14 bw=2 border=#1c1917 group=133
+box id=605 x=830 y=15762.03 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=133 text="SOURCE-BASED · 4 MARKS"
+box id=606 x=830 y=15784.83 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=133 text="Any purple box, in three steps"
+box id=607 x=830 y=15819.46 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=133 text="1. Who is speaking, when, and for whom: his column,\nrows 1 and 2. 2. What the box says, in his own words,\nand the point its grey arrow proves. 3. What it shows\nand what it leaves out: the yellow or red nodes in the\nsame row (Sources 5, 8, 11, 12, 15, 16 lead to one).\nPractise NCERT's own question printed in each box\nfirst."
+box id=608 x=830 y=16015.78 w=560 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=133 text="Source 1 [color=#c2410c][b]A9[/b][/color] · 2 [color=#c2410c][b]B1[/b][/color] · 3 [color=#c2410c][b]B9[/b][/color] · 4 [color=#c2410c][b]C4[/b][/color] · 5 [color=#c2410c][b]A19[/b][/color] · 6 [color=#c2410c][b]B12[/b][/color] · 7\n[color=#c2410c][b]B13[/b][/color] · 8 [color=#c2410c][b]B25[/b][/color] · 9 [color=#c2410c][b]B27[/b][/color] · 10 [color=#c2410c][b]B29[/b][/color] · 11 [color=#c2410c][b]C21[/b][/color] · 12 [color=#c2410c][b]C22[/b][/color] · 13\n[color=#c2410c][b]C23[/b][/color] · 14 [color=#c2410c][b]C30[/b][/color] · 15 [color=#c2410c][b]B17[/b][/color] · 16 [color=#c2410c][b]C12[/b][/color]"
+box id=609 x=1830 y=15748.66 w=600 h=305.91 fill=#ffffff radius=14 bw=2 border=#1c1917 group=134
+box id=610 x=1850 y=15762.03 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=134 text="PICTURE QUESTIONS"
+box id=611 x=1850 y=15784.83 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=134 text="Which figure, which point"
+box id=612 x=1850 y=15819.46 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=134 text="5.1a, 5.1b paan, coconut [color=#c2410c][b]B14[/b][/color] · 5.2 Solon [color=#c2410c][b]A6[/b][/color] · 5.3\nrobbers, 5.4 armed passengers [color=#c2410c][b]B3[/b][/color] · 5.5, 5.13, 5.14\ntravellers [color=#c2410c][b]G6[/b][/color] · 5.6 Bernier in European clothes, 5.7\nTavernier in Indian clothes [color=#c2410c][b]C5[/b][/color] · 5.8 arch, 5.9 wall,\nTughlakabad [color=#c2410c][b]B26[/b][/color] · 5.10 ikat [color=#c2410c][b]B28[/b][/color] · 5.11 unchanging\nvillage [color=#c2410c][b]C24[/b][/color] · 5.12 gold spoon [color=#c2410c][b]C29[/b][/color]. Map 1 (p.120)\nshows places Ibn Battuta visited in Afghanistan, Sind\nand Punjab; it is not drawn here."
+box id=613 x=2670 y=14713.03 w=380 h=230.28 fill=#ffffff radius=14 bw=2 border=#1c1917 group=135
+box id=614 x=2690 y=14726.41 w=340 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=135 text="NCERT DISCUSS · p.121"
+box id=615 x=2690 y=14749.2 w=340 h=90.48 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=135 text="Compare the\nobjectives of Al-Biruni\nand Ibn Battuta."
+box id=616 x=2690 y=14844.15 w=340 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=135 text="[color=#c2410c][b]A9[/b][/color] Source 1 and [color=#c2410c][b]B9[/b][/color] Source 3\nmeet in [color=#c2410c][b]X2[/b][/color]; add who each wrote\nfor: [color=#c2410c][b]A8[/b][/color] and [color=#c2410c][b]B10[/b][/color]."
+box id=617 x=3290 y=14713.03 w=600 h=281.69 fill=#ffffff radius=14 bw=2 border=#1c1917 group=136
+box id=618 x=3310 y=14726.41 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=136 text="EXERCISE Q4 · 100-150 WORDS"
+box id=619 x=3310 y=14749.2 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=136 text="Analyse the evidence for slavery\nprovided by Ibn Battuta."
+box id=620 x=3310 y=14813.99 w=560 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=136 text="[color=#c2410c][b]B18[/b][/color] sold in markets and given as gifts: his own gifts in\nSind and Multan, the Sultan's two hundred slaves to\nNasiruddin → [color=#c2410c][b]B19[/b][/color] differentiation: singers and dancers,\nspies, domestic and palanquin labour, cheap → [color=#c2410c][b]B17[/b][/color]\nSource 15: slaves who spy on nobles; captured in raids\n→ [color=#c2410c][b]G7[/b][/color] he took it as \"natural\"."
+box id=621 x=3290 y=15285.19 w=600 h=393.47 fill=#ffffff radius=14 bw=2 border=#1c1917 group=137
+box id=622 x=3310 y=15298.57 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=137 text="EXERCISE Q10 · MAP WORK (NO MAP HERE)"
+box id=623 x=3310 y=15321.36 w=560 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=137 text="The countries Ibn Battuta visited"
+box id=624 x=3310 y=15355.99 w=560 h=244.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=137 text="In the chapter's order ([color=#c2410c][b]B5[/b][/color], [color=#c2410c][b]B6[/b][/color], [color=#c2410c][b]B7[/b][/color], [color=#c2410c][b]B1[/b][/color], [color=#c2410c][b]B2[/b][/color]): Morocco\n(Tangier); Tunis on the way; Mecca; Syria, Iraq, Persia,\nYemen, Oman, East African ports; Central Asia and\nAfghanistan (Map 1, p.120: Balkh, Kabul, Ghazna,\nQandahar); Sind, Multan, Uch, Delhi; central India,\nMalabar; the Maldives; Sri Lanka; Bengal, Assam;\nSumatra; China: Zaytun (Quanzhou), Beijing; home in\n1354. He \"may even have visited Russia\". The seas are\nnot named in the chapter: use an atlas."
+box id=625 x=3310 y=15606.68 w=560 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=137 text="Map 1 asks for the distance from Multan to Delhi in\nmiles (use its scale); [color=#c2410c][b]B8[/b][/color]: the journey took forty days."
+box id=626 x=4310 y=14713.03 w=600 h=366.22 fill=#ffffff radius=14 bw=2 border=#1c1917 group=138
+box id=627 x=4330 y=14726.41 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=138 text="EXERCISE Q7 · 250-300 WORDS"
+box id=628 x=4330 y=14749.2 w=560 h=90.48 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=138 text="Is Ibn Battuta's account useful for\nunderstanding life in contemporary\nurban centres?"
+box id=629 x=4330 y=14844.15 w=560 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=138 text="Yes: [color=#c2410c][b]B23[/b][/color] with [color=#c2410c][b]B25[/b][/color] Source 8 and [color=#c2410c][b]B26[/b][/color] (Delhi,\nDaulatabad); [color=#c2410c][b]B30[/b][/color] with [color=#c2410c][b]B27[/b][/color] Source 9 (bazaars as social\nhubs, mosque and temple, rulers who stopped to\nlisten); [color=#c2410c][b]B24[/b][/color], [color=#c2410c][b]B28[/b][/color] trade and textiles; [color=#c2410c][b]B31[/b][/color] with [color=#c2410c][b]B29[/b][/color]\nSource 10 (inns, post); [color=#c2410c][b]B22[/b][/color] historians use it. Limits:\n[color=#c2410c][b]B15[/b][/color], [color=#c2410c][b]B9[/b][/color] chosen to impress, dictated from memory;\n[color=#c2410c][b]G7[/b][/color], [color=#c2410c][b]X6[/b][/color] inequality taken as natural, women workers\nunseen."
+box id=630 x=4310 y=15285.19 w=600 h=227.31 fill=#ffffff radius=14 bw=2 border=#1c1917 group=139
+box id=631 x=4330 y=15298.57 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=139 text="NCERT DISCUSS · p.129"
+box id=632 x=4330 y=15321.36 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=139 text="How did Ibn Battuta describe things\nhis readers had never seen?"
+box id=633 x=4330 y=15386.15 w=560 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=139 text="[color=#c2410c][b]B16[/b][/color] he likens each to something else: the coconut to a\ndate-palm and a man's head ([color=#c2410c][b]B12[/b][/color], Source 6), betel to\na grape-vine and areca to a nutmeg ([color=#c2410c][b]B13[/b][/color], Source 7);\n[color=#c2410c][b]B15[/b][/color] the unfamiliar was highlighted to impress."
+box id=634 x=5150 y=14713.03 w=380 h=502.16 fill=#ffffff radius=14 bw=2 border=#1c1917 group=140
+box id=635 x=5170 y=14726.41 w=340 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=140 text="EXERCISE Q2 · 100-150 WORDS"
+box id=636 x=5170 y=14749.2 w=340 h=90.48 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=140 text="Compare and contrast\nthe perspectives of Ibn\nBattuta and Bernier."
+box id=637 x=5170 y=14844.15 w=340 h=353.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=140 text="Who they were: [color=#c2410c][b]B4[/b][/color], [color=#c2410c][b]B6[/b][/color] (a family\nof shari'a experts, qazi) against\n[color=#c2410c][b]C1[/b][/color], [color=#c2410c][b]C2[/b][/color] (physician, political\nphilosopher, at court). How they\nsaw: [color=#c2410c][b]X4[/b][/color] novelty or comparison,\nfrom [color=#c2410c][b]B15[/b][/color], [color=#c2410c][b]B16[/b][/color] and [color=#c2410c][b]C9[/b][/color], [color=#c2410c][b]C10[/b][/color];\n[color=#c2410c][b]C13[/b][/color] a firm believer in private\nproperty. Why they wrote: [color=#c2410c][b]B9[/b][/color],\n[color=#c2410c][b]B10[/b][/color] curiosities on the ruler's\norder, against [color=#c2410c][b]C6[/b][/color] to sway\nEurope's policy-makers. Reach:\n[color=#c2410c][b]X3[/b][/color], [color=#c2410c][b]C8[/b][/color]. Results: [color=#c2410c][b]X7[/b][/color], [color=#c2410c][b]X8[/b][/color]. Close\nwith [color=#c2410c][b]G2[/b][/color]."
+box id=638 x=5150 y=15285.19 w=380 h=342 fill=#ffffff radius=14 bw=2 border=#1c1917 group=141
+box id=639 x=5170 y=15298.57 w=340 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=141 text="NCERT DISCUSS · p.136"
+box id=640 x=5170 y=15321.36 w=340 h=120.64 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=141 text="Why did ordinary\nwomen workers not\ncatch the eye of Ibn\nBattuta and Bernier?"
+box id=641 x=5170 y=15446.46 w=340 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=141 text="[color=#c2410c][b]X6[/b][/color] women's labour was\neverywhere, with [color=#c2410c][b]G7[/b][/color] men who\ntook inequality as natural, [color=#c2410c][b]C11[/b][/color]\nBernier looked for markers of\ndifference, so sati, and [color=#c2410c][b]G2[/b][/color] they\nsaw through their own contexts."
+box id=642 x=5770 y=14713.03 w=600 h=254.5 fill=#ffffff radius=14 bw=2 border=#1c1917 group=142
+box id=643 x=5790 y=14726.41 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=142 text="EXERCISE Q3 · 100-150 WORDS"
+box id=644 x=5790 y=14749.2 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=142 text="Discuss the picture of urban centres\nthat emerges from Bernier's account."
+box id=645 x=5790 y=14813.99 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=142 text="[color=#c2410c][b]C26[/b][/color] \"camp towns\" tied to the court, and [color=#c2410c][b]C22[/b][/color] Source\n12: cities ruined by \"ill air\" → [color=#c2410c][b]C27[/b][/color] oversimplified: 15\nper cent urban, towns of every kind → [color=#c2410c][b]C28[/b][/color] mahajans,\nsheth, nagarsheth, professional classes. His own hints:\n[color=#c2410c][b]C25[/b][/color], [color=#c2410c][b]C30[/b][/color] Source 14, the karkhanas."
+box id=646 x=5770 y=15285.19 w=600 h=308.88 fill=#ffffff radius=14 bw=2 border=#1c1917 group=143
+box id=647 x=5790 y=15298.57 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=143 text="EXERCISE Q8 · 250-300 WORDS"
+box id=648 x=5790 y=15321.36 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=143 text="How far does Bernier's account let\nhistorians reconstruct rural society?"
+box id=649 x=5790 y=15386.15 w=560 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=143 text="His picture: [color=#c2410c][b]C13[/b][/color] → [color=#c2410c][b]C14[/b][/color] with [color=#c2410c][b]C21[/b][/color] Source 11 and [color=#c2410c][b]C22[/b][/color]\nSource 12 → [color=#c2410c][b]C15[/b][/color] \"no middle state\"; [color=#c2410c][b]C20[/b][/color] Pelsaert\nagrees on poverty. The checks: [color=#c2410c][b]C16[/b][/color] a tax on the crop,\nnot rent; [color=#c2410c][b]C19[/b][/color] zamindars, big and small peasants,\nlandless labourers; [color=#c2410c][b]C23[/b][/color] Source 13, fertile Bengal, and\n[color=#c2410c][b]X7[/b][/color]. Why it was skewed: [color=#c2410c][b]C6[/b][/color], [color=#c2410c][b]C9[/b][/color]. Why it mattered: [color=#c2410c][b]C17[/b][/color],\n[color=#c2410c][b]C18[/b][/color], [color=#c2410c][b]C24[/b][/color]."
+box id=650 x=5770 y=15748.66 w=600 h=363.25 fill=#ffffff radius=14 bw=2 border=#1c1917 group=144
+box id=651 x=5790 y=15762.03 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=144 text="NCERT DISCUSS · p.134"
+box id=652 x=5790 y=15784.83 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=144 text="Why did scholars like Bernier\ncompare India with Europe?"
+box id=653 x=5790 y=15849.62 w=560 h=244.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=144 text="Travellers \"often compared what they saw in the\nsubcontinent with practices with which they were\nfamiliar\" (p.124). For Bernier: [color=#c2410c][b]C6[/b][/color] he wrote to influence\nEurope's policy-makers → [color=#c2410c][b]C9[/b][/color] binary opposition → [color=#c2410c][b]C21[/b][/color]\na warning in Europe's debates on private property →\n[color=#c2410c][b]C22[/b][/color] Source 12, \"A warning for Europe\". Also [color=#c2410c][b]C11[/b][/color]:\nEuropean writers made the treatment of women a\nmarker of difference; and [color=#c2410c][b]C8[/b][/color]: print made Europe's\nimage of India."
+box id=654 x=6790 y=14713.03 w=600 h=254.5 fill=#ffffff radius=14 bw=2 border=#1c1917 group=145
+box id=655 x=6810 y=14726.41 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=145 text="EXERCISE Q5 · 100-150 WORDS"
+box id=656 x=6810 y=14749.2 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=145 text="What elements of the practice of sati\ndrew Bernier's attention?"
+box id=657 x=6810 y=14813.99 w=560 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=145 text="[color=#c2410c][b]C12[/b][/color] Source 16: a widow of about twelve at Lahore; her\nterror; Brahmanas and an old woman force her; hands\nand feet tied; burnt alive; his own rage → [color=#c2410c][b]C11[/b][/color] some\nwent cheerfully, others were forced; women as\nEurope's marker of difference, from [color=#c2410c][b]C9[/b][/color]. Limit: [color=#c2410c][b]X6[/b][/color]."
+box id=658 x=6790 y=15285.19 w=600 h=363.25 fill=#ffffff radius=14 bw=2 border=#1c1917 group=146
+box id=659 x=6810 y=15298.57 w=560 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=146 text="EXERCISE Q9 · 250-300 WORDS"
+box id=660 x=6810 y=15321.36 w=560 h=60.32 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=146 text="List the crafts in Bernier's excerpt\nand compare them with the chapter."
+box id=661 x=6810 y=15386.15 w=560 h=244.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=146 text="[color=#c2410c][b]C31[/b][/color] muskets, fowling-pieces, gold ornaments,\npaintings, perfect copies of European goods. Compare:\n[color=#c2410c][b]C30[/b][/color] Source 14 (embroidery, gold, painting, lacquer,\njoinery, turning, tailoring, shoes, silk, brocade, muslin);\n[color=#c2410c][b]C23[/b][/color] Source 13 (carpets, brocades, embroideries, gold\nand silver cloth, silk and cotton goods); [color=#c2410c][b]C29[/b][/color] the gold\nspoon; [color=#c2410c][b]B24[/b][/color], [color=#c2410c][b]B28[/b][/color] Ibn Battuta's textiles and ikat; [color=#c2410c][b]G5[/b][/color]\nAbdur Razzaq, \"What craft and artisanship!\". Note the\ntension with [color=#c2410c][b]C25[/b][/color]: \"no incentive\", \"in decline\"."
+box id=662 x=90 y=16194.34 w=6000 h=27.2 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Every fact, quotation, Source number and Fig. number is from NCERT, Themes in Indian History Part II, theme 5, reprint 2026-27, pp. 115-139. Box colours as printed in that book: Source boxes purple, side boxes blue. Black COMPARE boxes set two statements of the chapter side by side; edge labels are short summaries of how the chapter links the two boxes. The dates on the strip are the Timeline's (p.137) and the text's; NCERT gives Al-Biruni 973-1048 on p.137 and \"his death at the age of 70\" on p.116."
+box id=663 x=1760.97 y=1801.82 w=118.06 h=19.55 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="is limited by"
+box id=664 x=4025 y=1782.76 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="pictures such\ntravellers"
+box id=665 x=6315 y=1802.3 w=130 h=19.55 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="he also wrote"
+box id=666 x=1440 y=3067.72 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="shows Greek\nlearning in an\nArabic book"
+box id=667 x=1662 y=3147.57 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="his languages\nlet him"
+box id=668 x=1971.75 y=3334.33 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="taken as a\nscholar"
+box id=669 x=1971.73 y=3788.16 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="in Ghazni turns\nto"
+box id=670 x=1992.12 y=4262.82 w=129.63 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="trust leads to"
+box id=671 x=2157.38 y=3741.97 w=95 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="came as\na hostage"
+box id=672 x=3458.62 y=3766.71 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="was lured\nby a\npatron"
+box id=673 x=4025 y=3529.3 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="tells in his own\nwords"
+box id=674 x=3115.75 y=3150.11 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="scholarship\nmakes him qazi"
+box id=675 x=3598.27 y=3788.16 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="takes him to\nSind"
+box id=676 x=3431.75 y=4253.79 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="restored, sent\nas envoy"
+box id=677 x=4130 y=4777.26 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="adds fever and\nloneliness"
+box id=678 x=4130 y=5130.07 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="pictures the\ndanger"
+box id=679 x=5911.75 y=3371.38 w=150 h=58.65 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="like many,\ncame for\nopportunity"
+box id=680 x=6622 y=3087.28 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="pictures him in\nEuropean dress"
+box id=681 x=6400 y=3589.59 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="serves the\ncourt as"
+box id=682 x=6932.25 y=3741.63 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="marches with\nthe army"
+box id=683 x=2454.25 y=4496.2 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="studied the\ntexts he cites"
+box id=684 x=3908 y=3619.9 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="records what\nhe sees"
+box id=685 x=5911.75 y=3681.51 w=150 h=58.65 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="dedicates his\nbook to Louis\nXIV"
+box id=686 x=1963.05 y=6030.98 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="states the aims\nof"
+box id=687 x=1428 y=6172.79 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="in Arabic,\nprobably for"
+box id=688 x=951.75 y=6330.85 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="each chapter\nfollows"
+box id=689 x=2026 y=5691.6 w=95 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="aims to\ninform"
+box id=690 x=3122.5 y=5599.77 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="aims to\nedify,\nentertain"
+box id=691 x=4025 y=5620.57 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="Ibn Juzayy's\npreface to"
+box id=692 x=1980.95 y=6354.77 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="followed and\nread by"
+box id=693 x=4442.55 y=5852.86 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="followed and\nread by"
+box id=694 x=4637.2 y=5838.85 w=108.09 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="stays in\nmanuscript"
+box id=695 x=5947.62 y=5933.53 w=98.97 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="printed in\nfive\nlanguages"
+box id=696 x=6078.27 y=5889.59 w=150 h=58.65 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="becomes\nextremely\npopular"
+box id=697 x=6505 y=6111.99 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="builds Europe's\nimage of India"
+box id=698 x=6394.25 y=5683.41 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="persuades by\ncontrast"
+box id=699 x=1428 y=7007.35 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="barrier 1 in his\nwords"
+box id=700 x=1971.75 y=7256.01 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="aware of these,\nyet"
+box id=701 x=3908 y=6987.83 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="likens the\ncoconut to a\nhead"
+box id=702 x=3908 y=7472.11 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="likens betel to\na grape-vine"
+box id=703 x=3908 y=7796.24 w=128.34 h=19.55 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="pictures both"
+box id=704 x=4451.75 y=7317.18 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="highlights, for\nexample"
+box id=705 x=4982.5 y=6986.55 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="is excited\nby\nnovelty"
+box id=706 x=5602.5 y=7006.11 w=95 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="judges by\nEurope"
+box id=707 x=6505 y=7006.85 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="makes India\nlook bleak"
+box id=708 x=1662 y=7471.61 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="supplies the\nvarnas of"
+box id=709 x=1428 y=6492.18 w=150 h=58.65 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="compares\ncaste with\nPersia"
+box id=710 x=6078.27 y=7213.95 w=148.23 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="so he picks sati"
+box id=711 x=5947.62 y=7213.95 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="ranks\nIndia\nlower"
+box id=712 x=6394.25 y=7088.6 w=150 h=58.65 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="sees a\nfundamental\ndifference in"
+box id=713 x=1428 y=8301.77 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="accepts this,\nyet rejects"
+box id=714 x=951.75 y=8633.64 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="but life was\nless rigid"
+box id=715 x=2502.5 y=8220.69 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="finds\nparallels\nin Persia"
+box id=716 x=4025 y=8843.92 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="shows slave\ngirls as spies"
+box id=717 x=4451.75 y=8567.99 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="yet slaves\ndiffered"
+box id=718 x=4025 y=8240.98 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="is taken as\nnatural"
+box id=719 x=4982.5 y=8823.87 w=95 h=58.65 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="misses\nwomen\nworkers"
+box id=720 x=5602.5 y=8843.42 w=95 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="sati was\nnot all"
+box id=721 x=6505 y=8824.37 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="describes a\nchild sati at\nLahore"
+box id=722 x=4982.5 y=10366.68 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="finds the\nsoil very\nfertile"
+box id=723 x=4451.75 y=12480.85 w=150 h=39.1 fill=#00000000 color=#15803d size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="historians use\nit to argue"
+box id=724 x=4025 y=12617.3 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="describes\nDelhi's walls\nand gates"
+box id=725 x=3432.25 y=12349.56 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="are compared\nwith"
+box id=726 x=4025 y=13174.48 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="shows\nDaulatabad's\nmusic market"
+box id=727 x=4025 y=13597.82 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="shows designs\nshared with SE\nAsia"
+box id=728 x=4025 y=13999.93 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="describes uluq\nand dawa"
+box id=729 x=4451.75 y=12961.12 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="whose bazaars\nare hubs"
+box id=730 x=4451.75 y=13835.43 w=150 h=39.1 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="served the\nmerchants of"
+box id=731 x=4928 y=12596.5 w=108.34 h=78.2 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="sees\ngreat,\nprosperous\ncities"
+box id=732 x=5039 y=13605.12 w=150 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="both see goods\nsold abroad"
+box id=733 x=5602.5 y=10366.69 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="sees\nuniform\nruin"
+box id=734 x=5657 y=11840.06 w=95 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="yet calls\nit fertile"
+box id=735 x=5507.5 y=13596.57 w=95 h=58.65 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="sees\n'camp\ntowns'"
+box id=736 x=6610 y=9373.1 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="blames\neverything on"
+box id=737 x=6114.99 y=9579.68 w=150 h=58.65 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="but Mughal\nrecords\ndisagree"
+box id=738 x=5930.13 y=9579.68 w=131.56 h=19.55 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="so, he argued"
+box id=739 x=6611.02 y=10205.5 w=141.83 h=19.55 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="paints the ruin"
+box id=740 x=6606.93 y=10632.09 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="agrees on\npoverty"
+box id=741 x=5911.75 y=10731.23 w=150 h=58.65 fill=#00000000 color=#c2410c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="as an\nextension,\nclaims"
+box id=742 x=6096.84 y=9832.04 w=150 h=39.1 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="used by\nMontesquieu"
+box id=743 x=6931.5 y=11238.93 w=150 h=58.65 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="developed\nfurther by\nMarx"
+box id=744 x=6932.25 y=11671.6 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="pictures an\nunchanging\nvillage"
+box id=745 x=6622 y=11415.98 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="but was far\nfrom true"
+box id=746 x=5911.75 y=11213.98 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="yet 'in\nbetween' stood"
+box id=747 x=6388 y=11860.85 w=113.92 h=19.55 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="differs from"
+box id=748 x=5988.45 y=12332.48 w=73.8 h=19.55 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="hints at"
+box id=749 x=6622 y=12213.49 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="shows artisans'\ndexterity"
+box id=750 x=6614.6 y=12617.3 w=150 h=58.65 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="shows work\nwithout\nimprovement"
+box id=751 x=6622 y=13194.02 w=150 h=39.1 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="admires their\nworkmanship"
+box id=752 x=5595.75 y=12729.68 w=150 h=58.65 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="prosperous\nmerchants\ncomplicate"
+box id=753 x=5911.75 y=13827.15 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="oversimplified,\nsay historians"
+box id=754 x=5911.75 y=14209.71 w=150 h=39.1 fill=#00000000 color=#15803d size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="index of the\nprosperity of"
+arrow p0=1690,1828.38 c0=1776.67,1828.38 c1=1863.33,1828.38 p1=1950,1828.38 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=4230,1828.38 c0=4143.33,1828.38 c1=4056.67,1828.38 p1=3970,1828.38 color=#64748b width=3.5 heads=end
+arrow p0=6250,1828.37 c0=6336.67,1828.37 c1=6423.33,1828.37 p1=6510,1828.37 color=#64748b width=3.5 heads=end
+arrow p0=1410,3132.89 c0=1478.47,3132.89 c1=1546.93,3132.89 p1=1615.4,3132.89 color=#64748b width=3.5 heads=none group=150
+arrow p0=1615.4,3132.89 c0=1617.94,3132.89 c1=1620,3130.83 p1=1620,3128.29 color=#64748b width=3.5 heads=none group=150
+arrow p0=1620,3128.29 c0=1620,3125.75 c1=1622.06,3123.69 p1=1624.6,3123.69 color=#64748b width=3.5 heads=none group=150
+arrow p0=1624.6,3123.69 c0=1693.07,3123.69 c1=1761.53,3123.69 p1=1830,3123.69 color=#64748b width=3.5 heads=end group=150
+arrow p0=1830,3142.09 c0=1764.5,3142.09 c1=1699,3142.09 p1=1633.5,3142.09 color=#c2410c width=4.5 heads=none group=151
+arrow p0=1633.5,3142.09 c0=1626.04,3142.09 c1=1620,3148.13 p1=1620,3155.59 color=#c2410c width=4.5 heads=none group=151
+arrow p0=1620,3155.59 c0=1620,3290.87 c1=1620,3426.14 p1=1620,3561.42 color=#c2410c width=4.5 heads=none group=151
+arrow p0=1620,3561.42 c0=1620,3568.88 c1=1613.96,3574.92 p1=1606.5,3574.92 color=#c2410c width=4.5 heads=none group=151
+arrow p0=1606.5,3574.92 c0=1541,3574.92 c1=1475.5,3574.92 p1=1410,3574.92 color=#c2410c width=4.5 heads=end group=151
+arrow p0=2130,3250.92 c0=2130,3320.07 c1=2130,3389.23 p1=2130,3458.38 color=#c2410c width=4.5 heads=end
+arrow p0=2129.98,3691.47 c0=2129.98,3769.48 c1=2129.98,3847.49 p1=2129.98,3925.5 color=#c2410c width=4.5 heads=end
+arrow p0=2130,4185.78 c0=2130,4244.17 c1=2130,4302.56 p1=2130,4360.95 color=#c2410c width=4.5 heads=end
+arrow p0=2148.38,3691.47 c0=2148.38,3732.69 c1=2148.38,3773.9 p1=2148.38,3815.12 color=#1c1917 width=6 heads=none group=155
+arrow p0=2148.38,3815.12 c0=2148.38,3825.06 c1=2156.44,3833.12 p1=2166.38,3833.12 color=#1c1917 width=6 heads=none group=155
+arrow p0=2166.38,3833.12 c0=2334.25,3833.12 c1=2502.13,3833.12 p1=2670,3833.12 color=#1c1917 width=6 heads=end group=155
+arrow p0=3571.62,3911.91 c0=3571.62,3891.65 c1=3571.62,3871.38 p1=3571.62,3851.12 color=#1c1917 width=6 heads=none group=156
+arrow p0=3571.62,3851.12 c0=3571.62,3841.18 c1=3563.56,3833.12 p1=3553.62,3833.12 color=#1c1917 width=6 heads=none group=156
+arrow p0=3553.62,3833.12 c0=3385.75,3833.12 c1=3217.87,3833.12 p1=3050,3833.12 color=#1c1917 width=6 heads=end group=156
+arrow p0=4310,3574.93 c0=4170,3574.93 c1=4030,3574.93 p1=3890,3574.93 color=#64748b width=3.5 heads=end
+arrow p0=3290,3132.89 c0=3287.33,3132.89 c1=3284.67,3132.89 p1=3282,3132.89 color=#c2410c width=4.5 heads=none group=158
+arrow p0=3282,3132.89 c0=3277.58,3132.89 c1=3274,3136.47 p1=3274,3140.89 color=#c2410c width=4.5 heads=none group=158
+arrow p0=3274,3140.89 c0=3274,3443.14 c1=3274,3745.4 p1=3274,4047.65 color=#c2410c width=4.5 heads=none group=158
+arrow p0=3274,4047.65 c0=3274,4052.07 c1=3277.58,4055.65 p1=3282,4055.65 color=#c2410c width=4.5 heads=none group=158
+arrow p0=3282,4055.65 c0=3284.67,4055.65 c1=3287.33,4055.65 p1=3290,4055.65 color=#c2410c width=4.5 heads=end group=158
+arrow p0=3590.02,3705.06 c0=3590.02,3774.01 c1=3590.02,3842.96 p1=3590.02,3911.91 color=#c2410c width=4.5 heads=end
+arrow p0=3590,4199.38 c0=3590,4249.2 c1=3590,4299.02 p1=3590,4348.84 color=#c2410c width=4.5 heads=end
+arrow p0=4310,4822.87 c0=4243.5,4822.87 c1=4177,4822.87 p1=4110.5,4822.87 color=#64748b width=3.5 heads=none group=161
+arrow p0=4110.5,4822.87 c0=4104.7,4822.87 c1=4100,4827.57 p1=4100,4833.37 color=#64748b width=3.5 heads=none group=161
+arrow p0=4100,4833.37 c0=4100,4867.04 c1=4100,4900.72 p1=4100,4934.39 color=#64748b width=3.5 heads=none group=161
+arrow p0=4100,4934.39 c0=4100,4940.19 c1=4095.3,4944.89 p1=4089.5,4944.89 color=#64748b width=3.5 heads=none group=161
+arrow p0=4089.5,4944.89 c0=4023,4944.89 c1=3956.5,4944.89 p1=3890,4944.89 color=#64748b width=3.5 heads=end group=161
+arrow p0=4310,5175.69 c0=4243.5,5175.69 c1=4177,5175.69 p1=4110.5,5175.69 color=#64748b width=3.5 heads=none group=162
+arrow p0=4110.5,5175.69 c0=4104.7,5175.69 c1=4100,5170.99 p1=4100,5165.19 color=#64748b width=3.5 heads=none group=162
+arrow p0=4100,5165.19 c0=4100,5134.3 c1=4100,5103.41 p1=4100,5072.52 color=#64748b width=3.5 heads=none group=162
+arrow p0=4100,5072.52 c0=4100,5066.72 c1=4095.3,5062.02 p1=4089.5,5062.02 color=#64748b width=3.5 heads=none group=162
+arrow p0=4089.5,5062.02 c0=4023,5062.02 c1=3956.5,5062.02 p1=3890,5062.02 color=#64748b width=3.5 heads=end group=162
+arrow p0=6070,3317.41 c0=6070,3373.46 c1=6070,3429.51 p1=6070,3485.56 color=#c2410c width=4.5 heads=end
+arrow p0=6790,3132.89 c0=6723.5,3132.89 c1=6657,3132.89 p1=6590.5,3132.89 color=#64748b width=3.5 heads=none group=164
+arrow p0=6590.5,3132.89 c0=6584.7,3132.89 c1=6580,3137.59 p1=6580,3143.39 color=#64748b width=3.5 heads=none group=164
+arrow p0=6580,3143.39 c0=6580,3280.67 c1=6580,3417.94 p1=6580,3555.22 color=#64748b width=3.5 heads=none group=164
+arrow p0=6580,3555.22 c0=6580,3561.02 c1=6575.3,3565.72 p1=6569.5,3565.72 color=#64748b width=3.5 heads=none group=164
+arrow p0=6569.5,3565.72 c0=6503,3565.72 c1=6436.5,3565.72 p1=6370,3565.72 color=#64748b width=3.5 heads=end group=164
+arrow p0=6370,3584.12 c0=6438.47,3584.12 c1=6506.94,3584.12 p1=6575.4,3584.12 color=#c2410c width=4.5 heads=none group=165
+arrow p0=6575.4,3584.12 c0=6577.94,3584.12 c1=6580,3582.06 p1=6580,3579.52 color=#c2410c width=4.5 heads=none group=165
+arrow p0=6580,3579.52 c0=6580,3576.99 c1=6582.06,3574.93 p1=6584.6,3574.93 color=#c2410c width=4.5 heads=none group=165
+arrow p0=6584.6,3574.93 c0=6653.06,3574.93 c1=6721.53,3574.93 p1=6790,3574.93 color=#c2410c width=4.5 heads=end group=165
+arrow p0=7090,3832.44 c0=7090,3785.45 c1=7090,3738.46 p1=7090,3691.47 color=#64748b width=3.5 heads=end
+arrow p0=2430,4478.98 c0=2432.67,4478.98 c1=2435.33,4478.98 p1=2438,4478.98 color=#c2410c width=4.5 heads=none group=167
+arrow p0=2438,4478.98 c0=2442.42,4478.98 c1=2446,4482.56 p1=2446,4486.98 color=#c2410c width=4.5 heads=none group=167
+arrow p0=2446,4486.98 c0=2446,5494.56 c1=2446,6502.15 p1=2446,7509.73 color=#c2410c width=4.5 heads=none group=167
+arrow p0=2446,7509.73 c0=2446,7514.15 c1=2442.42,7517.73 p1=2438,7517.73 color=#c2410c width=4.5 heads=none group=167
+arrow p0=2438,7517.73 c0=2435.33,7517.73 c1=2432.67,7517.73 p1=2430,7517.73 color=#c2410c width=4.5 heads=end group=167
+arrow p0=3890,3666.02 c0=3955.5,3666.02 c1=4021,3666.02 p1=4086.5,3666.02 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4086.5,3666.02 c0=4093.96,3666.02 c1=4100,3672.06 p1=4100,3679.52 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4100,3679.52 c0=4100,3855.44 c1=4100,4031.37 p1=4100,4207.29 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4100,4207.29 c0=4100,4214.75 c1=4106.04,4220.79 p1=4113.5,4220.79 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4113.5,4220.79 c0=4379.83,4220.79 c1=4646.17,4220.79 p1=4912.5,4220.79 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4912.5,4220.79 c0=4919.96,4220.79 c1=4926,4226.83 p1=4926,4234.29 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4926,4234.29 c0=4926,4927.14 c1=4926,5620 p1=4926,6312.85 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4926,6312.85 c0=4926,6320.31 c1=4919.96,6326.35 p1=4912.5,6326.35 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4912.5,6326.35 c0=4816.17,6326.35 c1=4719.83,6326.35 p1=4623.5,6326.35 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4623.5,6326.35 c0=4616.04,6326.35 c1=4610,6332.39 p1=4610,6339.85 color=#c2410c width=4.5 heads=none group=168
+arrow p0=4610,6339.85 c0=4610,6498.92 c1=4610,6657.99 p1=4610,6817.06 color=#c2410c width=4.5 heads=end group=168
+arrow p0=6070,3664.28 c0=6070,4287.71 c1=6070,4911.13 p1=6070,5534.56 color=#c2410c width=4.5 heads=end
+arrow p0=2120.8,6013.75 c0=2120.8,6055.3 c1=2120.8,6096.86 p1=2120.8,6138.41 color=#64748b width=3.5 heads=none group=170
+arrow p0=2120.8,6138.41 c0=2120.8,6144.21 c1=2116.1,6148.91 p1=2110.3,6148.91 color=#64748b width=3.5 heads=none group=170
+arrow p0=2110.3,6148.91 c0=1876.87,6148.91 c1=1643.43,6148.91 p1=1410,6148.91 color=#64748b width=3.5 heads=end group=170
+arrow p0=1410,6167.31 c0=1481.63,6167.31 c1=1553.27,6167.31 p1=1624.9,6167.31 color=#c2410c width=4.5 heads=none group=171
+arrow p0=1624.9,6167.31 c0=1632.36,6167.31 c1=1638.4,6173.35 p1=1638.4,6180.81 color=#c2410c width=4.5 heads=none group=171
+arrow p0=1638.4,6180.81 c0=1638.4,6301.99 c1=1638.4,6423.17 p1=1638.4,6544.35 color=#c2410c width=4.5 heads=none group=171
+arrow p0=1638.4,6544.35 c0=1638.4,6551.81 c1=1644.44,6557.85 p1=1651.9,6557.85 color=#c2410c width=4.5 heads=none group=171
+arrow p0=1651.9,6557.85 c0=1711.27,6557.85 c1=1770.63,6557.85 p1=1830,6557.85 color=#c2410c width=4.5 heads=end group=171
+arrow p0=1110,6274.65 c0=1110,6325.67 c1=1110,6376.68 p1=1110,6427.7 color=#c2410c width=4.5 heads=end
+arrow p0=2130,5757.66 c0=2130,5733.17 c1=2130,5708.68 p1=2130,5684.19 color=#1c1917 width=6 heads=none group=173
+arrow p0=2130,5684.19 c0=2130,5674.25 c1=2138.06,5666.19 p1=2148,5666.19 color=#1c1917 width=6 heads=none group=173
+arrow p0=2148,5666.19 c0=2322,5666.19 c1=2496,5666.19 p1=2670,5666.19 color=#1c1917 width=6 heads=end group=173
+arrow p0=3290,5666.19 c0=3210,5666.19 c1=3130,5666.19 p1=3050,5666.19 color=#1c1917 width=6 heads=end
+arrow p0=3890,5666.19 c0=4030,5666.19 c1=4170,5666.19 p1=4310,5666.19 color=#64748b width=3.5 heads=end
+arrow p0=2139.2,6412.63 c0=2139.2,6332.29 c1=2139.2,6251.95 p1=2139.2,6171.61 color=#c2410c width=4.5 heads=none group=176
+arrow p0=2139.2,6171.61 c0=2139.2,6164.15 c1=2145.24,6158.11 p1=2152.7,6158.11 color=#c2410c width=4.5 heads=none group=176
+arrow p0=2152.7,6158.11 c0=2531.8,6158.11 c1=2910.9,6158.11 p1=3290,6158.11 color=#c2410c width=4.5 heads=end group=176
+arrow p0=4600.8,5835.63 c0=4600.8,5938.62 c1=4600.8,6041.62 p1=4600.8,6144.61 color=#c2410c width=4.5 heads=none group=177
+arrow p0=4600.8,6144.61 c0=4600.8,6152.07 c1=4594.76,6158.11 p1=4587.3,6158.11 color=#c2410c width=4.5 heads=none group=177
+arrow p0=4587.3,6158.11 c0=4354.87,6158.11 c1=4122.43,6158.11 p1=3890,6158.11 color=#c2410c width=4.5 heads=end group=177
+arrow p0=4619.2,5835.63 c0=4619.2,5846.32 c1=4619.2,5857.02 p1=4619.2,5867.71 color=#1c1917 width=6 heads=none group=178
+arrow p0=4619.2,5867.71 c0=4619.2,5877.65 c1=4627.26,5885.71 p1=4637.2,5885.71 color=#1c1917 width=6 heads=none group=178
+arrow p0=4637.2,5885.71 c0=4808.13,5885.71 c1=4979.07,5885.71 p1=5150,5885.71 color=#1c1917 width=6 heads=end group=178
+arrow p0=6051.62,6041.56 c0=6051.62,5995.61 c1=6051.62,5949.66 p1=6051.62,5903.71 color=#1c1917 width=6 heads=none group=179
+arrow p0=6051.62,5903.71 c0=6051.62,5893.77 c1=6043.56,5885.71 p1=6033.62,5885.71 color=#1c1917 width=6 heads=none group=179
+arrow p0=6033.62,5885.71 c0=5865.75,5885.71 c1=5697.87,5885.71 p1=5530,5885.71 color=#1c1917 width=6 heads=end group=179
+arrow p0=6070.02,5797.81 c0=6070.02,5879.06 c1=6070.02,5960.31 p1=6070.02,6041.56 color=#c2410c width=4.5 heads=end
+arrow p0=6370,6158.11 c0=6510,6158.11 c1=6650,6158.11 p1=6790,6158.11 color=#c2410c width=4.5 heads=end
+arrow p0=6370,5666.19 c0=6372.67,5666.19 c1=6375.33,5666.19 p1=6378,5666.19 color=#c2410c width=4.5 heads=none group=182
+arrow p0=6378,5666.19 c0=6382.42,5666.19 c1=6386,5669.77 p1=6386,5674.19 color=#c2410c width=4.5 heads=none group=182
+arrow p0=6386,5674.19 c0=6386,5975.61 c1=6386,6277.03 p1=6386,6578.45 color=#c2410c width=4.5 heads=none group=182
+arrow p0=6386,6578.45 c0=6386,6585.91 c1=6379.96,6591.95 p1=6372.5,6591.95 color=#c2410c width=4.5 heads=none group=182
+arrow p0=6372.5,6591.95 c0=6276.17,6591.95 c1=6179.83,6591.95 p1=6083.5,6591.95 color=#c2410c width=4.5 heads=none group=182
+arrow p0=6083.5,6591.95 c0=6076.04,6591.95 c1=6070,6597.99 p1=6070,6605.45 color=#c2410c width=4.5 heads=none group=182
+arrow p0=6070,6605.45 c0=6070,6706.72 c1=6070,6807.98 p1=6070,6909.25 color=#c2410c width=4.5 heads=end group=182
+arrow p0=1410,7052.98 c0=1550,7052.98 c1=1690,7052.98 p1=1830,7052.98 color=#64748b width=3.5 heads=end
+arrow p0=2130,7193.75 c0=2130,7248.8 c1=2130,7303.86 p1=2130,7358.91 color=#c2410c width=4.5 heads=end
+arrow p0=3890,7052.99 c0=3956.5,7052.99 c1=4023,7052.99 p1=4089.5,7052.99 color=#64748b width=3.5 heads=none group=185
+arrow p0=4089.5,7052.99 c0=4095.3,7052.99 c1=4100,7057.69 p1=4100,7063.49 color=#64748b width=3.5 heads=none group=185
+arrow p0=4100,7063.49 c0=4100,7205.27 c1=4100,7347.04 p1=4100,7488.82 color=#64748b width=3.5 heads=none group=185
+arrow p0=4100,7488.82 c0=4100,7494.62 c1=4104.7,7499.32 p1=4110.5,7499.32 color=#64748b width=3.5 heads=none group=185
+arrow p0=4110.5,7499.32 c0=4177,7499.32 c1=4243.5,7499.32 p1=4310,7499.32 color=#64748b width=3.5 heads=end group=185
+arrow p0=3890,7517.72 c0=4030,7517.72 c1=4170,7517.72 p1=4310,7517.72 color=#64748b width=3.5 heads=end
+arrow p0=3890,7822.3 c0=3959.57,7822.3 c1=4029.13,7822.3 p1=4098.7,7822.3 color=#64748b width=3.5 heads=none group=187
+arrow p0=4098.7,7822.3 c0=4104.5,7822.3 c1=4109.2,7817.6 p1=4109.2,7811.8 color=#64748b width=3.5 heads=none group=187
+arrow p0=4109.2,7811.8 c0=4109.2,7723.41 c1=4109.2,7635.01 p1=4109.2,7546.62 color=#64748b width=3.5 heads=none group=187
+arrow p0=4109.2,7546.62 c0=4109.2,7540.82 c1=4113.9,7536.12 p1=4119.7,7536.12 color=#64748b width=3.5 heads=none group=187
+arrow p0=4119.7,7536.12 c0=4183.13,7536.12 c1=4246.57,7536.12 p1=4310,7536.12 color=#64748b width=3.5 heads=end group=187
+arrow p0=4610,7288.9 c0=4610,7321.3 c1=4610,7353.69 p1=4610,7386.09 color=#c2410c width=4.5 heads=end
+arrow p0=4910,7052.98 c0=4990,7052.98 c1=5070,7052.98 p1=5150,7052.98 color=#1c1917 width=6 heads=end
+arrow p0=5770,7052.99 c0=5690,7052.99 c1=5610,7052.99 p1=5530,7052.99 color=#1c1917 width=6 heads=end
+arrow p0=6370,7052.97 c0=6510,7052.97 c1=6650,7052.97 p1=6790,7052.97 color=#c2410c width=4.5 heads=end
+arrow p0=1830,7517.73 c0=1758.37,7517.73 c1=1686.73,7517.73 p1=1615.1,7517.73 color=#c2410c width=4.5 heads=none group=192
+arrow p0=1615.1,7517.73 c0=1607.64,7517.73 c1=1601.6,7523.77 p1=1601.6,7531.23 color=#c2410c width=4.5 heads=none group=192
+arrow p0=1601.6,7531.23 c0=1601.6,7775.62 c1=1601.6,8020 p1=1601.6,8264.39 color=#c2410c width=4.5 heads=none group=192
+arrow p0=1601.6,8264.39 c0=1601.6,8271.85 c1=1595.56,8277.89 p1=1588.1,8277.89 color=#c2410c width=4.5 heads=none group=192
+arrow p0=1588.1,8277.89 c0=1528.73,8277.89 c1=1469.37,8277.89 p1=1410,8277.89 color=#c2410c width=4.5 heads=end group=192
+arrow p0=1410,6557.84 c0=1475.5,6557.84 c1=1541,6557.84 p1=1606.5,6557.84 color=#c2410c width=4.5 heads=none group=193
+arrow p0=1606.5,6557.84 c0=1613.96,6557.84 c1=1620,6563.88 p1=1620,6571.34 color=#c2410c width=4.5 heads=none group=193
+arrow p0=1620,6571.34 c0=1620,7138.76 c1=1620,7706.18 p1=1620,8273.6 color=#c2410c width=4.5 heads=none group=193
+arrow p0=1620,8273.6 c0=1620,8281.06 c1=1626.04,8287.1 p1=1633.5,8287.1 color=#c2410c width=4.5 heads=none group=193
+arrow p0=1633.5,8287.1 c0=1699,8287.1 c1=1764.5,8287.1 p1=1830,8287.1 color=#c2410c width=4.5 heads=end group=193
+arrow p0=6070.02,7196.72 c0=6070.02,7713.08 c1=6070.02,8229.44 p1=6070.02,8745.8 color=#c2410c width=4.5 heads=end
+arrow p0=6051.62,7196.72 c0=6051.62,7452.04 c1=6051.62,7707.35 p1=6051.62,7962.67 color=#1c1917 width=6 heads=none group=195
+arrow p0=6051.62,7962.67 c0=6051.62,7972.61 c1=6043.56,7980.67 p1=6033.62,7980.67 color=#1c1917 width=6 heads=none group=195
+arrow p0=6033.62,7980.67 c0=4981.75,7980.67 c1=3929.87,7980.67 p1=2878,7980.67 color=#1c1917 width=6 heads=none group=195
+arrow p0=2878,7980.67 c0=2868.06,7980.67 c1=2860,7988.73 p1=2860,7998.67 color=#1c1917 width=6 heads=none group=195
+arrow p0=2860,7998.67 c0=2860,8020.21 c1=2860,8041.74 p1=2860,8063.28 color=#1c1917 width=6 heads=end group=195
+arrow p0=6370,7071.37 c0=6372.67,7071.37 c1=6375.33,7071.37 p1=6378,7071.37 color=#c2410c width=4.5 heads=none group=196
+arrow p0=6378,7071.37 c0=6382.42,7071.37 c1=6386,7074.95 p1=6386,7079.37 color=#c2410c width=4.5 heads=none group=196
+arrow p0=6386,7079.37 c0=6386,7853.42 c1=6386,8627.47 p1=6386,9401.52 color=#c2410c width=4.5 heads=none group=196
+arrow p0=6386,9401.52 c0=6386,9405.94 c1=6382.42,9409.52 p1=6378,9409.52 color=#c2410c width=4.5 heads=none group=196
+arrow p0=6378,9409.52 c0=6375.33,9409.52 c1=6372.67,9409.52 p1=6370,9409.52 color=#c2410c width=4.5 heads=end group=196
+arrow p0=1410,8296.29 c0=1469.37,8296.29 c1=1528.73,8296.29 p1=1588.1,8296.29 color=#c2410c width=4.5 heads=none group=197
+arrow p0=1588.1,8296.29 c0=1595.56,8296.29 c1=1601.6,8302.33 p1=1601.6,8309.79 color=#c2410c width=4.5 heads=none group=197
+arrow p0=1601.6,8309.79 c0=1601.6,8498.54 c1=1601.6,8687.29 p1=1601.6,8876.04 color=#c2410c width=4.5 heads=none group=197
+arrow p0=1601.6,8876.04 c0=1601.6,8883.5 c1=1607.64,8889.54 p1=1615.1,8889.54 color=#c2410c width=4.5 heads=none group=197
+arrow p0=1615.1,8889.54 c0=1686.73,8889.54 c1=1758.37,8889.54 p1=1830,8889.54 color=#c2410c width=4.5 heads=end group=197
+arrow p0=1110,8562.12 c0=1110,8623.35 c1=1110,8684.57 p1=1110,8745.8 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=2430,8287.1 c0=2510,8287.1 c1=2590,8287.1 p1=2670,8287.1 color=#1c1917 width=6 heads=end
+arrow p0=3890,8889.54 c0=4030,8889.54 c1=4170,8889.54 p1=4310,8889.54 color=#64748b width=3.5 heads=end
+arrow p0=4610,8444.43 c0=4610,8540.35 c1=4610,8636.28 p1=4610,8732.2 color=#c2410c width=4.5 heads=end
+arrow p0=4310,8287.1 c0=4170,8287.1 c1=4030,8287.1 p1=3890,8287.1 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=4910,8889.53 c0=4990,8889.53 c1=5070,8889.53 p1=5150,8889.53 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=5770,8889.54 c0=5690,8889.54 c1=5610,8889.54 p1=5530,8889.54 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=6790,8889.53 c0=6650,8889.53 c1=6510,8889.53 p1=6370,8889.53 color=#64748b width=3.5 heads=end
+arrow p0=4910,10433.09 c0=4990,10433.09 c1=5070,10433.09 p1=5150,10433.09 color=#1c1917 width=6 heads=end
+arrow p0=4610,12538.72 c0=4610,12291.17 c1=4610,12043.61 p1=4610,11796.06 color=#15803d width=4.5 heads=end
+arrow p0=3890,12682.46 c0=4030,12682.46 c1=4170,12682.46 p1=4310,12682.46 color=#64748b width=3.5 heads=end
+arrow p0=3590,12334.87 c0=3590,12358.21 c1=3590,12381.54 p1=3590,12404.88 color=#64748b width=3.5 heads=end
+arrow p0=3890,13239.64 c0=4030,13239.64 c1=4170,13239.64 p1=4310,13239.64 color=#64748b width=3.5 heads=end
+arrow p0=3890,13662.99 c0=4030,13662.99 c1=4170,13662.99 p1=4310,13662.99 color=#64748b width=3.5 heads=end
+arrow p0=3890,14045.55 c0=4030,14045.55 c1=4170,14045.55 p1=4310,14045.55 color=#64748b width=3.5 heads=end
+arrow p0=4610,12826.19 c0=4610,12929.69 c1=4610,13033.19 p1=4610,13136.69 color=#c2410c width=4.5 heads=end
+arrow p0=4610,13904.78 c0=4610,13872.09 c1=4610,13839.41 p1=4610,13806.72 color=#c2410c width=4.5 heads=end
+arrow p0=4910,12682.45 c0=5047.33,12682.45 c1=5184.67,12682.45 p1=5322,12682.45 color=#1c1917 width=6 heads=none group=215
+arrow p0=5322,12682.45 c0=5331.94,12682.45 c1=5340,12690.51 p1=5340,12700.45 color=#1c1917 width=6 heads=none group=215
+arrow p0=5340,12700.45 c0=5340,12813.65 c1=5340,12926.85 p1=5340,13040.05 color=#1c1917 width=6 heads=end group=215
+arrow p0=4910,13662.99 c0=4944,13662.99 c1=4978,13662.99 p1=5012,13662.99 color=#1c1917 width=6 heads=start group=216
+arrow p0=5012,13662.99 c0=5021.94,13662.99 c1=5030,13654.93 p1=5030,13644.99 color=#1c1917 width=6 heads=none group=216
+arrow p0=5030,13644.99 c0=5030,13377.83 c1=5030,13110.66 p1=5030,12843.5 color=#1c1917 width=6 heads=none group=216
+arrow p0=5030,12843.5 c0=5030,12833.56 c1=5038.06,12825.5 p1=5048,12825.5 color=#1c1917 width=6 heads=none group=216
+arrow p0=5048,12825.5 c0=5288.67,12825.5 c1=5529.33,12825.5 p1=5770,12825.5 color=#1c1917 width=6 heads=end group=216
+arrow p0=5770,10433.1 c0=5690,10433.1 c1=5610,10433.1 p1=5530,10433.1 color=#1c1917 width=6 heads=end
+arrow p0=5770,11886.92 c0=5632.67,11886.92 c1=5495.33,11886.92 p1=5358,11886.92 color=#1c1917 width=6 heads=none group=218
+arrow p0=5358,11886.92 c0=5348.06,11886.92 c1=5340,11878.86 p1=5340,11868.92 color=#1c1917 width=6 heads=none group=218
+arrow p0=5340,11868.92 c0=5340,11456.35 c1=5340,11043.77 p1=5340,10631.2 color=#1c1917 width=6 heads=end group=218
+arrow p0=5770,13662.99 c0=5632.67,13662.99 c1=5495.33,13662.99 p1=5358,13662.99 color=#1c1917 width=6 heads=none group=219
+arrow p0=5358,13662.99 c0=5348.06,13662.99 c1=5340,13654.93 p1=5340,13644.99 color=#1c1917 width=6 heads=none group=219
+arrow p0=5340,13644.99 c0=5340,13576.41 c1=5340,13507.82 p1=5340,13439.24 color=#1c1917 width=6 heads=end group=219
+arrow p0=6790,9418.72 c0=6721.53,9418.72 c1=6653.07,9418.72 p1=6584.6,9418.72 color=#64748b width=3.5 heads=none group=220
+arrow p0=6584.6,9418.72 c0=6582.06,9418.72 c1=6580,9420.78 p1=6580,9423.32 color=#64748b width=3.5 heads=none group=220
+arrow p0=6580,9423.32 c0=6580,9425.86 c1=6577.94,9427.92 p1=6575.4,9427.92 color=#64748b width=3.5 heads=none group=220
+arrow p0=6575.4,9427.92 c0=6506.93,9427.92 c1=6438.47,9427.92 p1=6370,9427.92 color=#64748b width=3.5 heads=end group=220
+arrow p0=6106.74,9562.45 c0=6106.74,9638.41 c1=6106.74,9714.37 p1=6106.74,9790.33 color=#b91c1c width=4.5 heads=none dash=1 group=221
+arrow p0=6106.74,9790.33 c0=6106.74,9797.79 c1=6112.78,9803.83 p1=6120.24,9803.83 color=#b91c1c width=4.5 heads=none dash=1 group=221
+arrow p0=6120.24,9803.83 c0=6343.49,9803.83 c1=6566.75,9803.83 p1=6790,9803.83 color=#b91c1c width=4.5 heads=end dash=1 group=221
+arrow p0=6069.94,9562.45 c0=6069.94,9804.75 c1=6069.94,10047.06 p1=6069.94,10289.36 color=#c2410c width=4.5 heads=end
+arrow p0=6790,10231.57 c0=6721.46,10231.57 c1=6652.91,10231.57 p1=6584.37,10231.57 color=#64748b width=3.5 heads=none group=223
+arrow p0=6584.37,10231.57 c0=6578.57,10231.57 c1=6573.87,10236.27 p1=6573.87,10242.07 color=#64748b width=3.5 heads=none group=223
+arrow p0=6573.87,10242.07 c0=6573.87,10299.18 c1=6573.87,10356.29 p1=6573.87,10413.4 color=#64748b width=3.5 heads=none group=223
+arrow p0=6573.87,10413.4 c0=6573.87,10419.2 c1=6569.17,10423.9 p1=6563.37,10423.9 color=#64748b width=3.5 heads=none group=223
+arrow p0=6563.37,10423.9 c0=6498.91,10423.9 c1=6434.46,10423.9 p1=6370,10423.9 color=#64748b width=3.5 heads=end group=223
+arrow p0=6790,10677.71 c0=6721.46,10677.71 c1=6652.91,10677.71 p1=6584.37,10677.71 color=#64748b width=3.5 heads=none group=224
+arrow p0=6584.37,10677.71 c0=6578.57,10677.71 c1=6573.87,10673.01 p1=6573.87,10667.21 color=#64748b width=3.5 heads=none group=224
+arrow p0=6573.87,10667.21 c0=6573.87,10595.74 c1=6573.87,10524.27 p1=6573.87,10452.8 color=#64748b width=3.5 heads=none group=224
+arrow p0=6573.87,10452.8 c0=6573.87,10447 c1=6569.17,10442.3 p1=6563.37,10442.3 color=#64748b width=3.5 heads=none group=224
+arrow p0=6563.37,10442.3 c0=6498.91,10442.3 c1=6434.46,10442.3 p1=6370,10442.3 color=#64748b width=3.5 heads=end group=224
+arrow p0=6070,10576.83 c0=6070,10699.82 c1=6070,10822.82 p1=6070,10945.81 color=#c2410c width=4.5 heads=end
+arrow p0=6088.34,9562.45 c0=6088.34,9702.02 c1=6088.34,9841.59 p1=6088.34,9981.16 color=#334155 width=5 heads=none group=226
+arrow p0=6088.34,9981.16 c0=6088.34,9989.44 c1=6095.06,9996.16 p1=6103.34,9996.16 color=#334155 width=5 heads=none group=226
+arrow p0=6103.34,9996.16 c0=6532.56,9996.16 c1=6961.78,9996.16 p1=7391,9996.16 color=#334155 width=5 heads=none group=226
+arrow p0=7391,9996.16 c0=7399.28,9996.16 c1=7406,10002.88 p1=7406,10011.16 color=#334155 width=5 heads=none group=226
+arrow p0=7406,10011.16 c0=7406,10358.89 c1=7406,10706.63 p1=7406,11054.36 color=#334155 width=5 heads=none group=226
+arrow p0=7406,11054.36 c0=7406,11058.78 c1=7402.42,11062.36 p1=7398,11062.36 color=#334155 width=5 heads=none group=226
+arrow p0=7398,11062.36 c0=7395.33,11062.36 c1=7392.67,11062.36 p1=7390,11062.36 color=#334155 width=5 heads=end group=226
+arrow p0=7090,11219.69 c0=7090,11252.58 c1=7090,11285.47 p1=7090,11318.36 color=#334155 width=5 heads=end
+arrow p0=7090,11797.56 c0=7090,11733.65 c1=7090,11669.74 p1=7090,11605.83 color=#64748b width=3.5 heads=end
+arrow p0=6790,11462.1 c0=6650,11462.1 c1=6510,11462.1 p1=6370,11462.1 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=6070,11178.9 c0=6070,11215.83 c1=6070,11252.76 p1=6070,11289.69 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=6370,11886.92 c0=6440.59,11886.92 c1=6511.18,11886.92 p1=6581.77,11886.92 color=#64748b width=3.5 heads=none group=231
+arrow p0=6581.77,11886.92 c0=6587.57,11886.92 c1=6592.27,11882.22 p1=6592.27,11876.42 color=#64748b width=3.5 heads=none group=231
+arrow p0=6592.27,11876.42 c0=6592.27,11337.77 c1=6592.27,10799.12 p1=6592.27,10260.47 color=#64748b width=3.5 heads=none group=231
+arrow p0=6592.27,10260.47 c0=6592.27,10254.67 c1=6596.97,10249.97 p1=6602.77,10249.97 color=#64748b width=3.5 heads=none group=231
+arrow p0=6602.77,10249.97 c0=6665.18,10249.97 c1=6727.59,10249.97 p1=6790,10249.97 color=#64748b width=3.5 heads=end group=231
+arrow p0=6070,12069.34 c0=6070,12251.79 c1=6070,12434.25 p1=6070,12616.7 color=#64748b width=3.5 heads=end
+arrow p0=6790,12259.11 c0=6720.43,12259.11 c1=6650.87,12259.11 p1=6581.3,12259.11 color=#64748b width=3.5 heads=none group=233
+arrow p0=6581.3,12259.11 c0=6575.5,12259.11 c1=6570.8,12263.81 p1=6570.8,12269.61 color=#64748b width=3.5 heads=none group=233
+arrow p0=6570.8,12269.61 c0=6570.8,12442.21 c1=6570.8,12614.8 p1=6570.8,12787.4 color=#64748b width=3.5 heads=none group=233
+arrow p0=6570.8,12787.4 c0=6570.8,12793.2 c1=6566.1,12797.9 p1=6560.3,12797.9 color=#64748b width=3.5 heads=none group=233
+arrow p0=6560.3,12797.9 c0=6496.87,12797.9 c1=6433.43,12797.9 p1=6370,12797.9 color=#64748b width=3.5 heads=end group=233
+arrow p0=6790,12682.46 c0=6726.57,12682.46 c1=6663.13,12682.46 p1=6599.7,12682.46 color=#64748b width=3.5 heads=none group=234
+arrow p0=6599.7,12682.46 c0=6593.9,12682.46 c1=6589.2,12687.16 p1=6589.2,12692.96 color=#64748b width=3.5 heads=none group=234
+arrow p0=6589.2,12692.96 c0=6589.2,12730.57 c1=6589.2,12768.19 p1=6589.2,12805.8 color=#64748b width=3.5 heads=none group=234
+arrow p0=6589.2,12805.8 c0=6589.2,12811.6 c1=6584.5,12816.3 p1=6578.7,12816.3 color=#64748b width=3.5 heads=none group=234
+arrow p0=6578.7,12816.3 c0=6509.13,12816.3 c1=6439.57,12816.3 p1=6370,12816.3 color=#64748b width=3.5 heads=end group=234
+arrow p0=6790,13239.64 c0=6723.5,13239.64 c1=6657,13239.64 p1=6590.5,13239.64 color=#64748b width=3.5 heads=none group=235
+arrow p0=6590.5,13239.64 c0=6584.7,13239.64 c1=6580,13234.94 p1=6580,13229.14 color=#64748b width=3.5 heads=none group=235
+arrow p0=6580,13229.14 c0=6580,13101.16 c1=6580,12973.18 p1=6580,12845.2 color=#64748b width=3.5 heads=none group=235
+arrow p0=6580,12845.2 c0=6580,12839.4 c1=6575.3,12834.7 p1=6569.5,12834.7 color=#64748b width=3.5 heads=none group=235
+arrow p0=6569.5,12834.7 c0=6503,12834.7 c1=6436.5,12834.7 p1=6370,12834.7 color=#64748b width=3.5 heads=end group=235
+arrow p0=5770,12807.1 c0=5767.33,12807.1 c1=5764.67,12807.1 p1=5762,12807.1 color=#b91c1c width=4.5 heads=none dash=1 group=236
+arrow p0=5762,12807.1 c0=5757.58,12807.1 c1=5754,12803.52 p1=5754,12799.1 color=#b91c1c width=4.5 heads=none dash=1 group=236
+arrow p0=5754,12799.1 c0=5754,12222.85 c1=5754,11646.61 p1=5754,11070.36 color=#b91c1c width=4.5 heads=none dash=1 group=236
+arrow p0=5754,11070.36 c0=5754,11065.94 c1=5757.58,11062.36 p1=5762,11062.36 color=#b91c1c width=4.5 heads=none dash=1 group=236
+arrow p0=5762,11062.36 c0=5764.67,11062.36 c1=5767.33,11062.36 p1=5770,11062.36 color=#b91c1c width=4.5 heads=end dash=1 group=236
+arrow p0=6070,13779.53 c0=6070,13824.82 c1=6070,13870.12 p1=6070,13915.41 color=#b91c1c width=4.5 heads=end dash=1
+arrow p0=6070,14175.69 c0=6070,14211.92 c1=6070,14248.15 p1=6070,14284.38 color=#15803d width=4.5 heads=end

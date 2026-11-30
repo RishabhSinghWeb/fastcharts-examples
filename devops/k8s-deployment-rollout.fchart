@@ -1,0 +1,116 @@
+fastchart 1
+box id=1 x=819 y=0 w=235 h=87 fill=#2563eb color=#ffffff size=13 text="[b][size=16]Change pod template[/size][/b]\nNew image, env var or config in spec.template. Changing only replicas does not start a rollout"
+box id=2 x=634 y=157 w=243 h=106 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Deployment makes new ReplicaSet[/size][/b]\nOne ReplicaSet per distinct pod template. The old one is kept for rollback"
+box id=3 x=507 y=333 w=251 h=87 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Scale up new ReplicaSet[/size][/b]\nAdds pods while total pods stay at or below replicas + maxSurge (default 25%)"
+box id=4 x=596 y=490 w=236 h=72 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Start new pod[/size][/b]\nImage pulled, container started, probes begin"
+box id=5 x=0 y=661 w=245 h=87 fill=#059669 color=#ffffff size=13 text="[b][size=16]Readiness probe passes[/size][/b]\nPod is Ready and gets Service traffic. Counts as Available after minReadySeconds"
+box id=6 x=127 y=818 w=247 h=106 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Scale down old ReplicaSet[/size][/b]\nRemoves old pods while available pods stay at or above replicas - maxUnavailable (default 25%)"
+box id=7 x=406 y=1166 w=237 h=102 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Old pod drains[/size][/b]\nSIGTERM, preStop hook, then SIGKILL after terminationGracePeriodSeconds (default 30)"
+box id=8 x=587 y=2363 w=246 h=87 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Rollout complete[/size][/b]\nEvery pod runs one template: the new one, or the old one after a rollback"
+box id=9 x=297 y=661 w=248 h=87 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Readiness probe fails[/size][/b]\nPod stays Running but not Ready: removed from Service endpoints, not restarted"
+box id=10 x=581 y=661 w=225 h=87 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Liveness probe fails[/size][/b]\nkubelet kills the container and restarts it. A too-strict probe restarts healthy pods"
+box id=11 x=1117 y=661 w=245 h=87 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Container crashes[/size][/b]\nBad config or bad code: process exits, CrashLoopBackOff, restarts with growing delay"
+box id=12 x=842 y=661 w=239 h=87 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Image pull fails[/size][/b]\nWrong tag or no registry access: ImagePullBackOff, the container never starts"
+box id=13 x=734 y=994 w=222 h=102 fill=#ede9fe color=#111827 size=13 text="[b][size=16]Rollout stalls[/size][/b]\nUnready new pods hold the maxSurge slots, so the rollout waits. Old pods keep serving traffic"
+box id=14 x=647 y=1338 w=252 h=121 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Progress deadline exceeded[/size][/b]\nAfter progressDeadlineSeconds (default 600) the Deployment shows Progressing=False. Nothing rolls back by itself"
+box id=15 x=692 y=1558 w=253 h=87 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Pick undo or fix forward?[/size][/b]\nUndo when users are hit now. Fix forward when the fix is quick and safe"
+box id=16 x=683 y=1744 w=241 h=102 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Check schema and data[/size][/b]\nUndo resets only the pod template. Database migrations and data stay, so the old code must run on the new schema"
+box id=17 x=680 y=1945 w=238 h=133 fill=#f3f4f6 color=#4b5563 size=13 text="[b][size=16]kubectl rollout undo[/size][/b]\nkubectl rollout undo deployment/web goes to the previous revision. Add --to-revision=N for an older one; list them with kubectl rollout history"
+box id=18 x=669 y=2177 w=255 h=87 fill=#0d9488 color=#ffffff size=13 text="[b][size=16]Rollback rollout[/size][/b]\nThe old ReplicaSet scales up under the same maxSurge and maxUnavailable rules"
+box id=19 x=278 y=592 w=66 h=39 fill=#ffffff color=#374151 size=13 text="ready"
+box id=20 x=396 y=592 w=111 h=39 fill=#ffffff color=#374151 size=13 text="never ready"
+box id=21 x=543 y=592 w=163 h=39 fill=#ffffff color=#374151 size=13 text="later, while running"
+box id=22 x=979 y=592 w=60 h=39 fill=#ffffff color=#374151 size=13 text="exits"
+box id=23 x=851 y=592 w=92 h=39 fill=#ffffff color=#374151 size=13 text="no image"
+box id=24 x=373 y=1026 w=89 h=39 fill=#ffffff color=#374151 size=13 text="SIGTERM"
+box id=25 x=444 y=506 w=101 h=39 fill=#ffffff color=#374151 size=13 text="next batch"
+box id=26 x=202 y=1026 w=135 h=39 fill=#ffffff color=#374151 size=13 text="no old pods left"
+box id=27 x=742 y=592 w=73 h=39 fill=#ffffff color=#374151 size=13 text="restart"
+box id=28 x=1075 y=592 w=73 h=39 fill=#ffffff color=#374151 size=13 text="restart"
+box id=29 x=551 y=852 w=156 h=39 fill=#ffffff color=#374151 size=13 text="no new pod Ready"
+box id=30 x=987 y=852 w=156 h=39 fill=#ffffff color=#374151 size=13 text="no new pod Ready"
+box id=31 x=795 y=852 w=156 h=39 fill=#ffffff color=#374151 size=13 text="no new pod Ready"
+box id=32 x=691 y=1190 w=208 h=55 fill=#ffffff color=#374151 size=13 text="after progressDeadlineSeconds"
+box id=33 x=750 y=1489 w=78 h=39 fill=#ffffff color=#374151 size=13 text="you act"
+box id=34 x=766 y=1675 w=86 h=39 fill=#ffffff color=#374151 size=13 text="roll back"
+box id=35 x=742 y=1876 w=118 h=39 fill=#ffffff color=#374151 size=13 text="if compatible"
+box id=36 x=736 y=2108 w=124 h=39 fill=#ffffff color=#374151 size=13 text="rolling update"
+box id=37 x=696 y=2294 w=108 h=39 fill=#ffffff color=#374151 size=13 text="pods Ready"
+box id=38 x=1048 y=190 w=102 h=39 fill=#ffffff color=#374151 size=13 text="fix forward"
+arrow from=1 fa=0.333,1.000 to=2 ta=0.500,0.000 c0=897,122 c1=755,122 color=#2563eb width=2.4 heads=end
+arrow from=2 fa=0.500,1.000 to=3 ta=0.500,0.000 c0=755,298 c1=632,298 color=#2563eb width=2.4 heads=end
+arrow from=3 fa=0.667,1.000 to=4 ta=0.500,0.000 c0=674,455 c1=714,455 color=#059669 width=2.4 heads=end
+arrow from=4 fa=0.125,1.000 to=19 ta=0.500,0.000 c0=626,580 c1=311,574 color=#059669 width=2.4 heads=none
+arrow from=19 fa=0.500,1.000 to=5 ta=0.500,0.000 c0=311,649 c1=122,643 color=#059669 width=2.4 heads=end
+arrow from=4 fa=0.250,1.000 to=20 ta=0.500,0.000 c0=655,580 c1=452,574 color=#059669 width=2.4 heads=none
+arrow from=20 fa=0.500,1.000 to=9 ta=0.500,0.000 c0=452,649 c1=421,643 color=#059669 width=2.4 heads=end
+arrow from=4 fa=0.375,1.000 to=21 ta=0.500,0.000 c0=685,580 c1=625,574 color=#059669 width=2.4 heads=none
+arrow from=21 fa=0.500,1.000 to=10 ta=0.333,0.000 c0=625,649 c1=656,643 color=#059669 width=2.4 heads=end
+arrow from=4 fa=0.750,1.000 to=22 ta=0.500,0.000 c0=773,580 c1=1009,574 color=#059669 width=2.4 heads=none
+arrow from=22 fa=0.500,1.000 to=11 ta=0.333,0.000 c0=1009,649 c1=1199,643 color=#059669 width=2.4 heads=end
+arrow from=4 fa=0.625,1.000 to=23 ta=0.500,0.000 c0=744,580 c1=897,574 color=#059669 width=2.4 heads=none
+arrow from=23 fa=0.500,1.000 to=12 ta=0.500,0.000 c0=897,649 c1=962,643 color=#059669 width=2.4 heads=end
+arrow from=5 fa=0.500,1.000 to=6 ta=0.500,0.000 c0=122,783 c1=251,783 color=#059669 width=2.4 heads=end
+arrow from=6 fa=0.667,1.000 to=24 ta=0.500,0.000 c0=292,975 c1=418,975 color=#059669 width=2.4 heads=none
+arrow from=24 fa=0.500,1.000 to=7 ta=0.333,0.000 c0=418,1115 c1=485,1115 color=#059669 width=2.4 heads=end
+arrow from=7 fa=0.667,0.000 p1=488,1045 c0=564,1106 c1=488,1106 color=#b45309 width=2 heads=none
+arrow p0=488,1045 p1=400,871 c0=488,958 c1=400,958 color=#b45309 width=2 heads=none
+arrow p0=400,871 p1=271,704 c0=400,788 c1=271,788 color=#b45309 width=2 heads=none
+arrow p0=271,704 p1=370,612 c0=271,658 c1=370,658 color=#b45309 width=2 heads=none
+arrow p0=370,612 to=25 ta=0.500,1.000 c0=370,578 c1=494,578 color=#b45309 width=2 heads=none
+arrow from=25 fa=0.500,0.000 to=3 ta=0.333,1.000 c0=494,463 c1=590,463 color=#b45309 width=2 heads=end
+arrow from=6 fa=0.333,1.000 to=26 ta=0.500,0.000 c0=210,975 c1=270,975 color=#059669 width=2.4 heads=none
+arrow from=26 fa=0.500,1.000 p1=380,1217 c0=270,1141 c1=380,1141 color=#059669 width=2.4 heads=none
+arrow p0=380,1217 p1=482,1398 c0=380,1308 c1=482,1308 color=#059669 width=2.4 heads=none
+arrow p0=482,1398 p1=548,1508 c0=482,1454 c1=548,1454 color=#059669 width=2.4 heads=none
+arrow p0=548,1508 p1=589,1602 c0=548,1555 c1=589,1555 color=#059669 width=2.4 heads=none
+arrow p0=589,1602 p1=613,1694 c0=589,1648 c1=613,1648 color=#059669 width=2.4 heads=none
+arrow p0=613,1694 p1=626,1795 c0=613,1745 c1=626,1745 color=#059669 width=2.4 heads=none
+arrow p0=626,1795 p1=634,1896 c0=626,1845 c1=634,1845 color=#059669 width=2.4 heads=none
+arrow p0=634,1896 p1=638,2012 c0=634,1954 c1=638,1954 color=#059669 width=2.4 heads=none
+arrow p0=638,2012 p1=641,2128 c0=638,2070 c1=641,2070 color=#059669 width=2.4 heads=none
+arrow p0=641,2128 p1=643,2220 c0=641,2174 c1=643,2174 color=#059669 width=2.4 heads=none
+arrow p0=643,2220 p1=670,2314 c0=643,2267 c1=670,2267 color=#059669 width=2.4 heads=none
+arrow p0=670,2314 to=8 ta=0.333,0.000 c0=670,2338 c1=669,2338 color=#059669 width=2.4 heads=end
+arrow from=10 fa=0.667,0.000 to=27 ta=0.500,1.000 c0=731,643 c1=779,649 color=#b45309 width=2 heads=none
+arrow from=27 fa=0.500,0.000 to=4 ta=0.500,1.000 c0=779,574 c1=714,580 color=#b45309 width=2 heads=end
+arrow from=11 fa=0.667,0.000 to=28 ta=0.500,1.000 c0=1280,643 c1=1112,649 color=#b45309 width=2 heads=none
+arrow from=28 fa=0.500,0.000 to=4 ta=0.875,1.000 c0=1112,574 c1=803,580 color=#b45309 width=2 heads=end
+arrow from=9 fa=0.500,1.000 to=29 ta=0.500,0.000 c0=421,800 c1=629,800 color=#ea580c width=2.4 heads=none
+arrow from=29 fa=0.500,1.000 to=13 ta=0.250,0.000 c0=629,942 c1=789,942 color=#ea580c width=2.4 heads=end
+arrow from=11 fa=0.500,1.000 to=30 ta=0.500,0.000 c0=1240,800 c1=1065,800 color=#ea580c width=2.4 heads=none
+arrow from=30 fa=0.500,1.000 to=13 ta=0.750,0.000 c0=1065,942 c1=900,942 color=#ea580c width=2.4 heads=end
+arrow from=12 fa=0.500,1.000 to=31 ta=0.500,0.000 c0=962,800 c1=873,800 color=#ea580c width=2.4 heads=none
+arrow from=31 fa=0.500,1.000 to=13 ta=0.500,0.000 c0=873,942 c1=845,942 color=#ea580c width=2.4 heads=end
+arrow from=13 fa=0.500,1.000 to=32 ta=0.500,0.000 c0=845,1143 c1=795,1143 color=#7c3aed width=2.4 heads=none
+arrow from=32 fa=0.500,1.000 to=14 ta=0.500,0.000 c0=795,1291 c1=773,1291 color=#7c3aed width=2.4 heads=end
+arrow from=14 fa=0.500,1.000 to=33 ta=0.500,0.000 c0=773,1477 c1=789,1471 color=#7c3aed width=2.4 heads=none
+arrow from=33 fa=0.500,1.000 to=15 ta=0.333,0.000 c0=789,1546 c1=777,1540 color=#7c3aed width=2.4 heads=end
+arrow from=15 fa=0.500,1.000 to=34 ta=0.500,0.000 c0=819,1663 c1=809,1657 color=#0d9488 width=2.4 heads=none
+arrow from=34 fa=0.500,1.000 to=16 ta=0.500,0.000 c0=809,1732 c1=804,1726 color=#0d9488 width=2.4 heads=end
+arrow from=16 fa=0.500,1.000 to=35 ta=0.500,0.000 c0=804,1864 c1=801,1858 color=#0d9488 width=2.4 heads=none
+arrow from=35 fa=0.500,1.000 to=17 ta=0.500,0.000 c0=801,1933 c1=799,1927 color=#0d9488 width=2.4 heads=end
+arrow from=17 fa=0.500,1.000 to=36 ta=0.500,0.000 c0=799,2096 c1=798,2090 color=#0d9488 width=2.4 heads=none
+arrow from=36 fa=0.500,1.000 to=18 ta=0.500,0.000 c0=798,2165 c1=796,2159 color=#0d9488 width=2.4 heads=end
+arrow from=18 fa=0.500,1.000 to=37 ta=0.500,0.000 c0=796,2282 c1=750,2276 color=#0d9488 width=2.4 heads=none
+arrow from=37 fa=0.500,1.000 to=8 ta=0.667,0.000 c0=750,2351 c1=751,2345 color=#0d9488 width=2.4 heads=end
+arrow from=15 fa=0.667,0.000 p1=865,1508 c0=861,1533 c1=865,1533 color=#b45309 width=2 heads=none
+arrow p0=865,1508 p1=925,1398 c0=865,1454 c1=925,1454 color=#b45309 width=2 heads=none
+arrow p0=925,1398 p1=998,1217 c0=925,1308 c1=998,1308 color=#b45309 width=2 heads=none
+arrow p0=998,1217 p1=1097,1045 c0=998,1131 c1=1097,1131 color=#b45309 width=2 heads=none
+arrow p0=1097,1045 p1=1224,871 c0=1097,958 c1=1224,958 color=#b45309 width=2 heads=none
+arrow p0=1224,871 p1=1388,704 c0=1224,788 c1=1388,788 color=#b45309 width=2 heads=none
+arrow p0=1388,704 p1=1327,612 c0=1388,658 c1=1327,658 color=#b45309 width=2 heads=none
+arrow p0=1327,612 p1=1275,526 c0=1327,569 c1=1275,569 color=#b45309 width=2 heads=none
+arrow p0=1275,526 p1=1208,376 c0=1275,451 c1=1208,451 color=#b45309 width=2 heads=none
+arrow p0=1208,376 to=38 ta=0.500,1.000 c0=1208,303 c1=1099,303 color=#b45309 width=2 heads=none
+arrow from=38 fa=0.500,0.000 to=1 ta=0.667,1.000 c0=1099,139 c1=975,139 color=#b45309 width=2 heads=end
+box x=0 y=2540 w=150 h=32 fill=#dbeafe color=#111827 size=13 text="Trigger"
+box x=162 y=2540 w=150 h=32 fill=#d1fae5 color=#111827 size=13 text="Rollout"
+box x=324 y=2540 w=150 h=32 fill=#ffedd5 color=#111827 size=13 text="Health checks"
+box x=486 y=2540 w=150 h=32 fill=#ede9fe color=#111827 size=13 text="Stalled"
+box x=648 y=2540 w=150 h=32 fill=#ccfbf1 color=#111827 size=13 text="Rollback"
+box x=810 y=2540 w=150 h=32 fill=#374151 color=#ffffff size=13 text="key idea = darker box"
+box x=972 y=2540 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=1134 y=2540 w=150 h=32 fill=#f3f4f6 color=#4b5563 size=13 text="example"
+box x=0 y=2584 w=150 h=32 fill=#b45309 color=#ffffff size=13 text="loops back"

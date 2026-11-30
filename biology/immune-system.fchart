@@ -1,0 +1,351 @@
+fastchart 1
+box id=1 x=-1462 y=115 w=252 h=87 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Skin and mucosa[/size][/b]\nPhysical wall plus acid, mucus and normal flora. Stops most microbes before any immune cell has to act"
+box id=2 x=19 y=-515 w=243 h=102 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Neutrophil[/size][/b]\nFirst cell to arrive at an infection. Eats bacteria and releases DNA traps. Short-lived: pus is mostly dead neutrophils"
+box id=3 x=-238 y=1495 w=244 h=87 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Macrophage[/size][/b]\nEats microbes and dead cells, releases cytokines to call in help, then helps repair the tissue"
+box id=4 x=899 y=1079 w=242 h=87 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Monocyte[/size][/b]\nBlood cell that moves into tissue and becomes a macrophage or a dendritic cell"
+box id=5 x=1810 y=235 w=255 h=102 fill=#2563eb color=#ffffff size=13 text="[b][size=16]Dendritic cell[/size][/b]\nThe bridge from innate to adaptive immunity. Samples antigen in tissue, carries it to lymph nodes and starts T cell responses"
+box id=6 x=1418 y=-1734 w=242 h=87 fill=#dbeafe color=#111827 size=13 text="[b][size=16]NK cell[/size][/b]\nNatural killer cell. Kills cells that have lost MHC class I, as many virus-infected and tumor cells do"
+box id=7 x=2376 y=1577 w=244 h=102 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Mast cell[/size][/b]\nStores histamine in granules and releases it within minutes. Drives swelling and the first stage of allergy"
+box id=8 x=-1040 y=720 w=246 h=87 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Eosinophil[/size][/b]\nAttacks large parasites that are too big to eat. Also drives allergic inflammation"
+box id=9 x=1055 y=2862 w=245 h=102 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Inflammation[/size][/b]\nRedness, heat, swelling and pain. Vessels leak and immune cells arrive. Helps at first, harms when it lasts"
+box id=10 x=1518 y=974 w=255 h=102 fill=#059669 color=#ffffff size=13 text="[b][size=16]CD4 helper T cell[/size][/b]\nCoordinates the adaptive response by releasing cytokines. Needs a dendritic cell to show it an antigen first"
+box id=11 x=548 y=1802 w=247 h=87 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Th1 cell[/size][/b]\nHelper type for microbes that live inside cells. Releases IFN-gamma to switch macrophages on"
+box id=12 x=26 y=814 w=254 h=72 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Th2 cell[/size][/b]\nHelper type for worms and allergy. Releases IL-4, IL-5 and IL-13"
+box id=13 x=1064 y=-318 w=242 h=87 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Th17 cell[/size][/b]\nHelper type at mucosal surfaces. Releases IL-17 to call in neutrophils"
+box id=14 x=948 y=698 w=244 h=102 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Tfh cell[/size][/b]\nFollicular helper T cell. Helps B cells in lymph node germinal centers switch antibody type and mature"
+box id=15 x=2292 y=-721 w=245 h=72 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]CD8 cytotoxic T cell[/size][/b]\nKills any cell that shows a viral or tumor piece on MHC class I"
+box id=16 x=1954 y=1864 w=225 h=87 fill=#059669 color=#ffffff size=13 text="[b][size=16]Regulatory T cell[/size][/b]\nTreg. Calms the response with IL-10 and TGF-beta. Keeps the body tolerant of its own tissue"
+box id=17 x=522 y=-145 w=248 h=102 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]B cell[/size][/b]\nIts surface antibody binds one matching antigen. Needs help from a helper T cell to fully switch on"
+box id=18 x=-294 y=-780 w=227 h=102 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Plasma cell[/size][/b]\nAntibody factory. Makes large amounts of one antibody type. Long-lived ones sit in the bone marrow"
+box id=19 x=261 y=-1000 w=245 h=87 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Memory cell[/size][/b]\nLong-lived T and B cells. Answer faster and stronger the next time the same antigen appears"
+box id=20 x=902 y=-2063 w=245 h=102 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Type I interferon[/size][/b]\nIFN-alpha and IFN-beta. Virus-infected cells release them; neighboring cells switch on antiviral genes"
+box id=21 x=-307 y=2167 w=227 h=87 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IL-12[/size][/b]\nMade by dendritic cells and macrophages. Pushes helper T cells toward Th1"
+box id=22 x=-25 y=2196 w=243 h=87 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IFN-gamma[/size][/b]\nMade mainly by Th1 cells and NK cells. Tells macrophages to kill what they have eaten"
+box id=23 x=264 y=712 w=245 h=72 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IL-4[/size][/b]\nMade by Th2 cells. Pushes B cells to switch to IgE antibody"
+box id=24 x=757 y=-342 w=192 h=72 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IL-17[/size][/b]\nMade by Th17 cells. Calls neutrophils to the site"
+box id=25 x=811 y=2050 w=240 h=87 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IL-10[/size][/b]\nAnti-inflammatory signal from Tregs. Turns down macrophages and T cells"
+box id=26 x=-197 y=2481 w=251 h=102 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]TNF-alpha[/size][/b]\nStrong inflammatory signal from macrophages. Causes fever, leaky vessels and neutrophil activation. Target of anti-TNF drugs"
+box id=27 x=286 y=2492 w=229 h=72 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IL-1[/size][/b]\nEarly inflammatory signal from macrophages. Causes fever"
+box id=28 x=-1807 y=1090 w=252 h=72 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IL-6[/size][/b]\nTriggers fever and makes the liver produce acute-phase proteins"
+box id=29 x=2305 y=720 w=243 h=72 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]IL-2[/size][/b]\nMade by activated CD4 T cells. Tells T cells to divide and survive"
+box id=30 x=-270 y=529 w=247 h=102 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Chemokines[/size][/b]\nChemical signals that form a gradient guiding cells to the infection. IL-8 is one example and pulls in neutrophils"
+box id=31 x=2022 y=2376 w=233 h=87 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Histamine[/size][/b]\nReleased by mast cells. Widens vessels and leaks fluid, causing itch, swelling and redness"
+box id=32 x=1511 y=-394 w=249 h=102 fill=#ede9fe color=#111827 size=13 text="[b][size=16]Antigen[/size][/b]\nAny molecule the immune system can recognize. The target that antibodies and T cell receptors read"
+box id=33 x=2230 y=-1636 w=234 h=87 fill=#7c3aed color=#ffffff size=13 text="[b][size=16]MHC class I[/size][/b]\nOn nearly every nucleated cell. Shows internal proteins, viral or tumor, to CD8 T cells"
+box id=34 x=2200 y=386 w=246 h=87 fill=#ede9fe color=#111827 size=13 text="[b][size=16]MHC class II[/size][/b]\nOn dendritic cells, macrophages and B cells. Shows proteins taken in from outside to CD4 T cells"
+box id=35 x=-772 y=-1451 w=250 h=87 fill=#7c3aed color=#ffffff size=13 text="[b][size=16]Antibody[/size][/b]\nY-shaped protein made by plasma cells. Binds an antigen to block it, tag it or trigger complement"
+box id=36 x=-1530 y=-844 w=247 h=87 fill=#ede9fe color=#111827 size=13 text="[b][size=16]Complement[/size][/b]\nCascade of blood proteins. Coats microbes so phagocytes can eat them, and punches holes in some"
+box id=37 x=-832 y=1214 w=238 h=102 fill=#ede9fe color=#111827 size=13 text="[b][size=16]Toll-like receptors[/size][/b]\nSensors on macrophages and dendritic cells that spot microbe patterns, such as bacterial lipopolysaccharide"
+box id=38 x=617 y=-1072 w=237 h=87 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Bone marrow[/size][/b]\nMakes blood cells: neutrophils, monocytes, NK cells, B cells and red blood cells"
+box id=39 x=1739 y=2472 w=231 h=102 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Thymus[/size][/b]\nTrains T cells. Keeps those that can read self-MHC and deletes those that react too strongly to self"
+box id=40 x=1050 y=329 w=250 h=72 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Lymph node[/size][/b]\nFilters lymph. Dendritic cells meet naive T and B cells here"
+box id=41 x=-1626 y=-552 w=246 h=87 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Spleen[/size][/b]\nFilters blood. Traps microbes that enter the blood and holds B cells and macrophages"
+box id=42 x=1540 y=-15 w=252 h=72 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Lymphatic vessels[/size][/b]\nCarry lymph, and dendritic cells leaving tissue, to the lymph nodes"
+box id=43 x=-669 y=-1642 w=249 h=121 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Mucosal lymphoid tissue (MALT)[/size][/b]\nGut, airway and tonsil immune tissue. Samples what you swallow or breathe; plasma cells here make much IgA"
+box id=44 x=-1991 y=30 w=240 h=87 fill=#ccfbf1 color=#111827 size=13 text="[b][size=16]Liver[/size][/b]\nMakes complement proteins and C-reactive protein (CRP), which rise during inflammation"
+box id=45 x=-879 y=-182 w=244 h=102 fill=#ffe4e6 color=#111827 size=13 text="[b][size=16]Bacteria[/size][/b]\nSome stay outside cells and form pus or abscesses; others hide inside cells, like tuberculosis bacteria"
+box id=46 x=333 y=-2191 w=238 h=102 fill=#ffe4e6 color=#111827 size=13 text="[b][size=16]Virus[/size][/b]\nMultiplies inside cells, where antibodies cannot reach it. Infected cells must signal, and T cells must kill them"
+box id=47 x=884 y=-1045 w=251 h=87 fill=#ffe4e6 color=#111827 size=13 text="[b][size=16]Fungus[/size][/b]\nCandida is one example. Mucosal infections depend heavily on Th17 cells and IL-17"
+box id=48 x=-967 y=270 w=252 h=87 fill=#ffe4e6 color=#111827 size=13 text="[b][size=16]Helminth[/size][/b]\nParasitic worm, too big to eat. Triggers Th2 cells, eosinophils and IgE"
+box id=49 x=2458 y=-1492 w=255 h=87 fill=#ffe4e6 color=#111827 size=13 text="[b][size=16]Tumor cell[/size][/b]\nOwn cell gone wrong. Often lowers MHC class I to hide, but NK cells and CD8 T cells can still find it"
+box id=50 x=1556 y=-1913 w=255 h=87 fill=#ffe4e6 color=#111827 size=13 text="[b][size=16]Infected cell[/size][/b]\nVirus-infected cell. Shows viral pieces on MHC class I and releases type I interferon"
+box id=51 x=-111 y=-1002 w=236 h=118 fill=#ffffff color=#7c3aed size=13 text="[b][size=16]Gut microbiota[/size][/b]\nHarmless gut bacteria that train immune cells and crowd out pathogens. How early-life microbes set lasting immune tuning is still debated"
+box id=52 x=1248 y=927 w=240 h=87 fill=#f3f4f6 color=#4b5563 size=13 text="[b][size=16]Allergen[/size][/b]\nHarmless protein, such as pollen or peanut, that triggers IgE in allergic people"
+box id=53 x=-173 y=-1814 w=224 h=102 fill=#ffe4e6 color=#111827 size=13 text="[b][size=16]Vaccine[/size][/b]\nShows the immune system a harmless piece of a pathogen. Trains memory cells and antibodies without infection"
+box id=54 x=2315 y=2798 w=251 h=87 fill=#4f46e5 color=#ffffff size=13 text="[b][size=16]Self-tolerance[/size][/b]\nThe thymus deletes and Tregs quiet self-reactive cells. When this breaks, autoimmunity follows"
+box id=55 x=3015 y=-752 w=254 h=102 fill=#e0e7ff color=#111827 size=13 text="[b][size=16]PD-1 brake[/size][/b]\nBrake on T cells, switched on by PD-L1. Tumors use PD-L1 to switch T cells off; checkpoint drugs release the brake"
+box id=56 x=1904 y=3293 w=231 h=87 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Autoimmune disease[/size][/b]\nImmune cells attack the body's own tissue. Examples: type 1 diabetes, rheumatoid arthritis"
+box id=57 x=3105 y=2023 w=231 h=87 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Allergy[/size][/b]\nIgE on mast cells reacts to a harmless allergen. Anaphylaxis can be life-threatening"
+box id=58 x=2130 y=1709 w=256 h=102 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Immunodeficiency[/size][/b]\nToo few or broken immune cells. HIV depletes CD4 helper T cells, so infections a healthy body stops get through"
+box id=59 x=-1105 y=1867 w=244 h=87 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Cytokine storm[/size][/b]\nRunaway loop of TNF-alpha, IL-6 and IFN damages the body's own tissue"
+box id=60 x=-1007 y=992 w=236 h=87 fill=#dc2626 color=#ffffff size=13 text="[b][size=16]Sepsis[/size][/b]\nInfection drives a body-wide inflammatory response that can cause organ failure"
+box id=61 x=-1275 y=-103 w=71 h=39 fill=#ffffff color=#374151 size=13 text="blocks"
+box id=62 x=-650 y=1539 w=90 h=39 fill=#ffffff color=#374151 size=13 text="activates"
+box id=63 x=-512 y=687 w=77 h=39 fill=#ffffff color=#374151 size=13 text="engulfs"
+box id=64 x=-215 y=2051 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=65 x=62 y=2056 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=66 x=-370 y=1891 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=67 x=-243 y=1060 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=68 x=424 y=1366 w=89 h=39 fill=#ffffff color=#374151 size=13 text="becomes"
+box id=69 x=1493 y=721 w=89 h=39 fill=#ffffff color=#374151 size=13 text="becomes"
+box id=70 x=-404 y=-386 w=56 h=39 fill=#ffffff color=#374151 size=13 text="kills"
+box id=71 x=502 y=-830 w=56 h=39 fill=#ffffff color=#374151 size=13 text="kills"
+box id=72 x=-106 y=25 w=79 h=39 fill=#ffffff color=#374151 size=13 text="recruits"
+box id=73 x=515 y=-512 w=79 h=39 fill=#ffffff color=#374151 size=13 text="recruits"
+box id=74 x=489 y=2827 w=74 h=39 fill=#ffffff color=#374151 size=13 text="causes"
+box id=75 x=683 y=2849 w=74 h=39 fill=#ffffff color=#374151 size=13 text="causes"
+box id=76 x=1758 y=2730 w=74 h=39 fill=#ffffff color=#374151 size=13 text="causes"
+box id=77 x=2435 y=2075 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=78 x=2978 y=1811 w=69 h=39 fill=#ffffff color=#374151 size=13 text="drives"
+box id=79 x=-1234 y=525 w=77 h=39 fill=#ffffff color=#374151 size=13 text="attacks"
+box id=80 x=1634 y=-2059 w=56 h=39 fill=#ffffff color=#374151 size=13 text="kills"
+box id=81 x=2084 y=-1710 w=56 h=39 fill=#ffffff color=#374151 size=13 text="kills"
+box id=82 x=1356 y=-2055 w=90 h=39 fill=#ffffff color=#374151 size=13 text="activates"
+box id=83 x=738 y=-2366 w=71 h=39 fill=#ffffff color=#374151 size=13 text="blocks"
+box id=84 x=1918 y=-108 w=87 h=39 fill=#ffffff color=#374151 size=13 text="captures"
+box id=85 x=2050 y=68 w=71 h=39 fill=#ffffff color=#374151 size=13 text="enters"
+box id=86 x=1429 y=166 w=92 h=39 fill=#ffffff color=#374151 size=13 text="carries to"
+box id=87 x=1860 y=659 w=90 h=39 fill=#ffffff color=#374151 size=13 text="activates"
+box id=88 x=2242 y=-224 w=74 h=39 fill=#ffffff color=#374151 size=13 text="primes"
+box id=89 x=2050 y=736 w=146 h=39 fill=#ffffff color=#374151 size=13 text="shows antigen to"
+box id=90 x=2397 y=-1179 w=146 h=39 fill=#ffffff color=#374151 size=13 text="shows antigen to"
+box id=91 x=2116 y=-1950 w=154 h=39 fill=#ffffff color=#374151 size=13 text="shows viral pieces"
+box id=92 x=2669 y=-1756 w=72 h=39 fill=#ffffff color=#374151 size=13 text="lowers"
+box id=93 x=1406 y=-2215 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=94 x=1064 y=-2166 w=73 h=39 fill=#ffffff color=#374151 size=13 text="infects"
+box id=95 x=2971 y=-1171 w=90 h=39 fill=#ffffff color=#374151 size=13 text="activates"
+box id=96 x=2837 y=-828 w=110 h=39 fill=#ffffff color=#374151 size=13 text="switches off"
+box id=97 x=1153 y=1467 w=89 h=39 fill=#ffffff color=#374151 size=13 text="becomes"
+box id=98 x=839 y=950 w=89 h=39 fill=#ffffff color=#374151 size=13 text="becomes"
+box id=99 x=1412 y=348 w=89 h=39 fill=#ffffff color=#374151 size=13 text="becomes"
+box id=100 x=1273 y=1073 w=89 h=39 fill=#ffffff color=#374151 size=13 text="becomes"
+box id=101 x=2126 y=958 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=102 x=260 y=2131 w=69 h=39 fill=#ffffff color=#374151 size=13 text="drives"
+box id=103 x=458 y=2176 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=104 x=-185 y=1912 w=90 h=39 fill=#ffffff color=#374151 size=13 text="activates"
+box id=105 x=140 y=1754 w=90 h=39 fill=#ffffff color=#374151 size=13 text="activates"
+box id=106 x=34 y=946 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=107 x=-494 y=841 w=79 h=39 fill=#ffffff color=#374151 size=13 text="recruits"
+box id=108 x=400 y=323 w=132 h=39 fill=#ffffff color=#374151 size=13 text="switches to IgE"
+box id=109 x=-453 y=560 w=81 h=39 fill=#ffffff color=#374151 size=13 text="triggers"
+box id=110 x=707 y=905 w=81 h=39 fill=#ffffff color=#374151 size=13 text="triggers"
+box id=111 x=1911 y=1276 w=126 h=39 fill=#ffffff color=#374151 size=13 text="cross-links IgE"
+box id=112 x=1180 y=-506 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=113 x=1168 y=-728 w=81 h=39 fill=#ffffff color=#374151 size=13 text="triggers"
+box id=114 x=798 y=353 w=64 h=39 fill=#ffffff color=#374151 size=13 text="helps"
+box id=115 x=1117 y=-215 w=64 h=39 fill=#ffffff color=#374151 size=13 text="binds"
+box id=116 x=147 y=-397 w=89 h=39 fill=#ffffff color=#374151 size=13 text="becomes"
+box id=117 x=433 y=-525 w=66 h=39 fill=#ffffff color=#374151 size=13 text="forms"
+box id=118 x=-522 y=-1134 w=72 h=39 fill=#ffffff color=#374151 size=13 text="makes"
+box id=119 x=-243 y=-1899 w=103 h=39 fill=#ffffff color=#374151 size=13 text="neutralizes"
+box id=120 x=-810 y=-830 w=56 h=39 fill=#ffffff color=#374151 size=13 text="tags"
+box id=121 x=-1243 y=-1231 w=90 h=39 fill=#ffffff color=#374151 size=13 text="activates"
+box id=122 x=-1178 y=-527 w=64 h=39 fill=#ffffff color=#374151 size=13 text="coats"
+box id=123 x=2065 y=-1318 w=56 h=39 fill=#ffffff color=#374151 size=13 text="kills"
+box id=124 x=2602 y=-1095 w=56 h=39 fill=#ffffff color=#374151 size=13 text="kills"
+box id=125 x=2473 y=16 w=86 h=39 fill=#ffffff color=#374151 size=13 text="expands"
+box id=126 x=2295 y=1344 w=105 h=39 fill=#ffffff color=#374151 size=13 text="keeps alive"
+box id=127 x=1823 y=1492 w=105 h=39 fill=#ffffff color=#374151 size=13 text="suppresses"
+box id=128 x=1478 y=2106 w=85 h=39 fill=#ffffff color=#374151 size=13 text="releases"
+box id=129 x=297 y=1854 w=105 h=39 fill=#ffffff color=#374151 size=13 text="turns down"
+box id=130 x=2308 y=2389 w=95 h=39 fill=#ffffff color=#374151 size=13 text="maintains"
+box id=131 x=2040 y=2269 w=66 h=39 fill=#ffffff color=#374151 size=13 text="trains"
+box id=132 x=2091 y=2846 w=68 h=39 fill=#ffffff color=#374151 size=13 text="builds"
+box id=133 x=286 y=-837 w=72 h=39 fill=#ffffff color=#374151 size=13 text="makes"
+box id=134 x=1075 y=-1449 w=72 h=39 fill=#ffffff color=#374151 size=13 text="makes"
+box id=135 x=696 y=-595 w=72 h=39 fill=#ffffff color=#374151 size=13 text="makes"
+box id=136 x=872 y=130 w=64 h=39 fill=#ffffff color=#374151 size=13 text="hosts"
+box id=137 x=1353 y=690 w=64 h=39 fill=#ffffff color=#374151 size=13 text="hosts"
+box id=138 x=-1278 y=-357 w=62 h=39 fill=#ffffff color=#374151 size=13 text="traps"
+box id=139 x=-916 y=-1742 w=99 h=39 fill=#ffffff color=#374151 size=13 text="makes IgA"
+box id=140 x=-294 y=-1354 w=66 h=39 fill=#ffffff color=#374151 size=13 text="trains"
+box id=141 x=624 y=-684 w=66 h=39 fill=#ffffff color=#374151 size=13 text="trains"
+box id=142 x=-532 y=-610 w=103 h=39 fill=#ffffff color=#374151 size=13 text="crowds out"
+box id=143 x=-1829 y=-439 w=72 h=39 fill=#ffffff color=#374151 size=13 text="makes"
+box id=144 x=-1937 y=591 w=81 h=39 fill=#ffffff color=#374151 size=13 text="triggers"
+box id=145 x=-1487 y=1551 w=64 h=39 fill=#ffffff color=#374151 size=13 text="feeds"
+box id=146 x=-712 y=2301 w=90 h=39 fill=#ffffff color=#374151 size=13 text="amplifies"
+box id=147 x=-1102 y=1474 w=81 h=39 fill=#ffffff color=#374151 size=13 text="triggers"
+box id=148 x=-942 y=429 w=74 h=39 fill=#ffffff color=#374151 size=13 text="causes"
+box id=149 x=2394 y=3214 w=88 h=39 fill=#ffffff color=#374151 size=13 text="prevents"
+box id=150 x=1516 y=3243 w=74 h=39 fill=#ffffff color=#374151 size=13 text="causes"
+box id=151 x=1973 y=1389 w=86 h=39 fill=#ffffff color=#374151 size=13 text="depletes"
+box id=152 x=147 y=-1440 w=66 h=39 fill=#ffffff color=#374151 size=13 text="trains"
+box id=153 x=-548 y=-1806 w=80 h=39 fill=#ffffff color=#374151 size=13 text="induces"
+arrow from=1 fa=0.5,0 to=61 ta=0.5,1 c0=-1336,33 c1=-1240,17 color=#2563eb width=1.8 heads=none
+arrow from=61 fa=1,0.5 to=45 ta=0,0.5 c0=-1073,-84 c1=-1011,-131 color=#2563eb width=1.8 heads=end
+arrow from=37 fa=0.5,1 to=62 ta=0.5,0 c0=-713,1415 c1=-605,1440 color=#7c3aed width=1.8 heads=none
+arrow from=62 fa=1,0.5 to=3 ta=0,0.5 c0=-431,1559 c1=-367,1539 color=#7c3aed width=1.8 heads=end
+arrow from=3 fa=0.5,0 to=63 ta=1,0.5 c0=-116,1155 c1=-94,707 color=#2563eb width=1.8 heads=none
+arrow from=63 fa=0.5,0 to=45 ta=0.5,1 c0=-473,360 c1=-757,247 color=#2563eb width=1.8 heads=end
+arrow from=3 fa=0.5,1 to=64 ta=1,0.5 c0=-116,1778 c1=65,2071 color=#2563eb width=1.8 heads=none
+arrow from=64 fa=1,0.5 to=26 ta=0.5,0 c0=35,2071 c1=-72,2315 color=#2563eb width=1.8 heads=end
+arrow from=3 fa=0.5,1 to=65 ta=0.5,0 c0=-116,1791 c1=105,1847 color=#2563eb width=1.8 heads=none
+arrow from=65 fa=0.5,0 to=27 ta=1,0.5 c0=105,1805 c1=765,2528 color=#2563eb width=1.8 heads=end
+arrow from=3 fa=0.5,1 to=66 ta=0.5,0 c0=-116,1732 c1=-328,1741 color=#2563eb width=1.8 heads=none
+arrow from=66 fa=0.5,1 to=21 ta=0.5,0 c0=-328,2038 c1=-194,2058 color=#2563eb width=1.8 heads=end
+arrow from=3 fa=0.5,0 to=67 ta=0.5,1 c0=-116,1333 c1=-200,1261 color=#2563eb width=1.8 heads=none
+arrow from=67 fa=0.5,0 to=30 ta=0.5,1 c0=-200,888 c1=-146,804 color=#2563eb width=1.8 heads=end
+arrow from=4 fa=0,0.5 to=68 ta=1,0.5 c0=712,1123 c1=700,1386 color=#2563eb width=1.8 heads=none
+arrow from=68 fa=0,0.5 to=3 ta=1,0.5 c0=246,1386 c1=184,1539 color=#2563eb width=1.8 heads=end
+arrow from=4 fa=0.5,0 to=69 ta=0,0.5 c0=1020,846 c1=1260,741 color=#2563eb width=1.8 heads=none
+arrow from=69 fa=1,0.5 to=5 ta=0,0.5 c0=1786,741 c1=1607,286 color=#2563eb width=1.8 heads=end
+arrow from=2 fa=0,0.5 to=70 ta=1,0.5 c0=-133,-464 c1=-196,-366 color=#2563eb width=1.8 heads=none
+arrow from=70 fa=0,0.5 to=45 ta=1,0.5 c0=-536,-366 c1=-503,-131 color=#2563eb width=1.8 heads=end
+arrow from=2 fa=1,0.5 to=71 ta=0,0.5 c0=431,-464 c1=333,-811 color=#2563eb width=1.8 heads=none
+arrow from=71 fa=1,0.5 to=47 ta=0.5,1 c0=748,-811 c1=1010,-768 color=#2563eb width=1.8 heads=end
+arrow from=30 fa=0.5,0 to=72 ta=0.5,1 c0=-146,341 c1=-67,253 color=#ea580c width=1.8 heads=none
+arrow from=72 fa=0.5,0 to=2 ta=0.5,1 c0=-67,-169 c1=141,-219 color=#ea580c width=1.8 heads=end
+arrow from=24 fa=0,0.5 to=73 ta=1,0.5 c0=658,-306 c1=693,-492 color=#ea580c width=1.8 heads=none
+arrow from=73 fa=0.5,1 to=2 ta=1,0.5 c0=554,-356 c1=379,-464 color=#ea580c width=1.8 heads=end
+arrow from=26 fa=1,0.5 to=74 ta=0,0.5 c0=269,2532 c1=274,2847 color=#ea580c width=1.8 heads=none
+arrow from=74 fa=0.5,1 to=9 ta=0,0.5 c0=526,3079 c1=842,2913 color=#ea580c width=1.8 heads=end
+arrow from=27 fa=1,0.5 to=75 ta=0.5,0 c0=667,2528 c1=720,2696 color=#ea580c width=1.8 heads=none
+arrow from=75 fa=1,0.5 to=9 ta=0,0.5 c0=878,2868 c1=934,2913 color=#ea580c width=1.8 heads=end
+arrow from=31 fa=0.5,1 to=76 ta=1,0.5 c0=2139,2631 c1=2000,2750 color=#ea580c width=1.8 heads=none
+arrow from=76 fa=0,0.5 to=9 ta=1,0.5 c0=1563,2750 c1=1495,2913 color=#ea580c width=1.8 heads=end
+arrow from=7 fa=0.5,1 to=77 ta=0.5,0 c0=2498,1837 c1=2477,1916 color=#2563eb width=1.8 heads=none
+arrow from=77 fa=0,0.5 to=31 ta=0.5,0 c0=2271,2094 c1=2139,2212 color=#2563eb width=1.8 heads=end
+arrow from=7 fa=1,0.5 to=78 ta=0,0.5 c0=2785,1628 c1=2814,1831 color=#2563eb width=1.8 heads=none
+arrow from=78 fa=0.5,1 to=57 ta=0,0.5 c0=3013,1944 c1=3011,2067 color=#2563eb width=1.8 heads=end
+arrow from=8 fa=0,0.5 to=79 ta=1,0.5 c0=-1139,764 c1=-1057,545 color=#2563eb width=1.8 heads=none
+arrow from=79 fa=1,0.5 to=48 ta=0,0.5 c0=-1037,545 c1=-1086,314 color=#2563eb width=1.8 heads=end
+arrow from=6 fa=0.5,0 to=80 ta=0,0.5 c0=1539,-1862 c1=1505,-2040 color=#2563eb width=1.8 heads=none
+arrow from=80 fa=0.5,1 to=50 ta=0.5,0 c0=1662,-1977 c1=1683,-1957 color=#2563eb width=1.8 heads=end
+arrow from=6 fa=1,0.5 to=81 ta=0,0.5 c0=1829,-1691 c1=1914,-1691 color=#2563eb width=1.8 heads=none
+arrow from=81 fa=0.5,1 to=49 ta=0,0.5 c0=2112,-1506 c1=2293,-1448 color=#2563eb width=1.8 heads=end
+arrow from=20 fa=1,0.5 to=82 ta=0,0.5 c0=1231,-2012 c1=1272,-2036 color=#ea580c width=1.8 heads=none
+arrow from=82 fa=0.5,1 to=6 ta=0.5,0 c0=1401,-1891 c1=1539,-1860 color=#ea580c width=1.8 heads=end
+arrow from=20 fa=0,0.5 to=83 ta=0.5,1 c0=765,-2012 c1=773,-2191 color=#ea580c width=1.8 heads=none
+arrow from=83 fa=0,0.5 to=46 ta=1,0.5 c0=632,-2346 c1=677,-2140 color=#ea580c width=1.8 heads=end
+arrow from=5 fa=0.5,0 to=84 ta=0.5,1 c0=1938,113 c1=1962,53 color=#2563eb width=1.8 heads=none
+arrow from=84 fa=0,0.5 to=32 ta=1,0.5 c0=1799,-89 c1=1880,-343 color=#2563eb width=1.8 heads=end
+arrow from=5 fa=1,0.5 to=85 ta=0.5,1 c0=2137,286 c1=2085,179 color=#2563eb width=1.8 heads=none
+arrow from=85 fa=0,0.5 to=42 ta=1,0.5 c0=1943,87 c1=1899,21 color=#2563eb width=1.8 heads=end
+arrow from=42 fa=0,0.5 to=86 ta=0.5,0 c0=1476,21 c1=1475,102 color=#0d9488 width=1.8 heads=none
+arrow from=86 fa=0,0.5 to=40 ta=1,0.5 c0=1340,186 c1=1388,365 color=#0d9488 width=1.8 heads=end
+arrow from=5 fa=0.5,1 to=87 ta=0.5,0 c0=1938,466 c1=1905,529 color=#2563eb width=1.8 heads=none
+arrow from=87 fa=0.5,1 to=10 ta=1,0.5 c0=1905,839 c1=1914,1025 color=#2563eb width=1.8 heads=end
+arrow from=5 fa=0.5,0 to=88 ta=0.5,1 c0=1938,18 c1=2279,31 color=#2563eb width=1.8 heads=none
+arrow from=88 fa=0.5,0 to=15 ta=0.5,1 c0=2279,-403 c1=2415,-471 color=#2563eb width=1.8 heads=end
+arrow from=34 fa=0.5,1 to=89 ta=0.5,0 c0=2323,606 c1=2123,604 color=#7c3aed width=1.8 heads=none
+arrow from=89 fa=0,0.5 to=10 ta=1,0.5 c0=1895,756 c1=1927,1025 color=#7c3aed width=1.8 heads=end
+arrow from=33 fa=0.5,1 to=90 ta=0.5,0 c0=2347,-1393 c1=2470,-1335 color=#7c3aed width=1.8 heads=none
+arrow from=90 fa=0.5,1 to=15 ta=0.5,0 c0=2470,-971 c1=2415,-890 color=#7c3aed width=1.8 heads=end
+arrow from=50 fa=1,0.5 to=91 ta=0,0.5 c0=1935,-1870 c1=1992,-1931 color=#e11d48 width=1.8 heads=none
+arrow from=91 fa=0.5,1 to=33 ta=0.5,0 c0=2193,-1785 c1=2347,-1762 color=#e11d48 width=1.8 heads=end
+arrow from=49 fa=0.5,0 to=92 ta=0.5,1 c0=2585,-1594 c1=2705,-1615 color=#e11d48 width=1.8 heads=none
+arrow from=92 fa=0,0.5 to=33 ta=1,0.5 c0=2568,-1737 c1=2564,-1593 color=#e11d48 width=1.8 heads=end
+arrow from=50 fa=0.5,0 to=93 ta=0.5,1 c0=1683,-2054 c1=1449,-2035 color=#e11d48 width=1.8 heads=none
+arrow from=93 fa=0,0.5 to=20 ta=1,0.5 c0=1279,-2196 c1=1274,-2012 color=#e11d48 width=1.8 heads=end
+arrow from=46 fa=1,0.5 to=94 ta=0,0.5 c0=768,-2140 c1=867,-2146 color=#e11d48 width=1.8 heads=none
+arrow from=94 fa=1,0.5 to=50 ta=0,0.5 c0=1338,-2146 c1=1355,-1870 color=#e11d48 width=1.8 heads=end
+arrow from=49 fa=1,0.5 to=95 ta=0,0.5 c0=2870,-1448 c1=2813,-1151 color=#e11d48 width=1.8 heads=none
+arrow from=95 fa=0.5,1 to=55 ta=0.5,0 c0=3016,-972 c1=3142,-912 color=#e11d48 width=1.8 heads=end
+arrow from=55 fa=0,0.5 to=96 ta=1,0.5 c0=2964,-701 c1=2998,-808 color=#4f46e5 width=1.8 heads=none
+arrow from=96 fa=0,0.5 to=15 ta=1,0.5 c0=2708,-808 c1=2667,-685 color=#4f46e5 width=1.8 heads=end
+arrow from=10 fa=0,0.5 to=97 ta=1,0.5 c0=1302,1025 c1=1457,1487 color=#059669 width=1.8 heads=none
+arrow from=97 fa=0,0.5 to=11 ta=1,0.5 c0=950,1487 c1=998,1846 color=#059669 width=1.8 heads=end
+arrow from=10 fa=0.5,0 to=98 ta=1,0.5 c0=1645,687 c1=1215,969 color=#059669 width=1.8 heads=none
+arrow from=98 fa=0,0.5 to=12 ta=1,0.5 c0=610,969 c1=509,850 color=#059669 width=1.8 heads=end
+arrow from=10 fa=0.5,0 to=99 ta=1,0.5 c0=1645,724 c1=1751,367 color=#059669 width=1.8 heads=none
+arrow from=99 fa=0.5,0 to=13 ta=0.5,1 c0=1457,92 c1=1185,25 color=#059669 width=1.8 heads=end
+arrow from=10 fa=0,0.5 to=100 ta=1,0.5 c0=1450,1025 c1=1430,1093 color=#059669 width=1.8 heads=none
+arrow from=100 fa=0,0.5 to=14 ta=0.5,1 c0=1130,1093 c1=1070,942 color=#059669 width=1.8 heads=end
+arrow from=10 fa=1,0.5 to=101 ta=0,0.5 c0=1915,1025 c1=1984,977 color=#059669 width=1.8 heads=none
+arrow from=101 fa=0.5,0 to=29 ta=0,0.5 c0=2169,860 c1=2208,756 color=#059669 width=1.8 heads=end
+arrow from=21 fa=0.5,1 to=102 ta=0.5,1 c0=-194,2452 c1=294,2368 color=#ea580c width=1.8 heads=none
+arrow from=102 fa=1,0.5 to=11 ta=0,0.5 c0=479,2151 c1=398,1846 color=#ea580c width=1.8 heads=end
+arrow from=11 fa=0.5,1 to=103 ta=0.5,0 c0=672,2023 c1=501,2042 color=#059669 width=1.8 heads=none
+arrow from=103 fa=0,0.5 to=22 ta=1,0.5 c0=361,2195 c1=316,2240 color=#059669 width=1.8 heads=end
+arrow from=22 fa=0.5,0 to=104 ta=0.5,1 c0=97,2060 c1=-140,2088 color=#ea580c width=1.8 heads=none
+arrow from=104 fa=0.5,0 to=3 ta=0.5,1 c0=-140,1780 c1=-116,1715 color=#ea580c width=1.8 heads=end
+arrow from=11 fa=0,0.5 to=105 ta=1,0.5 c0=418,1846 c1=361,1774 color=#059669 width=1.8 heads=none
+arrow from=105 fa=0,0.5 to=3 ta=1,0.5 c0=32,1774 c1=114,1539 color=#059669 width=1.8 heads=end
+arrow from=12 fa=0.5,1 to=106 ta=1,0.5 c0=153,926 c1=159,965 color=#059669 width=1.8 heads=none
+arrow from=106 fa=1,0.5 to=23 ta=0.5,1 c0=248,965 c1=386,913 color=#059669 width=1.8 heads=end
+arrow from=12 fa=0,0.5 to=107 ta=1,0.5 c0=-151,850 c1=-239,860 color=#059669 width=1.8 heads=none
+arrow from=107 fa=0,0.5 to=8 ta=1,0.5 c0=-620,860 c1=-668,764 color=#059669 width=1.8 heads=end
+arrow from=23 fa=0.5,0 to=108 ta=0.5,1 c0=386,568 c1=466,506 color=#ea580c width=1.8 heads=none
+arrow from=108 fa=0.5,0 to=17 ta=0.5,1 c0=466,160 c1=646,121 color=#ea580c width=1.8 heads=end
+arrow from=48 fa=1,0.5 to=109 ta=0,0.5 c0=-566,314 c1=-602,579 color=#e11d48 width=1.8 heads=none
+arrow from=109 fa=0.5,1 to=12 ta=0,0.5 c0=-413,801 c1=-176,850 color=#e11d48 width=1.8 heads=end
+arrow from=52 fa=0,0.5 to=110 ta=1,0.5 c0=1063,971 c1=973,925 color=#e11d48 width=1.8 heads=none
+arrow from=110 fa=0,0.5 to=12 ta=1,0.5 c0=534,925 c1=453,850 color=#e11d48 width=1.8 heads=end
+arrow from=52 fa=0.5,1 to=111 ta=0,0.5 c0=1368,1259 c1=1666,1296 color=#e11d48 width=1.8 heads=none
+arrow from=111 fa=1,0.5 to=7 ta=0,0.5 c0=2227,1296 c1=2186,1628 color=#e11d48 width=1.8 heads=end
+arrow from=13 fa=0.5,0 to=112 ta=0.5,1 c0=1185,-379 c1=1222,-406 color=#059669 width=1.8 heads=none
+arrow from=112 fa=0,0.5 to=24 ta=1,0.5 c0=1063,-487 c1=1066,-306 color=#059669 width=1.8 heads=end
+arrow from=47 fa=1,0.5 to=113 ta=0.5,0 c0=1249,-1002 c1=1208,-841 color=#e11d48 width=1.8 heads=none
+arrow from=113 fa=0,0.5 to=13 ta=0.5,0 c0=1012,-708 c1=1185,-474 color=#e11d48 width=1.8 heads=end
+arrow from=14 fa=0.5,0 to=114 ta=0.5,1 c0=1070,542 c1=830,547 color=#059669 width=1.8 heads=none
+arrow from=114 fa=0.5,0 to=17 ta=0.5,1 c0=830,178 c1=646,132 color=#059669 width=1.8 heads=end
+arrow from=17 fa=1,0.5 to=115 ta=0,0.5 c0=915,-94 c1=972,-196 color=#059669 width=1.8 heads=none
+arrow from=115 fa=0.5,1 to=32 ta=0,0.5 c0=1149,-16 c1=1352,-343 color=#059669 width=1.8 heads=end
+arrow from=17 fa=0,0.5 to=116 ta=1,0.5 c0=361,-94 c1=397,-377 color=#059669 width=1.8 heads=none
+arrow from=116 fa=0,0.5 to=18 ta=0.5,1 c0=-31,-377 c1=-181,-500 color=#059669 width=1.8 heads=end
+arrow from=17 fa=0.5,0 to=117 ta=0.5,1 c0=646,-299 c1=466,-332 color=#059669 width=1.8 heads=none
+arrow from=117 fa=0.5,0 to=19 ta=0.5,1 c0=466,-684 c1=384,-755 color=#059669 width=1.8 heads=end
+arrow from=18 fa=0,0.5 to=118 ta=0.5,1 c0=-460,-729 c1=-486,-930 color=#059669 width=1.8 heads=none
+arrow from=118 fa=0.5,0 to=35 ta=0.5,1 c0=-486,-1246 c1=-647,-1252 color=#059669 width=1.8 heads=end
+arrow from=35 fa=1,0.5 to=119 ta=0,0.5 c0=-302,-1407 c1=-462,-1879 color=#7c3aed width=1.8 heads=none
+arrow from=119 fa=1,0.5 to=46 ta=0,0.5 c0=76,-1879 c1=117,-2140 color=#7c3aed width=1.8 heads=end
+arrow from=35 fa=0.5,1 to=120 ta=0.5,0 c0=-647,-1144 c1=-782,-1051 color=#7c3aed width=1.8 heads=none
+arrow from=120 fa=0.5,1 to=45 ta=0.5,0 c0=-782,-547 c1=-757,-426 color=#7c3aed width=1.8 heads=end
+arrow from=35 fa=0,0.5 to=121 ta=1,0.5 c0=-943,-1407 c1=-981,-1212 color=#7c3aed width=1.8 heads=none
+arrow from=121 fa=0.5,1 to=36 ta=0.5,0 c0=-1198,-1030 c1=-1406,-1007 color=#7c3aed width=1.8 heads=end
+arrow from=36 fa=1,0.5 to=122 ta=0.5,0 c0=-1160,-801 c1=-1146,-650 color=#7c3aed width=1.8 heads=none
+arrow from=122 fa=1,0.5 to=45 ta=0,0.5 c0=-937,-508 c1=-1057,-131 color=#7c3aed width=1.8 heads=end
+arrow from=15 fa=0.5,0 to=123 ta=0.5,1 c0=2415,-979 c1=2093,-1021 color=#059669 width=1.8 heads=none
+arrow from=123 fa=0.5,0 to=50 ta=0.5,1 c0=2093,-1579 c1=1683,-1565 color=#059669 width=1.8 heads=end
+arrow from=15 fa=0.5,0 to=124 ta=0.5,1 c0=2415,-880 c1=2630,-897 color=#059669 width=1.8 heads=none
+arrow from=124 fa=0.5,0 to=49 ta=0.5,1 c0=2630,-1220 c1=2585,-1279 color=#059669 width=1.8 heads=end
+arrow from=29 fa=0.5,0 to=125 ta=0.5,1 c0=2426,451 c1=2516,323 color=#ea580c width=1.8 heads=none
+arrow from=125 fa=0.5,0 to=15 ta=0.5,1 c0=2516,-253 c1=2415,-380 color=#ea580c width=1.8 heads=end
+arrow from=29 fa=0.5,1 to=126 ta=0.5,0 c0=2426,1015 c1=2348,1121 color=#ea580c width=1.8 heads=none
+arrow from=126 fa=0.5,1 to=16 ta=0.5,0 c0=2348,1606 c1=2066,1641 color=#ea580c width=1.8 heads=end
+arrow from=16 fa=0.5,0 to=127 ta=0.5,1 c0=2066,1711 c1=1876,1685 color=#059669 width=1.8 heads=none
+arrow from=127 fa=0.5,0 to=10 ta=0.5,1 c0=1876,1302 c1=1645,1266 color=#059669 width=1.8 heads=end
+arrow from=16 fa=0,0.5 to=128 ta=1,0.5 c0=1775,1908 c1=1742,2126 color=#059669 width=1.8 heads=none
+arrow from=128 fa=0,0.5 to=25 ta=1,0.5 c0=1307,2126 c1=1222,2093 color=#059669 width=1.8 heads=end
+arrow from=25 fa=0,0.5 to=129 ta=1,0.5 c0=625,2093 c1=588,1874 color=#ea580c width=1.8 heads=none
+arrow from=129 fa=0.5,0 to=3 ta=1,0.5 c0=349,1668 c1=192,1539 color=#ea580c width=1.8 heads=end
+arrow from=16 fa=0.5,1 to=130 ta=0.5,0 c0=2066,2161 c1=2356,2179 color=#059669 width=1.8 heads=none
+arrow from=130 fa=0.5,1 to=54 ta=0.5,0 c0=2356,2580 c1=2441,2646 color=#059669 width=1.8 heads=end
+arrow from=39 fa=1,0.5 to=131 ta=0,0.5 c0=2068,2523 c1=1942,2289 color=#0d9488 width=1.8 heads=none
+arrow from=131 fa=0.5,0 to=16 ta=0.5,1 c0=2073,2142 c1=2066,2078 color=#0d9488 width=1.8 heads=end
+arrow from=39 fa=1,0.5 to=132 ta=0.5,0 c0=2113,2523 c1=2125,2703 color=#0d9488 width=1.8 heads=none
+arrow from=132 fa=1,0.5 to=54 ta=0,0.5 c0=2222,2866 c1=2252,2841 color=#0d9488 width=1.8 heads=end
+arrow from=38 fa=0.5,1 to=133 ta=0.5,1 c0=736,-804 c1=322,-617 color=#0d9488 width=1.8 heads=none
+arrow from=133 fa=0.5,1 to=2 ta=0.5,0 c0=322,-664 c1=141,-649 color=#0d9488 width=1.8 heads=end
+arrow from=38 fa=0.5,0 to=134 ta=0.5,1 c0=736,-1274 c1=1111,-1208 color=#0d9488 width=1.8 heads=none
+arrow from=134 fa=1,0.5 to=6 ta=0,0.5 c0=1297,-1429 c1=1267,-1691 color=#0d9488 width=1.8 heads=end
+arrow from=38 fa=0.5,1 to=135 ta=0.5,0 c0=736,-829 c1=732,-751 color=#0d9488 width=1.8 heads=none
+arrow from=135 fa=0.5,1 to=17 ta=0.5,0 c0=732,-388 c1=646,-313 color=#0d9488 width=1.8 heads=end
+arrow from=40 fa=0,0.5 to=136 ta=1,0.5 c0=952,365 c1=1033,149 color=#0d9488 width=1.8 heads=none
+arrow from=136 fa=0.5,0 to=17 ta=1,0.5 c0=904,26 c1=874,-94 color=#0d9488 width=1.8 heads=end
+arrow from=40 fa=0.5,1 to=137 ta=0.5,0 c0=1175,544 c1=1385,547 color=#0d9488 width=1.8 heads=none
+arrow from=137 fa=0.5,1 to=10 ta=0.5,0 c0=1385,872 c1=1645,831 color=#0d9488 width=1.8 heads=end
+arrow from=41 fa=1,0.5 to=138 ta=0,0.5 c0=-1301,-508 c1=-1358,-337 color=#0d9488 width=1.8 heads=none
+arrow from=138 fa=1,0.5 to=45 ta=0,0.5 c0=-1058,-337 c1=-1037,-131 color=#0d9488 width=1.8 heads=end
+arrow from=43 fa=0,0.5 to=139 ta=1,0.5 c0=-751,-1581 c1=-735,-1723 color=#0d9488 width=1.8 heads=none
+arrow from=139 fa=0.5,1 to=35 ta=0,0.5 c0=-867,-1579 c1=-896,-1407 color=#0d9488 width=1.8 heads=end
+arrow from=51 fa=0.5,0 to=140 ta=0.5,1 c0=7,-1167 c1=-261,-1150 color=#e11d48 width=1.8 heads=none
+arrow from=140 fa=0.5,0 to=43 ta=1,0.5 c0=-261,-1465 c1=-309,-1581 color=#e11d48 width=1.8 heads=end
+arrow from=51 fa=0.5,1 to=141 ta=0,0.5 c0=7,-622 c1=362,-664 color=#e11d48 width=1.8 heads=none
+arrow from=141 fa=1,0.5 to=13 ta=0.5,0 c0=932,-664 c1=1185,-560 color=#e11d48 width=1.8 heads=end
+arrow from=51 fa=0,0.5 to=142 ta=0.5,0 c0=-310,-943 c1=-480,-809 color=#e11d48 width=1.8 heads=none
+arrow from=142 fa=0.5,1 to=45 ta=0.5,0 c0=-480,-380 c1=-757,-373 color=#e11d48 width=1.8 heads=end
+arrow from=44 fa=0.5,0 to=143 ta=0.5,1 c0=-1871,-145 c1=-1793,-225 color=#0d9488 width=1.8 heads=none
+arrow from=143 fa=1,0.5 to=36 ta=0,0.5 c0=-1579,-420 c1=-1707,-801 color=#0d9488 width=1.8 heads=end
+arrow from=28 fa=0.5,0 to=144 ta=0.5,1 c0=-1681,887 c1=-1896,833 color=#ea580c width=1.8 heads=none
+arrow from=144 fa=0.5,0 to=44 ta=0.5,1 c0=-1896,401 c1=-1871,307 color=#ea580c width=1.8 heads=end
+arrow from=28 fa=0.5,1 to=145 ta=0.5,0 c0=-1681,1342 c1=-1455,1371 color=#ea580c width=1.8 heads=none
+arrow from=145 fa=1,0.5 to=59 ta=0,0.5 c0=-1237,1571 c1=-1291,1910 color=#ea580c width=1.8 heads=end
+arrow from=59 fa=1,0.5 to=146 ta=0.5,0 c0=-686,1910 c1=-667,2127 color=#4f46e5 width=1.8 heads=none
+arrow from=146 fa=1,0.5 to=26 ta=0,0.5 c0=-432,2320 c1=-387,2532 color=#4f46e5 width=1.8 heads=end
+arrow from=60 fa=0.5,1 to=147 ta=0.5,0 c0=-889,1251 c1=-1061,1302 color=#4f46e5 width=1.8 heads=none
+arrow from=147 fa=0.5,1 to=59 ta=0.5,0 c0=-1061,1658 c1=-983,1722 color=#4f46e5 width=1.8 heads=end
+arrow from=45 fa=0,0.5 to=148 ta=0,0.5 c0=-1112,-131 c1=-1175,449 color=#e11d48 width=1.8 heads=none
+arrow from=148 fa=0,0.5 to=60 ta=0,0.5 c0=-1178,449 c1=-1243,1035 color=#e11d48 width=1.8 heads=end
+arrow from=54 fa=0.5,1 to=149 ta=0.5,0 c0=2441,3016 c1=2438,3082 color=#4f46e5 width=1.8 heads=none
+arrow from=149 fa=0,0.5 to=56 ta=1,0.5 c0=2282,3233 c1=2246,3336 color=#4f46e5 width=1.8 heads=end
+arrow from=56 fa=0,0.5 to=150 ta=1,0.5 c0=1775,3336 c1=1719,3263 color=#4f46e5 width=1.8 heads=none
+arrow from=150 fa=0,0.5 to=9 ta=1,0.5 c0=1352,3263 c1=1464,2913 color=#4f46e5 width=1.8 heads=end
+arrow from=58 fa=0.5,0 to=151 ta=0.5,1 c0=2258,1560 c1=2016,1576 color=#4f46e5 width=1.8 heads=none
+arrow from=151 fa=0,0.5 to=10 ta=1,0.5 c0=1800,1408 c1=1946,1025 color=#4f46e5 width=1.8 heads=end
+arrow from=53 fa=0.5,1 to=152 ta=0.5,0 c0=-61,-1567 c1=180,-1586 color=#e11d48 width=1.8 heads=none
+arrow from=152 fa=0.5,1 to=19 ta=0.5,0 c0=180,-1221 c1=384,-1180 color=#e11d48 width=1.8 heads=end
+arrow from=53 fa=0,0.5 to=153 ta=1,0.5 c0=-291,-1763 c1=-350,-1786 color=#e11d48 width=1.8 heads=none
+arrow from=153 fa=1,0.5 to=35 ta=1,0.5 c0=-315,-1786 c1=-369,-1407 color=#e11d48 width=1.8 heads=end
+box x=-1991 y=3470 w=150 h=32 fill=#dbeafe color=#111827 size=13 text="Innate cells"
+box x=-1829 y=3470 w=150 h=32 fill=#d1fae5 color=#111827 size=13 text="Adaptive cells"
+box x=-1667 y=3470 w=150 h=32 fill=#ffedd5 color=#111827 size=13 text="Signal molecules"
+box x=-1505 y=3470 w=150 h=32 fill=#ede9fe color=#111827 size=13 text="Recognition molecules"
+box x=-1343 y=3470 w=150 h=32 fill=#ccfbf1 color=#111827 size=13 text="Organs and tissues"
+box x=-1181 y=3470 w=150 h=32 fill=#ffe4e6 color=#111827 size=13 text="Threats and triggers"
+box x=-1019 y=3470 w=150 h=32 fill=#e0e7ff color=#111827 size=13 text="Regulation and failure"
+box x=-857 y=3470 w=150 h=32 fill=#374151 color=#ffffff size=13 text="key idea = darker box"
+box x=-1991 y=3514 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=-1829 y=3514 w=150 h=32 fill=#ffffff color=#7c3aed size=13 text="open question"
+box x=-1667 y=3514 w=150 h=32 fill=#f3f4f6 color=#4b5563 size=13 text="example"

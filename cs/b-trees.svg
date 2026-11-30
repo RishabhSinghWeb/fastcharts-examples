@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2195" height="2875" viewBox="-381.75 -1376.7 2195 2875">
+<rect x="-381.75" y="-1376.7" width="2195" height="2875" fill="#ffffff"/>
+<rect x="-281.5" y="-52.5" width="564" height="105" fill="#1f2937" stroke="#11171e" stroke-width="1"/>
+<text x="-59.083" y="-6.854" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff" font-size="34" font-weight="bold">B-tree</tspan></text>
+<text x="-264.078" y="16.016" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">A balanced search tree whose nodes hold many keys, built so one </tspan></text>
+<text x="-105.004" y="34.641" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">node equals one disk read</tspan></text>
+<rect x="532.5" y="-1134.5" width="398" height="50" fill="#2563eb" stroke="#143681" stroke-width="1"/>
+<text x="597.711" y="-1101.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">The problem it solves</tspan></text>
+<rect x="987.5" y="-1245.5" width="338" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="993" y="-1219.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Disk is slow in blocks</tspan></text>
+<text x="993" y="-1203.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One read fetches 4-16 KB whether you use 8 </tspan></text>
+<text x="993" y="-1188.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">bytes or all of it</tspan></text>
+<rect x="987.5" y="-1145.5" width="338" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="993" y="-1119.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Binary trees are too deep</tspan></text>
+<text x="993" y="-1103.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">1 billion keys need about 30 levels, so about 30 </tspan></text>
+<text x="993" y="-1088.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">disk reads per lookup</tspan></text>
+<rect x="987.5" y="-1045.5" width="338" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="993" y="-1019.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Fix: fat nodes</tspan></text>
+<text x="993" y="-1003.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Put hundreds of keys in one node. 1 billion keys </tspan></text>
+<text x="993" y="-988.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">fit in about 4 levels</tspan></text>
+<rect x="532.5" y="-683.5" width="398" height="50" fill="#059669" stroke="#03533a" stroke-width="1"/>
+<text x="666.08" y="-650.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Core ideas</tspan></text>
+<rect x="987.5" y="-909.5" width="345" height="86" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="993" y="-876.094" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Node with many keys</tspan></text>
+<text x="993" y="-860.253" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A node holds k sorted keys and k+1 child pointers. </tspan></text>
+<text x="993" y="-845.121" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Child i covers the range between key i-1 and key i</tspan></text>
+<rect x="987.5" y="-793.5" width="345" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="993" y="-767.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Order (fanout)</tspan></text>
+<text x="993" y="-751.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The max children per node. Real databases use </tspan></text>
+<text x="993" y="-736.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">100-1000</tspan></text>
+<rect x="987.5" y="-693.5" width="345" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="993" y="-667.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Fill rule</tspan></text>
+<text x="993" y="-651.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Every node except the root stays at least half full, </tspan></text>
+<text x="993" y="-636.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">so the tree never gets thin and tall</tspan></text>
+<rect x="987.5" y="-593.5" width="345" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="993" y="-567.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">All leaves at the same depth</tspan></text>
+<text x="993" y="-551.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The tree grows at the root, not at the leaves, so </tspan></text>
+<text x="993" y="-536.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">every lookup costs the same</tspan></text>
+<rect x="987.5" y="-493.5" width="345" height="86" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="993" y="-467.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">B+tree variant</tspan></text>
+<text x="993" y="-451.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Data lives only in leaves and leaves are linked in a </tspan></text>
+<text x="993" y="-436.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">list. Inner nodes hold only keys, so more fit per </tspan></text>
+<text x="993" y="-421.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">node</tspan></text>
+<rect x="532.5" y="-142.5" width="398" height="50" fill="#ea580c" stroke="#813007" stroke-width="1"/>
+<text x="599.752" y="-109.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">How operations work</tspan></text>
+<rect x="987.5" y="-343.5" width="326" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="993" y="-317.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Search</tspan></text>
+<text x="993" y="-301.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Binary search inside a node to pick a child, go </tspan></text>
+<text x="993" y="-286.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">down. Cost: one disk read per level</tspan></text>
+<rect x="987.5" y="-203.5" width="326" height="56" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="993" y="-177.527" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Insert</tspan></text>
+<text x="993" y="-161.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Find the leaf and add the key there</tspan></text>
+<rect x="1370.5" y="-243.5" width="342" height="68" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="1376" y="-219.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Node overflows</tspan></text>
+<text x="1376" y="-204.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Split it in two and push the middle key up to the </tspan></text>
+<text x="1376" y="-189.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">parent</tspan></text>
+<rect x="1370.5" y="-159.5" width="342" height="53" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="1376" y="-135.72" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Split reaches the root</tspan></text>
+<text x="1376" y="-120.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A new root is made and the tree grows one level</tspan></text>
+<rect x="987.5" y="-77.5" width="326" height="86" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="993" y="-51.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Delete</tspan></text>
+<text x="993" y="-35.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Remove the key from its leaf. If the node falls </tspan></text>
+<text x="993" y="-20.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">below half full, borrow a key from a sibling or </tspan></text>
+<text x="993" y="-5.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">merge with it</tspan></text>
+<rect x="987.5" y="36.5" width="326" height="71" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="993" y="62.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Range scan</tspan></text>
+<text x="993" y="78.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">In a B+tree, find the start key, then walk the </tspan></text>
+<text x="993" y="93.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">leaf list. No climbing back up</tspan></text>
+<rect x="532.5" y="276.5" width="398" height="50" fill="#7c3aed" stroke="#442082" stroke-width="1"/>
+<text x="704.064" y="309.116" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Cost</tspan></text>
+<rect x="987.5" y="172.5" width="337" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="993" y="198.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Lookup, insert, delete</tspan></text>
+<text x="993" y="214.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">O(log n) disk reads, with a base of hundreds, so </tspan></text>
+<text x="993" y="229.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">3-4 in practice</tspan></text>
+<rect x="987.5" y="272.5" width="337" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="993" y="298.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Random inserts cause splits</tspan></text>
+<text x="993" y="314.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Pages end up about 70% full and writes land all </tspan></text>
+<text x="993" y="329.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">over the disk</tspan></text>
+<rect x="987.5" y="372.5" width="337" height="56" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="993" y="398.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Write amplification</tspan></text>
+<text x="993" y="414.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">One small insert can rewrite a whole page</tspan></text>
+<rect x="532.5" y="606.5" width="398" height="50" fill="#0d9488" stroke="#07514b" stroke-width="1"/>
+<text x="616.322" y="639.116" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Where it shows up</tspan></text>
+<rect x="987.5" y="494.5" width="334" height="75" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="993" y="529.973" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">PostgreSQL, MySQL InnoDB, SQLite</tspan></text>
+<text x="993" y="545.813" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Default index type, a B+tree variant</tspan></text>
+<rect x="987.5" y="598.5" width="334" height="71" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="993" y="624.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Filesystems</tspan></text>
+<text x="993" y="640.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">NTFS, ext4 (htree), Btrfs, APFS keep directories </tspan></text>
+<text x="993" y="655.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">and extents in B-trees</tspan></text>
+<rect x="987.5" y="698.5" width="334" height="71" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="993" y="724.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">LSM trees</tspan></text>
+<text x="993" y="740.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Alternative for write-heavy loads (RocksDB, </tspan></text>
+<text x="993" y="755.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Cassandra): appends first, merges later</tspan></text>
+<rect x="532.5" y="944.5" width="398" height="50" fill="#e11d48" stroke="#7c1028" stroke-width="1"/>
+<text x="688.112" y="977.116" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Pitfalls</tspan></text>
+<rect x="987.5" y="834.5" width="341" height="71" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="993" y="860.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Random UUID primary keys</tspan></text>
+<text x="993" y="876.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Inserts hit random pages, so splits and cache </tspan></text>
+<text x="993" y="891.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">misses everywhere. Use ordered keys</tspan></text>
+<rect x="987.5" y="934.5" width="341" height="71" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="993" y="960.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Too many indexes</tspan></text>
+<text x="993" y="976.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Each one is another B-tree to update on every </tspan></text>
+<text x="993" y="991.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">write</tspan></text>
+<rect x="987.5" y="1034.5" width="341" height="71" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="993" y="1060.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Wide keys</tspan></text>
+<text x="993" y="1076.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Fewer keys per node means deeper trees. Index a </tspan></text>
+<text x="993" y="1091.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">short column or a prefix</tspan></text>
+<rect x="532.5" y="1170.5" width="398" height="75" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="546.455" y="1202.812" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#7c3aed">Is a B-tree still better than an </tspan></text>
+<text x="587.888" y="1228.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#7c3aed">LSM tree on fast SSDs?</tspan></text>
+<rect x="-281.5" y="1336.5" width="149" height="31" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="-234.358" y="1356.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">key idea</tspan></text>
+<rect x="-119.5" y="1336.5" width="149" height="31" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="-63.364" y="1356.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">pitfall</tspan></text>
+<rect x="42.5" y="1336.5" width="149" height="31" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="70.63" y="1356.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">open question</tspan></text>
+<rect x="204.5" y="1336.5" width="149" height="31" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="251.023" y="1356.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">example</tspan></text>
+<path d="M283 0 C407.5 0 407.5 -1109.5 532 -1109.5" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M283 0 C407.5 0 407.5 -658.5 532 -658.5" fill="none" stroke="#059669" stroke-width="4"/>
+<path d="M283 0 C407.5 0 407.5 -117.5 532 -117.5" fill="none" stroke="#ea580c" stroke-width="4"/>
+<path d="M283 0 C407.5 0 407.5 301.5 532 301.5" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<path d="M283 0 C407.5 0 407.5 631.5 532 631.5" fill="none" stroke="#0d9488" stroke-width="4"/>
+<path d="M283 0 C407.5 0 407.5 969.5 532 969.5" fill="none" stroke="#e11d48" stroke-width="4"/>
+<path d="M283 0 C407.5 0 407.5 1208 532 1208" fill="none" stroke="#4f46e5" stroke-width="4"/>
+<path d="M931 -1109.5 C959 -1109.5 959 -1210 987 -1210" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M931 -1109.5 C959 -1109.5 959 -1110 987 -1110" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M931 -1109.5 C959 -1109.5 959 -1010 987 -1010" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M931 -658.5 C959 -658.5 959 -866.5 987 -866.5" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M931 -658.5 C959 -658.5 959 -758 987 -758" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M931 -658.5 C959 -658.5 959 -658 987 -658" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M931 -658.5 C959 -658.5 959 -558 987 -558" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M931 -658.5 C959 -658.5 959 -450.5 987 -450.5" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M931 -117.5 C959 -117.5 959 -308 987 -308" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M931 -117.5 C959 -117.5 959 -175.5 987 -175.5" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M931 -117.5 C959 -117.5 959 -34.5 987 -34.5" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M931 -117.5 C959 -117.5 959 72 987 72" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M1314 -175.5 C1342 -175.5 1342 -209.5 1370 -209.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1314 -175.5 C1342 -175.5 1342 -133 1370 -133" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M931 301.5 C959 301.5 959 208 987 208" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M931 301.5 C959 301.5 959 308 987 308" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M931 301.5 C959 301.5 959 400.5 987 400.5" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M931 631.5 C959 631.5 959 532 987 532" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M931 631.5 C959 631.5 959 634 987 634" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M931 631.5 C959 631.5 959 734 987 734" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M931 969.5 C959 969.5 959 870 987 870" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M931 969.5 C959 969.5 959 970 987 970" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M931 969.5 C959 969.5 959 1070 987 1070" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M1333 -658 C1515.558 -658 1540.365 -435.005 1541.468 -251.348" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<polygon points="1541.5,-244 1536.722,-254.476 1546.172,-254.524" fill="#6b7280"/>
+<path d="M1322 734 C1452.506 734 1457.842 413.373 1332.339 400.875" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<polygon points="1325,400.5 1335.81,396.536 1335.136,405.962" fill="#6b7280"/>
+</svg>

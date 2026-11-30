@@ -1,0 +1,530 @@
+fastchart 1
+# built by kit/fc.py from change-to-pixels.html. Edit the HTML and rebuild: hand edits here are lost.
+box id=1 x=0 y=0 w=8370 h=5280.61 fill=#fafaf9 bw=0 lock=1
+box id=2 x=90 y=79.5 w=4980 h=153 fill=#00000000 color=#1c1917 size=150 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="fastchart: from a change to pixels on screen"
+box id=3 x=90 y=257 w=3900 h=117 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="What happens between a change to the document (a box is dragged, text is typed, a file is opened) and the pixels in the window, and why it stays fast with 1M boxes + 1M arrows. Read the pipeline left to right: each column is one stage of a frame, each row\none kind of change that touchBox (column 2) records. White cards are code that runs, blue cards are state that waits, yellow cards say what a decision buys, red cards are the invariants that keep it correct, the pink card is where the fast path stops. Every\ncard names its file:lines and function in the fastcharts source as first published (2026-11-30); card codes (4a, 6f ...) are used in the walks at the bottom."
+box id=4 x=90 y=414 w=810 h=156.06 fill=#ffffff radius=14 bw=2 border=#1c1917 group=1
+box id=5 x=112 y=429.25 w=766 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=1 text="1 · Nothing runs while idle"
+box id=6 x=112 y=469.9 w=766 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=1 text="No frames without input (L1). A frame where only the UI changed copies the\ncached canvas (8). Input runs before the renderer, so a change is on screen\nin the frame it was made (L2)."
+box id=7 x=924 y=414 w=810 h=156.06 fill=#ffffff radius=14 bw=2 border=#1c1917 group=2
+box id=8 x=946 y=429.25 w=766 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=2 text="2 · A change costs its own bytes"
+box id=9 x=946 y=469.9 w=766 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=2 text="touchBox only queues an index (2). Once per frame the changed 32-byte\nboxes and 64-byte arrows are copied into GPU buffers that hold the whole\ndocument (4a). A drag is a shader uniform (7a)."
+box id=10 x=1758 y=414 w=810 h=156.06 fill=#ffffff radius=14 bw=2 border=#1c1917 group=3
+box id=11 x=1780 y=429.25 w=766 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=3 text="3 · Draw lists are reused"
+box id=12 x=1780 y=469.9 w=766 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=3 text="A view keeps its lists until listVersion, a pan past half a view, a 25% zoom, a\nlong drag or a cost knob forces a rebuild (5). Text is laid out once per edit\nand shared by all views (6f)."
+box id=13 x=2592 y=414 w=810 h=156.06 fill=#ffffff radius=14 bw=2 border=#1c1917 group=4
+box id=14 x=2614 y=429.25 w=766 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=4 text="4 · Rebuilds work on chunks"
+box id=15 x=2614 y=469.9 w=766 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=4 text="Culling tests 256-object chunks (6a); a chunk whose objects are all tiny on\nscreen becomes one index range with no loop over them (6b); every other\nobject gets the detail its on-screen size needs (6c)."
+box id=16 x=3426 y=414 w=810 h=156.06 fill=#ffffff radius=14 bw=2 border=#1c1917 group=5
+box id=17 x=3448 y=429.25 w=766 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=5 text="5 · Auto quality guards the frame rate"
+box id=18 x=3448 y=469.9 w=766 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=5 text="While you pan, zoom or drag and frames exceed the budget, the knobs\nmove toward cheaper values; a quarter second after you stop, a full-quality\nframe is drawn (Q1, Q2)."
+box id=19 x=4260 y=414 w=810 h=156.06 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=6
+box id=20 x=4282 y=429.25 w=766 h=34.5 fill=#00000000 color=#b91c1c size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=6 text="Limit · styled boxes"
+box id=21 x=4282 y=469.9 w=766 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=6 text="One styled box in reach makes the whole view draw boxes as quads in\nindex order: no box sprites, no box ranges (6d). The 1M bench has no\nstyles; charts compiled by fastcharts-AI/kit style every box."
+box id=22 x=5570 y=80 w=2500 h=356.91 fill=#ffffff radius=14 bw=2 border=#1c1917 group=7
+box id=23 x=5596 y=99.25 w=2448 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=7 text="Measured: 1M boxes + 1M arrows"
+box id=24 x=5596 y=137.94 w=1500 h=46.24 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=7 text="README.md, benchmark table · 1920x1014 window, ./fastchart -stress 1000000 -bench: frame cap, vsync and auto quality off (main.cpp:587, 885), panning\nall the time (main.cpp:285-291)"
+box id=25 x=5596 y=196.22 w=900 h=25 fill=#00000000 color=#57534e size=20 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="View"
+box id=26 x=6496 y=196.22 w=260 h=25 fill=#00000000 color=#57534e size=20 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="GTX 1650"
+box id=27 x=6756 y=196.22 w=260 h=25 fill=#00000000 color=#57534e size=20 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="UHD 630"
+box id=28 x=5596 y=229.72 w=900 h=30 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="whole diagram visible"
+box id=29 x=6496 y=229.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="275 fps"
+box id=30 x=6756 y=229.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="71 fps"
+box id=31 x=5596 y=267.72 w=900 h=30 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="zoom 5%, ~350k objects in reach"
+box id=32 x=6496 y=267.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="265 fps"
+box id=33 x=6756 y=267.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="100 fps"
+box id=34 x=5596 y=305.72 w=900 h=30 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="zoom 40%, text visible"
+box id=35 x=6496 y=305.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="329 fps"
+box id=36 x=6756 y=305.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="199 fps"
+box id=37 x=5596 y=343.72 w=900 h=30 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="zoom 200%"
+box id=38 x=6496 y=343.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="363 fps"
+box id=39 x=6756 y=343.72 w=260 h=30 fill=#00000000 color=#1c1917 size=24 bold=1 align=right valign=top bw=0 pad=0 wrap=0 lh=1.25 group=7 text="274 fps"
+box id=40 x=5596 y=387.12 w=1500 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=7 text="Saved as text, the 2M-object document is a 158 MB file. It opens in under 2 s and the process peaks at about 520 MB."
+box id=41 x=90 y=649.16 w=7980 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]READ THE ARROWS[/b][/color][/size] · every arrow is a sentence: the card at its tail (verb on the label) the card at its head"
+box id=42 x=90 y=714.86 w=1977 h=86.8 fill=#ffffff radius=14 bw=3 border=#1c1917 group=8
+box id=43 x=111 y=758.66 w=1935 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=8 text="calls, queues, is drained by, is drawn by. Follow these from a dark card to column 8."
+box id=44 x=111 y=729.46 w=1935 h=28.8 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=8 text="Black: the change moves on"
+box id=45 x=2091 y=714.86 w=1977 h=86.8 fill=#fef3c7 radius=14 bw=3 border=#b45309 group=9
+box id=46 x=2112 y=758.66 w=1935 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=9 text="work that is skipped: the drag that never touches the Doc, the pan that never touches touchBox, the frame that reuses its lists."
+box id=47 x=2112 y=729.46 w=1935 h=28.8 fill=#00000000 color=#b45309 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=9 text="Orange: a fast path"
+box id=48 x=4092 y=714.86 w=1977 h=86.8 fill=#ede9fe radius=14 bw=3 border=#6d28d9 group=10
+box id=49 x=4113 y=758.66 w=1935 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=10 text="the frame time of one frame lowers or restores the cost knobs of the next, which can force a rebuild."
+box id=50 x=4113 y=729.46 w=1935 h=28.8 fill=#00000000 color=#6d28d9 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=10 text="Purple: auto quality"
+box id=51 x=6093 y=714.86 w=1977 h=86.8 fill=#fee2e2 radius=14 bw=3 border=#b91c1c group=11
+box id=52 x=6114 y=758.66 w=1935 h=26 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=11 text="the label says what goes wrong in the card it points at if the rule is broken. Pink: a limit, where a fast path stops."
+box id=53 x=6114 y=729.46 w=1935 h=28.8 fill=#00000000 color=#b91c1c size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=11 text="Red: an invariant"
+box id=54 x=90 y=2042.86 w=7980 h=4 fill=#d6d3d1 bw=0
+box id=55 x=90 y=3413.09 w=7980 h=4 fill=#d6d3d1 bw=0
+box id=56 x=90 y=4179.53 w=7980 h=4 fill=#d6d3d1 bw=0
+box id=57 x=90 y=916.77 w=440 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Rows"
+box id=58 x=90 y=988.52 w=440 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="what changed"
+box id=59 x=90 y=1029.77 w=440 h=52 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="the dirty state a change creates; a card in\ncolumn 1 sits in the row of its main path"
+box id=60 x=730 y=889.66 w=520 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="1"
+box id=61 x=730 y=961.41 w=520 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="Something changes"
+box id=62 x=730 y=1002.66 w=520 h=52 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="during input handling, inside frame(), before the\nrenderer"
+box id=63 x=730 y=1058.1 w=520 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="canvas.cpp · ui.cpp · main.cpp"
+box id=64 x=1670 y=889.66 w=420 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="2"
+box id=65 x=1670 y=961.41 w=420 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="touchBox records it"
+box id=66 x=1670 y=1002.66 w=420 h=52 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="at once, per changed object, O(1), no\nGPU work"
+box id=67 x=1670 y=1058.1 w=420 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="doc.cpp:140-172"
+box id=68 x=2450 y=881.16 w=460 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="3"
+box id=69 x=2450 y=952.91 w=460 h=69 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="Dirty state waits in the\nDoc"
+box id=70 x=2450 y=1028.66 w=460 h=26 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="until the next frame's upload and build"
+box id=71 x=2450 y=1058.1 w=460 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="doc.h:186-196"
+box id=72 x=3210 y=915.66 w=500 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="4"
+box id=73 x=3210 y=987.41 w=500 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="renderUpload(doc)"
+box id=74 x=3210 y=1028.66 w=500 h=26 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="once per frame, before any view"
+box id=75 x=3210 y=1058.1 w=500 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="render.cpp:1903-1926"
+box id=76 x=4050 y=915.66 w=520 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="5"
+box id=77 x=4050 y=987.41 w=520 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="needBuild?"
+box id=78 x=4050 y=1028.66 w=520 h=26 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="per view (pane), every frame, in renderView"
+box id=79 x=4050 y=1058.1 w=520 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="render.cpp:1394-1409"
+box id=80 x=4910 y=915.66 w=1420 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="6"
+box id=81 x=4910 y=987.41 w=1420 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="build(): cull and level of detail"
+box id=82 x=4910 y=1028.66 w=1420 h=26 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="per view, only when needBuild is true"
+box id=83 x=4910 y=1058.1 w=1420 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="render.cpp:1411-1579"
+box id=84 x=6730 y=915.66 w=540 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="7"
+box id=85 x=6730 y=987.41 w=540 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="The GPU draws"
+box id=86 x=6730 y=1028.66 w=540 h=26 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="per view, per drawn frame"
+box id=87 x=6730 y=1058.1 w=540 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="render.cpp:50-553 shaders, 1632-1778"
+box id=88 x=7610 y=915.66 w=460 h=66 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="8"
+box id=89 x=7610 y=987.41 w=460 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="On screen"
+box id=90 x=7610 y=1028.66 w=460 h=26 fill=#00000000 color=#57534e size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="end of renderView, then the swap"
+box id=91 x=7610 y=1058.1 w=460 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="render.cpp:1928-1970 · main.cpp:971"
+box id=92 x=90 y=1231.61 w=440 h=134.64 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="Object\nbytes"
+box id=93 x=90 y=1375.49 w=440 h=40.8 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="T_GPU = 1"
+box id=94 x=90 y=1424.59 w=440 h=62.4 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="the 32-byte Box and 64-byte Arrow,\ncopied to the GPU as they are"
+box id=95 x=90 y=2119.7 w=440 h=134.64 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="Where\nthings are"
+box id=96 x=90 y=2263.58 w=440 h=40.8 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="T_BOUNDS = 2"
+box id=97 x=90 y=2312.68 w=440 h=62.4 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="chunk bounds, listVersion and each\nview's draw lists"
+box id=98 x=90 y=3489.93 w=440 h=67.32 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="Text"
+box id=99 x=90 y=3566.51 w=440 h=40.8 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="T_LAYOUT = 4"
+box id=100 x=90 y=3615.6 w=440 h=62.4 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="the text layout cache, glyph lists\nand the SDF atlas"
+box id=101 x=90 y=4256.37 w=440 h=134.64 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="Clock and\ncost"
+box id=102 x=90 y=4398.56 w=440 h=93.6 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 text="the frame loop and auto quality,\nunder the stage of the frame in\nwhich each runs"
+box id=103 x=730 y=1231.77 w=520 h=436.58 fill=#1c1917 radius=12 bw=2 border=#1c1917 group=12
+box id=104 x=748 y=1243.14 w=484 h=42.5 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=12 text="1a · canvas.cpp:841-870 startMove, 929-955\nonDrag · doc.cpp:719-750 Doc::beginMove"
+box id=105 x=748 y=1287.35 w=484 h=27.84 fill=#00000000 color=#fafaf9 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=12 text="Drag a selection"
+box id=106 x=748 y=1320.49 w=484 h=217.6 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=12 text="Press and move 3 px: beginMove gives each\nunlocked selected box F_MOVING (flag 16) and\nan undo copy, scans the arrow chunks under\nthe selection (forArrowsIn) and gives attached\narrows F_MOVE_P0 / F_MOVE_P1. Each mouse\nmove after that only sets A.dragX, A.dragY:\n\"drawn by the shaders; applied to the data on\nrelease\"."
+box id=107 x=748 y=1543.99 w=484 h=108.8 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=12 text="Exception: keyboard-made arrows (F_AUTO) are\nre-routed on every mouse move with T_GPU |\nT_BOUNDS, so a drag that carries them rebuilds\nthe lists each frame."
+box id=108 x=730 y=1708.34 w=520 h=261.52 fill=#1c1917 radius=12 bw=2 border=#1c1917 group=13
+box id=109 x=748 y=1719.71 w=484 h=63.75 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=13 text="1b · doc.cpp:330-335 setSelBox, 703-708\nsetBoxRect, 1105-1130 applyEntry · app.h:179-\n200 editBoxes"
+box id=110 x=748 y=1785.17 w=484 h=27.84 fill=#00000000 color=#fafaf9 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=13 text="Select, resize, restyle, undo"
+box id=111 x=748 y=1818.32 w=484 h=136 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=13 text="All end in the same call. A click flips flag 8:\ntouchBox(i, T_GPU). Resize (setBoxRect) and\nundo or redo (applyEntry): T_ALL. Toolbar edits\ngo through editBoxes / editArrows with the bits\nthey need."
+box id=112 x=1670 y=1640.81 w=420 h=329.05 fill=#fee2e2 radius=12 bw=2 border=#b91c1c group=14
+box id=113 x=1688 y=1652.18 w=384 h=21.25 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=14 text="INVARIANT · doc.cpp:140-160 touchBox"
+box id=114 x=1688 y=1675.14 w=384 h=83.52 fill=#00000000 color=#b91c1c size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=14 text="Every change goes through\ntouchBox, with the right\nbits"
+box id=115 x=1688 y=1763.95 w=384 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=14 text="Without T_GPU the GPU keeps the old\nbytes; without T_BOUNDS chunk\nbounds and the views' lists stay stale,\nso objects are culled where they used\nto be; without T_LAYOUT the old text\nstays. Text edits need T_LAYOUT |\nT_BOUNDS."
+box id=116 x=2450 y=1231.77 w=460 h=267.45 fill=#e0f2fe radius=12 bw=2 border=#0369a1 group=15
+box id=117 x=2468 y=1243.14 w=424 h=42.5 fill=#00000000 color=#0369a1 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=15 text="3a · doc.h:187-188 Doc fields · doc.cpp:141-\n144, 154-157 in touchBox / touchArrow"
+box id=118 x=2468 y=1287.35 w=424 h=27.84 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=15 text="dirtyBoxes, dirtyArrows"
+box id=119 x=2468 y=1320.49 w=424 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=15 text="Indices of objects whose bytes changed,\none per touch. At more than boxes.size() /\n4 + 4096 entries (254,096 at 1M boxes)\nthe list is dropped and allBoxesDirty is\nset: the next upload sends the whole\narray."
+box id=120 x=3210 y=1231.77 w=500 h=431.22 fill=#ffffff radius=12 bw=2 border=#1c1917 group=16
+box id=121 x=3228 y=1243.14 w=464 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=16 text="4a · render.cpp:1160-1201 ensureCap,\nuploadArray, 1903-1924 renderUpload"
+box id=122 x=3228 y=1287.35 w=464 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=16 text="Changed bytes go to ssbo[[0]\n(boxes) and ssbo[[1] (arrows)"
+box id=123 x=3228 y=1348.32 w=464 h=299.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=16 text="Sorts the dirty indices, merges those within\n64 of each other into runs, one\nglBufferSubData per run; all dirty: the whole\narray in one call. A buffer that must grow is\nreallocated with 50% slack and re-sent whole;\nout of GPU memory stops drawing, not the\napp. The box style table (ssbo[[4]) is sent\nwhole when Doc::styleVersion changes, so\nafter every load. Any upload bumps\ncontentVersion, so no view reuses its cached\nimage."
+box id=124 x=3210 y=1670.98 w=500 h=279.97 fill=#fef3c7 radius=12 bw=2 border=#92400e group=17
+box id=125 x=3228 y=1684.06 w=464 h=55.68 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=17 text="Fast: the GPU holds the document\nitself"
+box id=126 x=3228 y=1745.04 w=464 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=17 text="Box = 32 B, Arrow = 64 B, byte for byte\n(doc.h:64-82): 1M + 1M = 96 MB sent once\non load, 144 MB held with the slack. After\nthat a moved or selected box costs 32 B.\nDraw lists hold 4-byte indices into these\nbuffers (render.cpp:1556-1561); only glyphs\nare copied, 16 B each (6f)."
+box id=127 x=4910 y=1511.45 w=540 h=458.41 fill=#fce7f3 radius=12 bw=2 border=#be185d group=18
+box id=128 x=4928 y=1522.83 w=504 h=42.5 fill=#00000000 color=#be185d size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=18 text="6d · LIMIT · render.cpp:1438-1443, 1454, 1466-1469\nbuild, 1335-1384 segment"
+box id=129 x=4928 y=1567.03 w=504 h=55.68 fill=#00000000 color=#be185d size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=18 text="Where the fast path stops: styled\nboxes"
+box id=130 x=4928 y=1628.01 w=504 h=326.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=18 text="If any chunk in reach holds a box with a style\n(radius, border, bw, pad, lh, wrap, img, fit), the\nwhole view draws every box as a quad in index\norder: no box sprites, no box ranges (arrow point\nranges stay), and segment() splits the draw\nwhere a translucent box covers text and after\nevery box with an image, which is drawn over the\nboxes and text before it. The 1M stress document\nhas no styles, so the bench does not cover this.\nfastcharts-AI/kit writes bw= on every box\n(kit/fc.py compile_page; every box of this chart),\nso its charts always take this path."
+box id=131 x=5790 y=1544.58 w=540 h=425.28 fill=#fee2e2 radius=12 bw=2 border=#b91c1c group=19
+box id=132 x=5808 y=1555.95 w=504 h=63.75 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=19 text="INVARIANT · doc.h:36, 47, 64-82 struct Box, Arrow ·\nrender.cpp:52-58 VS_HEAD, 123 BOX_VS, 391-392\nLINE_VS"
+box id=133 x=5808 y=1621.41 w=504 h=55.68 fill=#00000000 color=#b91c1c size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=19 text="Box and Arrow bytes = the GLSL\nstructs"
+box id=134 x=5808 y=1682.38 w=504 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=19 text="VS_HEAD declares the same Box and Arrow, and\nthe shaders test flag bits as literals: 1 alive, 4\nlocked, 8 selected, 16 moving, 32 end moving,\nand flags >> 13 for a box's style index\n(STYLE_SHIFT) or an arrow's dash pattern\n(DASH_SHIFT; bits 15 to 31: the phase of a\ndashed chain). Arrow has no spare byte. The\nstatic_assert checks sizes only: a reordered field\nstill compiles. (Heads, bits 64/128, are picked on\nthe CPU in 6c.)"
+box id=135 x=6730 y=1231.77 w=540 h=349.66 fill=#ffffff radius=12 bw=2 border=#1c1917 group=20
+box id=136 x=6748 y=1243.14 w=504 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=20 text="7a · render.cpp:53-73 VS_HEAD, 106-147 BOX_VS,\n346-411 LINE_VS, 1838-1854 setupViewVaos"
+box id=137 x=6748 y=1287.35 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=20 text="Shaders fetch each object by its\nindex"
+box id=138 x=6748 y=1348.32 w=504 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=20 text="BOX_VS reads boxes[[aIdx]; LINE_VS evaluates the\nBezier at 2^k + 1 points between the ends kept\nin Arrow::trim and widens them into a strip; a\nsecond build of it with DASH defined cuts dashed\nand dotted lines. Sprites and arrow points read\nthe same buffers as vertex attributes. Every\nshader adds uDrag to an object whose flags hold\n16 (32 for an arrow's end)."
+box id=139 x=6730 y=1589.42 w=540 h=170.58 fill=#fef3c7 radius=12 bw=2 border=#92400e group=21
+box id=140 x=6748 y=1602.5 w=504 h=27.84 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=21 text="Fast: a drag costs one uniform"
+box id=141 x=6748 y=1635.65 w=504 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=21 text="Dragging any number of boxes changes only\nuDrag per frame. Sprites and points use vertex\nattributes because per-vertex SSBO reads were\n4x slower on Intel (render.cpp:11-12)."
+box id=142 x=730 y=2119.86 w=520 h=294.64 fill=#1c1917 radius=12 bw=2 border=#1c1917 group=22
+box id=143 x=748 y=2131.24 w=484 h=42.5 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=22 text="1c · canvas.cpp:828-839 finishMove ·\ndoc.cpp:752-773 Doc::endMove"
+box id=144 x=748 y=2175.44 w=484 h=27.84 fill=#00000000 color=#fafaf9 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=22 text="Release the drag"
+box id=145 x=748 y=2208.59 w=484 h=190.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=22 text="finishMove calls Doc::endMove: adds (dx, dy) to\neach box's x, y, clears F_MOVING, and for every\nattached arrow runs reattach(): new end points,\nthen finishArrow's 18-step bisection for each\nend with a head (up to two) for the line trim\n(autoRoute for F_AUTO arrows). One undo step.\nOnly now have the boxes really moved."
+box id=146 x=730 y=2454.5 w=520 h=321.83 fill=#1c1917 radius=12 bw=2 border=#1c1917 group=23
+box id=147 x=748 y=2465.88 w=484 h=42.5 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=23 text="1d · main.cpp:228-242 openFile · doc.cpp:1550-\n1722 Doc::parse, 1749-1784 Doc::load"
+box id=148 x=748 y=2510.08 w=484 h=27.84 fill=#00000000 color=#fafaf9 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=23 text="Open a file"
+box id=149 x=748 y=2543.23 w=484 h=217.6 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=23 text="Doc::load parses the file into a fresh Doc, so a\nbad file leaves the open one untouched: a\nstyleId per box, routeArrow + finishArrow per\narrow. The new Doc is moved in with\nallBoxesDirty, allArrowsDirty and allLayoutDirty\nstill true (their default), listVersion = old + 1\nand a new styleVersion. openFile asks for a fit,\nwhich frame() does before the panes draw."
+box id=150 x=730 y=2816.33 w=520 h=185.89 fill=#1c1917 radius=12 bw=2 border=#1c1917 group=24
+box id=151 x=748 y=2827.7 w=484 h=42.5 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=24 text="1e · render.h:10 struct View · render.cpp:1400-\n1405 needBuild"
+box id=152 x=748 y=2871.91 w=484 h=27.84 fill=#00000000 color=#fafaf9 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=24 text="Pan or zoom"
+box id=153 x=748 y=2905.06 w=484 h=81.6 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=24 text="Changes only the pane's View (cx, cy, zoom).\nThe Doc is not touched: nothing is queued or\nuploaded."
+box id=154 x=1670 y=2119.86 w=420 h=503.66 fill=#ffffff radius=12 bw=5 border=#1c1917 group=25
+box id=155 x=1691 y=2134.24 w=378 h=63.75 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=25 text="2 · doc.cpp:140-160 Doc::touchBox,\nDoc::touchArrow · doc.h:135 T_GPU\nT_BOUNDS T_LAYOUT"
+box id=156 x=1691 y=2199.69 w=378 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=25 text="touchBox(i, what) notes\nwhat changed"
+box id=157 x=1691 y=2260.67 w=378 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=25 text="The one funnel for every change. It\ndraws nothing; it only queues,\nwithout deduplicating (a box touched\ntwice is queued twice):"
+box id=158 x=1691 y=2375.42 w=378 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=25 text="[b]T_GPU[/b]: the index goes to dirtyBoxes\n/ dirtyArrows."
+box id=159 x=1691 y=2435.79 w=378 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=25 text="[b]T_BOUNDS[/b] (for a box also\n[b]T_LAYOUT[/b]): markChunk(i),\nlistVersion++."
+box id=160 x=1691 y=2523.35 w=378 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=25 text="[b]T_LAYOUT[/b]: the index goes to\nlayoutDirty (boxes only; touchArrow\nignores it)."
+box id=161 x=2450 y=2119.86 w=460 h=376.2 fill=#e0f2fe radius=12 bw=2 border=#0369a1 group=26
+box id=162 x=2468 y=2131.24 w=424 h=42.5 fill=#00000000 color=#0369a1 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=26 text="3b · doc.h:189-196, 304-306 Doc fields ·\ndoc.cpp:162-172 Doc::markChunk"
+box id=163 x=2468 y=2175.44 w=424 h=27.84 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=26 text="Dirty chunks and listVersion"
+box id=164 x=2468 y=2208.59 w=424 h=272 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=26 text="markChunk flags chunk i >> 8 (256\nobjects) once in boxChunkDirty /\narrowChunkDirty; its bounds are\nrecomputed later by refitChunks: at the\nstart of the next renderUpload\n(render.cpp:1905), or sooner when\npicking or drag setup needs them.\nlistVersion is a counter: a bump tells\nevery view that its draw lists may be out\nof date."
+box id=165 x=2450 y=2536.06 w=460 h=295.28 fill=#fee2e2 radius=12 bw=2 border=#b91c1c group=27
+box id=166 x=2468 y=2547.43 w=424 h=42.5 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=27 text="INVARIANT · doc.h:166 struct Doc ·\nrender.cpp:69 boxDepth"
+box id=167 x=2468 y=2591.64 w=424 h=55.68 fill=#00000000 color=#b91c1c size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=27 text="Objects are append-only; index\n= drawing order"
+box id=168 x=2468 y=2652.62 w=424 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=27 text="Delete clears F_ALIVE and nothing moves\n(only swapBoxes trades two). Chunks are\nindex ranges; dirty lists, undo records,\narrow attachments, the layout cache and\nthe GPU buffers are indexed by it; depth\ncomes from it (boxDepth)."
+box id=169 x=4050 y=2119.86 w=520 h=322.47 fill=#ffffff radius=12 bw=2 border=#1c1917 group=28
+box id=170 x=4068 y=2131.24 w=484 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=28 text="5 · render.cpp:1400-1409 needBuild, 1940\nrenderView"
+box id=171 x=4068 y=2175.44 w=484 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=28 text="Rebuild the lists only if something\nforces it"
+box id=172 x=4068 y=2236.42 w=484 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=28 text="True when listVersion differs from the view's\nbuiltVersion; the view left its cull rect; the zoom\nchanged by more than 25% (outside x0.8 to\nx1.25); the drag offset drifted more than a\nquarter of the smaller view side; or a build-\nrelevant knob changed (sameBuild), which\nincludes every change of the auto quality level."
+box id=173 x=4050 y=2450.33 w=520 h=252.78 fill=#fef3c7 radius=12 bw=2 border=#92400e group=29
+box id=174 x=4068 y=2463.41 w=484 h=55.68 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=29 text="Fast: pans and drags usually\nrebuild nothing"
+box id=175 x=4068 y=2524.38 w=484 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=29 text="The cull rect reaches cullMargin = 0.5 view past\nevery edge, 2 x 2 views (render.h:37,\nrender.cpp:1414-1416). A pan of up to half a\nview, a zoom within 25% or a short drag draws\nthe last lists again: no per-object work on the\nCPU."
+box id=176 x=4910 y=2119.86 w=540 h=295.28 fill=#ffffff radius=12 bw=2 border=#1c1917 group=30
+box id=177 x=4928 y=2131.24 w=504 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=30 text="6a · render.cpp:1413-1444, 1513-1517 build ·\ndoc.cpp:252-292 Doc::refitChunks"
+box id=178 x=4928 y=2175.44 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=30 text="Refit dirty chunks, then test chunks\nagainst the cull rect"
+box id=179 x=4928 y=2236.42 w=504 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=30 text="refitChunks (renderUpload has already run it this\nframe) recomputes only the flagged chunks:\nbounds, largest box side (boxChunkExt), largest\nfont (boxChunkFont), styled. Each chunk's rect,\nstretched by the drag offset, is tested against the\ncull rect: one failed test skips 256 objects."
+box id=180 x=4910 y=2423.14 w=540 h=225.59 fill=#fef3c7 radius=12 bw=2 border=#92400e group=31
+box id=181 x=4928 y=2436.22 w=504 h=55.68 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=31 text="Fast: 7,814 rectangles, not 2M\nobjects"
+box id=182 x=4928 y=2497.2 w=504 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=31 text="1M boxes + 1M arrows are 3,907 + 3,907 chunks.\nOver 256 chunks in reach: up to 8 threads (one\nstd::thread each per build) take equal slices of\nthe chunk index range; their lists are appended in\norder, so draw order stays index order."
+box id=183 x=4910 y=2778.73 w=540 h=409.97 fill=#ffffff radius=12 bw=2 border=#1c1917 group=32
+box id=184 x=4928 y=2790.11 w=504 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=32 text="6c · render.cpp:1460-1510 build, per-object loop"
+box id=185 x=4928 y=2813.06 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=32 text="Every other object: detail by on-\nscreen size"
+box id=186 x=4928 y=2874.04 w=504 h=299.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=32 text="Alive and inside the cull rect: a box is a quad, or a\nsprite if at most 64 px. An arrow under 2 px is a\npoint, unless it is grouped (it may be the arc\nbetween two pieces of a chain); otherwise a strip\nof 2^k segments, k from the curve's on-screen\nbend (1 to 64 segments, within 0.2 px), sorted\ninto 7 buckets, or 7 more for dashed and dotted\narrows. Only strips get heads, if\nheadLength(width x widthScale) x zoom is at\nleast 1.5 px; text only if its largest size x zoom is\nat least 3 px."
+box id=187 x=4910 y=3196.7 w=540 h=143.39 fill=#fef3c7 radius=12 bw=2 border=#92400e group=33
+box id=188 x=4928 y=3209.78 w=504 h=27.84 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=33 text="Fast: the work follows the screen"
+box id=189 x=4928 y=3242.93 w=504 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=33 text="At zoom 5%, ~350k objects in reach (whole\nchunks, cull margin included): 265 fps (GTX\n1650), 100 fps (UHD 630)."
+box id=190 x=5790 y=2119.86 w=540 h=322.47 fill=#ffffff radius=12 bw=2 border=#1c1917 group=34
+box id=191 x=5808 y=2131.24 w=504 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=34 text="6b · render.cpp:1434-1437 addRun, 1454-1459,\n1478-1482 build"
+box id=192 x=5808 y=2175.44 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=34 text="A chunk of tiny objects becomes one\nindex range"
+box id=193 x=5808 y=2236.42 w=504 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=34 text="Largest box at most spriteMaxPx (64 px) on\nscreen: the chunk is one range of point sprites,\nno loop over its boxes (unless its text is\nreadable). All arrows under arrowPointPx (2 px):\none range of points, never with heads.\nNeighbouring ranges merge (addRun) and\nglMultiDrawArrays draws them."
+box id=194 x=5790 y=2450.33 w=540 h=252.78 fill=#fef3c7 radius=12 bw=2 border=#92400e group=35
+box id=195 x=5808 y=2463.41 w=504 h=55.68 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=35 text="Fast: zoomed out, a rebuild is almost\nfree"
+box id=196 x=5808 y=2524.38 w=504 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=35 text="Derived, not measured: at fit-all in a 1920 px\nwindow every chunk is a range (box chunks 1.25\npx, arrow chunks 1.7 px wide), so a rebuild loops\nover no object; in a 3840 px 4K window the\ndiagonal-arrow chunks are 3.4 px, so a rebuild\nloops over those arrows."
+box id=197 x=5790 y=2833.11 w=540 h=321.83 fill=#e0f2fe radius=12 bw=2 border=#0369a1 group=36
+box id=198 x=5808 y=2844.49 w=504 h=42.5 fill=#00000000 color=#0369a1 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=36 text="6e · render.cpp:1052-1087 struct RView, 1519-1569\nbuild (merge, upload)"
+box id=199 x=5808 y=2888.69 w=504 h=27.84 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=36 text="The view's draw lists"
+box id=200 x=5808 y=2921.84 w=504 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="boxList, spriteList, arrowList by bucket, arrowPts,\nheadList go to the view's own VBOs\n(GL_STREAM_DRAW) at 4 bytes per object,\nglyphList at 16 per glyph; the sprite and point\nranges stay on the CPU for glMultiDrawArrays.\nbuiltVersion, cull rect and zoom are kept for the\nnext needBuild. Each pane has its own RView;\nGPU buffers, atlas and layout cache are shared."
+box id=201 x=6730 y=2119.86 w=540 h=409.97 fill=#ffffff radius=12 bw=2 border=#1c1917 group=37
+box id=202 x=6748 y=2131.24 w=504 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=37 text="7b · render.cpp:1632-1778 drawCanvas"
+box id=203 x=6748 y=2154.19 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=37 text="drawCanvas: at most 22 draw calls\nper view without styles"
+box id=204 x=6748 y=2215.17 w=504 h=299.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=37 text="Grid (one triangle), box quads (instanced), sprite\nranges (glMultiDrawArrays) and sprites, glyphs,\narrow strips (one instanced draw per bucket in\nuse: up to 7 solid, then up to 7 dashed or dotted\nin their own program), arrow points, arrowheads.\nA styled view has no sprite draws and adds a box\ndraw and a glyph draw per segment, and one\ndraw per box image. A later index draws on top\n(depth from boxDepth); the depth test runs only\nwhen text, or quads mixed with sprites, need it.\nArrows always draw over boxes."
+box id=205 x=7610 y=2119.86 w=460 h=349.72 fill=#ffffff radius=12 bw=5 border=#1c1917 group=38
+box id=206 x=7631 y=2134.24 w=418 h=63.75 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=38 text="8 · render.cpp:1928-1970 renderView ·\nmain.cpp:595-613 frame, 971\nSDL_GL_SwapWindow"
+box id=207 x=7631 y=2199.69 w=418 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=38 text="renderView: draw, or reuse\nthe canvas"
+box id=208 x=7631 y=2260.67 w=418 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=38 text="Something changed (new lists, uploads,\nview, drag, knobs): draw straight into the\nwindow. Nothing changed: blit the view's\ncached canvas FBO. renderScale under\n1: draw into a smaller FBO and scale it\nup. ImGui draws the UI over it;\nSDL_GL_SwapWindow shows the frame."
+box id=209 x=7610 y=2477.58 w=460 h=171.22 fill=#fef3c7 radius=12 bw=2 border=#92400e group=39
+box id=210 x=7628 y=2490.66 w=424 h=55.68 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=39 text="Fast: a UI-only frame copies\none image"
+box id=211 x=7628 y=2551.63 w=424 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=39 text="After one draw into the FBO, every frame\nin which only the UI changed (hover,\ntoolbar) is a single glBlitFramebuffer."
+box id=212 x=730 y=3490.09 w=520 h=219.02 fill=#1c1917 radius=12 bw=2 border=#1c1917 group=40
+box id=213 x=748 y=3501.47 w=484 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=40 text="1f · ui.cpp:372-380 commit, 588-604 finishEdit"
+box id=214 x=748 y=3524.42 w=484 h=27.84 fill=#00000000 color=#fafaf9 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=40 text="Type in a box"
+box id=215 x=748 y=3557.57 w=484 h=136 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=40 text="Every keystroke: commit() writes the editor's\nRichText::markup() into Doc::texts[[i], so the box\nshows the change at once. Ending the edit\nrecords one undo step \"text\". The 32-byte Box\ndoes not change: text never lives in it."
+box id=216 x=2450 y=3490.09 w=460 h=240.27 fill=#e0f2fe radius=12 bw=2 border=#0369a1 group=41
+box id=217 x=2468 y=3501.47 w=424 h=42.5 fill=#00000000 color=#0369a1 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=41 text="3c · doc.h:187-188 Doc fields · doc.cpp:146-\n149 in touchBox"
+box id=218 x=2468 y=3545.67 w=424 h=27.84 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=41 text="layoutDirty"
+box id=219 x=2468 y=3578.82 w=424 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=41 text="Indices of boxes whose text layout must\nbe redone: text edits, bold, alignment,\nand every T_ALL change such as resize or\nundo. Same overflow rule: more than n /\n4 + 4096 entries, allLayoutDirty."
+box id=220 x=3210 y=3490.09 w=500 h=349.66 fill=#ffffff radius=12 bw=2 border=#1c1917 group=42
+box id=221 x=3228 y=3501.47 w=464 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=42 text="4c · render.cpp:1203-1217 invalidateLayouts,\n1105-1107 layout cache"
+box id=222 x=3228 y=3545.67 w=464 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=42 text="Stale text layouts are dropped,\nnot redone"
+box id=223 x=3228 y=3606.65 w=464 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=42 text="Each index in layoutDirty forgets its cached\nlayout (layStart = UINT32_MAX; its glyphs\nbecome garbage in layPool). allLayoutDirty, a\nnew document font or a changed image file\n(layoutsStale), a pool over 8M glyphs, or over\n1M garbage glyphs that are more than half:\nthe whole cache is cleared. Nothing is laid out\nhere."
+box id=224 x=4910 y=3490.09 w=540 h=410.03 fill=#ffffff radius=12 bw=2 border=#1c1917 group=43
+box id=225 x=4928 y=3501.47 w=504 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=43 text="6f · render.cpp:901-1036 layoutBox, 1303-1325\nemitText, 1539-1542 build"
+box id=226 x=4928 y=3545.67 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=43 text="Layout once, then one instance per\nglyph"
+box id=227 x=4928 y=3606.65 w=504 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=43 text="A box with readable text whose layout was\ndropped: layoutBox lays it out (wrapping, rich\ntext tags, pad, lh, wrap) in world units from the\nbox corner, into the shared pool. Then one\nGlyphInst {box, pen x, y, glyph} per glyph goes\nto glyphList, up to maxGlyphs = 4,000,000."
+box id=228 x=4928 y=3775.78 w=504 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=43 text="Cost: every rebuild copies each readable glyph in\nreach again, on one thread (\"layout cache and\natlas are single-threaded\"), and re-uploads the\nlist."
+box id=229 x=4910 y=3908.13 w=540 h=198.41 fill=#fef3c7 radius=12 bw=2 border=#92400e group=44
+box id=230 x=4928 y=3921.21 w=504 h=55.68 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=44 text="Fast: text is laid out once per\nchange"
+box id=231 x=4928 y=3982.18 w=504 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=44 text="The layout is relative to its box and shared by all\nviews, so panning, zooming, moving or dragging\nnever lays text out again; a keystroke lays out\none box (the editor's carets lay it out once more)."
+box id=232 x=5790 y=3620.94 w=540 h=485.59 fill=#ffffff radius=12 bw=2 border=#1c1917 group=45
+box id=233 x=5808 y=3632.32 w=504 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=45 text="6g · render.cpp:795-848 Font::glyph, 1581-1625\nuploadFont, 1941 renderView"
+box id=234 x=5808 y=3676.52 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=45 text="A new character enters one SDF\natlas"
+box id=235 x=5808 y=3737.49 w=504 h=353.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=45 text="A codepoint first met in a face (regular or bold,\neach also as monospace for [[m]) is rasterized\nonce as a signed distance field (40 px em, 5 px\npad) into a 2048 px wide atlas, from the first font\nthat has it: the document font, then the default\nfont, then Material Icons (monospace first for\n[[m]). A new document font starts the atlas over.\nuploadFont, in renderView after the build, sends\nthe new rows and regenerates the mipmaps;\nwhen the atlas had to double in height (up to\n16384) it sends all of it. The glyph table (ssbo[[2])\nand rich text styles (ssbo[[3]) go whole when they\nchange."
+box id=236 x=6730 y=3490.09 w=540 h=301.22 fill=#ffffff radius=12 bw=2 border=#1c1917 group=46
+box id=237 x=6748 y=3501.47 w=504 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=46 text="7c · render.cpp:272-337 · GLYPH_VS, GLYPH_FS"
+box id=238 x=6748 y=3524.42 w=504 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=46 text="Glyph quads sample the distance\nfield"
+box id=239 x=6748 y=3585.4 w=504 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=46 text="GLYPH_VS places a glyph at box position (+\nuDrag) + pen + glyph rect x size / 40, with rich\ntext color, size and italic from ssbo[[3] (italic\nslants the upright glyph by about 11 degrees).\nGLYPH_FS turns distance into coverage: sharp at\nany zoom from one texture; optional 2x2\nsupersampling or RGB subpixel."
+box id=240 x=730 y=4256.53 w=520 h=301.22 fill=#ffffff radius=12 bw=2 border=#1c1917 group=47
+box id=241 x=748 y=4267.9 w=484 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=47 text="L1 · main.cpp:935-962 main(), the loop"
+box id=242 x=748 y=4290.86 w=484 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=47 text="Main loop: sleep until something\nhappens"
+box id=243 x=748 y=4351.84 w=484 h=190.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=47 text="Three frames after the last event it blocks in\nSDL_WaitEvent. Timed wakes only for status\ntext expiry, a due backup, the full-quality refine\nframe, 1 Hz while Stats or Info is open, and the\nsettings save. Frame cap S.fps = 60 (0 = none)\nand vsync on by default (main.cpp:885); -bench\nturns both off."
+box id=244 x=730 y=4565.75 w=520 h=116.2 fill=#fef3c7 radius=12 bw=2 border=#92400e group=48
+box id=245 x=748 y=4578.83 w=484 h=27.84 fill=#00000000 color=#92400e size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=48 text="Fast: an idle chart draws nothing"
+box id=246 x=748 y=4611.98 w=484 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=48 text="No input, no frame; while busy, at most 60\nframes per second."
+box id=247 x=1670 y=4256.53 w=420 h=328.41 fill=#ffffff radius=12 bw=2 border=#1c1917 group=49
+box id=248 x=1688 y=4267.9 w=384 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=49 text="L2 · main.cpp:549-623 · frame()"
+box id=249 x=1688 y=4290.86 w=384 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=49 text="frame(): input first, then\nthe renderer"
+box id=250 x=1688 y=4351.84 w=384 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=49 text="1 ImGui and canvas input run the\nhandlers of column 1: every touchBox\ncall happens here. 2\nQualityCtl::update sets the quality\nlevel. 3 renderUpload, once. 4\nrenderView for each pane (1 or 2). 5\nImGui draws the UI. So a change is on\nscreen in the frame it was made."
+box id=251 x=4050 y=4256.53 w=520 h=295.28 fill=#fee2e2 radius=12 bw=2 border=#b91c1c group=50
+box id=252 x=4068 y=4267.9 w=484 h=42.5 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=50 text="INVARIANT · render.h:12-13 RenderParams ·\nrender.cpp:1394-1398 sameBuild"
+box id=253 x=4068 y=4312.11 w=484 h=55.68 fill=#00000000 color=#b91c1c size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=50 text="A new cost knob needs sameBuild\nand 4-byte fields"
+box id=254 x=4068 y=4373.09 w=484 h=163.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=50 text="renderView compares RenderParams with\nmemcmp: 4-byte members only, no padding. A\nknob that changes what is culled or emitted\nmust be listed in sameBuild(). A quality knob\nalso needs a Quality field, a QKNOBS row and\nits line in applyQuality."
+box id=255 x=3210 y=4256.53 w=500 h=349.66 fill=#ffffff radius=12 bw=2 border=#1c1917 group=51
+box id=256 x=3228 y=4267.9 w=464 h=42.5 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=51 text="Q2 · settings.cpp:21-38 QKNOBS, 134-146\napplyQuality · main.cpp:87-99 renderParams"
+box id=257 x=3228 y=4312.11 w=464 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=51 text="applyQuality moves the knobs\ntoward their fast values"
+box id=258 x=3228 y=4373.09 w=464 h=217.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=51 text="Each knob moves by level toward its QKNOBS\nfast value. At Everyday's deepest level, 0.5:\ntext hidden below 13.5 px (3 when still),\narrows drawn as dots below 5 px (2), heads\nhidden below 4.75 px (1.5), curve\nsmoothness 0.625 (1), render resolution 0.75\n(1), text supersampling and borders off.\nrenderParams() hands them to every view."
+box id=259 x=2450 y=4256.53 w=460 h=452.47 fill=#ffffff radius=12 bw=2 border=#1c1917 group=52
+box id=260 x=2468 y=4267.9 w=424 h=63.75 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=52 text="Q1 · settings.cpp:148-159\nQualityCtl::update · main.cpp:585-587, 613,\n946"
+box id=261 x=2468 y=4333.36 w=424 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=52 text="QualityCtl::update: auto\nquality"
+box id=262 x=2468 y=4394.34 w=424 h=299.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=52 text="Fed last frame's workMs: the larger of\nCPU frame time and GPU time (a timer\nquery a few frames late). Budget = 1000\n/ targetFps (Everyday: 50 fps, 20 ms).\nWhile you pan, zoom or drag: over 1.1 x\nbudget, degrade + 0.25; under 0.4 x\nbudget, − 0.05; capped at maxDegrade\n0.6. The level is degrade rounded to\nquarters, so Everyday stops at 0.5. 0.25 s\nafter you stop: level 0, and the loop\nwakes to redraw."
+box id=263 x=90 y=4788.1 w=7820 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]FOUR WALKS THROUGH THE CHART[/b][/color][/size] · the card codes of one change, in order, and what each step costs"
+box id=264 x=90 y=4889.8 w=1150 h=290.81 fill=#ffffff radius=14 bw=2 border=#1c1917 group=53
+box id=265 x=112 y=4905.05 w=1106 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=53 text="Drag 100k boxes"
+box id=266 x=112 y=4947.7 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=53 text="Press (1a): beginMove flags each box F_MOVING and each attached arrow F_MOVE_P0/P1 → 2 with T_GPU →\n3a → 4a uploads 32 B a box and 64 B an attached arrow, once."
+box id=267 x=112 y=5010.07 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=53 text="Each mouse move: only dragX, dragY change → 5 tests the drift, no rebuild → 7a adds uDrag → 7b → 8. No\nCPU work per box (snap guides are skipped above 20,000 boxes)."
+box id=268 x=112 y=5072.45 w=1106 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=53 text="Drift past a quarter view: one rebuild, 6a to 6e."
+box id=269 x=112 y=5107.63 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=53 text="Release (1c): endMove, reattach per attached arrow → 2 with T_GPU | T_BOUNDS → 3a + 3b → 4a; 5 rebuilds\nonce (6a to 6e) → 7b → 8. One undo step."
+box id=270 x=1300 y=4889.8 w=1150 h=290.81 fill=#ffffff radius=14 bw=2 border=#1c1917 group=54
+box id=271 x=1322 y=4905.05 w=1106 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=54 text="Type one letter"
+box id=272 x=1322 y=4947.7 w=1106 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=54 text="1f → 2 with T_LAYOUT | T_BOUNDS: no bytes are uploaded."
+box id=273 x=1322 y=4982.88 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=54 text="3c → 4c drops this box's layout; 3b → 5: listVersion changed, so every pane rebuilds (6a to 6c), refitting one\nchunk."
+box id=274 x=1322 y=5045.26 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=54 text="6f lays out only this box, and copies every readable glyph in reach into glyphList again → 6g if the letter is\nnew → 7c → 7b → 8, in the same frame as the keystroke (L2)."
+box id=275 x=2510 y=4889.8 w=1150 h=290.81 fill=#ffffff radius=14 bw=2 border=#1c1917 group=55
+box id=276 x=2532 y=4905.05 w=1106 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=55 text="Open a 2M-object file"
+box id=277 x=2532 y=4947.7 w=1106 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=55 text="1d: 158 MB, opens in under 2 s → 2 → 3a, 3b, 3c all dirty."
+box id=278 x=2532 y=4982.88 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=55 text="4a uploads 96 MB whole (for 1M boxes + 1M arrows: 1M x 32 B + 1M x 64 B) into buffers of 144 MB, plus the\nstyle table; 4c clears the layout cache."
+box id=279 x=2532 y=5045.26 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=55 text="5: new listVersion and a fitted view → 6a refits every chunk → 6b to 6f lay out only the text that is readable at\nthat zoom → 7 → 8."
+box id=280 x=3720 y=4889.8 w=1150 h=290.81 fill=#ffffff radius=14 bw=2 border=#1c1917 group=56
+box id=281 x=3742 y=4905.05 w=1106 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=56 text="Pan"
+box id=282 x=3742 y=4947.7 w=1106 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=56 text="1e → 5: inside the cull rect and within 25% zoom, the last lists are drawn again (7b → 8): GPU work only."
+box id=283 x=3742 y=4982.88 w=1106 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=56 text="Past the cull rect: 6a to 6e again, on up to 8 threads when over 256 chunks are in reach. Slow frames also\nraise the auto quality level (Q1): a knob change, so one rebuild even inside the cull rect."
+box id=284 x=3742 y=5045.26 w=1106 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=56 text="Bench: 265 to 363 fps on a GTX 1650, 71 to 274 on a UHD 630."
+box id=285 x=4930 y=4889.8 w=2980 h=290.81 fill=#fafaf9 radius=14 bw=2 border=#d6d3d1 group=57
+box id=286 x=4952 y=4905.05 w=2936 h=34.5 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 group=57 text="Sources"
+box id=287 x=4952 y=4947.74 w=1443 h=46.24 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=57 text="The fastcharts source as first published (2026-11-30): src/doc.h, doc.cpp, render.h, render.cpp, main.cpp, settings.cpp, canvas.cpp, ui.cpp, app.h, and README.md. Line\nnumbers are those of the first public commit of github.com/RishabhSinghWeb/fastcharts; later commits move them, the function names stay."
+box id=288 x=6445 y=4955.74 w=1443 h=69.36 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=57 text="Derived here: 3,907 chunks = 1,000,000 / 256 rounded up; 96 MB = 1M x 32 B + 1M x 64 B, 144 MB with ensureCap's 50% slack; 254,096 = 1,000,000 / 4 + 4096; 22\ndraw calls = grid + quads + 2 sprite + glyph + 7 solid and 7 dashed strip buckets + 2 point + heads; Everyday's level 0.5 = round(0.6 x 4) / 4, and its knob values =\ndefault + (QKNOBS fast value − default) x 0.5 (applyQuality), e.g. 13.5 = 3 + (24 − 3) x 0.5; chunk widths at fit-all from Doc::generate's 220 x 120 grid."
+box id=289 x=1268 y=1403.69 w=172.35 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="touchBox(T_GPU):\nflags only"
+box id=290 x=1008 y=1167.4 w=150 h=39.1 fill=#00000000 color=#b45309 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="dragX, dragY\nbecome uDrag"
+box id=291 x=1268 y=1250.89 w=150 h=39.1 fill=#00000000 color=#b45309 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="drag drift is\ntested by"
+box id=292 x=831.5 y=1987.08 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="the bits it\nneeds"
+box id=293 x=1280 y=2220.81 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="T_GPU |\nT_BOUNDS"
+box id=294 x=1278.86 y=2588.6 w=141.94 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="T_ALL, all dirty"
+box id=295 x=1268 y=2862.9 w=150 h=39.1 fill=#00000000 color=#b45309 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="new View is\ntested by"
+box id=296 x=1268 y=3553.22 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="T_LAYOUT |\nT_BOUNDS"
+box id=297 x=2108 y=2133.93 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="T_GPU queues\nindex"
+box id=298 x=2105 y=2300.14 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="T_BOUNDS\nmarks chunk"
+box id=299 x=2105 y=2501.59 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="T_LAYOUT\nqueues index"
+box id=300 x=2922.66 y=1338.67 w=124.68 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="is drained by"
+box id=301 x=2922.65 y=3583.41 w=124.69 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="is drained by"
+box id=302 x=2928 y=2261.59 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="listVersion is\ncompared in"
+box id=303 x=2698 y=2055.49 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="dirty chunks\nare refit by"
+box id=304 x=3728 y=1401.01 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="bytes are read\nby"
+box id=305 x=3728 y=3599.01 w=150 h=58.65 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="dropped\nlayouts are\nredone by"
+box id=306 x=4594.57 y=2254.27 w=120.87 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="true: rebuild"
+box id=307 x=4328 y=2034.79 w=150 h=39.1 fill=#00000000 color=#b45309 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="false: keeps\nthe last lists"
+box id=308 x=5630 y=2170.22 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="all small: one\nrange"
+box id=309 x=4733.5 y=2590.95 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="other chunks:\nper object"
+box id=310 x=6356.5 y=2619.05 w=143.35 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="adds ranges to"
+box id=311 x=5462.39 y=2956.89 w=145.23 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="adds indices to"
+box id=312 x=5476.5 y=3240.58 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="readable text\ngoes to"
+box id=313 x=5022 y=1987.03 w=150 h=39.1 fill=#00000000 color=#be185d size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="switches off\nbox ranges"
+box id=314 x=5630 y=3797.83 w=150 h=58.65 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="new\ncodepoints go\nto"
+box id=315 x=5638 y=3556.58 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="glyphList is\ndrawn by"
+box id=316 x=6363.98 y=3836.9 w=132.05 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="is sampled by"
+box id=317 x=6348 y=2999.39 w=126.31 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="are drawn by"
+box id=318 x=7296.5 y=1423.82 w=96.09 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="run inside"
+box id=319 x=6895.41 y=3451.76 w=96.09 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="run inside"
+box id=320 x=7450 y=2178.41 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="draws the\ncanvas for"
+box id=321 x=1280.02 y=4380.33 w=149.96 h=19.55 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="wakes and runs"
+box id=322 x=1721.5 y=4198.66 w=150 h=39.1 fill=#00000000 color=#44403c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="input handlers\ncall"
+box id=323 x=8096.5 y=2311.94 w=150 h=58.65 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="frame time\nfeeds next\nframe's"
+box id=324 x=2929.59 y=4455.94 w=110.83 h=19.55 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="level drives"
+box id=325 x=3728 y=4315.07 w=150 h=39.1 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="new knobs\nforce a rebuild"
+box id=326 x=1888.06 y=2024.54 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="else: stale\npixels"
+box id=327 x=5902 y=1486.71 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="else: shaders\nmisread"
+box id=328 x=2522 y=2495.74 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="else: wrong\nchunks, order"
+box id=329 x=4048 y=4198.66 w=150 h=39.1 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="else: old lists\nstay"
+arrow p0=1250,1450.06 c0=1315,1450.06 c1=1380,1450.06 p1=1445,1450.06 color=#1c1917 width=5 heads=none group=58
+arrow p0=1445,1450.06 c0=1453.28,1450.06 c1=1460,1456.78 p1=1460,1465.06 color=#1c1917 width=5 heads=none group=58
+arrow p0=1460,1465.06 c0=1460,1649.88 c1=1460,1834.69 p1=1460,2019.51 color=#1c1917 width=5 heads=none group=58
+arrow p0=1460,2019.51 c0=1460,2027.79 c1=1466.72,2034.51 p1=1475,2034.51 color=#1c1917 width=5 heads=none group=58
+arrow p0=1475,2034.51 c0=1598.12,2034.51 c1=1721.24,2034.51 p1=1844.36,2034.51 color=#1c1917 width=5 heads=none group=58
+arrow p0=1844.36,2034.51 c0=1852.64,2034.51 c1=1859.36,2041.23 p1=1859.36,2049.51 color=#1c1917 width=5 heads=none group=58
+arrow p0=1859.36,2049.51 c0=1859.36,2072.96 c1=1859.36,2096.41 p1=1859.36,2119.86 color=#1c1917 width=5 heads=end group=58
+arrow p0=990,1231.77 c0=990,1228.77 c1=990,1225.77 p1=990,1222.77 color=#b45309 width=5 heads=none dash=1 group=59
+arrow p0=990,1222.77 c0=990,1217.8 c1=994.03,1213.77 p1=999,1213.77 color=#b45309 width=5 heads=none dash=1 group=59
+arrow p0=999,1213.77 c0=2401,1213.77 c1=3803,1213.77 p1=5205,1213.77 color=#b45309 width=5 heads=none dash=1 group=59
+arrow p0=5205,1213.77 c0=5213.28,1213.77 c1=5220,1220.49 p1=5220,1228.77 color=#b45309 width=5 heads=none dash=1 group=59
+arrow p0=5220,1228.77 c0=5220,1276.15 c1=5220,1323.52 p1=5220,1370.9 color=#b45309 width=5 heads=none dash=1 group=59
+arrow p0=5220,1370.9 c0=5220,1379.18 c1=5226.72,1385.9 p1=5235,1385.9 color=#b45309 width=5 heads=none dash=1 group=59
+arrow p0=5235,1385.9 c0=5733.33,1385.9 c1=6231.67,1385.9 p1=6730,1385.9 color=#b45309 width=5 heads=end dash=1 group=59
+arrow p0=1250,1297.26 c0=1581.55,1297.26 c1=1913.1,1297.26 p1=2244.65,1297.26 color=#b45309 width=5 heads=none dash=1 group=60
+arrow p0=2244.65,1297.26 c0=2252.93,1297.26 c1=2259.65,1303.98 p1=2259.65,1312.26 color=#b45309 width=5 heads=none dash=1 group=60
+arrow p0=2259.65,1312.26 c0=2259.65,1548.31 c1=2259.65,1784.36 p1=2259.65,2020.41 color=#b45309 width=5 heads=none dash=1 group=60
+arrow p0=2259.65,2020.41 c0=2259.65,2028.69 c1=2266.37,2035.41 p1=2274.65,2035.41 color=#b45309 width=5 heads=none dash=1 group=60
+arrow p0=2274.65,2035.41 c0=2913.43,2035.41 c1=3552.22,2035.41 p1=4191,2035.41 color=#b45309 width=5 heads=none dash=1 group=60
+arrow p0=4191,2035.41 c0=4199.28,2035.41 c1=4206,2042.13 p1=4206,2050.41 color=#b45309 width=5 heads=none dash=1 group=60
+arrow p0=4206,2050.41 c0=4206,2073.56 c1=4206,2096.71 p1=4206,2119.86 color=#b45309 width=5 heads=end dash=1 group=60
+arrow p0=990,1969.86 c0=990,1993.31 c1=990,2016.76 p1=990,2040.21 color=#1c1917 width=5 heads=none group=61
+arrow p0=990,2040.21 c0=990,2048.49 c1=996.72,2055.21 p1=1005,2055.21 color=#1c1917 width=5 heads=none group=61
+arrow p0=1005,2055.21 c0=1277.89,2055.21 c1=1550.77,2055.21 p1=1823.66,2055.21 color=#1c1917 width=5 heads=none group=61
+arrow p0=1823.66,2055.21 c0=1831.94,2055.21 c1=1838.66,2061.93 p1=1838.66,2070.21 color=#1c1917 width=5 heads=none group=61
+arrow p0=1838.66,2070.21 c0=1838.66,2086.76 c1=1838.66,2103.31 p1=1838.66,2119.86 color=#1c1917 width=5 heads=end group=61
+arrow p0=1250,2267.18 c0=1315,2267.18 c1=1380,2267.18 p1=1445,2267.18 color=#1c1917 width=5 heads=none group=62
+arrow p0=1445,2267.18 c0=1453.28,2267.18 c1=1460,2273.9 p1=1460,2282.18 color=#1c1917 width=5 heads=none group=62
+arrow p0=1460,2282.18 c0=1460,2303.57 c1=1460,2324.95 p1=1460,2346.34 color=#1c1917 width=5 heads=none group=62
+arrow p0=1460,2346.34 c0=1460,2354.62 c1=1466.72,2361.34 p1=1475,2361.34 color=#1c1917 width=5 heads=none group=62
+arrow p0=1475,2361.34 c0=1540,2361.34 c1=1605,2361.34 p1=1670,2361.34 color=#1c1917 width=5 heads=end group=62
+arrow p0=1250,2615.42 c0=1311.55,2615.42 c1=1373.1,2615.42 p1=1434.65,2615.42 color=#1c1917 width=5 heads=none group=63
+arrow p0=1434.65,2615.42 c0=1442.93,2615.42 c1=1449.65,2608.7 p1=1449.65,2600.42 color=#1c1917 width=5 heads=none group=63
+arrow p0=1449.65,2600.42 c0=1449.65,2532.63 c1=1449.65,2464.83 p1=1449.65,2397.04 color=#1c1917 width=5 heads=none group=63
+arrow p0=1449.65,2397.04 c0=1449.65,2388.76 c1=1456.37,2382.04 p1=1464.65,2382.04 color=#1c1917 width=5 heads=none group=63
+arrow p0=1464.65,2382.04 c0=1533.1,2382.04 c1=1601.55,2382.04 p1=1670,2382.04 color=#1c1917 width=5 heads=end group=63
+arrow p0=1250,2909.27 c0=1991.78,2909.27 c1=2733.57,2909.27 p1=3475.35,2909.27 color=#b45309 width=5 heads=none dash=1 group=64
+arrow p0=3475.35,2909.27 c0=3483.63,2909.27 c1=3490.35,2902.55 p1=3490.35,2894.27 color=#b45309 width=5 heads=none dash=1 group=64
+arrow p0=3490.35,2894.27 c0=3490.35,2698.33 c1=3490.35,2502.39 p1=3490.35,2306.45 color=#b45309 width=5 heads=none dash=1 group=64
+arrow p0=3490.35,2306.45 c0=3490.35,2298.17 c1=3497.07,2291.45 p1=3505.35,2291.45 color=#b45309 width=5 heads=none dash=1 group=64
+arrow p0=3505.35,2291.45 c0=3686.9,2291.45 c1=3868.45,2291.45 p1=4050,2291.45 color=#b45309 width=5 heads=end dash=1 group=64
+arrow p0=1250,3599.6 c0=1318.45,3599.6 c1=1386.9,3599.6 p1=1455.35,3599.6 color=#1c1917 width=5 heads=none group=65
+arrow p0=1455.35,3599.6 c0=1463.63,3599.6 c1=1470.35,3592.88 p1=1470.35,3584.6 color=#1c1917 width=5 heads=none group=65
+arrow p0=1470.35,3584.6 c0=1470.35,3252.45 c1=1470.35,2920.3 p1=1470.35,2588.15 color=#1c1917 width=5 heads=none group=65
+arrow p0=1470.35,2588.15 c0=1470.35,2579.87 c1=1477.07,2573.15 p1=1485.35,2573.15 color=#1c1917 width=5 heads=none group=65
+arrow p0=1485.35,2573.15 c0=1546.9,2573.15 c1=1608.45,2573.15 p1=1670,2573.15 color=#1c1917 width=5 heads=end group=65
+arrow p0=2090,2180.3 c0=2148.45,2180.3 c1=2206.9,2180.3 p1=2265.35,2180.3 color=#1c1917 width=5 heads=none group=66
+arrow p0=2265.35,2180.3 c0=2273.63,2180.3 c1=2280.35,2173.58 p1=2280.35,2165.3 color=#1c1917 width=5 heads=none group=66
+arrow p0=2280.35,2165.3 c0=2280.35,1903.7 c1=2280.35,1642.1 p1=2280.35,1380.5 color=#1c1917 width=5 heads=none group=66
+arrow p0=2280.35,1380.5 c0=2280.35,1372.22 c1=2287.07,1365.5 p1=2295.35,1365.5 color=#1c1917 width=5 heads=none group=66
+arrow p0=2295.35,1365.5 c0=2346.9,1365.5 c1=2398.45,1365.5 p1=2450,1365.5 color=#1c1917 width=5 heads=end group=66
+arrow p0=2090,2346.51 c0=2149.84,2346.51 c1=2209.69,2346.51 p1=2269.53,2346.51 color=#1c1917 width=5 heads=none group=67
+arrow p0=2269.53,2346.51 c0=2269.79,2346.51 c1=2270,2346.3 p1=2270,2346.05 color=#1c1917 width=5 heads=none group=67
+arrow p0=2270,2346.05 c0=2270,2345.79 c1=2270.21,2345.58 p1=2270.47,2345.58 color=#1c1917 width=5 heads=none group=67
+arrow p0=2270.47,2345.58 c0=2330.31,2345.58 c1=2390.16,2345.58 p1=2450,2345.58 color=#1c1917 width=5 heads=end group=67
+arrow p0=2090,2547.97 c0=2145,2547.97 c1=2200,2547.97 p1=2255,2547.97 color=#1c1917 width=5 heads=none group=68
+arrow p0=2255,2547.97 c0=2263.28,2547.97 c1=2270,2554.69 p1=2270,2562.97 color=#1c1917 width=5 heads=none group=68
+arrow p0=2270,2562.97 c0=2270,2907.06 c1=2270,3251.14 p1=2270,3595.23 color=#1c1917 width=5 heads=none group=68
+arrow p0=2270,3595.23 c0=2270,3603.51 c1=2276.72,3610.23 p1=2285,3610.23 color=#1c1917 width=5 heads=none group=68
+arrow p0=2285,3610.23 c0=2340,3610.23 c1=2395,3610.23 p1=2450,3610.23 color=#1c1917 width=5 heads=end group=68
+arrow p0=2910,1365.5 c0=2955,1365.5 c1=3000,1365.5 p1=3045,1365.5 color=#1c1917 width=5 heads=none group=69
+arrow p0=3045,1365.5 c0=3053.28,1365.5 c1=3060,1372.22 p1=3060,1380.5 color=#1c1917 width=5 heads=none group=69
+arrow p0=3060,1380.5 c0=3060,1397.79 c1=3060,1415.09 p1=3060,1432.38 color=#1c1917 width=5 heads=none group=69
+arrow p0=3060,1432.38 c0=3060,1440.66 c1=3066.72,1447.38 p1=3075,1447.38 color=#1c1917 width=5 heads=none group=69
+arrow p0=3075,1447.38 c0=3120,1447.38 c1=3165,1447.38 p1=3210,1447.38 color=#1c1917 width=5 heads=end group=69
+arrow p0=2910,3610.23 c0=2955,3610.23 c1=3000,3610.23 p1=3045,3610.23 color=#1c1917 width=5 heads=none group=70
+arrow p0=3045,3610.23 c0=3053.28,3610.23 c1=3060,3616.95 p1=3060,3625.23 color=#1c1917 width=5 heads=none group=70
+arrow p0=3060,3625.23 c0=3060,3633.46 c1=3060,3641.69 p1=3060,3649.92 color=#1c1917 width=5 heads=none group=70
+arrow p0=3060,3649.92 c0=3060,3658.2 c1=3066.72,3664.92 p1=3075,3664.92 color=#1c1917 width=5 heads=none group=70
+arrow p0=3075,3664.92 c0=3120,3664.92 c1=3165,3664.92 p1=3210,3664.92 color=#1c1917 width=5 heads=end group=70
+arrow p0=2910,2307.96 c0=3091.55,2307.96 c1=3273.1,2307.96 p1=3454.65,2307.96 color=#1c1917 width=5 heads=none group=71
+arrow p0=3454.65,2307.96 c0=3462.93,2307.96 c1=3469.65,2301.24 p1=3469.65,2292.96 color=#1c1917 width=5 heads=none group=71
+arrow p0=3469.65,2292.96 c0=3469.65,2290.56 c1=3469.65,2288.15 p1=3469.65,2285.75 color=#1c1917 width=5 heads=none group=71
+arrow p0=3469.65,2285.75 c0=3469.65,2277.47 c1=3476.37,2270.75 p1=3484.65,2270.75 color=#1c1917 width=5 heads=none group=71
+arrow p0=3484.65,2270.75 c0=3673.1,2270.75 c1=3861.55,2270.75 p1=4050,2270.75 color=#1c1917 width=5 heads=end group=71
+arrow p0=2680,2119.86 c0=2680,2116.86 c1=2680,2113.86 p1=2680,2110.86 color=#1c1917 width=5 heads=none group=72
+arrow p0=2680,2110.86 c0=2680,2105.89 c1=2684.03,2101.86 p1=2689,2101.86 color=#1c1917 width=5 heads=none group=72
+arrow p0=2689,2101.86 c0=3367.67,2101.86 c1=4046.33,2101.86 p1=4725,2101.86 color=#1c1917 width=5 heads=none group=72
+arrow p0=4725,2101.86 c0=4733.28,2101.86 c1=4740,2108.58 p1=4740,2116.86 color=#1c1917 width=5 heads=none group=72
+arrow p0=4740,2116.86 c0=4740,2158.62 c1=4740,2200.39 p1=4740,2242.15 color=#1c1917 width=5 heads=none group=72
+arrow p0=4740,2242.15 c0=4740,2250.43 c1=4746.72,2257.15 p1=4755,2257.15 color=#1c1917 width=5 heads=none group=72
+arrow p0=4755,2257.15 c0=4806.67,2257.15 c1=4858.33,2257.15 p1=4910,2257.15 color=#1c1917 width=5 heads=end group=72
+arrow p0=3710,1447.38 c0=4208.33,1447.38 c1=4706.67,1447.38 p1=5205,1447.38 color=#1c1917 width=5 heads=none group=73
+arrow p0=5205,1447.38 c0=5213.28,1447.38 c1=5220,1440.66 p1=5220,1432.38 color=#1c1917 width=5 heads=none group=73
+arrow p0=5220,1432.38 c0=5220,1428.79 c1=5220,1425.19 p1=5220,1421.6 color=#1c1917 width=5 heads=none group=73
+arrow p0=5220,1421.6 c0=5220,1413.32 c1=5226.72,1406.6 p1=5235,1406.6 color=#1c1917 width=5 heads=none group=73
+arrow p0=5235,1406.6 c0=5733.33,1406.6 c1=6231.67,1406.6 p1=6730,1406.6 color=#1c1917 width=5 heads=end group=73
+arrow p0=3710,3664.92 c0=3798.53,3664.92 c1=3887.07,3664.92 p1=3975.6,3664.92 color=#1c1917 width=5 heads=none group=74
+arrow p0=3975.6,3664.92 c0=3983.88,3664.92 c1=3990.6,3671.64 p1=3990.6,3679.92 color=#1c1917 width=5 heads=none group=74
+arrow p0=3990.6,3679.92 c0=3990.6,3679.98 c1=3990.6,3680.05 p1=3990.6,3680.11 color=#1c1917 width=5 heads=none group=74
+arrow p0=3990.6,3680.11 c0=3990.6,3688.39 c1=3997.32,3695.11 p1=4005.6,3695.11 color=#1c1917 width=5 heads=none group=74
+arrow p0=4005.6,3695.11 c0=4307.07,3695.11 c1=4608.53,3695.11 p1=4910,3695.11 color=#1c1917 width=5 heads=end group=74
+arrow p0=4570,2281.1 c0=4626.12,2281.1 c1=4682.25,2281.1 p1=4738.38,2281.1 color=#1c1917 width=5 heads=none group=75
+arrow p0=4738.38,2281.1 c0=4739.27,2281.1 c1=4740,2280.37 p1=4740,2279.47 color=#1c1917 width=5 heads=none group=75
+arrow p0=4740,2279.47 c0=4740,2278.58 c1=4740.73,2277.85 p1=4741.62,2277.85 color=#1c1917 width=5 heads=none group=75
+arrow p0=4741.62,2277.85 c0=4797.75,2277.85 c1=4853.88,2277.85 p1=4910,2277.85 color=#1c1917 width=5 heads=end group=75
+arrow p0=4310,2119.86 c0=4310,2111.96 c1=4310,2104.06 p1=4310,2096.16 color=#b45309 width=5 heads=none dash=1 group=76
+arrow p0=4310,2096.16 c0=4310,2087.88 c1=4316.72,2081.16 p1=4325,2081.16 color=#b45309 width=5 heads=none dash=1 group=76
+arrow p0=4325,2081.16 c0=5211.67,2081.16 c1=6098.33,2081.16 p1=6985,2081.16 color=#b45309 width=5 heads=none dash=1 group=76
+arrow p0=6985,2081.16 c0=6993.28,2081.16 c1=7000,2087.88 p1=7000,2096.16 color=#b45309 width=5 heads=none dash=1 group=76
+arrow p0=7000,2096.16 c0=7000,2104.06 c1=7000,2111.96 p1=7000,2119.86 color=#b45309 width=5 heads=end dash=1 group=76
+arrow p0=5450,2208.44 c0=5505.31,2208.44 c1=5560.61,2208.44 p1=5615.92,2208.44 color=#1c1917 width=5 heads=none group=77
+arrow p0=5615.92,2208.44 c0=5618.17,2208.44 c1=5620,2210.27 p1=5620,2212.52 color=#1c1917 width=5 heads=none group=77
+arrow p0=5620,2212.52 c0=5620,2214.77 c1=5621.83,2216.6 p1=5624.08,2216.6 color=#1c1917 width=5 heads=none group=77
+arrow p0=5624.08,2216.6 c0=5679.39,2216.6 c1=5734.69,2216.6 p1=5790,2216.6 color=#1c1917 width=5 heads=end group=77
+arrow p0=4910,2341.32 c0=4907,2341.32 c1=4904,2341.32 p1=4901,2341.32 color=#1c1917 width=5 heads=none group=78
+arrow p0=4901,2341.32 c0=4896.03,2341.32 c1=4892,2345.35 p1=4892,2350.32 color=#1c1917 width=5 heads=none group=78
+arrow p0=4892,2350.32 c0=4892,2524.29 c1=4892,2698.25 p1=4892,2872.22 color=#1c1917 width=5 heads=none group=78
+arrow p0=4892,2872.22 c0=4892,2877.19 c1=4896.03,2881.22 p1=4901,2881.22 color=#1c1917 width=5 heads=none group=78
+arrow p0=4901,2881.22 c0=4904,2881.22 c1=4907,2881.22 p1=4910,2881.22 color=#1c1917 width=5 heads=end group=78
+arrow p0=6330,2361.71 c0=6333,2361.71 c1=6336,2361.71 p1=6339,2361.71 color=#1c1917 width=5 heads=none group=79
+arrow p0=6339,2361.71 c0=6343.97,2361.71 c1=6348,2365.74 p1=6348,2370.71 color=#1c1917 width=5 heads=none group=79
+arrow p0=6348,2370.71 c0=6348,2543.3 c1=6348,2715.89 p1=6348,2888.48 color=#1c1917 width=5 heads=none group=79
+arrow p0=6348,2888.48 c0=6348,2893.45 c1=6343.97,2897.48 p1=6339,2897.48 color=#1c1917 width=5 heads=none group=79
+arrow p0=6339,2897.48 c0=6336,2897.48 c1=6333,2897.48 p1=6330,2897.48 color=#1c1917 width=5 heads=end group=79
+arrow p0=5450,2983.72 c0=5504.95,2983.72 c1=5559.9,2983.72 p1=5614.84,2983.72 color=#1c1917 width=5 heads=none group=80
+arrow p0=5614.84,2983.72 c0=5617.69,2983.72 c1=5620,2986.03 p1=5620,2988.88 color=#1c1917 width=5 heads=none group=80
+arrow p0=5620,2988.88 c0=5620,2991.72 c1=5622.31,2994.03 p1=5625.16,2994.03 color=#1c1917 width=5 heads=none group=80
+arrow p0=5625.16,2994.03 c0=5680.1,2994.03 c1=5735.05,2994.03 p1=5790,2994.03 color=#1c1917 width=5 heads=end group=80
+arrow p0=5450,3106.71 c0=5453,3106.71 c1=5456,3106.71 p1=5459,3106.71 color=#1c1917 width=5 heads=none group=81
+arrow p0=5459,3106.71 c0=5463.97,3106.71 c1=5468,3110.74 p1=5468,3115.71 color=#1c1917 width=5 heads=none group=81
+arrow p0=5468,3115.71 c0=5468,3210.5 c1=5468,3305.3 p1=5468,3400.09 color=#1c1917 width=5 heads=none group=81
+arrow p0=5468,3400.09 c0=5468,3408.37 c1=5461.28,3415.09 p1=5453,3415.09 color=#1c1917 width=5 heads=none group=81
+arrow p0=5453,3415.09 c0=5421,3415.09 c1=5389,3415.09 p1=5357,3415.09 color=#1c1917 width=5 heads=none group=81
+arrow p0=5357,3415.09 c0=5348.72,3415.09 c1=5342,3421.81 p1=5342,3430.09 color=#1c1917 width=5 heads=none group=81
+arrow p0=5342,3430.09 c0=5342,3450.09 c1=5342,3470.09 p1=5342,3490.09 color=#1c1917 width=5 heads=end group=81
+arrow p0=5180,1969.86 c0=5180,1990.86 c1=5180,2011.86 p1=5180,2032.86 color=#be185d width=4 heads=none group=82
+arrow p0=5180,2032.86 c0=5180,2039.49 c1=5185.37,2044.86 p1=5192,2044.86 color=#be185d width=4 heads=none group=82
+arrow p0=5192,2044.86 c0=5477.33,2044.86 c1=5762.67,2044.86 p1=6048,2044.86 color=#be185d width=4 heads=none group=82
+arrow p0=6048,2044.86 c0=6054.63,2044.86 c1=6060,2050.23 p1=6060,2056.86 color=#be185d width=4 heads=none group=82
+arrow p0=6060,2056.86 c0=6060,2077.86 c1=6060,2098.86 p1=6060,2119.86 color=#be185d width=4 heads=end group=82
+arrow p0=5450,3818.11 c0=5501.67,3818.11 c1=5553.33,3818.11 p1=5605,3818.11 color=#1c1917 width=5 heads=none group=83
+arrow p0=5605,3818.11 c0=5613.28,3818.11 c1=5620,3824.83 p1=5620,3833.11 color=#1c1917 width=5 heads=none group=83
+arrow p0=5620,3833.11 c0=5620,3838.32 c1=5620,3843.53 p1=5620,3848.74 color=#1c1917 width=5 heads=none group=83
+arrow p0=5620,3848.74 c0=5620,3857.02 c1=5626.72,3863.74 p1=5635,3863.74 color=#1c1917 width=5 heads=none group=83
+arrow p0=5635,3863.74 c0=5686.67,3863.74 c1=5738.33,3863.74 p1=5790,3863.74 color=#1c1917 width=5 heads=end group=83
+arrow p0=5450,3613.1 c0=5504.97,3613.1 c1=5559.95,3613.1 p1=5614.92,3613.1 color=#1c1917 width=5 heads=none group=84
+arrow p0=5614.92,3613.1 c0=5617.73,3613.1 c1=5620,3610.83 p1=5620,3608.02 color=#1c1917 width=5 heads=none group=84
+arrow p0=5620,3608.02 c0=5620,3605.21 c1=5622.27,3602.94 p1=5625.08,3602.94 color=#1c1917 width=5 heads=none group=84
+arrow p0=5625.08,3602.94 c0=5925.45,3602.94 c1=6225.81,3602.94 p1=6526.18,3602.94 color=#1c1917 width=5 heads=none group=84
+arrow p0=6526.18,3602.94 c0=6528.29,3602.94 c1=6530,3604.65 p1=6530,3606.76 color=#1c1917 width=5 heads=none group=84
+arrow p0=6530,3606.76 c0=6530,3608.87 c1=6531.71,3610.58 p1=6533.82,3610.58 color=#1c1917 width=5 heads=none group=84
+arrow p0=6533.82,3610.58 c0=6599.21,3610.58 c1=6664.61,3610.58 p1=6730,3610.58 color=#1c1917 width=5 heads=end group=84
+arrow p0=6330,3863.73 c0=6391.67,3863.73 c1=6453.33,3863.73 p1=6515,3863.73 color=#1c1917 width=5 heads=none group=85
+arrow p0=6515,3863.73 c0=6523.28,3863.73 c1=6530,3857.01 p1=6530,3848.73 color=#1c1917 width=5 heads=none group=85
+arrow p0=6530,3848.73 c0=6530,3784.39 c1=6530,3720.04 p1=6530,3655.7 color=#1c1917 width=5 heads=none group=85
+arrow p0=6530,3655.7 c0=6530,3647.42 c1=6536.72,3640.7 p1=6545,3640.7 color=#1c1917 width=5 heads=none group=85
+arrow p0=6545,3640.7 c0=6606.67,3640.7 c1=6668.33,3640.7 p1=6730,3640.7 color=#1c1917 width=5 heads=end group=85
+arrow p0=6330,3026.21 c0=6391.67,3026.21 c1=6453.33,3026.21 p1=6515,3026.21 color=#1c1917 width=5 heads=none group=86
+arrow p0=6515,3026.21 c0=6523.28,3026.21 c1=6530,3019.49 p1=6530,3011.21 color=#1c1917 width=5 heads=none group=86
+arrow p0=6530,3011.21 c0=6530,2821.59 c1=6530,2631.96 p1=6530,2442.34 color=#1c1917 width=5 heads=none group=86
+arrow p0=6530,2442.34 c0=6530,2434.06 c1=6536.72,2427.34 p1=6545,2427.34 color=#1c1917 width=5 heads=none group=86
+arrow p0=6545,2427.34 c0=6606.67,2427.34 c1=6668.33,2427.34 p1=6730,2427.34 color=#1c1917 width=5 heads=end group=86
+arrow p0=7270,1406.6 c0=7273,1406.6 c1=7276,1406.6 p1=7279,1406.6 color=#1c1917 width=5 heads=none group=87
+arrow p0=7279,1406.6 c0=7283.97,1406.6 c1=7288,1410.63 p1=7288,1415.6 color=#1c1917 width=5 heads=none group=87
+arrow p0=7288,1415.6 c0=7288,1585.38 c1=7288,1755.15 p1=7288,1924.93 color=#1c1917 width=5 heads=none group=87
+arrow p0=7288,1924.93 c0=7288,1933.21 c1=7281.28,1939.93 p1=7273,1939.93 color=#1c1917 width=5 heads=none group=87
+arrow p0=7273,1939.93 c0=7250,1939.93 c1=7227,1939.93 p1=7204,1939.93 color=#1c1917 width=5 heads=none group=87
+arrow p0=7204,1939.93 c0=7195.72,1939.93 c1=7189,1946.65 p1=7189,1954.93 color=#1c1917 width=5 heads=none group=87
+arrow p0=7189,1954.93 c0=7189,2009.91 c1=7189,2064.88 p1=7189,2119.86 color=#1c1917 width=5 heads=end group=87
+arrow p0=7000,3490.09 c0=7000,3170 c1=7000,2849.92 p1=7000,2529.83 color=#1c1917 width=5 heads=end
+arrow p0=7270,2242.85 c0=7323.65,2242.85 c1=7377.31,2242.85 p1=7430.97,2242.85 color=#1c1917 width=5 heads=none group=89
+arrow p0=7430.97,2242.85 c0=7435.96,2242.85 c1=7440,2238.81 p1=7440,2233.82 color=#1c1917 width=5 heads=none group=89
+arrow p0=7440,2233.82 c0=7440,2228.82 c1=7444.04,2224.78 p1=7449.03,2224.78 color=#1c1917 width=5 heads=none group=89
+arrow p0=7449.03,2224.78 c0=7502.69,2224.78 c1=7556.35,2224.78 p1=7610,2224.78 color=#1c1917 width=5 heads=end group=89
+arrow p0=1250,4407.14 c0=1317.74,4407.14 c1=1385.47,4407.14 p1=1453.21,4407.14 color=#1c1917 width=5 heads=none group=90
+arrow p0=1453.21,4407.14 c0=1456.96,4407.14 c1=1460,4410.18 p1=1460,4413.93 color=#1c1917 width=5 heads=none group=90
+arrow p0=1460,4413.93 c0=1460,4417.69 c1=1463.04,4420.73 p1=1466.79,4420.73 color=#1c1917 width=5 heads=none group=90
+arrow p0=1466.79,4420.73 c0=1534.53,4420.73 c1=1602.26,4420.73 p1=1670,4420.73 color=#1c1917 width=5 heads=end group=90
+arrow p0=1880,4256.53 c0=1880,3712.19 c1=1880,3167.86 p1=1880,2623.52 color=#1c1917 width=5 heads=end
+arrow p0=8070,2294.72 c0=8073,2294.72 c1=8076,2294.72 p1=8079,2294.72 color=#6d28d9 width=5 heads=none group=92
+arrow p0=8079,2294.72 c0=8083.97,2294.72 c1=8088,2298.75 p1=8088,2303.72 color=#6d28d9 width=5 heads=none group=92
+arrow p0=8088,2303.72 c0=8088,3106.48 c1=8088,3909.24 p1=8088,4712 color=#6d28d9 width=5 heads=none group=92
+arrow p0=8088,4712 c0=8088,4720.28 c1=8081.28,4727 p1=8073,4727 color=#6d28d9 width=5 heads=none group=92
+arrow p0=8073,4727 c0=6278.33,4727 c1=4483.67,4727 p1=2689,4727 color=#6d28d9 width=5 heads=none group=92
+arrow p0=2689,4727 c0=2684.03,4727 c1=2680,4722.97 p1=2680,4718 color=#6d28d9 width=5 heads=none group=92
+arrow p0=2680,4718 c0=2680,4715 c1=2680,4712 p1=2680,4709 color=#6d28d9 width=5 heads=end group=92
+arrow p0=2910,4482.76 c0=2955,4482.76 c1=3000,4482.76 p1=3045,4482.76 color=#6d28d9 width=5 heads=none group=93
+arrow p0=3045,4482.76 c0=3053.28,4482.76 c1=3060,4476.04 p1=3060,4467.76 color=#6d28d9 width=5 heads=none group=93
+arrow p0=3060,4467.76 c0=3060,4460.63 c1=3060,4453.49 p1=3060,4446.36 color=#6d28d9 width=5 heads=none group=93
+arrow p0=3060,4446.36 c0=3060,4438.08 c1=3066.72,4431.36 p1=3075,4431.36 color=#6d28d9 width=5 heads=none group=93
+arrow p0=3075,4431.36 c0=3120,4431.36 c1=3165,4431.36 p1=3210,4431.36 color=#6d28d9 width=5 heads=end group=93
+arrow p0=3710,4361.43 c0=3805.43,4361.43 c1=3900.87,4361.43 p1=3996.3,4361.43 color=#6d28d9 width=5 heads=none group=94
+arrow p0=3996.3,4361.43 c0=4004.58,4361.43 c1=4011.3,4354.71 p1=4011.3,4346.43 color=#6d28d9 width=5 heads=none group=94
+arrow p0=4011.3,4346.43 c0=4011.3,3700.61 c1=4011.3,3054.78 p1=4011.3,2408.96 color=#6d28d9 width=5 heads=none group=94
+arrow p0=4011.3,2408.96 c0=4011.3,2400.68 c1=4018.02,2393.96 p1=4026.3,2393.96 color=#6d28d9 width=5 heads=none group=94
+arrow p0=4026.3,2393.96 c0=4034.2,2393.96 c1=4042.1,2393.96 p1=4050,2393.96 color=#6d28d9 width=5 heads=end group=94
+arrow p0=1880.06,1969.86 c0=1880.06,2019.86 c1=1880.06,2069.86 p1=1880.06,2119.86 color=#b91c1c width=4 heads=end
+arrow p0=6060,1544.58 c0=6060,1509.49 c1=6060,1474.39 p1=6060,1439.3 color=#b91c1c width=4 heads=none group=96
+arrow p0=6060,1439.3 c0=6060,1432.67 c1=6065.37,1427.3 p1=6072,1427.3 color=#b91c1c width=4 heads=none group=96
+arrow p0=6072,1427.3 c0=6291.33,1427.3 c1=6510.67,1427.3 p1=6730,1427.3 color=#b91c1c width=4 heads=end group=96
+arrow p0=2680,2536.06 c0=2680,2522.73 c1=2680,2509.39 p1=2680,2496.06 color=#b91c1c width=4 heads=end
+arrow p0=4206,4256.53 c0=4206,4001.63 c1=4206,3746.72 p1=4206,3491.82 color=#b91c1c width=4 heads=none group=98
+arrow p0=4206,3491.82 c0=4206,3485.19 c1=4200.63,3479.82 p1=4194,3479.82 color=#b91c1c width=4 heads=none group=98
+arrow p0=4194,3479.82 c0=4144,3479.82 c1=4094,3479.82 p1=4044,3479.82 color=#b91c1c width=4 heads=none group=98
+arrow p0=4044,3479.82 c0=4037.37,3479.82 c1=4032,3474.45 p1=4032,3467.82 color=#b91c1c width=4 heads=none group=98
+arrow p0=4032,3467.82 c0=4032,3096.74 c1=4032,2725.67 p1=4032,2354.59 color=#b91c1c width=4 heads=none group=98
+arrow p0=4032,2354.59 c0=4032,2349.62 c1=4036.03,2345.59 p1=4041,2345.59 color=#b91c1c width=4 heads=none group=98
+arrow p0=4041,2345.59 c0=4044,2345.59 c1=4047,2345.59 p1=4050,2345.59 color=#b91c1c width=4 heads=end group=98

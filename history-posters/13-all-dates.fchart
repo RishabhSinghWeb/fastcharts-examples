@@ -1,0 +1,798 @@
+fastchart 1
+box id=1 x=0 y=213 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]c. 2600 BCE   →   c. 321 BCE[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=2 x=0 y=649 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]c. 3rd century BCE   →   c. 100-200 CE[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=3 x=0 y=1085 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]c. 2nd century CE   →   711[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=4 x=0 y=1521 w=4400 h=413 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]10th century   →   1325[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=5 x=0 y=1974 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]1332-33   →   1509-29[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=6 x=0 y=2410 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]1512   →   1604[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=7 x=0 y=2846 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]1604   →   1765[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=8 x=0 y=3282 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]1770 (famine of 1769-70)   →   1832[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=9 x=0 y=3718 w=4400 h=413 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]1832-34   →   11-12 May 1857[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=10 x=0 y=4171 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]30 May 1857   →   12 May 1875[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=11 x=0 y=4607 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]1878   →   Dec 1929[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=12 x=0 y=5043 w=4400 h=413 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]12 Mar-6 Apr 1930   →   2 Sep 1946[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=13 x=0 y=5496 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]3-6 Dec 1946   →   1951-52[/color][/size][/b]\n[size=16][color=#475569]14 dates[/color][/size]"
+box id=14 x=0 y=5932 w=4400 h=396 fill=#f1f5f9 color=#0f172a size=16 align=left valign=top lock=1 text="[b][size=34][color=#0f172a]1955   →   1990[/color][/size][/b]\n[size=16][color=#475569]10 dates[/color][/size]"
+box id=15 x=0 y=0 w=4400 h=153 fill=#0f172a color=#0f172a size=24 align=left lock=1 text="[b][size=24][color=#fde68a]CBSE Class 12 History 2026-27  ·  Themes in Indian History, 12 chapters[/color][/size][/b]\n[b][size=66][color=#ffffff]Every date, in time order[/color][/size][/b]\n[size=24][color=#ffffff]All dates of all 12 chapters merged. The coloured badge says which chapter it is from: [/color][b][color=#fde68a]ancient[/color][/b][color=#ffffff] (ch 1-4) · [/color][b][color=#bbf7d0]medieval[/color][/b][color=#ffffff] (ch 5-8) · [/color][b][color=#fecdd3]modern[/color][/b][color=#ffffff] (ch 9-12). Each row is one stretch of time.[/color][/size]"
+box id=16 x=56 y=309 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 2600 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nHarappan (Mature Harappan) civilisation begins"
+box id=17 x=323 y=489 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]After 1900 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nIn the few sites still occupied, seals, weights, special beads and writing vanish"
+box id=18 x=631 y=309 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 1800 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nMost Mature Harappan sites in Cholistan abandoned"
+box id=19 x=938 y=489 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 1500-1000 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nRigveda compiled; names the god Rudra and the pur (fort)"
+box id=20 x=1245 y=309 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 1500-500 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nEarly and later Vedic traditions; Rigveda compiled c. 1500-1000 BCE"
+box id=21 x=1553 y=489 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 1000 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nRigveda wedding mantra for 'fine sons'; gotra classification evident from now"
+box id=22 x=1860 y=309 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 600-500 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nMahajanapadas, Ganga-valley urbanisation, paddy transplantation, punch-marked coins"
+box id=23 x=2168 y=489 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 6th C BCE onwards[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nEarly Buddhism critiques birth-based varna"
+box id=24 x=2475 y=309 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 6th century BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nEarly Upanishads; Mahavira and the Buddha; Jainism and Buddhism"
+box id=25 x=2783 y=489 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 500-200 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nMajor Dharmasutras composed in Sanskrit"
+box id=26 x=3090 y=309 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]From c. 5th C BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nBrahmanas begin writing down the Mahabharata"
+box id=27 x=3397 y=489 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 5th-4th century BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nBuddha dies; council of elders at Vesali compiles the Tipitaka"
+box id=28 x=3705 y=327 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 327-325 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nInvasion of Alexander of Macedon"
+box id=29 x=3976 y=489 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 321 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nAccession of Chandragupta Maurya; Mauryan Empire founded"
+box id=30 x=56 y=745 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 3rd century BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nFirst stupas; Asoka's Barabar caves for Ajivikas; Asoka's Lumbini pillar"
+box id=31 x=323 y=925 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 272/268-231 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nReign of Asoka"
+box id=32 x=631 y=745 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 261 BCE[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nKalinga war, in Asoka's 8th regnal year (Source 11)"
+box id=33 x=938 y=925 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 200-100 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nIndo-Greeks in the northwest; Cholas, Cheras, Pandyas in the south; Satavahanas in Deccan"
+box id=34 x=1245 y=763 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 200 BCE-200 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nManusmriti compiled"
+box id=35 x=1553 y=925 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 200 BCE-200 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nSecond phase of the epic: Krishna identified with Vishnu"
+box id=36 x=1860 y=745 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 2nd C BCE-2nd C CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nSatavahanas rule western India and the Deccan"
+box id=37 x=2168 y=925 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 2nd century BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nStupas at Bharhut, Sanchi, Sarnath; Indo-Greek kingdoms in the north-west"
+box id=38 x=2475 y=763 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 185 BCE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nEnd of the Mauryan Empire"
+box id=39 x=2783 y=925 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 100 BCE-200 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nShaka rulers in the northwest; Roman trade; gold coinage"
+box id=40 x=3090 y=745 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 1st century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nTamil Puranaruru poem on the poor generous chief"
+box id=41 x=3397 y=925 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 1st century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nEvidence of Mahayana Buddhism; Buddha image from Mathura (Fig. 4.22)"
+box id=42 x=3705 y=745 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 78 CE (?)[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nAccession of Kanishka (date uncertain, marked '?' in NCERT)"
+box id=43 x=3976 y=925 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 100-200 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nEarliest inscriptional evidence of land grants (Satavahana and Shaka rulers)"
+box id=44 x=56 y=1181 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 2nd century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nShaka ruler Rudradaman rebuilds Sudarshana lake"
+box id=45 x=323 y=1361 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 2nd century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nRudradaman's Sanskrit rock inscription records repair of Sudarshana lake"
+box id=46 x=631 y=1181 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 200-400 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nLarge didactic sections added to the Mahabharata"
+box id=47 x=938 y=1361 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 3rd century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nEarliest temples (Timeline 1); Mathura tirthankara image (Fig. 4.5)"
+box id=48 x=1245 y=1199 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 320 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nBeginning of Gupta rule"
+box id=49 x=1553 y=1361 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 335-375 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nSamudragupta; Prayaga Prashasti composed by Harishena"
+box id=50 x=1860 y=1181 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 375-415 CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nChandragupta II; Vakatakas in the Deccan; Prabhavati Gupta's grant of Danguna"
+box id=51 x=2168 y=1361 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 5th century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nFa Xian: 'untouchables' sound a clapper in the streets"
+box id=52 x=2475 y=1181 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 5th century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nMandasor inscription: silk weavers' guild builds a sun temple"
+box id=53 x=2783 y=1361 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 5th-6th century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nDeogarh temple (5th c); Varaha at Aihole, Durga at Mahabalipuram (6th c)"
+box id=54 x=3090 y=1181 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 6th century[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nAlvars (Vishnu) and Nayanars (Shiva) lead early bhakti movements in Tamil country"
+box id=55 x=3397 y=1361 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]c. 7th century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nXuan Zang: executioners and scavengers live outside the city"
+box id=56 x=3705 y=1181 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]8th century CE[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nKailashnatha Temple, Ellora, carved out of a single rock"
+box id=57 x=3976 y=1361 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]711[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nArab general Muhammad Qasim conquers Sind; it joins the Caliph's domain"
+box id=58 x=56 y=1617 w=376 h=97 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]10th century[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nAlvar hymns compiled as Nalayira Divyaprabandham; Tevaram compiled and classified by music"
+box id=59 x=323 y=1814 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 945[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nInscription: Chola king Parantaka I consecrates metal images of Appar, Sambandar, Sundarar"
+box id=60 x=631 y=1634 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]973[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nAl-Biruni born in Khwarizm (Uzbekistan); NCERT timeline gives 973-1048"
+box id=61 x=938 y=1814 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1017[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nSultan Mahmud invades Khwarizm; Al-Biruni taken to Ghazni as a hostage"
+box id=62 x=1245 y=1652 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 1030-31[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nKitab-ul-Hind written in Arabic (80 chapters)"
+box id=63 x=1553 y=1814 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1039-1073[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nHujwiri taken captive across Indus (1039); writes Kashf-ul-Mahjub at Lahore; dies 1073"
+box id=64 x=1860 y=1634 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1106-1168[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nLifetime of Basavanna, Brahmana minister at a Kalachuri court, leader of the Virashaivas"
+box id=65 x=2168 y=1814 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1235[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nDeath of Shaikh Muinuddin Sijzi (Ajmer) and Qutbuddin Bakhtiyar Kaki (Delhi)"
+box id=66 x=2475 y=1634 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1265[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nDeath of Shaikh Fariduddin Ganj-i Shakar (Baba Farid) at Ajodhan (now Pakistan)"
+box id=67 x=2783 y=1814 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]late 13th century[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nMarco Polo of Venice visits China and also India (timeline: 1254-1323)"
+box id=68 x=3090 y=1634 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1304[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nIbn Battuta born in Tangier, Morocco; NCERT timeline gives 1304-77"
+box id=69 x=3397 y=1814 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1324-1351[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nMuhammad bin Tughlaq rules; first Sultan to visit Muinuddin's dargah at Ajmer"
+box id=70 x=3705 y=1634 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1325[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nMuhammad bin Tughlaq becomes Sultan (to 1351); Battuta leaves Tangier aged 22"
+box id=71 x=3976 y=1814 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1325[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nDeath of Shaikh Nizamuddin Auliya (Delhi) and of Amir Khusrau (b. 1253)"
+box id=72 x=56 y=2070 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1332-33[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nIbn Battuta sets off for India after Mecca, Syria, Iraq, Persia, Yemen, Oman"
+box id=73 x=323 y=2250 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1333[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nIbn Battuta reaches Sind overland through Central Asia"
+box id=74 x=631 y=2070 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1336 (?)[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nHarihara and Bukka found the Vijayanagara Empire (Sangama dynasty)"
+box id=75 x=938 y=2250 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1342[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nOrdered to China as the Sultan's envoy to the Mongol ruler"
+box id=76 x=1245 y=2088 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1347[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nIbn Battuta decides to return home from China"
+box id=77 x=1553 y=2250 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1354[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nIbn Battuta back home, about 30 years after he set out"
+box id=78 x=1860 y=2070 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1395[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nShah Hamadan mosque built at Srinagar on the Jhelum"
+box id=79 x=2168 y=2250 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1440s[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nAbdur Razzaq Samarqandi visits south India (Calicut, Mangalore, Vijayanagara)"
+box id=80 x=2475 y=2070 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 1443[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nAbdur Razzaq visits; mentions seven lines of forts"
+box id=81 x=2783 y=2250 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1469-1539[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nBaba Guru Nanak, born at Nankana Sahib near the Ravi"
+box id=82 x=3090 y=2070 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1485-1503[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nSangama rule ends 1485; Saluvas (military commanders) rule to 1503, then Tuluvas"
+box id=83 x=3397 y=2250 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1498[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nPortuguese arrive on the west coast; muskets make them players in Deccan politics"
+box id=84 x=3705 y=2070 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 1500[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nPortuguese reach India; Duarte Barbosa visits in 1518 and writes on south India"
+box id=85 x=3976 y=2250 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1509-29[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nReign of Krishnadeva Raya (Tuluva); writes Amuktamalyada in Telugu"
+box id=86 x=56 y=2506 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1512[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nRaichur doab (land between Tungabhadra and Krishna) acquired"
+box id=87 x=323 y=2686 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1514[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nRulers of Orissa (Gajapatis) subdued"
+box id=88 x=631 y=2506 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1520[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nSevere defeats inflicted on the Sultan of Bijapur"
+box id=89 x=938 y=2686 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1526[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nBabur defeats Ibrahim Lodi at Panipat and becomes first Mughal emperor"
+box id=90 x=1245 y=2506 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1529[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nKrishnadeva Raya dies; rebellious nayakas strain the empire"
+box id=91 x=1553 y=2686 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1542[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nControl passes to the Aravidu lineage (rule to end of 17th century)"
+box id=92 x=1860 y=2524 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1556-1605[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nReign of Akbar"
+box id=93 x=2168 y=2686 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1565[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nRama Raya routed at Rakshasi-Tangadi (Talikota); city sacked and abandoned"
+box id=94 x=2475 y=2506 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1568-1580[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nAkbar gives a huge degh at Ajmer (1568); visits the dargah fourteen times till 1580"
+box id=95 x=2783 y=2686 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 1580[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nTodar Mal's dahsala: revenue fixed on ten-year averages of yield and prices"
+box id=96 x=3090 y=2506 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 1595[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nAbu'l Fazl describes hill-plains trade in suba Awadh (Source 4)"
+box id=97 x=3397 y=2686 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1598[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nAkbar's farman lets Jesuit padris build a church at Khambat, Gujarat (Source 5)"
+box id=98 x=3705 y=2506 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1598[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nAin-i Akbari completed, in Akbar's 42nd regnal year, after five revisions"
+box id=99 x=3976 y=2686 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1604[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nGuru Arjan compiles the Adi Granth (hymns of Gurus, Farid, Ravidas, Kabir)"
+box id=100 x=56 y=2942 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1604[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nAkbar and his nobles first come across tobacco"
+box id=101 x=323 y=3122 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1605-27[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nReign of Jahangir"
+box id=102 x=631 y=2960 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1628-58[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nReign of Shah Jahan"
+box id=103 x=938 y=3122 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1656-68[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nFrancois Bernier in India for twelve years"
+box id=104 x=1245 y=2960 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1658-1707[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nReign of Aurangzeb"
+box id=105 x=1553 y=3122 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1665[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nAurangzeb orders annual records of cultivators, village by village"
+box id=106 x=1860 y=2960 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1670-71[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nBernier's works published in France"
+box id=107 x=2168 y=3122 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]c. 1690[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nItalian traveller Giovanni Careri passes through India"
+box id=108 x=2475 y=2960 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1699[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 6[/color][/size][/b]\nGuru Gobind Singh founds the Khalsa Panth"
+box id=109 x=2783 y=3122 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1739[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nNadir Shah invades India and sacks Delhi"
+box id=110 x=3090 y=2942 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]after 1750[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 5[/color][/size][/b]\nIndians such as Itisamuddin and Abu Talib visit Europe and answer its image of India"
+box id=111 x=3397 y=3122 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1761[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nAhmad Shah Abdali defeats the Marathas in the third battle of Panipat"
+box id=112 x=3705 y=2942 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1765[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nDiwani of Bengal transferred to the East India Company"
+box id=113 x=3976 y=3122 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1765[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nCompany acquires the Diwani of Bengal"
+box id=114 x=56 y=3379 w=376 h=79 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1770 (famine of 1769-70)[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nGreat Bengal famine"
+box id=115 x=323 y=3558 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1780s[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nSanthals begin to enter Bengal; Cleveland's pacification of Paharias"
+box id=116 x=631 y=3396 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1784[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nFounding of the Asiatic Society (Bengal)"
+box id=117 x=938 y=3558 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1793[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nPermanent Settlement in Bengal (Governor General Cornwallis)"
+box id=118 x=1245 y=3378 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1796[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nA local raja stumbles on Amaravati stupa ruins and uses the stone"
+box id=119 x=1553 y=3558 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1797[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nAuction of Burdwan raja's estates; over 95% fictitious"
+box id=120 x=1860 y=3378 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1798 / 1801[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nWellesley devises Subsidiary Alliance; imposed on Awadh in 1801"
+box id=121 x=2168 y=3558 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1800[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nColin Mackenzie brings Hampi ruins to light; first survey map"
+box id=122 x=2475 y=3396 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]c. 1800[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nSanthals move into the Rajmahal foothills"
+box id=123 x=2783 y=3558 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Winter 1810-11[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nBuchanan travels through the Rajmahal hills"
+box id=124 x=3090 y=3396 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1813[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nFifth Report submitted to British Parliament"
+box id=125 x=3397 y=3558 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1818[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nSanchi 'discovered': three of four gateways standing"
+box id=126 x=3705 y=3378 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1818 (text: 1820s)[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nFirst revenue settlement in the Bombay Deccan"
+box id=127 x=3976 y=3558 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1832[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nDamin-i-Koh demarcated as the Santhals' land"
+box id=128 x=56 y=3849 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1832-34[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nPrices fall after 1832; famine in the Deccan"
+box id=129 x=323 y=4011 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1835-1842[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nJames Fergusson surveys major archaeological sites"
+box id=130 x=631 y=3831 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1836[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nEpigraphists begin collecting inscriptions from Hampi temples"
+box id=131 x=938 y=4011 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1838[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 2[/color][/size][/b]\nJames Prinsep deciphers Asokan Brahmi"
+box id=132 x=1245 y=3831 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1848-1853[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nDoctrine of lapse: Satara (1848), Jhansi (1853) annexed, adoption not recognised"
+box id=133 x=1553 y=4011 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1854[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nElliot at Amaravati; Cunningham publishes Bhilsa Topes on Sanchi"
+box id=134 x=1860 y=3849 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1855-56[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nSanthal revolt (Sidhu Manjhi)"
+box id=135 x=2168 y=4011 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1856[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nPhotographers record monuments (Alexander Greenlaw: first detailed photographs)"
+box id=136 x=2475 y=3831 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1856[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nAwadh annexed; Wajid Ali Shah exiled to Calcutta; Summary Settlement"
+box id=137 x=2783 y=4011 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nBahadur Shah II deposed by the British, exiled to Rangoon"
+box id=138 x=3090 y=3814 w=376 h=97 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Jan 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nDum Dum khalasi tells a Brahmin sepoy he must bite cartridges greased with cow and pig fat"
+box id=139 x=3397 y=4011 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]29 Mar 1857[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nMangal Pandey, 34th Native Infantry, attacks officers at Barrackpore; hanged in April"
+box id=140 x=3705 y=3831 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]10 May 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nSepoys mutiny at Meerut; cut telegraph to Delhi; ride to Delhi at night"
+box id=141 x=3976 y=4011 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]11-12 May 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nSepoys reach Red Fort; Delhi falls; Bahadur Shah accepts nominal leadership"
+box id=142 x=56 y=4285 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]30 May 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nRising in Lucknow"
+box id=143 x=323 y=4447 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]23 June 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nCentenary of Plassey: prophecy that British rule would end"
+box id=144 x=631 y=4267 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]30 June 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nBattle of Chinhat: British under Henry Lawrence defeated near Lucknow"
+box id=145 x=938 y=4447 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]25 Aug 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nAzamgarh Proclamation issued"
+box id=146 x=1245 y=4267 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]25 Sept 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nOutram and Havelock enter the Lucknow Residency and reinforce the garrison"
+box id=147 x=1553 y=4447 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Late Sept 1857[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nBritish recapture Delhi after fighting since early June"
+box id=148 x=1860 y=4267 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Mid-Nov 1857[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nColin Campbell relieves the besieged Lucknow garrison"
+box id=149 x=2168 y=4447 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Mar-Jun 1858[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nAwadh brought under control (Mar); Rani of Jhansi killed in battle (June)"
+box id=150 x=2475 y=4267 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Aug-Nov 1858[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 10[/color][/size][/b]\nAct for Better Government of India; Queen Victoria's Proclamation (1 Nov)"
+box id=151 x=2783 y=4447 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1859[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nLimitation Law; Manchester Cotton Company formed"
+box id=152 x=3090 y=4267 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1861-65[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nAmerican Civil War: Deccan cotton boom, then bust"
+box id=153 x=3397 y=4447 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1873[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 8[/color][/size][/b]\nBlochmann's English translation of Ain vol. 1 published, Calcutta"
+box id=154 x=3705 y=4267 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1875[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nAlexander Cunningham reports on a Harappan seal"
+box id=155 x=3976 y=4447 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]12 May 1875[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nSupa (Poona): ryots burn moneylenders' account books"
+box id=156 x=56 y=4703 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1878[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 9[/color][/size][/b]\nDeccan Riots Commission report presented to Parliament"
+box id=157 x=323 y=4883 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1888[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nTreasure Trove Act passed"
+box id=158 x=631 y=4703 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Jan 1915[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nGandhi returns to India after two decades abroad, mostly in South Africa"
+box id=159 x=938 y=4883 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Feb 1916[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nBHU opening speech: elite must hold jewellery in trust for the poor"
+box id=160 x=1245 y=4703 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1917-18[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nChamparan (1917); Ahmedabad mill workers and Kheda peasants (1918)"
+box id=161 x=1553 y=4883 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1919-66[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nCritical Edition of the Mahabharata prepared under V.S. Sukthankar"
+box id=162 x=1860 y=4703 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]13 Apr 1919[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nJallianwala Bagh, Amritsar: Brigadier orders firing on meeting; 400+ killed"
+box id=163 x=2168 y=4883 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1920-22[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nNon-cooperation joined with Khilafat Movement"
+box id=164 x=2475 y=4721 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1921[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nM.S. Vats begins excavations at Harappa"
+box id=165 x=2783 y=4883 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]5 Feb 1922[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nChauri Chaura (UP): peasants burn police station; Gandhi calls off the movement"
+box id=166 x=3090 y=4703 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1924[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nJohn Marshall announces a new civilisation in the Indus valley"
+box id=167 x=3397 y=4883 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1925[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nExcavations begin at Mohenjodaro"
+box id=168 x=3705 y=4703 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1928[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nAll-India boycott of all-White Simon Commission; Bardoli peasant satyagraha"
+box id=169 x=3976 y=4883 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Dec 1929[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nLahore Congress, President Nehru, accepts Purna Swaraj; Independence Day 26 Jan 1930"
+box id=170 x=56 y=5139 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]12 Mar-6 Apr 1930[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nDandi March from Sabarmati; salt made 6 Apr; civil disobedience begins"
+box id=171 x=323 y=5319 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]Mar and Dec 1931[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nGandhi-Irwin Pact (Mar); Second Round Table Conference, London (late 1931)"
+box id=172 x=631 y=5139 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]24 Sep 1932[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nPoona Pact: Gandhi and Ambedkar settle Depressed Classes' representation"
+box id=173 x=938 y=5319 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]1935 and 1937[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nGovernment of India Act (1935); 1937 elections: Congress rules 8 of 11 provinces"
+box id=174 x=1245 y=5139 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1940 (?)[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nMarshall and Foucher publish The Monuments of Sanchi (Marshall conserved Sanchi 1912-19)"
+box id=175 x=1553 y=5319 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]8 Aug 1942[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nQuit India launched, Gandhi 'Do or Die'; jailed at once"
+box id=176 x=1860 y=5139 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1944[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nR.E.M. Wheeler becomes Director-General of the ASI"
+box id=177 x=2168 y=5319 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nWheeler excavates at Harappa"
+box id=178 x=2475 y=5139 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]16 Aug 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nLeague's Direct Action Day: Calcutta riots spread to Bengal, Bihar, UP, Punjab"
+box id=179 x=2783 y=5319 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]16 May 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nCabinet Mission announces its constitutional scheme"
+box id=180 x=3090 y=5139 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]16 June 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nLeague accepts scheme; Cabinet Mission offers Interim Government plan"
+box id=181 x=3397 y=5319 w=376 h=97 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]July 1946[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nProvincial legislatures elect Assembly members: Congress 208, League 73 of 296 seats"
+box id=182 x=3705 y=5139 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]16 Aug 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nMuslim League's Direct Action Day; Great Calcutta Killings"
+box id=183 x=3976 y=5319 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]2 Sep 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nCongress forms Interim Government, Nehru Vice-President"
+box id=184 x=56 y=5592 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]3-6 Dec 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nAttlee meets Indian leaders in London; talks fail"
+box id=185 x=323 y=5772 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]9 Dec 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nConstituent Assembly begins its sessions"
+box id=186 x=631 y=5592 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]11 Dec 1946[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nRajendra Prasad elected President (Sachchidananda Sinha interim chair)"
+box id=187 x=938 y=5772 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]13 Dec 1946[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nNehru introduces the Objectives Resolution"
+box id=188 x=1245 y=5592 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]15 Aug 1947[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nIndependence with Partition; Gandhi in Calcutta, marks day with 24-hour fast"
+box id=189 x=1553 y=5772 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]22 Jan 1947[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nObjectives Resolution adopted by the Assembly"
+box id=190 x=1860 y=5592 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]14-15 Aug 1947[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nMidnight: Nehru's tryst with destiny speech; India free but divided"
+box id=191 x=2168 y=5772 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]27 Aug 1947[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nPocker Bahadur pleads for separate electorates; Pant opposes"
+box id=192 x=2475 y=5592 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]29 Aug 1947[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nDrafting Committee set up with Ambedkar as Chairman"
+box id=193 x=2783 y=5772 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]30 Jan 1948[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 11[/color][/size][/b]\nGandhi shot dead at prayer meeting, Delhi, by Nathuram Godse"
+box id=194 x=3090 y=5592 w=376 h=80 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]12-14 Sep 1949[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nDhulekar demands Hindi as national language; Hindi (Devanagari) made official language"
+box id=195 x=3397 y=5772 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]26 Nov 1949[/color][/size][/b] [b][color=#b45309]?[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nConstituent Assembly adopts the Constitution"
+box id=196 x=3705 y=5610 w=376 h=62 fill=#ffe4e6 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#9f1239]26 Jan 1950[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 12[/color][/size][/b]\nThe Constitution comes into effect"
+box id=197 x=3976 y=5772 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1951-52[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nB.B. Lal excavates Hastinapura (Meerut, UP)"
+box id=198 x=77 y=6046 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1955[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nS.R. Rao begins excavations at Lothal"
+box id=199 x=508 y=6208 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1960[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nB.B. Lal and B.K. Thapar begin excavations at Kalibangan"
+box id=200 x=938 y=6028 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1964[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nG.F. Dales, 'The Mythical Massacre at Mohenjodaro' (Expedition)"
+box id=201 x=1368 y=6208 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1973[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 3[/color][/size][/b]\nJ.A.B. van Buitenen begins English translation of the Critical Edition"
+box id=202 x=1799 y=6028 w=376 h=80 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1976[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nHampi recognised as a site of national importance"
+box id=203 x=2229 y=6208 w=376 h=80 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1980[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nGerman and Italian team begins surface explorations at Mohenjodaro"
+box id=204 x=2660 y=6046 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1986[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nAmerican team begins excavations at Harappa"
+box id=205 x=3090 y=6208 w=376 h=62 fill=#dcfce7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#166534]1986[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 7[/color][/size][/b]\nUNESCO declares Hampi a World Heritage site"
+box id=206 x=3520 y=6046 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1989[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 4[/color][/size][/b]\nSanchi declared a World Heritage Site"
+box id=207 x=3951 y=6208 w=376 h=62 fill=#fef3c7 color=#0f172a size=15 align=left valign=top lock=1 text="[b][size=21][color=#92400e]1990[/color][/size][/b] [b][color=#15803d]✓[/color][/b]   [b][size=14][color=#475569]ch 1[/color][/size][/b]\nR.S. Bisht begins excavations at Dholavira"
+box id=208 x=48 y=309 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=209 x=315 y=489 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=210 x=623 y=309 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=211 x=930 y=489 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=212 x=1237 y=309 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=213 x=1545 y=489 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=214 x=1852 y=309 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=215 x=2160 y=489 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=216 x=2467 y=309 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=217 x=2775 y=489 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=218 x=3082 y=309 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=219 x=3389 y=489 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=220 x=3697 y=327 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=221 x=3968 y=489 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=222 x=48 y=745 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=223 x=315 y=925 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=224 x=623 y=745 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=225 x=930 y=925 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=226 x=1237 y=763 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=227 x=1545 y=925 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=228 x=1852 y=745 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=229 x=2160 y=925 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=230 x=2467 y=763 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=231 x=2775 y=925 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=232 x=3082 y=745 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=233 x=3389 y=925 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=234 x=3697 y=745 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=235 x=3968 y=925 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=236 x=48 y=1181 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=237 x=315 y=1361 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=238 x=623 y=1181 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=239 x=930 y=1361 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=240 x=1237 y=1199 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=241 x=1545 y=1361 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=242 x=1852 y=1181 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=243 x=2160 y=1361 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=244 x=2467 y=1181 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=245 x=2775 y=1361 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=246 x=3082 y=1181 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=247 x=3389 y=1361 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=248 x=3697 y=1181 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=249 x=3968 y=1361 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=250 x=48 y=1617 w=8 h=97 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=251 x=315 y=1814 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=252 x=623 y=1634 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=253 x=930 y=1814 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=254 x=1237 y=1652 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=255 x=1545 y=1814 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=256 x=1852 y=1634 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=257 x=2160 y=1814 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=258 x=2467 y=1634 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=259 x=2775 y=1814 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=260 x=3082 y=1634 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=261 x=3389 y=1814 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=262 x=3697 y=1634 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=263 x=3968 y=1814 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=264 x=48 y=2070 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=265 x=315 y=2250 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=266 x=623 y=2070 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=267 x=930 y=2250 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=268 x=1237 y=2088 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=269 x=1545 y=2250 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=270 x=1852 y=2070 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=271 x=2160 y=2250 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=272 x=2467 y=2070 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=273 x=2775 y=2250 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=274 x=3082 y=2070 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=275 x=3389 y=2250 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=276 x=3697 y=2070 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=277 x=3968 y=2250 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=278 x=48 y=2506 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=279 x=315 y=2686 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=280 x=623 y=2506 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=281 x=930 y=2686 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=282 x=1237 y=2506 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=283 x=1545 y=2686 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=284 x=1852 y=2524 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=285 x=2160 y=2686 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=286 x=2467 y=2506 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=287 x=2775 y=2686 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=288 x=3082 y=2506 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=289 x=3389 y=2686 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=290 x=3697 y=2506 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=291 x=3968 y=2686 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=292 x=48 y=2942 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=293 x=315 y=3122 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=294 x=623 y=2960 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=295 x=930 y=3122 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=296 x=1237 y=2960 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=297 x=1545 y=3122 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=298 x=1852 y=2960 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=299 x=2160 y=3122 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=300 x=2467 y=2960 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=301 x=2775 y=3122 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=302 x=3082 y=2942 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=303 x=3389 y=3122 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=304 x=3697 y=2942 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=305 x=3968 y=3122 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=306 x=48 y=3379 w=8 h=79 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=307 x=315 y=3558 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=308 x=623 y=3396 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=309 x=930 y=3558 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=310 x=1237 y=3378 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=311 x=1545 y=3558 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=312 x=1852 y=3378 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=313 x=2160 y=3558 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=314 x=2467 y=3396 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=315 x=2775 y=3558 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=316 x=3082 y=3396 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=317 x=3389 y=3558 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=318 x=3697 y=3378 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=319 x=3968 y=3558 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=320 x=48 y=3849 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=321 x=315 y=4011 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=322 x=623 y=3831 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=323 x=930 y=4011 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=324 x=1237 y=3831 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=325 x=1545 y=4011 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=326 x=1852 y=3849 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=327 x=2160 y=4011 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=328 x=2467 y=3831 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=329 x=2775 y=4011 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=330 x=3082 y=3814 w=8 h=97 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=331 x=3389 y=4011 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=332 x=3697 y=3831 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=333 x=3968 y=4011 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=334 x=48 y=4285 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=335 x=315 y=4447 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=336 x=623 y=4267 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=337 x=930 y=4447 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=338 x=1237 y=4267 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=339 x=1545 y=4447 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=340 x=1852 y=4267 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=341 x=2160 y=4447 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=342 x=2467 y=4267 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=343 x=2775 y=4447 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=344 x=3082 y=4267 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=345 x=3389 y=4447 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=346 x=3697 y=4267 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=347 x=3968 y=4447 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=348 x=48 y=4703 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=349 x=315 y=4883 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=350 x=623 y=4703 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=351 x=930 y=4883 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=352 x=1237 y=4703 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=353 x=1545 y=4883 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=354 x=1852 y=4703 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=355 x=2160 y=4883 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=356 x=2467 y=4721 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=357 x=2775 y=4883 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=358 x=3082 y=4703 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=359 x=3389 y=4883 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=360 x=3697 y=4703 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=361 x=3968 y=4883 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=362 x=48 y=5139 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=363 x=315 y=5319 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=364 x=623 y=5139 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=365 x=930 y=5319 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=366 x=1237 y=5139 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=367 x=1545 y=5319 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=368 x=1852 y=5139 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=369 x=2160 y=5319 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=370 x=2467 y=5139 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=371 x=2775 y=5319 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=372 x=3082 y=5139 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=373 x=3389 y=5319 w=8 h=97 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=374 x=3697 y=5139 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=375 x=3968 y=5319 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=376 x=48 y=5592 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=377 x=315 y=5772 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=378 x=623 y=5592 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=379 x=930 y=5772 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=380 x=1237 y=5592 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=381 x=1545 y=5772 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=382 x=1852 y=5592 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=383 x=2160 y=5772 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=384 x=2467 y=5592 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=385 x=2775 y=5772 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=386 x=3082 y=5592 w=8 h=80 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=387 x=3389 y=5772 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=388 x=3697 y=5610 w=8 h=62 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=389 x=3968 y=5772 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=390 x=69 y=6046 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=391 x=500 y=6208 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=392 x=930 y=6028 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=393 x=1360 y=6208 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=394 x=1791 y=6028 w=8 h=80 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=395 x=2221 y=6208 w=8 h=80 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=396 x=2652 y=6046 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=397 x=3082 y=6208 w=8 h=62 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=398 x=3512 y=6046 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=399 x=3943 y=6208 w=8 h=62 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=400 x=192 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=401 x=499 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=402 x=807 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=403 x=1114 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=404 x=1421 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=405 x=1729 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=406 x=2036 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=407 x=2344 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=408 x=2651 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=409 x=2959 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=410 x=3266 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=411 x=3573 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=412 x=3881 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=413 x=4188 y=429 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=414 x=192 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=415 x=499 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=416 x=807 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=417 x=1114 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=418 x=1421 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=419 x=1729 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=420 x=2036 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=421 x=2344 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=422 x=2651 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=423 x=2959 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=424 x=3266 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=425 x=3573 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=426 x=3881 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=427 x=4188 y=865 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=428 x=192 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=429 x=499 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=430 x=807 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=431 x=1114 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=432 x=1421 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=433 x=1729 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=434 x=2036 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=435 x=2344 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=436 x=2651 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=437 x=2959 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=438 x=3266 y=1301 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=439 x=3573 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=440 x=3881 y=1301 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=441 x=4188 y=1301 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=442 x=192 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=443 x=499 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=444 x=807 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=445 x=1114 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=446 x=1421 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=447 x=1729 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=448 x=2036 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=449 x=2344 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=450 x=2651 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=451 x=2959 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=452 x=3266 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=453 x=3573 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=454 x=3881 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=455 x=4188 y=1754 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=456 x=192 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=457 x=499 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=458 x=807 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=459 x=1114 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=460 x=1421 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=461 x=1729 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=462 x=2036 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=463 x=2344 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=464 x=2651 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=465 x=2959 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=466 x=3266 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=467 x=3573 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=468 x=3881 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=469 x=4188 y=2190 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=470 x=192 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=471 x=499 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=472 x=807 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=473 x=1114 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=474 x=1421 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=475 x=1729 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=476 x=2036 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=477 x=2344 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=478 x=2651 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=479 x=2959 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=480 x=3266 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=481 x=3573 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=482 x=3881 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=483 x=4188 y=2626 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=484 x=192 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=485 x=499 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=486 x=807 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=487 x=1114 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=488 x=1421 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=489 x=1729 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=490 x=2036 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=491 x=2344 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=492 x=2651 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=493 x=2959 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=494 x=3266 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=495 x=3573 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=496 x=3881 y=3062 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=497 x=4188 y=3062 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=498 x=192 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=499 x=499 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=500 x=807 y=3498 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=501 x=1114 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=502 x=1421 y=3498 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=503 x=1729 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=504 x=2036 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=505 x=2344 y=3498 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=506 x=2651 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=507 x=2959 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=508 x=3266 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=509 x=3573 y=3498 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=510 x=3881 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=511 x=4188 y=3498 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=512 x=192 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=513 x=499 y=3951 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=514 x=807 y=3951 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=515 x=1114 y=3951 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=516 x=1421 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=517 x=1729 y=3951 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=518 x=2036 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=519 x=2344 y=3951 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=520 x=2651 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=521 x=2959 y=3951 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=522 x=3266 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=523 x=3573 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=524 x=3881 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=525 x=4188 y=3951 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=526 x=192 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=527 x=499 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=528 x=807 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=529 x=1114 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=530 x=1421 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=531 x=1729 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=532 x=2036 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=533 x=2344 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=534 x=2651 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=535 x=2959 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=536 x=3266 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=537 x=3573 y=4387 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=538 x=3881 y=4387 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=539 x=4188 y=4387 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=540 x=192 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=541 x=499 y=4823 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=542 x=807 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=543 x=1114 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=544 x=1421 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=545 x=1729 y=4823 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=546 x=2036 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=547 x=2344 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=548 x=2651 y=4823 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=549 x=2959 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=550 x=3266 y=4823 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=551 x=3573 y=4823 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=552 x=3881 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=553 x=4188 y=4823 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=554 x=192 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=555 x=499 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=556 x=807 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=557 x=1114 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=558 x=1421 y=5259 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=559 x=1729 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=560 x=2036 y=5259 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=561 x=2344 y=5259 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=562 x=2651 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=563 x=2959 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=564 x=3266 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=565 x=3573 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=566 x=3881 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=567 x=4188 y=5259 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=568 x=192 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=569 x=499 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=570 x=807 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=571 x=1114 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=572 x=1421 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=573 x=1729 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=574 x=2036 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=575 x=2344 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=576 x=2651 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=577 x=2959 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=578 x=3266 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=579 x=3573 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=580 x=3881 y=5712 w=20 h=20 fill=#9f1239 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=581 x=4188 y=5712 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=582 x=253 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=583 x=684 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=584 x=1114 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=585 x=1544 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=586 x=1975 y=6148 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=587 x=2405 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=588 x=2836 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=589 x=3266 y=6148 w=20 h=20 fill=#166534 color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=590 x=3696 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+box id=591 x=4127 y=6148 w=20 h=20 fill=#92400e color=#0f172a size=15 align=left valign=top lock=1 text=""
+arrow p0=48,439 p1=4352,439 color=#0f172a width=7 heads=end
+arrow p0=202,439 p1=202,389 color=#92400e width=2 heads=none
+arrow p0=509,439 p1=509,489 color=#92400e width=2 heads=none
+arrow p0=817,439 p1=817,389 color=#92400e width=2 heads=none
+arrow p0=1124,439 p1=1124,489 color=#92400e width=2 heads=none
+arrow p0=1431,439 p1=1431,389 color=#92400e width=2 heads=none
+arrow p0=1739,439 p1=1739,489 color=#92400e width=2 heads=none
+arrow p0=2046,439 p1=2046,389 color=#92400e width=2 heads=none
+arrow p0=2354,439 p1=2354,489 color=#92400e width=2 heads=none
+arrow p0=2661,439 p1=2661,389 color=#92400e width=2 heads=none
+arrow p0=2969,439 p1=2969,489 color=#92400e width=2 heads=none
+arrow p0=3276,439 p1=3276,389 color=#92400e width=2 heads=none
+arrow p0=3583,439 p1=3583,489 color=#92400e width=2 heads=none
+arrow p0=3891,439 p1=3891,389 color=#92400e width=2 heads=none
+arrow p0=4198,439 p1=4198,489 color=#92400e width=2 heads=none
+arrow p0=48,875 p1=4352,875 color=#0f172a width=7 heads=end
+arrow p0=202,875 p1=202,825 color=#92400e width=2 heads=none
+arrow p0=509,875 p1=509,925 color=#92400e width=2 heads=none
+arrow p0=817,875 p1=817,825 color=#92400e width=2 heads=none
+arrow p0=1124,875 p1=1124,925 color=#92400e width=2 heads=none
+arrow p0=1431,875 p1=1431,825 color=#92400e width=2 heads=none
+arrow p0=1739,875 p1=1739,925 color=#92400e width=2 heads=none
+arrow p0=2046,875 p1=2046,825 color=#92400e width=2 heads=none
+arrow p0=2354,875 p1=2354,925 color=#92400e width=2 heads=none
+arrow p0=2661,875 p1=2661,825 color=#92400e width=2 heads=none
+arrow p0=2969,875 p1=2969,925 color=#92400e width=2 heads=none
+arrow p0=3276,875 p1=3276,825 color=#92400e width=2 heads=none
+arrow p0=3583,875 p1=3583,925 color=#92400e width=2 heads=none
+arrow p0=3891,875 p1=3891,825 color=#92400e width=2 heads=none
+arrow p0=4198,875 p1=4198,925 color=#92400e width=2 heads=none
+arrow p0=48,1311 p1=4352,1311 color=#0f172a width=7 heads=end
+arrow p0=202,1311 p1=202,1261 color=#92400e width=2 heads=none
+arrow p0=509,1311 p1=509,1361 color=#92400e width=2 heads=none
+arrow p0=817,1311 p1=817,1261 color=#92400e width=2 heads=none
+arrow p0=1124,1311 p1=1124,1361 color=#92400e width=2 heads=none
+arrow p0=1431,1311 p1=1431,1261 color=#92400e width=2 heads=none
+arrow p0=1739,1311 p1=1739,1361 color=#92400e width=2 heads=none
+arrow p0=2046,1311 p1=2046,1261 color=#92400e width=2 heads=none
+arrow p0=2354,1311 p1=2354,1361 color=#92400e width=2 heads=none
+arrow p0=2661,1311 p1=2661,1261 color=#92400e width=2 heads=none
+arrow p0=2969,1311 p1=2969,1361 color=#92400e width=2 heads=none
+arrow p0=3276,1311 p1=3276,1261 color=#166534 width=2 heads=none
+arrow p0=3583,1311 p1=3583,1361 color=#92400e width=2 heads=none
+arrow p0=3891,1311 p1=3891,1261 color=#92400e width=2 heads=none
+arrow p0=4198,1311 p1=4198,1361 color=#166534 width=2 heads=none
+arrow p0=48,1764 p1=4352,1764 color=#0f172a width=7 heads=end
+arrow p0=202,1764 p1=202,1714 color=#166534 width=2 heads=none
+arrow p0=509,1764 p1=509,1814 color=#166534 width=2 heads=none
+arrow p0=817,1764 p1=817,1714 color=#166534 width=2 heads=none
+arrow p0=1124,1764 p1=1124,1814 color=#166534 width=2 heads=none
+arrow p0=1431,1764 p1=1431,1714 color=#166534 width=2 heads=none
+arrow p0=1739,1764 p1=1739,1814 color=#166534 width=2 heads=none
+arrow p0=2046,1764 p1=2046,1714 color=#166534 width=2 heads=none
+arrow p0=2354,1764 p1=2354,1814 color=#166534 width=2 heads=none
+arrow p0=2661,1764 p1=2661,1714 color=#166534 width=2 heads=none
+arrow p0=2969,1764 p1=2969,1814 color=#166534 width=2 heads=none
+arrow p0=3276,1764 p1=3276,1714 color=#166534 width=2 heads=none
+arrow p0=3583,1764 p1=3583,1814 color=#166534 width=2 heads=none
+arrow p0=3891,1764 p1=3891,1714 color=#166534 width=2 heads=none
+arrow p0=4198,1764 p1=4198,1814 color=#166534 width=2 heads=none
+arrow p0=48,2200 p1=4352,2200 color=#0f172a width=7 heads=end
+arrow p0=202,2200 p1=202,2150 color=#166534 width=2 heads=none
+arrow p0=509,2200 p1=509,2250 color=#166534 width=2 heads=none
+arrow p0=817,2200 p1=817,2150 color=#166534 width=2 heads=none
+arrow p0=1124,2200 p1=1124,2250 color=#166534 width=2 heads=none
+arrow p0=1431,2200 p1=1431,2150 color=#166534 width=2 heads=none
+arrow p0=1739,2200 p1=1739,2250 color=#166534 width=2 heads=none
+arrow p0=2046,2200 p1=2046,2150 color=#166534 width=2 heads=none
+arrow p0=2354,2200 p1=2354,2250 color=#166534 width=2 heads=none
+arrow p0=2661,2200 p1=2661,2150 color=#166534 width=2 heads=none
+arrow p0=2969,2200 p1=2969,2250 color=#166534 width=2 heads=none
+arrow p0=3276,2200 p1=3276,2150 color=#166534 width=2 heads=none
+arrow p0=3583,2200 p1=3583,2250 color=#166534 width=2 heads=none
+arrow p0=3891,2200 p1=3891,2150 color=#166534 width=2 heads=none
+arrow p0=4198,2200 p1=4198,2250 color=#166534 width=2 heads=none
+arrow p0=48,2636 p1=4352,2636 color=#0f172a width=7 heads=end
+arrow p0=202,2636 p1=202,2586 color=#166534 width=2 heads=none
+arrow p0=509,2636 p1=509,2686 color=#166534 width=2 heads=none
+arrow p0=817,2636 p1=817,2586 color=#166534 width=2 heads=none
+arrow p0=1124,2636 p1=1124,2686 color=#166534 width=2 heads=none
+arrow p0=1431,2636 p1=1431,2586 color=#166534 width=2 heads=none
+arrow p0=1739,2636 p1=1739,2686 color=#166534 width=2 heads=none
+arrow p0=2046,2636 p1=2046,2586 color=#166534 width=2 heads=none
+arrow p0=2354,2636 p1=2354,2686 color=#166534 width=2 heads=none
+arrow p0=2661,2636 p1=2661,2586 color=#166534 width=2 heads=none
+arrow p0=2969,2636 p1=2969,2686 color=#166534 width=2 heads=none
+arrow p0=3276,2636 p1=3276,2586 color=#166534 width=2 heads=none
+arrow p0=3583,2636 p1=3583,2686 color=#166534 width=2 heads=none
+arrow p0=3891,2636 p1=3891,2586 color=#166534 width=2 heads=none
+arrow p0=4198,2636 p1=4198,2686 color=#166534 width=2 heads=none
+arrow p0=48,3072 p1=4352,3072 color=#0f172a width=7 heads=end
+arrow p0=202,3072 p1=202,3022 color=#166534 width=2 heads=none
+arrow p0=509,3072 p1=509,3122 color=#166534 width=2 heads=none
+arrow p0=817,3072 p1=817,3022 color=#166534 width=2 heads=none
+arrow p0=1124,3072 p1=1124,3122 color=#166534 width=2 heads=none
+arrow p0=1431,3072 p1=1431,3022 color=#166534 width=2 heads=none
+arrow p0=1739,3072 p1=1739,3122 color=#166534 width=2 heads=none
+arrow p0=2046,3072 p1=2046,3022 color=#166534 width=2 heads=none
+arrow p0=2354,3072 p1=2354,3122 color=#166534 width=2 heads=none
+arrow p0=2661,3072 p1=2661,3022 color=#166534 width=2 heads=none
+arrow p0=2969,3072 p1=2969,3122 color=#166534 width=2 heads=none
+arrow p0=3276,3072 p1=3276,3022 color=#166534 width=2 heads=none
+arrow p0=3583,3072 p1=3583,3122 color=#166534 width=2 heads=none
+arrow p0=3891,3072 p1=3891,3022 color=#166534 width=2 heads=none
+arrow p0=4198,3072 p1=4198,3122 color=#9f1239 width=2 heads=none
+arrow p0=48,3508 p1=4352,3508 color=#0f172a width=7 heads=end
+arrow p0=202,3508 p1=202,3458 color=#9f1239 width=2 heads=none
+arrow p0=509,3508 p1=509,3558 color=#9f1239 width=2 heads=none
+arrow p0=817,3508 p1=817,3458 color=#92400e width=2 heads=none
+arrow p0=1124,3508 p1=1124,3558 color=#9f1239 width=2 heads=none
+arrow p0=1431,3508 p1=1431,3458 color=#92400e width=2 heads=none
+arrow p0=1739,3508 p1=1739,3558 color=#9f1239 width=2 heads=none
+arrow p0=2046,3508 p1=2046,3458 color=#9f1239 width=2 heads=none
+arrow p0=2354,3508 p1=2354,3558 color=#166534 width=2 heads=none
+arrow p0=2661,3508 p1=2661,3458 color=#9f1239 width=2 heads=none
+arrow p0=2969,3508 p1=2969,3558 color=#9f1239 width=2 heads=none
+arrow p0=3276,3508 p1=3276,3458 color=#9f1239 width=2 heads=none
+arrow p0=3583,3508 p1=3583,3558 color=#92400e width=2 heads=none
+arrow p0=3891,3508 p1=3891,3458 color=#9f1239 width=2 heads=none
+arrow p0=4198,3508 p1=4198,3558 color=#9f1239 width=2 heads=none
+arrow p0=48,3961 p1=4352,3961 color=#0f172a width=7 heads=end
+arrow p0=202,3961 p1=202,3911 color=#9f1239 width=2 heads=none
+arrow p0=509,3961 p1=509,4011 color=#92400e width=2 heads=none
+arrow p0=817,3961 p1=817,3911 color=#166534 width=2 heads=none
+arrow p0=1124,3961 p1=1124,4011 color=#92400e width=2 heads=none
+arrow p0=1431,3961 p1=1431,3911 color=#9f1239 width=2 heads=none
+arrow p0=1739,3961 p1=1739,4011 color=#92400e width=2 heads=none
+arrow p0=2046,3961 p1=2046,3911 color=#9f1239 width=2 heads=none
+arrow p0=2354,3961 p1=2354,4011 color=#166534 width=2 heads=none
+arrow p0=2661,3961 p1=2661,3911 color=#9f1239 width=2 heads=none
+arrow p0=2969,3961 p1=2969,4011 color=#166534 width=2 heads=none
+arrow p0=3276,3961 p1=3276,3911 color=#9f1239 width=2 heads=none
+arrow p0=3583,3961 p1=3583,4011 color=#9f1239 width=2 heads=none
+arrow p0=3891,3961 p1=3891,3911 color=#9f1239 width=2 heads=none
+arrow p0=4198,3961 p1=4198,4011 color=#9f1239 width=2 heads=none
+arrow p0=48,4397 p1=4352,4397 color=#0f172a width=7 heads=end
+arrow p0=202,4397 p1=202,4347 color=#9f1239 width=2 heads=none
+arrow p0=509,4397 p1=509,4447 color=#9f1239 width=2 heads=none
+arrow p0=817,4397 p1=817,4347 color=#9f1239 width=2 heads=none
+arrow p0=1124,4397 p1=1124,4447 color=#9f1239 width=2 heads=none
+arrow p0=1431,4397 p1=1431,4347 color=#9f1239 width=2 heads=none
+arrow p0=1739,4397 p1=1739,4447 color=#9f1239 width=2 heads=none
+arrow p0=2046,4397 p1=2046,4347 color=#9f1239 width=2 heads=none
+arrow p0=2354,4397 p1=2354,4447 color=#9f1239 width=2 heads=none
+arrow p0=2661,4397 p1=2661,4347 color=#9f1239 width=2 heads=none
+arrow p0=2969,4397 p1=2969,4447 color=#9f1239 width=2 heads=none
+arrow p0=3276,4397 p1=3276,4347 color=#9f1239 width=2 heads=none
+arrow p0=3583,4397 p1=3583,4447 color=#166534 width=2 heads=none
+arrow p0=3891,4397 p1=3891,4347 color=#92400e width=2 heads=none
+arrow p0=4198,4397 p1=4198,4447 color=#9f1239 width=2 heads=none
+arrow p0=48,4833 p1=4352,4833 color=#0f172a width=7 heads=end
+arrow p0=202,4833 p1=202,4783 color=#9f1239 width=2 heads=none
+arrow p0=509,4833 p1=509,4883 color=#92400e width=2 heads=none
+arrow p0=817,4833 p1=817,4783 color=#9f1239 width=2 heads=none
+arrow p0=1124,4833 p1=1124,4883 color=#9f1239 width=2 heads=none
+arrow p0=1431,4833 p1=1431,4783 color=#9f1239 width=2 heads=none
+arrow p0=1739,4833 p1=1739,4883 color=#92400e width=2 heads=none
+arrow p0=2046,4833 p1=2046,4783 color=#9f1239 width=2 heads=none
+arrow p0=2354,4833 p1=2354,4883 color=#9f1239 width=2 heads=none
+arrow p0=2661,4833 p1=2661,4783 color=#92400e width=2 heads=none
+arrow p0=2969,4833 p1=2969,4883 color=#9f1239 width=2 heads=none
+arrow p0=3276,4833 p1=3276,4783 color=#92400e width=2 heads=none
+arrow p0=3583,4833 p1=3583,4883 color=#92400e width=2 heads=none
+arrow p0=3891,4833 p1=3891,4783 color=#9f1239 width=2 heads=none
+arrow p0=4198,4833 p1=4198,4883 color=#9f1239 width=2 heads=none
+arrow p0=48,5269 p1=4352,5269 color=#0f172a width=7 heads=end
+arrow p0=202,5269 p1=202,5219 color=#9f1239 width=2 heads=none
+arrow p0=509,5269 p1=509,5319 color=#9f1239 width=2 heads=none
+arrow p0=817,5269 p1=817,5219 color=#9f1239 width=2 heads=none
+arrow p0=1124,5269 p1=1124,5319 color=#9f1239 width=2 heads=none
+arrow p0=1431,5269 p1=1431,5219 color=#92400e width=2 heads=none
+arrow p0=1739,5269 p1=1739,5319 color=#9f1239 width=2 heads=none
+arrow p0=2046,5269 p1=2046,5219 color=#92400e width=2 heads=none
+arrow p0=2354,5269 p1=2354,5319 color=#92400e width=2 heads=none
+arrow p0=2661,5269 p1=2661,5219 color=#9f1239 width=2 heads=none
+arrow p0=2969,5269 p1=2969,5319 color=#9f1239 width=2 heads=none
+arrow p0=3276,5269 p1=3276,5219 color=#9f1239 width=2 heads=none
+arrow p0=3583,5269 p1=3583,5319 color=#9f1239 width=2 heads=none
+arrow p0=3891,5269 p1=3891,5219 color=#9f1239 width=2 heads=none
+arrow p0=4198,5269 p1=4198,5319 color=#9f1239 width=2 heads=none
+arrow p0=48,5722 p1=4352,5722 color=#0f172a width=7 heads=end
+arrow p0=202,5722 p1=202,5672 color=#9f1239 width=2 heads=none
+arrow p0=509,5722 p1=509,5772 color=#9f1239 width=2 heads=none
+arrow p0=817,5722 p1=817,5672 color=#9f1239 width=2 heads=none
+arrow p0=1124,5722 p1=1124,5772 color=#9f1239 width=2 heads=none
+arrow p0=1431,5722 p1=1431,5672 color=#9f1239 width=2 heads=none
+arrow p0=1739,5722 p1=1739,5772 color=#9f1239 width=2 heads=none
+arrow p0=2046,5722 p1=2046,5672 color=#9f1239 width=2 heads=none
+arrow p0=2354,5722 p1=2354,5772 color=#9f1239 width=2 heads=none
+arrow p0=2661,5722 p1=2661,5672 color=#9f1239 width=2 heads=none
+arrow p0=2969,5722 p1=2969,5772 color=#9f1239 width=2 heads=none
+arrow p0=3276,5722 p1=3276,5672 color=#9f1239 width=2 heads=none
+arrow p0=3583,5722 p1=3583,5772 color=#9f1239 width=2 heads=none
+arrow p0=3891,5722 p1=3891,5672 color=#9f1239 width=2 heads=none
+arrow p0=4198,5722 p1=4198,5772 color=#92400e width=2 heads=none
+arrow p0=48,6158 p1=4352,6158 color=#0f172a width=7 heads=end
+arrow p0=263,6158 p1=263,6108 color=#92400e width=2 heads=none
+arrow p0=694,6158 p1=694,6208 color=#92400e width=2 heads=none
+arrow p0=1124,6158 p1=1124,6108 color=#92400e width=2 heads=none
+arrow p0=1554,6158 p1=1554,6208 color=#92400e width=2 heads=none
+arrow p0=1985,6158 p1=1985,6108 color=#166534 width=2 heads=none
+arrow p0=2415,6158 p1=2415,6208 color=#92400e width=2 heads=none
+arrow p0=2846,6158 p1=2846,6108 color=#92400e width=2 heads=none
+arrow p0=3276,6158 p1=3276,6208 color=#166534 width=2 heads=none
+arrow p0=3706,6158 p1=3706,6108 color=#92400e width=2 heads=none
+arrow p0=4137,6158 p1=4137,6208 color=#92400e width=2 heads=none

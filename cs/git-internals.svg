@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2250" height="3527" viewBox="-386.25 -1702.3 2250 3527">
+<rect x="-386.25" y="-1702.3" width="2250" height="3527" fill="#ffffff"/>
+<rect x="-283.5" y="-52.5" width="566" height="105" fill="#1f2937" stroke="#11171e" stroke-width="1"/>
+<text x="-119.815" y="-6.854" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff" font-size="34" font-weight="bold">Git internals</tspan></text>
+<text x="-266.594" y="16.016" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">A content-addressed store of snapshots, plus movable names that </tspan></text>
+<text x="-46.672" y="34.641" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">point into it</tspan></text>
+<rect x="544.5" y="-1306.5" width="401" height="82" fill="#2563eb" stroke="#143681" stroke-width="1"/>
+<text x="698.218" y="-1274.181" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Objects</tspan></text>
+<text x="568.458" y="-1255.997" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Immutable files in .git/objects, each named by the </tspan></text>
+<text x="679.631" y="-1239.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">hash of its content</tspan></text>
+<rect x="1002.5" y="-1541.5" width="332" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="1008" y="-1515.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Blob</tspan></text>
+<text x="1008" y="-1499.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The bytes of one file. No name, no mode: two </tspan></text>
+<text x="1008" y="-1484.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">identical files share one blob</tspan></text>
+<rect x="1002.5" y="-1441.5" width="332" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="1008" y="-1415.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Tree</tspan></text>
+<text x="1008" y="-1399.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One directory: a list of (mode, name, hash) </tspan></text>
+<text x="1008" y="-1384.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">entries pointing to blobs and other trees</tspan></text>
+<rect x="1002.5" y="-1308.5" width="332" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1008" y="-1282.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Commit object</tspan></text>
+<text x="1008" y="-1266.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Points to one root tree and its parent commits; </tspan></text>
+<text x="1008" y="-1251.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">holds author, date, message</tspan></text>
+<rect x="1390.5" y="-1341.5" width="355" height="68" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="1396" y="-1317.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">A commit is a full snapshot, not a diff</tspan></text>
+<text x="1396" y="-1302.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Diffs are computed on demand by comparing two </tspan></text>
+<text x="1396" y="-1287.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">trees</tspan></text>
+<rect x="1390.5" y="-1257.5" width="355" height="53" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="1396" y="-1233.72" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Parents form the history graph</tspan></text>
+<text x="1396" y="-1218.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">0 parents = first commit, 1 = normal, 2+ = merge</tspan></text>
+<rect x="1002.5" y="-1175.5" width="332" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="1008" y="-1149.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Annotated tag</tspan></text>
+<text x="1008" y="-1133.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A named, signed pointer to a commit with its </tspan></text>
+<text x="1008" y="-1118.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">own message</tspan></text>
+<rect x="1002.5" y="-1075.5" width="332" height="86" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1008" y="-1049.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Hash = identity</tspan></text>
+<text x="1008" y="-1033.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Change one byte anywhere and every hash </tspan></text>
+<text x="1008" y="-1018.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">above it changes, so history cannot be edited </tspan></text>
+<text x="1008" y="-1003.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">quietly, only replaced</tspan></text>
+<rect x="544.5" y="-730.5" width="401" height="82" fill="#059669" stroke="#03533a" stroke-width="1"/>
+<text x="717.736" y="-698.181" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Refs</tspan></text>
+<text x="562.781" y="-679.997" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Plain text files that hold one commit hash. Cheap to </tspan></text>
+<text x="672.276" y="-663.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">create, move, delete</tspan></text>
+<rect x="1002.5" y="-925.5" width="340" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1008" y="-899.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Branch</tspan></text>
+<text x="1008" y="-883.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">refs/heads/NAME. Moves forward by itself when </tspan></text>
+<text x="1008" y="-868.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">you commit on it</tspan></text>
+<rect x="1002.5" y="-825.5" width="340" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1008" y="-799.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">HEAD</tspan></text>
+<text x="1008" y="-783.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Says where you are. Normally points to a branch, </tspan></text>
+<text x="1008" y="-768.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">not to a commit</tspan></text>
+<rect x="1398.5" y="-823.5" width="359" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1404" y="-799.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Detached HEAD</tspan></text>
+<text x="1404" y="-784.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">HEAD holds a raw hash. New commits belong to no </tspan></text>
+<text x="1404" y="-769.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">branch and get lost when you switch away</tspan></text>
+<rect x="1002.5" y="-725.5" width="340" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1008" y="-699.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Remote-tracking branch</tspan></text>
+<text x="1008" y="-683.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">refs/remotes/origin/NAME. Your last known copy of </tspan></text>
+<text x="1008" y="-668.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">the server's branch; only fetch moves it</tspan></text>
+<rect x="1002.5" y="-625.5" width="340" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1008" y="-592.027" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Tag</tspan></text>
+<text x="1008" y="-576.187" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">refs/tags/NAME. A ref that is never meant to move</tspan></text>
+<rect x="1002.5" y="-525.5" width="340" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1008" y="-499.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Reflog</tspan></text>
+<text x="1008" y="-483.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Local diary of every position HEAD and each </tspan></text>
+<text x="1008" y="-468.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">branch had. Kept about 90 days</tspan></text>
+<rect x="1398.5" y="-523.5" width="362" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1404" y="-499.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">git reflog, then git reset --hard HEAD@{2}</tspan></text>
+<text x="1404" y="-484.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">brings back a &quot;lost&quot; commit after a bad reset or </tspan></text>
+<text x="1404" y="-469.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">rebase</tspan></text>
+<rect x="544.5" y="-219.5" width="401" height="82" fill="#ea580c" stroke="#813007" stroke-width="1"/>
+<text x="648.959" y="-187.181" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">The three trees</tspan></text>
+<text x="558.591" y="-168.997" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Every command moves content between these three </tspan></text>
+<text x="722.52" y="-152.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">places</tspan></text>
+<rect x="1002.5" y="-389.5" width="343" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1008" y="-363.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Working directory</tspan></text>
+<text x="1008" y="-347.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The files you edit. Git only looks at them when </tspan></text>
+<text x="1008" y="-332.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">asked</tspan></text>
+<rect x="1002.5" y="-249.5" width="343" height="56" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1008" y="-223.527" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Index (staging area)</tspan></text>
+<text x="1008" y="-207.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The exact snapshot the next commit will contain</tspan></text>
+<rect x="1402.5" y="-289.5" width="358" height="53" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="1408" y="-265.72" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">git add = copy file into the index</tspan></text>
+<text x="1408" y="-250.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The blob is written to the object store right then</tspan></text>
+<rect x="1402.5" y="-221.5" width="358" height="68" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="1408" y="-197.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Why it exists</tspan></text>
+<text x="1408" y="-182.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Lets one commit contain part of your edits (git add </tspan></text>
+<text x="1408" y="-167.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">-p)</tspan></text>
+<rect x="1002.5" y="-123.5" width="343" height="56" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1008" y="-97.527" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">HEAD commit</tspan></text>
+<text x="1008" y="-81.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The last snapshot you committed on this branch</tspan></text>
+<rect x="1002.5" y="-39.5" width="343" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1008" y="-13.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">git status = two diffs</tspan></text>
+<text x="1008" y="2.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">HEAD vs index (&quot;staged&quot;) and index vs working </tspan></text>
+<text x="1008" y="17.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">directory (&quot;not staged&quot;)</tspan></text>
+<rect x="544.5" y="423.5" width="401" height="66" fill="#7c3aed" stroke="#442082" stroke-width="1"/>
+<text x="620.321" y="455.968" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Commands decoded</tspan></text>
+<text x="630.344" y="474.151" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">What they do to objects and refs</tspan></text>
+<rect x="1018.5" y="96.5" width="342" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1024" y="122.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">commit</tspan></text>
+<text x="1024" y="138.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Write trees from the index, write a commit whose </tspan></text>
+<text x="1024" y="153.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">parent is HEAD, move the branch to it</tspan></text>
+<rect x="1018.5" y="196.5" width="342" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1024" y="222.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">checkout / switch</tspan></text>
+<text x="1024" y="238.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Point HEAD at another branch, then make index </tspan></text>
+<text x="1024" y="253.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">and files match its tree</tspan></text>
+<rect x="1018.5" y="370.5" width="342" height="56" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1024" y="396.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">reset</tspan></text>
+<text x="1024" y="412.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Move the current branch to another commit</tspan></text>
+<rect x="1416.5" y="296.5" width="336" height="53" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1422" y="320.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">--soft</tspan></text>
+<text x="1422" y="335.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Moves the branch only</tspan></text>
+<rect x="1416.5" y="364.5" width="336" height="53" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1422" y="388.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">--mixed (default)</tspan></text>
+<text x="1422" y="403.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Also resets the index</tspan></text>
+<rect x="1416.5" y="432.5" width="336" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1422" y="456.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">--hard</tspan></text>
+<text x="1422" y="471.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Also overwrites your files. Uncommitted work is </tspan></text>
+<text x="1422" y="486.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">gone and the reflog cannot bring it back</tspan></text>
+<rect x="1018.5" y="530.5" width="342" height="86" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1024" y="556.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">merge</tspan></text>
+<text x="1024" y="572.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">New commit with two parents. Fast-forward case: </tspan></text>
+<text x="1024" y="587.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">nothing to merge, so the branch just moves ahead </tspan></text>
+<text x="1024" y="602.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">and no commit is made</tspan></text>
+<rect x="1018.5" y="644.5" width="342" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1024" y="670.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">rebase</tspan></text>
+<text x="1024" y="686.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Replays your commits on a new base as new </tspan></text>
+<text x="1024" y="701.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">commits with new hashes</tspan></text>
+<rect x="1416.5" y="646.5" width="322" height="69" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1422" y="670.132" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Never rebase commits others already </tspan></text>
+<text x="1422" y="686.429" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">pulled</tspan></text>
+<text x="1422" y="701.797" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">They keep the old ones and history forks</tspan></text>
+<rect x="1018.5" y="744.5" width="342" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1024" y="770.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">cherry-pick</tspan></text>
+<text x="1024" y="786.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Reapplies the diff of one commit on top of HEAD </tspan></text>
+<text x="1024" y="801.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">as a new commit</tspan></text>
+<rect x="544.5" y="1186.5" width="401" height="50" fill="#0d9488" stroke="#07514b" stroke-width="1"/>
+<text x="615.138" y="1219.116" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="22" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Storage and transfer</tspan></text>
+<rect x="1012.5" y="880.5" width="331" height="71" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="1018" y="906.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Loose objects</tspan></text>
+<text x="1018" y="922.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One zlib-compressed file per object, as first </tspan></text>
+<text x="1018" y="937.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">written</tspan></text>
+<rect x="1012.5" y="980.5" width="331" height="86" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="1018" y="1006.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Packfiles</tspan></text>
+<text x="1018" y="1022.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">git gc packs objects into one file and stores </tspan></text>
+<text x="1018" y="1037.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">similar ones as deltas. That is where the space </tspan></text>
+<text x="1018" y="1052.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">saving comes from, not from commits</tspan></text>
+<rect x="1012.5" y="1096.5" width="331" height="71" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="1018" y="1122.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Garbage collection</tspan></text>
+<text x="1018" y="1138.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Objects no ref or reflog entry can reach are </tspan></text>
+<text x="1018" y="1153.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">deleted after about 2 weeks</tspan></text>
+<rect x="1012.5" y="1196.5" width="331" height="86" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="1018" y="1222.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">fetch</tspan></text>
+<text x="1018" y="1238.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Downloads missing objects, moves </tspan></text>
+<text x="1018" y="1253.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">remote-tracking branches. Never touches your </tspan></text>
+<text x="1018" y="1268.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">branches</tspan></text>
+<rect x="1012.5" y="1310.5" width="331" height="71" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="1018" y="1336.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">push</tspan></text>
+<text x="1018" y="1352.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Uploads missing objects, asks the server to </tspan></text>
+<text x="1018" y="1367.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">move its branch</tspan></text>
+<rect x="1400.5" y="1312.5" width="324" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1406" y="1336.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Rejected when not a fast-forward</tspan></text>
+<text x="1406" y="1351.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">The server refuses to lose commits; fetch and </tspan></text>
+<text x="1406" y="1366.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">merge or rebase first</tspan></text>
+<rect x="1012.5" y="1410.5" width="331" height="41" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="1018" y="1436.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#111827">pull = fetch + merge (or rebase)</tspan></text>
+<rect x="1012.5" y="1480.5" width="331" height="60" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1018" y="1506.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#7c3aed">Does a shallow clone break later </tspan></text>
+<text x="1018" y="1525.352" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#7c3aed">rebases?</tspan></text>
+<rect x="-283.5" y="1632.5" width="149" height="31" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="-236.358" y="1652.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">key idea</tspan></text>
+<rect x="-121.5" y="1632.5" width="149" height="31" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="-65.364" y="1652.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">pitfall</tspan></text>
+<rect x="40.5" y="1632.5" width="149" height="31" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="68.63" y="1652.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">open question</tspan></text>
+<rect x="202.5" y="1632.5" width="149" height="31" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="249.023" y="1652.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">example</tspan></text>
+<path d="M283 0 C413.5 0 413.5 -1265.5 544 -1265.5" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M283 0 C413.5 0 413.5 -689.5 544 -689.5" fill="none" stroke="#059669" stroke-width="4"/>
+<path d="M283 0 C413.5 0 413.5 -178.5 544 -178.5" fill="none" stroke="#ea580c" stroke-width="4"/>
+<path d="M283 0 C413.5 0 413.5 456.5 544 456.5" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<path d="M283 0 C413.5 0 413.5 1211.5 544 1211.5" fill="none" stroke="#0d9488" stroke-width="4"/>
+<path d="M946 -1265.5 C974 -1265.5 974 -1506 1002 -1506" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M946 -1265.5 C974 -1265.5 974 -1406 1002 -1406" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M946 -1265.5 C974 -1265.5 974 -1273 1002 -1273" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M946 -1265.5 C974 -1265.5 974 -1140 1002 -1140" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M946 -1265.5 C974 -1265.5 974 -1032.5 1002 -1032.5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M1335 -1273 C1362.5 -1273 1362.5 -1307.5 1390 -1307.5" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1335 -1273 C1362.5 -1273 1362.5 -1231 1390 -1231" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M946 -689.5 C974 -689.5 974 -890 1002 -890" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M946 -689.5 C974 -689.5 974 -790 1002 -790" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M946 -689.5 C974 -689.5 974 -690 1002 -690" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M946 -689.5 C974 -689.5 974 -590 1002 -590" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M946 -689.5 C974 -689.5 974 -490 1002 -490" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M1343 -790 C1370.5 -790 1370.5 -789.5 1398 -789.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M1343 -490 C1370.5 -490 1370.5 -489.5 1398 -489.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M946 -178.5 C974 -178.5 974 -354 1002 -354" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M946 -178.5 C974 -178.5 974 -221.5 1002 -221.5" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M946 -178.5 C974 -178.5 974 -95.5 1002 -95.5" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M946 -178.5 C974 -178.5 974 -4 1002 -4" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M1346 -221.5 C1374 -221.5 1374 -263 1402 -263" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1346 -221.5 C1374 -221.5 1374 -187.5 1402 -187.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M946 456.5 C982 456.5 982 132 1018 132" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M946 456.5 C982 456.5 982 232 1018 232" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M946 456.5 C982 456.5 982 398.5 1018 398.5" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M946 456.5 C982 456.5 982 573.5 1018 573.5" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M946 456.5 C982 456.5 982 680 1018 680" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M946 456.5 C982 456.5 982 780 1018 780" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M1361 398.5 C1388.5 398.5 1388.5 323 1416 323" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1361 398.5 C1388.5 398.5 1388.5 391 1416 391" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1361 398.5 C1388.5 398.5 1388.5 466.5 1416 466.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1361 680 C1388.5 680 1388.5 681 1416 681" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M946 1211.5 C979 1211.5 979 916 1012 916" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M946 1211.5 C979 1211.5 979 1023.5 1012 1023.5" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M946 1211.5 C979 1211.5 979 1132 1012 1132" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M946 1211.5 C979 1211.5 979 1239.5 1012 1239.5" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M946 1211.5 C979 1211.5 979 1346 1012 1346" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M946 1211.5 C979 1211.5 979 1431 1012 1431" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M946 1211.5 C979 1211.5 979 1510.5 1012 1510.5" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M1344 1346 C1372 1346 1372 1346.5 1400 1346.5" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M1168.5 -1309 C1168.034 -1346.292 1168.002 -1332.302 1168.405 -1362.65" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<polygon points="1168.5,-1370 1173.088,-1359.439 1163.639,-1359.562" fill="#6b7280"/>
+<path d="M1002 -890 C850.489 -890 848.04 -1260.722 994.655 -1272.703" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<polygon points="1002,-1273 991.79,-1267.676 991.245,-1277.111" fill="#6b7280"/>
+</svg>

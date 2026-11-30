@@ -1,0 +1,339 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>rTool: the whole system on one phone (docs at commit d5dfff9, 2026-11-27)</title>
+<link rel="stylesheet" href="../../kit/fc.css">
+<style>
+:root{--ink:#1c1917;--mute:#57534e;--line:#d6d3d1;--paper:#fafaf7;--panel:#f1f5f9;
+  --start:#1c1917;--ask:#c2410c;--read:#1d4ed8;--give:#0f766e;--net:#64748b;--guard:#b91c1c;
+  --ok:#15803d;--ok-bg:#dcfce7;--part:#a16207;--part-bg:#fef3c7;--bad:#b91c1c;--bad-bg:#fee2e2;--miss:#475569;--miss-bg:#e2e8f0}
+body{background:var(--paper);color:var(--ink);font-size:20px;line-height:1.36}
+.chart{width:8370px;padding:80px 90px 100px;display:flex;flex-direction:column;gap:80px}
+h1{font-size:150px;line-height:1.02}
+.lede{font-size:40px;line-height:1.25;color:var(--mute);margin-top:14px;max-width:7000px}
+.band{font-size:30px;font-weight:700}
+.band span{font-weight:400;color:var(--mute);font-size:24px}
+.big{font-size:110px;font-weight:700;line-height:1}
+.bigq{font-size:30px;color:var(--mute);margin:4px 0 0}
+.rule{border-top:6px solid var(--ink);padding-top:14px}
+code{font-size:1em}
+
+/* nodes */
+.n{border-radius:14px;padding:12px 18px 15px;background:#fff;border:2px solid var(--line)}
+.n s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute);line-height:1.3}
+.n b{display:block;font-size:26px;line-height:1.16;margin:1px 0 5px}
+.n p{font-size:20px;line-height:1.36}
+.n p + p{margin-top:6px}
+.n .off{font-size:17px;color:var(--mute);margin-top:8px;line-height:1.3}
+.key{border:5px solid var(--ink)}
+.dark{background:var(--ink);border-color:var(--ink);color:#fafaf9} .dark s{color:#fdba74}
+.out{background:#f8fafc;border:3px solid var(--net)}
+i.ok,i.part,i.bad,i.miss{font-style:normal;font-weight:700;font-size:17px;border-radius:7px;padding:1px 8px}
+i.ok{color:var(--ok);background:var(--ok-bg)} i.part{color:var(--part);background:var(--part-bg)}
+i.bad{color:var(--bad);background:var(--bad-bg)} i.miss{color:var(--miss);background:var(--miss-bg)}
+
+/* top: legend and requirements */
+.top{display:grid;grid-template-columns:2500px 1fr;gap:60px;align-items:start}
+.legend{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.legend div{border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.3;background:#fff;border:2px solid var(--line)}
+.legend b{display:block;font-size:24px}
+.reqs{display:grid;grid-template-columns:repeat(7,1fr);gap:20px}
+.r{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:10px 16px 14px}
+.r s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute)}
+.r b{display:block;font-size:26px;line-height:1.16;margin:1px 0 6px}
+.r p{font-size:20px;line-height:1.36}
+.r u,.w u{text-decoration:none;font-weight:700;color:var(--ask)}
+
+/* the machine: columns = start order, rows = purpose */
+.machine{display:grid;grid-template-columns:900px 330px 110px 1080px 440px 1120px 440px 1120px 440px 1120px 400px 870px;row-gap:110px;align-items:start}
+.ch{align-self:end}
+.ch b{display:block;font-size:66px;line-height:1.05}
+.ch span{display:block;font-size:24px;color:var(--mute);line-height:1.25;margin-top:6px}
+.rowname{font-size:40px;font-weight:700;line-height:1.1;color:var(--mute);padding-left:50px;margin-top:-90px}
+.cell{display:flex;flex-direction:column;gap:26px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.corebg{background:var(--panel);border:6px solid var(--ink);border-radius:30px;align-self:stretch;margin:-40px -30px}
+.grp{font-size:30px;font-weight:700;border-top:4px solid var(--ink);padding-top:8px}
+.grp span{font-weight:400;font-size:20px;color:var(--mute)}
+
+fc-arrow{--fc-width:4;color:var(--start)}
+fc-arrow.e-start{color:var(--start);--fc-width:6}
+fc-arrow.e-ask{color:var(--ask);--fc-width:4}
+fc-arrow.e-read{color:var(--read);--fc-width:4}
+fc-arrow.e-give{color:var(--give);--fc-width:4}
+fc-arrow.e-net{color:var(--net);--fc-width:4}
+fc-arrow.e-guard{color:var(--guard);--fc-width:4}
+.fc-label{font-size:17px;font-weight:700;line-height:1.15;color:var(--ink);max-width:170px}
+.fc-label.e-ask{color:var(--ask)} .fc-label.e-read{color:var(--read)} .fc-label.e-give{color:var(--give)}
+.fc-label.e-net{color:var(--net)} .fc-label.e-guard{color:var(--guard)}
+
+/* walks, team */
+.walks{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+.w{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 20px 16px}
+.w s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute)}
+.w b{display:block;font-size:26px;line-height:1.2;margin:2px 0 8px}
+.w p{font-size:20px;line-height:1.36}
+.w p + p{margin-top:6px}
+.team{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+.foot{font-size:17px;color:var(--mute);max-width:7600px}
+</style></head>
+<body><div class="chart">
+
+<header>
+  <h1>rTool: the whole system on one phone</h1>
+  <p class="lede">rTool is the owner's own system on a Pixel 8 Pro (<code>husky</code>) in place of Android: an own Linux kernel, three rTool programs (core, home, hubd), services in a Debian 13 chroot, a Debian 14 desktop, Android apps through Waydroid. Read left to right: a box is started by something to its left. Read down: four purposes. Every state word is the docs' own, at commit d5dfff9 (2026-11-27, 23:48 IST).</p>
+</header>
+
+<section class="top">
+  <div>
+    <p class="band" data-fc-legend>HOW TO READ <span>· arrow colours and state words</span></p>
+    <div class="legend" style="margin-top:14px">
+      <div><b style="color:var(--start)">Black, thick: starts</b>The left box starts the right one as a process, or loads it.</div>
+      <div><b style="color:var(--ask)">Orange: asks</b>A request: a line to the core, a request on the hub channel, a switch flip.</div>
+      <div><b style="color:var(--read)">Blue: reads</b>Reads a file the other side writes. Never writes it.</div>
+      <div><b style="color:var(--give)">Teal: gives</b>Sound, DNS, network state or files handed to another system.</div>
+      <div><b style="color:var(--net)">Grey: network</b>A path over Wi-Fi, the LAN or the internet.</div>
+      <div><b style="color:var(--guard)">Red: guard</b>A rule that blocks or protects.</div>
+      <div><i class="ok">works</i> proven on the phone or by the named test.</div>
+      <div><i class="part">partly</i> some of it proven. <i class="bad">broken</i> fails now.</div>
+      <div><i class="miss">missing</i> not built. <i class="miss">parked</i> stopped by the owner.</div>
+    </div>
+    <div class="n key" style="margin-top:20px"><s>THE RULE OF THE WHOLE PROJECT · OWNER'S REQUIREMENT, plan-background.md SECTION 3</s><b>Every system is optional and separate</b><p>One folder in the repo, one folder on the phone, one doc folder, one off-switch. A system uses another only through a contract. Removing a system leaves the others working, with less function. The owner: "None of the feature in full rTool system (including core) is necessity."</p></div>
+  </div>
+  <div>
+    <p class="band">WHAT THE OWNER ASKED FOR <span>· the requirement, top to bottom = highest to lowest priority · state from plan.md (2026-11-26) and, where newer, each system's Now table (2026-11-27) · orange codes: the boxes below that serve it</span></p>
+    <div class="reqs" style="margin-top:14px">
+      <div class="r"><s>0 · ADDED BY THE TEAM</s><b>Battery is safe</b><p>Charge limit by voltage: off at 4.10 V, on below 3.90 V <i class="ok">works</i>. Low-voltage cut <i class="part">partly</i>: host test PASS, not seen on the phone. <u>C5</u></p></div>
+      <div class="r"><s>1</s><b>Minimal battery on standby</b><p>Deep sleep on the own kernel <i class="ok">works</i>. Core only, unplugged: 14.7 mA; after ALL OFF a normal boot sleeps at 22.9 mA, and the 8 mA gap is not the kernel, not the cable, not the Wi-Fi driver. In daily use <i class="bad">broken</i>: 0 suspends while services say <code>awake=always</code>. <u>C4</u> <u>S0</u> <u>C9</u></p></div>
+      <div class="r"><s>2</s><b>Minimal battery web server</b><p>Wi-Fi, SSH, Caddy, tunnel, Next.js, FastAPI, Django, deploy by <code>git push</code> <i class="ok">works</i>. Suspend with Wi-Fi associated <i class="part">partly</i>: a 30 min run, no hour-long run yet. <u>S1</u> <u>S3</u> <u>O2</u></p></div>
+      <div class="r"><s>3</s><b>Max quality music player</b><p><i class="ok">works</i>: calibrated speakers, bit-perfect DAC to 192 kHz. The sound server idles after 5 s. <u>S2</u> <u>X5</u></p></div>
+      <div class="r"><s>4</s><b>Very low battery screen on</b><p><i class="ok">works</i>; 469 mW idle is a stock-kernel number of 2026-11-13. <u>C1</u></p></div>
+      <div class="r"><s>5</s><b>Low battery browser</b><p><i class="ok">works</i>: Firefox ESR 153 on the GPU. Chromium as second browser: +22 % Speedometer, about 1 W less. <u>O4</u></p></div>
+      <div class="r"><s>6</s><b>HDMI output, optional remote desktop</b><p>Monitor 3840x2160 60 Hz over the USB-C hub <i class="ok">works</i>, in a TV boot. Remote desktop <i class="part">partly</i>. <u>X4</u> <u>O7</u> <u>H8</u></p></div>
+      <div class="r"><s>7</s><b>Run Android apps</b><p>Swap to GrapheneOS on the phone <i class="ok">works</i>: there in 38 s, back in 19 s. Waydroid on the GPU <i class="ok">works</i>. Banking apps <i class="miss">missing</i>. <u>F6</u> <u>O5</u></p></div>
+      <div class="r"><s>8</s><b>Desktop workstation</b><p><i class="ok">works</i>: VS Code, Sublime, GitHub Desktop, terminal, Docker. Gestures <i class="miss">missing</i>. <u>O3</u> <u>O4</u></p></div>
+      <div class="r"><s>9</s><b>A virtual machine for fun</b><p><i class="part">partly</i>: boots on the laptop, not run on the phone. <u>O6</u></p></div>
+      <div class="r"><s>10</s><b>Global Quick Ball, through the hub</b><p><i class="part">partly</i>: on hub pages, C1 apps and Firefox sessions; not in Debian 14 sessions, not on a monitor. <u>P4</u> <u>H9</u></p></div>
+      <div class="r"><s>EXTRA</s><b>Common folder and sync</b><p><i class="ok">works</i>: a laptop file reaches <code>/store/rt/shared</code> in 10 s. <u>H11</u></p></div>
+      <div class="r"><s>FEATURES</s><b>Feature-Switch app; "Sleep now"</b><p>Switch engine <i class="ok">works</i>: 29 switches in 5 groups. A sleep request exists on the hub channel; plan.md of 2026-11-26 lists the button as <i class="miss">missing</i>. <u>H4</u> <u>P5</u> <u>H2</u></p></div>
+      <div class="r"><s>THREE OSES</s><b>Debian 13, Debian 14, a third OS</b><p>Debian 13 <i class="ok">works</i>, Debian 14 <i class="ok">works</i> and runs without Debian 13, Fedora <i class="miss">missing</i>. <u>O1</u> <u>O3</u> <u>O8</u></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="rule">
+  <p class="big">The running phone</p>
+  <p class="bigq">Columns: who is started first. Rows: what the part is for. The core is the one column that crosses every row.</p>
+</section>
+
+<section class="machine">
+  <!-- column heads -->
+  <div class="ch" style="grid-column:1;grid-row:1"><b>1 · Flashed</b><span>What the bootloader loads. Changed only by a flash. sys-kernel, sys-core</span></div>
+  <div class="ch" style="grid-column:4;grid-row:1"><b>2 · The core</b><span>One program that must work alone: no network, no service, no OS. sys-core</span></div>
+  <div class="ch" style="grid-column:6;grid-row:1"><b>3 · Started by the core</b><span>Programs and services on <code>/store</code>. Changed by a push, no flash. sys-home, sys-hub, sys-services, sys-web</span></div>
+  <div class="ch" style="grid-column:8;grid-row:1"><b>4 · Control layer and host duties</b><span>Started by one service. How everything else is asked, switched and kept cool. sys-hub, sys-os</span></div>
+  <div class="ch" style="grid-column:10;grid-row:1"><b>5 · The OSes</b><span>Whole systems in their own folders. sys-services, sys-os, sys-android</span></div>
+  <div class="ch" style="grid-column:12;grid-row:1"><b>6 · Outside</b><span>What the phone is plugged into or reached from.</span></div>
+
+  <!-- row names -->
+  <div class="rowname" style="grid-column:2;grid-row:2">Screen, apps, desktop</div>
+  <div class="rowname" style="grid-column:2;grid-row:3">Control: ask, switch</div>
+  <div class="rowname" style="grid-column:2;grid-row:4">Network, web, sound, files</div>
+  <div class="rowname" style="grid-column:2;grid-row:5">Power, heat, host duties</div>
+
+  <!-- the core's frame -->
+  <div class="corebg" data-fc-container style="grid-column:4;grid-row:2 / 6"></div>
+
+  <!-- column 1: flashed (one stack over all rows) -->
+  <div class="cell" style="grid-column:1;grid-row:2 / 6;gap:80px">
+    <div class="n" id="F1"><s>F1 · sys-kernel · shared/device-facts.md</s><b>Bootloader, unlocked</b><p>Pixel 8 Pro <code>husky</code>, Tensor G3. Unlocked since 2026-11-08. OEM unlocking stays ON: with it ON, any mistake can be fixed by reflashing.</p></div>
+    <div class="n" id="F2"><s>F2 · sys-kernel · <i class="ok">works</i></s><b>Own kernel, set k4</b><p>GrapheneOS kernel source 6.1 with the own config <code>fast</code> and 4 patches. k4 sits in <code>boot_a</code>, <code>vendor_kernel_boot_a</code> and <code>vendor_dlkm_a</code>; after a hub flash <code>tools/flash.sh</code> writes a <code>vbmeta_a</code> that fits it. Standby cost of the kernel itself: 14.7 mA core only, against 14.8 mA stock.</p><p class="off">Off-switch: swap to the stock set k0. Costs: no namespaces, no Docker, no Debian 14 sessions, no 4K60 patch.</p></div>
+    <div class="n" id="F3"><s>F3 · sys-core · <i class="ok">works</i> · core/architecture.md</s><b>vendor_boot: the image that holds the core</b><p>The Pixel 8 Pro has no recovery partition: the recovery ramdisk is part of <code>vendor_boot</code>. In recovery mode Android <code>init</code> starts <code>/system/bin/recovery</code> as root, and the image replaces that binary with rTool. On the phone: build d25f since 2026-11-27 19:23 IST.</p><p class="off">Way back: <code>VIA=adb sh tools/flash.sh work/d25e</code>, the build before. Off-switch: the stock <code>vendor_boot</code> and <code>vbmeta</code>.</p></div>
+    <div class="n" id="F4"><s>F4 · sys-core · shared/safety-and-recovery.md RULE 4</s><b>Supervisor</b><p>The first process of rTool. It forks the core and starts it again when it ends. If the core cannot run, it restarts it twice and then falls back to <code>exec /system/bin/recovery.stock</code>.</p></div>
+    <div class="n" id="F5"><s>F5 · sys-core · core/boot-modes.md</s><b>Two boot modes, one image</b><p><b style="font-size:20px;display:inline">Recovery boot</b> (default, a plain reboot): USB-C is a device, the phone suspends. <b style="font-size:20px;display:inline">TV boot</b> (a normal-mode boot): USB host and DisplayPort, USB keyboard, mouse and DAC, and it never suspends: screen off = awake, 259 mW.</p></div>
+    <div class="n" id="F6"><s>F6 · sys-kernel, sys-android · swap <i class="ok">works</i> · guard <i class="part">partly</i></s><b>The way out: stock set k0 and GrapheneOS</b><p><code>kswap.sh k0 go</code> on the phone writes the stock kernel set back, 2-3 s per swap, no PC. Then GRAPHENEOS boots Android at full speed with rTool off. GrapheneOS in 38 s, back in 19 s.</p><p>Guard: both GrapheneOS buttons run <code>kstate.sh guard</code> first and refuse unless k0 is in all four kernel places. On the phone only the refusal on k4 was seen; the PASS path ran only in a host test.</p></div>
+    <div class="n" id="F7"><s>F7 · sys-kernel · <i class="part">partly</i></s><b>Backup and restore</b><p>Backup of <code>/store</code> to the external disk: VERIFY OK, one part restored exact on the laptop; no restore on the phone yet. Originals of every release are kept in <code>factory/</code>.</p></div>
+    <div class="n" id="F8" style="background:var(--bad-bg);border-color:var(--bad)"><s style="color:var(--bad)">F8 · EVERY AGENT · shared/hardware-rules.md RULE 1</s><b>Never, in any case</b><p><code>fastboot flashing lock</code>, any <code>erase</code>, <code>format</code> or <code>-w</code>, or a write to the bootloader, radio, modem, <code>efs</code>, <code>persist</code> and the other firmware partitions. Those can brick the phone for good. The owner's limit: "do whatever but don't do permanent hardware damage".</p><p>Also: never stress the phone below 3.6 V; heavy phone work only under <code>os/bench/guard.sh</code>; never disable a thermal zone, a trip point or a cooling device; never touch charger settings or the charge limit.</p></div>
+    <div class="n" id="F10" style="background:var(--bad-bg);border-color:var(--bad)"><s style="color:var(--bad)">F10 · sys-kernel · AT RISK · kernel/README.md "Boot tries"</s><b>Boot tries after a fastboot flash: 2 left</b><p>A guess from the count: the TV boot of 2026-11-26 22:58 IST used one of the 3. Recovery boots do not count. Refill only by the owner: <code>fastboot --set-active=a</code>.</p></div>
+    <div class="n" id="F9"><s>F9 · sys-core · core/README.md "Use"</s><b>From the laptop: build, push, flash</b><p>Core image: <code>CORE=1 sh tools/app_image.sh</code>, flashed with <code>sh tools/flash.sh work/dNN</code> under the lock <code>phone</code>. Home and hubd: <code>sh tools/split_push.sh</code> pushes them over adb: no flash. Kernel flashes are prepared by sys-kernel and run by the owner.</p></div>
+  </div>
+
+  <!-- ROW 2: screen, apps, desktop -->
+  <div class="cell" style="grid-column:4;grid-row:2">
+    <div class="n dark" id="C0"><s>C0 · core/architecture.md "Start"</s><b>The core starts</b><p>Loads modules, mounts <code>/metadata</code> and <code>/store</code>, loads the settings, takes the display (DRM), sets the backlight and the charge limit, opens the input devices, draws, then loops. <code>/store</code> holds all of rTool under <code>/store/rt/</code> and Debian 13 in <code>/store/debian</code>.</p></div>
+    <div class="n" id="C1"><s>C1 · contracts/split-programs.md "Rules"</s><b>Display, touch, keys</b><p>The core is the DRM master and owns the backlight. POWER always stays in the core. Who has the screen: a C1 app if one runs, else home, else the core's minimal screen. The core draws nothing while home or an app has it.</p></div>
+    <div class="n key" id="C2"><s>C2 · <i class="ok">works</i> · contracts/split-programs.md</s><b>Parent of home, hubd and every app</b><p>Each one is forked into its own group and dies with the core, and the core talks to home and to hubd over one socket pair each: that is how a volume key reaches hubd. Home or hubd ends = started again. 3 home ends in 60 s = the minimal screen: clock, battery, START HOME, RESTART, REBOOT, POWER OFF, STOCK RECOVERY. POWER held 2 s kills the program in front of the user.</p></div>
+  </div>
+  <div class="cell" style="grid-column:6;grid-row:2">
+    <div class="n key" id="P2"><s>P2 · sys-home · <i class="ok">works</i> · home/README.md, core/split.md</s><b>home: what the owner sees and taps</b><p><code>/store/rt/home/home</code>. The tile grid with folders (80 home cells, 12 folders of 40 tiles), the LAUNCH row (Debian, Waydroid, GrapheneOS, Web, Music), Settings and every built-in app. It owns no hardware: every sysfs write is refused. The core tells it <code>show 0</code> / <code>show 1</code>, <code>fire</code> and keys; home draws only after a <code>show 1</code>. A home change is a push and a restart of home, no flash.</p><p class="off">Off-switch: kill home; the core starts it again. Costs: every tile and built-in app.</p></div>
+    <div class="two">
+      <div class="n" id="P3"><s>P3 · sys-hub · contracts/launch.md</s><b>Tiles: C1 apps</b><p>A tile is a folder with one program, <code>/store/rt/apps/NAME/NAME</code>. An empty file <code>drm</code> beside it gives the program the whole display. Removing the folder removes the tile and nothing else changes. The DEB tile is a shell script. On the phone on 2026-11-27 11:33 IST: calc, controls, deb, energy, ff, ffg, gallery, music, power, rules, sound, status, switch, tasks, terminal, vid, web, webcfg.</p></div>
+      <div class="n" id="P4"><s>P4 · sys-hub · <i class="part">partly</i> · contracts/quick-ball.md</s><b>Quick Ball</b><p>Painted by each program built from <code>np.c</code>, so home and every C1 app keep their own ball. A Debian 14 session on the panel has none yet, and on a monitor the hub cannot read the mouse: the plugin of each display system must draw and report input.</p></div>
+    </div>
+  </div>
+  <div class="cell" style="grid-column:8;grid-row:2">
+    <div class="n" id="H9"><s>H9 · sys-hub, sys-os · <i class="part">partly</i></s><b>Bigger systems on the channel</b><p><code>launch list</code>, <code>launch status|start|stop deb|waydroid</code>: starting Waydroid waits up to 120 s for the boot. <code>ball menu</code> gives a desktop session the ball's 6 items to draw itself; the Debian 14 bar button is not seen yet.</p></div>
+    <div class="n" id="H8"><s>H8 · sys-os · <i class="part">partly</i></s><b>4K60 clock floor</b><p><code>husky-dpfloor</code> profiles <code>all-top</code>, <code>cheap</code>, <code>auto</code>; default cheap. The owner's pick and the cost compare are open.</p></div>
+  </div>
+  <div class="cell" style="grid-column:10;grid-row:2">
+    <div class="n key" id="O3"><s>O3 · sys-os · <i class="ok">works</i> · os/README.md</s><b>Debian 14 slot: the workstation</b><p><code>/store/rt/os/forky</code>. Entered in namespaces (<code>slotns</code>: mount, PID, IPC, UTS; no net) on the same kernel with the GPU inside, so no speed cost by design. It sees <code>/store</code> read-only at <code>/mnt/store</code>. Sessions <code>lean</code>, <code>desk</code>, <code>hdmi</code>, <code>xfce</code>; the desktop runs as a <code>deb-session@</code> unit with a logind session.</p><p class="off">Off-switch: remove the tile folder. The slot is one folder.</p></div>
+    <div class="two">
+      <div class="n" id="O4"><s>O4 · sys-os · <i class="ok">works</i></s><b>Workstation apps</b><p>VS Code on the GPU, Sublime, GitHub Desktop, terminal, Docker (<code>dockerctl</code>). Firefox ESR 153 on the GPU: Speedometer 3.1 = 3.61 in <code>balanced</code>. Hardware video decode in mpv.</p></div>
+      <div class="n" id="O5"><s>O5 · sys-android · <i class="ok">works</i></s><b>Waydroid</b><p>LineageOS 20 on the real GPU (Mesa PanVK-kbase + Zink), inside the Debian 14 slot. Boot 12-14 s, scroll median 7-8 ms. No measurable idle cost. Firefox 161 and YouTube play after the codec fix.</p></div>
+      <div class="n" id="O6"><s>O6 · sys-os, sys-kernel · <i class="part">partly</i></s><b>Virtual machine</b><p><code>rt-vm</code>: on the laptop an Alpine 3.24 ISO boots to its login prompt; not on the phone. KVM is in the own kernel's config; a guest boot was not re-run since the stock kernel.</p></div>
+      <div class="n" id="O7"><s>O7 · sys-os · <i class="part">partly</i></s><b>Remote desktop</b><p><code>rt-vnc</code> (wayvnc): default off, password and encryption; the laptop test is ALL OK, the phone run is not done. It asks the core <code>keep N</code> so the phone does not suspend.</p></div>
+      <div class="n" id="O8"><s>O8 · sys-os · <i class="miss">missing</i></s><b>Fedora, the third OS</b><p>Slot <code>/store/os/fedora</code>, the same recipe as Debian 14: bootstrap from the arm64 container image, the same enter tool.</p></div>
+    </div>
+  </div>
+  <div class="cell" style="grid-column:12;grid-row:2">
+    <div class="n out" id="X4"><s>X4 · <i class="ok">works</i> · os/README.md</s><b>Monitor, keyboard, mouse</b><p>3840x2160 60 Hz over the USB-C hub, in a TV boot. It needs the kernel patch <code>dp-reprobe-modes</code>. Docked desktop left alone at screen timeout <i class="part">partly</i>: built into d25f, not checked docked.</p></div>
+  </div>
+
+  <!-- ROW 3: control -->
+  <div class="cell" style="grid-column:4;grid-row:3">
+    <div class="n key" id="C7"><s>C7 · <i class="ok">works</i> · contracts/split-programs.md "Request lines"</s><b>Request line: the one way to ask the core</b><p>One line in <code>/dev/rtool_svc_req</code>, then SIGURG to the core. One slot: a writer links its line in only while the slot is empty, tries for 500 ms, and then the line is lost (log <code>request lost</code>).</p><p>Services: <code>start NAME</code>, <code>stop NAME</code>, <code>allon</code>, <code>alloff</code>, <code>allawake</code>, <code>low</code>, <code>svcscan</code>. Screen and apps: <code>app NAME</code>, <code>switch NAME</code>, <code>home</code>, <code>bright N</code>, <code>bright raw N</code>, <code>volume N</code>, <code>set KEY V</code>, <code>hold 0|1</code>, <code>keys 0|1</code>, <code>qbpop</code>, <code>qboff</code>, <code>touchreset</code>. Sleep: <code>sleep</code>, <code>screenoff</code>, <code>deepsleep</code>, <code>wake</code>, <code>alarm MS</code>, <code>keep N</code>. System: <code>sys reboot|bootloader|poweroff|restart|recovery|grapheneos|tvboot</code>, <code>time YYYYMMDDHHMM</code>, <code>dpfloor next</code>.</p></div>
+    <div class="n key" id="C8"><s>C8 · <i class="part">partly</i> · core/README.md</s><b>State file: the one way to read the core</b><p><code>/dev/rtool_state</code>: key=value, written whole by the core, read only for everyone else. build, screen, bright, volume, charging, plugged, batt_mv, batt_ma, low_mv, store_frozen. In d25f it is not written at a screen change: fixed in the repo, not on the phone.</p><p>Settings go the other way: the core is the only writer of <code>settings.txt</code>; home reads it and sends <code>set KEY V</code>.</p></div>
+  </div>
+  <div class="cell" style="grid-column:6;grid-row:3">
+    <div class="two">
+      <div class="n" id="P1"><s>P1 · sys-hub, built by sys-core · <i class="ok">works</i></s><b>hubd: the volume card and the Global Popup</b><p><code>/store/rt/hub/hubd</code>. Volume keys go to hubd. The core tells it keys, <code>screen on|off</code> and which program is in front; it asks the core <code>bright raw N</code>, <code>sleep</code>, <code>start music</code>, <code>home</code>, <code>switch NAME</code>. It freezes the front program, draws its card over it, and continues it at close. 3 hubd ends in 60 s = no hubd until START HOME or RESTART; without hubd the core steps the brightness.</p></div>
+      <div class="n" id="P5"><s>P5 · sys-home · <i class="part">partly</i> · contracts/switch.md</s><b>SWITCH: the Feature-Switch app</b><p>A C1 program, <code>app_switch.c</code>. It is only a screen over the switch engine: it reads <code>swctl list</code> and flips. The owner's rule: at most 20 items in a group, each group can be switched off.</p></div>
+    </div>
+  </div>
+  <div class="cell" style="grid-column:8;grid-row:3;gap:90px">
+    <div class="n key" id="H2"><s>H2 · sys-hub · <i class="ok">works</i> · contracts/hub-channel.md</s><b>Hub channel: one way for every system and every OS to ask</b><p>A caller opens one Unix socket, writes ONE line of words, reads text lines until the hub closes; the last line is <code>rc=N</code>. Path in every OS: <code>/run/rtool/hub.sock</code>, which is the host's <code>/dev/rtool_run/hub.sock</code>. Server <code>hostctld</code> with <code>handler.sh</code>, client <code>hub WORDS</code>, from the laptop <code>hub/rhub</code>.</p><p><code>ping</code>, <code>mode</code>, <code>docker</code>, <code>svc</code>, <code>switch</code>, <code>dpfloor</code>, <code>launch</code>, <code>kernel</code>, <code>state</code>, <code>charge</code>, <code>bright</code>, <code>volume</code>, <code>set</code>, <code>app</code>, <code>screen off</code>, <code>sleep now</code>, <code>ball</code>, <code>watch</code>, <code>keep</code>. Anything else answers <code>bad request</code> and <code>rc=2</code>.</p><p class="off">Off-switch: stop <code>hostctld</code> (<code>/dev/rtool_hostctl.pid</code>); the core runs on. Costs: no CONTROLS, SWITCH, ball menu, DEB tool requests, launch family.</p></div>
+    <div class="two" style="gap:26px 300px;align-items:stretch">
+      <div class="n" id="H3"><s>H3 · sys-hub · <i class="ok">works</i></s><b><code>np_req.sh</code>: a queue in front of one slot</b><p>The core has no socket and ONE request slot. This helper waits for an empty slot, puts the line in, and waits until the core took it, so a caller gets a real answer.</p></div>
+      <div class="n key" id="H4"><s>H4 · sys-hub · <i class="ok">works</i> · contracts/switch.md</s><b>Switch engine <code>swctl</code></b><p>A system offers a switch by putting one small script into <code>/store/rt/switch.d/GROUP/NAME</code> (<code>on</code>, <code>off</code>, <code>status</code>). It never changes the hub or the app. 29 switches in 5 groups: Network, Performance, Sound, System, Web. Also <code>all-off</code>, core only, a reboot switch, and a try that sets the old value back unless kept.</p></div>
+    </div>
+    <div class="n" id="H5"><s>H5 · sys-hub · <i class="ok">works</i></s><b>RULES engine</b><p>The service <code>rules</code> (<code>awake=never</code>) with 2 example rules, both OFF. RULES with the screen off: <i class="miss">missing</i>, parked until an awake mode <code>awake=sleep</code> exists.</p></div>
+  </div>
+  <div class="cell" style="grid-column:12;grid-row:3">
+    <div class="n out" id="X1"><s>X1 · THE OWNER'S LAPTOP</s><b>Laptop</b><p>SSH with a key to <code>rtool.local</code>; the channel client <code>hub/rhub</code>; Syncthing pair; adb over the cable. Every build happens here. Without the services <code>wifi</code>, <code>dhcp</code>, <code>sshd</code> there is no way in but the USB cable.</p></div>
+  </div>
+
+  <!-- ROW 4: network, web, sound, files -->
+  <div class="cell" style="grid-column:4;grid-row:4">
+    <div class="n key" id="C3"><s>C3 · <i class="ok">works</i> · contracts/service.md</s><b>Services supervisor</b><p>Autostart right after <code>/store</code> is mounted. Each service is forked into its own session, its output goes to its <code>log</code>, and after its end the core kills what is left of its group. A service must stay in the foreground. At most 32 services. A crashed core child is started again; a restart in one boot keeps charging and deep sleep.</p></div>
+  </div>
+  <div class="cell" style="grid-column:6;grid-row:4">
+    <div class="n key" id="S0"><s>S0 · sys-services · contracts/service.md, STATE.md</s><b>A service = <code>run</code> + <code>NAME.conf</code></b><p><code>/store/rt/services/NAME/run</code> and three keys: <code>autostart=0|1</code>, <code>awake=never|plugged|always</code>, <code>with=OTHER</code>. On the phone (STATE.md of 2026-11-27 11:33 IST, build d25d): 19 services, 16 running, 11 running with <code>awake=always</code>: those keep the phone out of deep sleep.</p><p class="off">Off-switch: per service, its switch or <code>stop NAME</code>; all: <code>alloff</code>.</p></div>
+    
+      <div class="n" id="S1"><s>S1 · sys-services · GROUP Network</s><b>Network services</b><p><code>wifi</code> (bcmdhd4398, wpa_supplicant) <i class="ok">works</i>; the radio goes off when it stops. <code>dhcp</code> (udhcpc and a route watcher) <i class="ok">works</i>. <code>sshd</code> (key only, with a hang watchdog) <i class="ok">works</i>. <code>mdns</code> (<code>rtool.local</code>) <i class="ok">works</i>. <code>sync</code> (Syncthing, LAN only) <i class="ok">works</i>.</p></div>
+      <div class="n" id="S3"><s>S3 · sys-web · GROUP Web</s><b>Web services</b><p><code>caddy</code> (Caddy 2.11.9 on :80), <code>pyapp</code> (FastAPI), <code>nextapp</code> (Next.js), <code>djapp</code> (Django at <code>/dj/</code>), <code>tunnel</code> (HTTP/2, 4 links): all <i class="ok">works</i>. Switch <code>web/way_in</code>: tunnel or ipv6; ipv6 is <i class="miss">missing</i>, the router drops inbound IPv6.</p><p class="off">Off-switch: group Web. The public sites go down, nothing else depends on them.</p></div>
+      <div class="n" id="S2"><s>S2 · sys-services · GROUP Sound</s><b>Sound services</b><p><code>audio</code> (PulseAudio, speaker EQ, idles after 5 s) <i class="ok">works</i>. <code>music</code> (mpv with a socket) <i class="ok">works</i>. <code>bluetooth</code> <i class="miss">parked</i>: off by default, the chip is blocked at boot.</p></div>
+      <div class="n" id="S5"><s>S5 · sys-services · <i class="part">partly</i> · contracts/wifi-ctl.md</s><b>Joining Wi-Fi from the home</b><p>The program <code>wifi/ctl</code> scans (14-19 networks in 4-6 s) and joins; the WI-FI app is its screen. A join was not tried on the phone yet.</p></div>
+  </div>
+  <div class="cell" style="grid-column:8;grid-row:4">
+    <div class="n key" id="H10"><s>H10 · sys-services · <i class="part">partly</i> · contracts/run-rtool.md</s><b><code>/run/rtool</code>: sound and network for every OS</b><p>The host folder <code>/dev/rtool_run</code>, bound at <code>/run/rtool</code> in every slot. Inside: the PulseAudio socket, <code>resolv.conf</code>, <code>net</code> (one line: up or down), the music socket, the hub socket. A slot never starts a DHCP client and never opens the sound card. No folder = no sound and no DNS; the OS still runs.</p></div>
+    <div class="n" id="H11"><s>H11 · sys-services · <i class="ok">works</i> · contracts/shared-folder.md</s><b>Shared folder</b><p><code>/store/rt/shared</code>, mode 1777, seen at <code>/shared</code> in Debian 13 and in every OS slot. Syncthing syncs it with the laptop, LAN only. Switches <code>net/sync_with</code> (none, laptop) and <code>net/sync_size</code> (small, all).</p></div>
+  </div>
+  <div class="cell" style="grid-column:10;grid-row:4">
+    <div class="n key" id="O1"><s>O1 · sys-services · <i class="ok">works</i> · services/README.md</s><b>Debian 13 chroot: the services' home</b><p><code>/store/debian</code> (trixie arm64). The programs behind the services live here: wpa_supplicant, PulseAudio, mpv, Syncthing, Caddy and the web apps. The owner: "Keep Debian 13 as it is, make Debian 14 separate without making it slower."</p></div>
+    <div class="n" id="O2"><s>O2 · sys-web · <i class="ok">works</i> · web/README.md</s><b>Web stack and deploy</b><p>In the chroot: <code>/etc/caddy/</code>, <code>/srv/apps/NAME</code>, <code>/srv/www</code>, <code>/srv/git/web.git</code>. Deploy by <code>git push</code>: validate Caddy, restart changed apps, check routes, go back on failure. LAN-only routes answer 403 through Cloudflare. The code is its own repo, <code>../rtool-web</code>.</p></div>
+  </div>
+  <div class="cell" style="grid-column:12;grid-row:4">
+    <div class="n out" id="X2"><s>X2</s><b>Wi-Fi router and LAN</b><p>The phone joins as <code>wlan0</code>. In suspend the firmware filter lets no broadcast or multicast wake it: 103 unicast wakes in 35 min, 6 of 6 laptop requests answered.</p></div>
+    <div class="n out" id="X3"><s>X3</s><b>Internet, through Cloudflare</b><p>The public way in is the tunnel: HTTP/2, 4 links, idle radio 86 -> 36 mW. The other way, the public IPv6 address behind Cloudflare's proxy, waits for the router.</p></div>
+    <div class="n out" id="X5"><s>X5</s><b>Speakers and USB DAC</b><p>Calibrated speakers in both boot modes. The USB DAC only in a TV boot.</p></div>
+  </div>
+
+  <!-- ROW 5: power, heat, host duties -->
+  <div class="cell" style="grid-column:4;grid-row:5">
+    <div class="n key" id="C4"><s>C4 · contracts/split-programs.md, core/README.md</s><b>Screen off, sleep, wake</b><p>Screen off = SIGSTOP to hubd, the app and home. Deep sleep in a recovery boot <i class="ok">works</i>. The awake rule: the phone suspends only when no running service says <code>awake=always</code>: 0 suspends with 13 such services, by design (the d25a phone test, 2026-11-26). Around each suspend the core calls <code>NAME/suspend pre</code> and <code>post</code>; home's alarms wake it. <code>keep N</code> = no suspend for N minutes.</p></div>
+    <div class="two">
+      <div class="n key" id="C5"><s>C5 · <i class="ok">works</i></s><b>Charge limit by voltage</b><p>Charging off at 4.10 V, on again below 3.90 V. A 3.90 -> 4.10 V charge takes about 20 min. Low-voltage cut <i class="part">partly</i>: host test PASS, not seen on the phone.</p></div>
+      <div class="n" id="C6"><s>C6 · <i class="part">partly</i></s><b>Heat cut</b><p>Skin throttle from 39 C, power off at skin 55 C or battery 60 C. In d25f also: charging off at battery 45 C or charge_therm / usb_pwr_therm 55 C; those lines were not seen on the phone yet. The owner: "I never cared about skin temps, I only want safe temp to prevent permanent damage to components like SOC, battery, charging IC, etc".</p></div>
+    </div>
+    <div class="n" id="C9"><s>C9 · <i class="ok">works</i> · plan-background.md</s><b>Core only mode</b><p>One top switch, the marker <code>/store/rt/switch.d/.core</code>: while it exists no service starts at boot and no OS runs. It survives a reboot. The owner: "no network, no background services". Standby is measured in this mode.</p></div>
+  </div>
+  <div class="cell" style="grid-column:6;grid-row:5">
+    <div class="n" id="S4"><s>S4 · sys-hub, sys-os, sys-services · GROUP System</s><b>System services</b><p><code>kbind</code>: the boot service. <code>rules</code>: the RULES engine. <code>zram</code>, <code>mfc_fw</code>, <code>heartbeat</code>, <code>docker</code>, <code>dockervm</code>. Cost of each service awake, screen off: none above the noise, about 5 mW; the awake floor itself is about 360 mW.</p></div>
+  </div>
+  <div class="cell" style="grid-column:8;grid-row:5;gap:90px">
+    <div class="n key" id="H1"><s>H1 · sys-os · os/boot.sh</s><b><code>boot.sh</code>: the host comes up</b><p><code>/store/rt/os/boot.sh</code> is what the service <code>kbind</code> runs. In this order: <code>kbind.sh start wifi</code> binds the signed Wi-Fi/BT modules and asks the core to start <code>wifi</code>; the last crash log is copied from pstore to <code>/store/rt/os/crash/</code> and <code>crashwatch.sh</code> starts; <code>hostctld</code> starts in the background through <code>start.sh</code>; <code>husky-tune</code> applies the kept tuning; the last line <code>exec</code>s the heat governor, which stays the foreground of the service.</p><p class="off">Off-switch: stop the service <code>kbind</code>. The heat governor stops (safe caps); <code>hostctld</code> runs on.</p></div>
+    <div class="two">
+      <div class="n" id="H6"><s>H6 · sys-os · <i class="ok">works</i></s><b>Modes</b><p><code>husky-mode perf|balanced|battery</code>. <code>balanced</code>: big core up to 2556 MHz, mid 1836, GPU 723 MHz, governor at 72 C. <code>perf</code>: no caps, governor at 80 C. Heat safety is the same in every mode.</p></div>
+      <div class="n" id="H7"><s>H7 · sys-os · <i class="ok">works</i> · shared/hardware-rules.md</s><b>Heat governor</b><p><code>husky-thermal</code>. The core protects the skin only, which is too slow for the chip: at full speed zone BIG went 57 -> 96 C in 2 s. So the governor (72 C / 80 C) runs in the modes.</p></div>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:12;grid-row:5">
+    <div class="n out" id="X6"><s>X6 · sys-power · power/README.md</s><b>The power lab</b><p>It only measures: it reads the core's state file (C8), the core's power log and the rails. The role that owns the code fixes what it finds. Awake floor about 360 mW; standby after ALL OFF 29.4 mA median with the cable in. Not measured yet: the standby hour unplugged, core only.</p></div>
+  </div>
+
+  <!-- edges: start chain -->
+  <fc-arrow class="e-start" from="F1" to="F2" sides="b-t" label="loads"></fc-arrow>
+  <fc-arrow class="e-start" from="F2" to="F3" sides="b-t" label="runs the ramdisk of"></fc-arrow>
+  <fc-arrow class="e-start" from="F3" to="F4" sides="b-t" label="init starts"></fc-arrow>
+  <fc-arrow class="e-start" from="F4" to="C0" label="forks, restarts"></fc-arrow>
+  <fc-arrow class="e-start" from="C2" to="P2" label="starts, talks to"></fc-arrow>
+  <fc-arrow class="e-start" from="C2" to="P1" label="starts, talks to"></fc-arrow>
+  <fc-arrow class="e-start" from="C2" to="P3" label="starts on app NAME"></fc-arrow>
+  <fc-arrow class="e-start" from="C3" to="S0" label="starts each run"></fc-arrow>
+  <fc-arrow class="e-start" from="S4" to="H1" label="kbind runs"></fc-arrow>
+  <fc-arrow class="e-start" from="H1" to="H2" label="starts hostctld" cross="ok"></fc-arrow>
+  <fc-arrow class="e-start" from="H1" to="H7" sides="b-t" label="execs, last line"></fc-arrow>
+  <fc-arrow class="e-ask" from="H1" to="C7" label="asks: start wifi" cross="ok"></fc-arrow>
+  <fc-arrow class="e-ask" from="H9" to="O3" label="launch ... deb" cross="ok"></fc-arrow>
+  <fc-arrow class="e-start" from="P3" to="O3" label="the DEB tile enters the slot" cross="ok"></fc-arrow>
+  <fc-arrow class="e-start" from="O3" to="O5" label="holds"></fc-arrow>
+  <!-- asks -->
+  <fc-arrow class="e-ask" from="P2" to="C7" label="asks: app, set, alarm" cross="ok"></fc-arrow>
+  <fc-arrow class="e-ask" from="P1" to="C7" label="asks"></fc-arrow>
+  <fc-arrow class="e-ask" from="H2" to="H3" sides="b-t" label="svc, sleep, ball"></fc-arrow>
+  <fc-arrow class="e-ask" from="H2" to="H4" sides="b-t" label="switch ..."></fc-arrow>
+  <fc-arrow class="e-ask" from="H4" to="H3" sides="l-r" label="service switches"></fc-arrow>
+  <fc-arrow class="e-ask" from="H3" to="C7" label="one line at a time" cross="ok"></fc-arrow>
+  <fc-arrow class="e-ask" from="P5" to="H4" label="lists and flips" cross="ok"></fc-arrow>
+  <fc-arrow class="e-ask" from="H2" to="H9" sides="t-b" label="launch, ball menu"></fc-arrow>
+  <fc-arrow class="e-ask" from="H9" to="O5" label="launch start waydroid" cross="ok"></fc-arrow>
+  <fc-arrow class="e-ask" from="H2" to="H6" label="mode ..." cross="ok"></fc-arrow>
+  <fc-arrow class="e-ask" from="O3" to="H2" label="hub WORDS from inside a slot" cross="ok"></fc-arrow>
+  <fc-arrow class="e-ask" from="X1" to="H2" label="hub/rhub" cross="ok"></fc-arrow>
+  <fc-arrow class="e-guard" from="C7" to="F6" label="sys grapheneos: guard first" cross="ok"></fc-arrow>
+  <fc-arrow class="e-guard" from="F6" to="F2" sides="l-l" label="swaps k4 for k0: writes partitions"></fc-arrow>
+  <fc-arrow class="e-guard" from="S0" to="C4" label="awake=always blocks suspend" cross="ok"></fc-arrow>
+  <!-- reads -->
+  <fc-arrow class="e-read" from="P2" to="C8" label="reads" cross="ok" dash="2"></fc-arrow>
+  <fc-arrow class="e-read" from="H2" to="C8" label="state, charge read" cross="ok" dash="2"></fc-arrow>
+  <!-- gives -->
+  <fc-arrow class="e-give" from="S0" to="O1" label="most run their program in" cross="ok"></fc-arrow>
+  <fc-arrow class="e-give" from="S1" to="H10" label="dhcp writes DNS and net"></fc-arrow>
+  <fc-arrow class="e-give" from="S2" to="H10" label="audio, music: sockets"></fc-arrow>
+  <fc-arrow class="e-give" from="H10" to="O3" label="sound, DNS, hub socket" cross="ok"></fc-arrow>
+  <fc-arrow class="e-give" from="H11" to="O3" label="/shared" cross="ok"></fc-arrow>
+  <fc-arrow class="e-give" from="S3" to="O2" label="are these programs" cross="ok"></fc-arrow>
+  <fc-arrow class="e-give" from="O3" to="X4" label="4K60 picture"></fc-arrow>
+  <!-- network -->
+  <fc-arrow class="e-net" from="X2" to="O1" label="wlan0: SSH, sync, LAN pages" dash="1"></fc-arrow>
+  <fc-arrow class="e-net" from="X3" to="O2" label="public requests by the tunnel" dash="1"></fc-arrow>
+  <fc-arrow class="e-net" from="O1" to="X5" label="PulseAudio and mpv play" dash="1"></fc-arrow>
+</section>
+
+<section class="rule" style="display:flex;flex-direction:column;gap:24px">
+  <p class="big">Six walks</p>
+  <p class="bigq">Follow the arrows. Each arrow in a walk is on the chart above.</p>
+  <div class="walks">
+    <div class="w"><s>WALK 1</s><b>Power on to the home screen</b><p data-fc-walk>F1 → F2 → F3 → F4 → C0, then C2 → P2</p><p>The bootloader loads the own kernel; init runs rTool in place of the stock recovery; the supervisor forks the core; the core mounts the store, takes the display and starts home and hubd from it.</p></div>
+    <div class="w"><s>WALK 2</s><b>Tap the DEB tile</b><p data-fc-walk>P2 → C7, then C2 → P3 → O3</p><p>Home owns no hardware, so it sends the line <code>app NAME</code>. The core starts the tile's program and stops home while it runs. The tile has a <code>drm</code> file, so it gets the whole display and enters the Debian 14 slot.</p></div>
+    <div class="w"><s>WALK 3</s><b>Switch Wi-Fi off in the SWITCH app</b><p data-fc-walk>P5 → H4 → H3 → C7, then C3 → S0</p><p>The app flips a switch file. The switch asks the core to stop the service through the queue, because the core has one slot. The core stops the service; the radio goes off with it.</p></div>
+    <div class="w"><s>WALK 4</s><b>A page request from the internet</b><p data-fc-walk>X3 → O2</p><p>It comes in over the 4 links that the service <code>tunnel</code> (<u>S3</u>) keeps open. Caddy in the Debian 13 chroot routes it to FastAPI, Next.js or Django. LAN-only routes answer 403.</p></div>
+    <div class="w"><s>WALK 5</s><b>The desktop plays a sound</b><p data-fc-walk>S2 → H10 → O3</p><p>Debian 14 never opens the sound card. The service <code>audio</code> puts its socket into <code>/run/rtool</code>, and the slot's programs connect to it. With the services off the OS runs silent and offline.</p></div>
+    <div class="w"><s>WALK 6</s><b>Type <code>hub mode battery</code> in a desktop terminal</b><p data-fc-walk>O3 → H2 → H6</p><p>The client finds the hub socket inside the slot, sends one line, and prints the answer; its exit code is the <code>rc=N</code> of the last line. The handler runs <code>husky-mode</code> on the host.</p></div>
+  </div>
+</section>
+
+<section class="rule" style="display:flex;flex-direction:column;gap:24px">
+  <p class="big">Who owns what</p>
+  <p class="bigq">One role session per system folder; roles stay, the session or model behind a role may change. Nothing an agent needs may live only in a session or in memory.</p>
+  <div class="team">
+    <div class="n"><s>lead</s><b>The Director</b><p>Order of work, the phone plan, conflicts, questions across roles, the budget level. Since 2026-11-27 about 23:00 IST approval-only mode: every role sends a plan and starts only on the owner's APPROVED. The phone: an agent changes it only after <code>lock.sh take phone</code>; the owner comes first, <code>lock.sh claim phone owner</code> stops every take until <code>unclaim</code>.</p></div>
+    <div class="n"><s>sys-kernel · sys-android</s><b>Kernel; Android apps</b><p>Own kernel and its sets, boot chain, flashing, backup and restore. Waydroid on the GPU, GrapheneOS.</p></div>
+    <div class="n"><s>sys-core · sys-power</s><b>The core; the power lab</b><p>Boot, screen, touch, keys, sleep, charge limit, heat cut. One place and one method for every battery number: the lab measures, the role that owns the code fixes.</p></div>
+    <div class="n"><s>sys-hub · sys-home</s><b>Hub; home</b><p>hubd, switches, the hub channel, Quick Ball, the RULES engine. The home program, tiles, built-in and C1 apps, icons, UI rules.</p></div>
+    <div class="n"><s>sys-services · sys-web · sys-os</s><b>Services; web; OS</b><p>Wi-Fi, DHCP, SSH, mDNS, sound, Bluetooth, music in Debian 13. Caddy, web apps, tunnel, deploy. Modes, heat governor, <code>boot.sh</code>, the Debian 14 and Fedora slots, the desktop.</p></div>
+    <div class="n"><s>sys-docs</s><b>Docs and team tools</b><p>The doc system for agents: 279 pages, 0 FAIL at 23:48 IST. Facts live in each system's <code>facts.jsonl</code>; <code>sh tools/kb</code> finds them. Locks <code>phone</code>, <code>build</code>, <code>np</code>. <code>STATE.md</code> is generated, never typed.</p></div>
+  </div>
+  <p class="foot">Sources: 62 pages of the rTool docs frozen at commit d5dfff9 (docs_v2 system pages, contracts, shared pages, plan.md, STATE.md, the owner's requirement). Each card names the page it is taken from. State words are the docs' own on that commit; the phone may have moved on. Nothing here was read from the phone: the live numbers are those of STATE.md, generated by <code>sh tools/state.sh</code> on 2026-11-27 11:33 IST. Checked on 2026-11-28 by the rTool docs agent (sys-docs): 10 fixes, 3 missing arrows and 8 missing items, all applied.</p>
+</section>
+
+</div><script src="../../kit/fc.js"></script></body></html>

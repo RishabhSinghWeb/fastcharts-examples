@@ -1,0 +1,402 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Vijayanagara: who tells us, what is there, what it means (NCERT Class 12 History, theme 7)</title>
+<link rel="stylesheet" href="../../kit/fc.css">
+<style>
+:root{--ink:#1c1917;--mute:#57534e;--line:#d6d3d1;--paper:#fafaf7;
+  --src:#6d28d9;--src-bg:#ede9fe;--box:#1d4ed8;--box-bg:#dbeafe;--fig:#0f766e;--fig-bg:#ccfbf1;
+  --wit:#334155;--wit-bg:#e2e8f0;--ev-bg:#ffffff;--inf:#92400e;--inf-bg:#fef3c7;--sys-bg:#1c1917;--bad:#b91c1c;--bad-bg:#fee2e2}
+body{background:var(--paper);color:var(--ink);font-size:20px;line-height:1.36}
+.chart{width:5830px;padding:80px 90px 100px;display:flex;flex-direction:column;gap:70px}
+h1{font-size:150px;line-height:1.02}
+.lede{font-size:40px;line-height:1.25;color:var(--mute);margin-top:14px;max-width:4300px}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:34px}
+.how div{border-radius:16px;padding:14px 20px;font-size:24px;line-height:1.3}
+.how b{display:block;font-size:30px}
+
+/* time strip: to scale, 16.5px a year from 1200 */
+.tl{position:relative;height:650px;--k:13.2px;margin-top:10px}
+.tl > *{position:absolute}
+.at{left:calc((var(--y) - 1190) * var(--k))}
+.dyn{top:230px;height:70px;border-radius:10px;color:#fff;padding:0 14px;display:flex;align-items:center;font-size:24px;font-weight:700;width:calc((var(--b) - var(--y)) * var(--k) - 5px)}
+.tk{top:306px;font-size:20px;color:var(--mute);width:90px;margin-left:-45px;text-align:center}
+.stem{width:3px;background:var(--ink);top:var(--t);height:calc(230px - var(--t))}
+.e{top:var(--t);width:290px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:6px 11px 8px;font-size:17px;line-height:1.25}
+.e b{display:block;font-size:24px;line-height:1.1}
+.stem2{width:3px;background:var(--wit);top:300px;height:calc(var(--t) - 300px)}
+.o{top:var(--t);width:290px;background:var(--wit-bg);border-radius:10px;padding:6px 11px 8px;font-size:17px;line-height:1.25}
+.o b{display:block;font-size:24px;line-height:1.1;color:var(--wit)}
+.tlab{left:0;font-size:24px;font-weight:700;width:560px;line-height:1.2}
+.disc{display:flex;gap:44px;align-items:stretch}
+.disc div{flex:1;background:#fff;border:2px solid var(--wit);border-radius:14px;padding:10px 14px 12px;font-size:17px;line-height:1.28}
+.disc b{display:block;font-size:30px;color:var(--wit);line-height:1.1}
+.disc2{display:grid;grid-template-columns:1500px 1500px 1500px;column-gap:300px;align-items:start;margin-top:60px}
+.band{font-size:30px;font-weight:700}
+.band span{font-weight:400;color:var(--mute);font-size:24px}
+
+/* the graph: 3 columns per theme row + one tall column on the right */
+.graph{display:grid;grid-template-columns:3830px 1120px;column-gap:520px;align-items:stretch}
+.colhead{display:grid;grid-template-columns:1080px 250px 1200px 250px 1050px 520px 1120px;align-items:end}
+.colhead div b{display:block;font-size:66px;line-height:1.05}
+.colhead div span{display:block;font-size:24px;color:var(--mute);line-height:1.25;margin-top:6px}
+.rows{display:flex;flex-direction:column;gap:56px}
+.row{border-top:6px solid var(--ink);padding-top:14px}
+.row > h2{font-size:110px;line-height:1;color:var(--ink)}
+.row > .rq{font-size:30px;color:var(--mute);margin:4px 0 26px}
+.cells{display:grid;grid-template-columns:1080px 1200px 1050px;column-gap:250px;align-items:center}
+.cell{display:flex;flex-direction:column;gap:22px}
+.sysc{display:flex;flex-direction:column;justify-content:space-between;gap:60px;border-top:6px solid var(--ink);padding-top:26px}
+.n{border-radius:14px;padding:12px 18px 15px;background:var(--ev-bg);border:2px solid var(--line)}
+.n s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute);line-height:1.25}
+.n b{display:block;font-size:26px;line-height:1.16;margin:1px 0 5px}
+.n p{font-size:20px;line-height:1.36}
+.n p + p{margin-top:6px}
+.key{border:5px solid var(--ink)} .key b{font-size:30px}
+.src{background:var(--src-bg);border-color:var(--src)} .src s{color:var(--src)}
+.box{background:var(--box-bg);border-color:var(--box)} .box s{color:var(--box)}
+.fig{background:var(--fig-bg);border-color:var(--fig)} .fig s{color:var(--fig)}
+.wit{background:var(--wit-bg);border-color:var(--wit)} .wit s{color:var(--wit)}
+.inf{background:var(--inf-bg);border-color:var(--inf)} .inf s{color:var(--inf)}
+.sys{background:var(--sys-bg);border-color:var(--sys-bg);color:#fafaf9} .sys s{color:#fdba74} .sys b{font-size:30px}
+.lim{background:var(--bad-bg);border-color:var(--bad)} .lim s{color:var(--bad)}
+fc-arrow{--fc-width:3.5;color:#64748b}
+fc-arrow.so{color:#b45309} fc-arrow.sy{color:var(--ink)} fc-arrow.th{color:var(--ink);--fc-width:7} fc-arrow.bad{color:var(--bad);--fc-width:5} fc-arrow.d{color:var(--wit);--fc-width:5}
+.fc-label{font-size:17px;font-weight:700;line-height:1.15;color:#475569;max-width:230px}
+.fc-label.so{color:#b45309} .fc-label.sy,.fc-label.th{color:var(--ink)} .fc-label.bad{color:var(--bad)}
+
+/* figures: the NCERT figures by number, page and caption, grouped like the rows of the graph */
+.pics{display:flex;flex-wrap:wrap;gap:46px 60px;align-items:flex-start}
+.pg{display:flex;flex-direction:column;gap:12px}
+.pg > h3{font-size:40px;line-height:1.1}
+.pg > h3 span{font-size:24px;font-weight:400;color:var(--mute)}
+.pg > div{display:flex;gap:20px;align-items:flex-start}
+.pc{width:400px;background:var(--fig-bg);border:2px solid var(--fig);border-radius:14px;padding:10px 12px 12px}
+.pc s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--fig);line-height:1.25}
+.pc b{display:block;font-size:24px;line-height:1.16;margin:1px 0 4px}
+.pc p{font-size:17px;line-height:1.3}
+.pc p + p{margin-top:4px}
+.pc u{text-decoration:none;font-weight:700;color:var(--inf)}
+.pc.asked{border:5px solid var(--ink)}
+.pc.asked s{color:var(--bad)}
+
+/* exam */
+.qs{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.q{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 20px 16px}
+.q s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute)}
+.q b{display:block;font-size:26px;line-height:1.2;margin:2px 0 8px}
+.q p{font-size:20px;line-height:1.36}
+.q u{text-decoration:none;font-weight:700;color:var(--inf)}
+.foot{font-size:17px;color:var(--mute)}
+</style></head>
+<body><div class="chart">
+
+<header>
+  <h1>Vijayanagara: how we know, and what it means</h1>
+  <p class="lede">NCERT Class 12 History, theme 7, "An Imperial Capital". The chapter is one long chain of reasoning: someone reports or a ruin survives, historians read it, and a picture of how the empire worked appears. Read every row left to right and you have the answer the examiner wants.</p>
+  <div class="how">
+    <div style="background:var(--src-bg)"><b style="color:var(--src)">Purple = an NCERT Source box, as in the book</b>The 4-mark source question is set from these. Know who is speaking.</div>
+    <div style="background:var(--box-bg)"><b style="color:var(--box)">Blue = another NCERT box, as in the book</b>Side boxes and definitions: favourite 1-mark facts.</div>
+    <div style="background:var(--fig-bg)"><b style="color:var(--fig)">Teal = NCERT figures</b>Picture questions: the Fig. numbers, pages and captions to look up in the book.</div>
+    <div style="background:var(--inf-bg)"><b style="color:var(--inf)">Yellow = what historians infer</b>The sentence that earns the mark after you state the fact.</div>
+  </div>
+</header>
+
+<section>
+  <p class="band">THE DATES, TO SCALE <span>· above the bar: Vijayanagara · below the bar: its neighbours (NCERT Timeline 1) · bar: the four dynasties</span></p>
+  <div class="tl" id="tl"></div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:22px">
+  <p class="band">HOW THE RUINS BECAME A SOURCE <span>· NCERT Timeline 2 and section 6 · each step added a kind of evidence used in the rows below</span></p>
+  <div class="disc">
+    <div id="d1"><b>1565 to 1700s</b>Sacked, then deserted, the city falls into ruin. People of the Krishna-Tungabhadra doab remember it as Hampi, from the mother goddess Pampadevi.</div>
+    <div id="d2"><b>1800</b>Colonel Colin Mackenzie, East India Company engineer, makes the first survey map. His informants: priests of the Virupaksha temple and the Pampadevi shrine.</div>
+    <div id="d3"><b>1836</b>Epigraphists begin collecting several dozen inscriptions from the temples of Hampi.</div>
+    <div id="d4"><b>1856</b>Alexander Greenlaw takes the first detailed photographs of the remains.</div>
+    <div id="d5"><b>1876</b>J.F. Fleet begins documenting the inscriptions on the temple walls.</div>
+    <div id="d6"><b>1902</b>Conservation begins under John Marshall. Later the ASI and the Karnataka department preserve the site.</div>
+    <div id="d7"><b>1976 to 1986</b>1976: site of national importance. Early 1980s: a survey lasting nearly twenty years maps it in 25 lettered squares. 1986: UNESCO World Heritage site.</div>
+  </div>
+  <div class="disc2">
+    <div class="n src" id="s1"><s>SOURCE 1 · P. 171</s><b>Colin Mackenzie</b><p>Born 1754; engineer, surveyor and cartographer; first Surveyor General of India from 1815 till his death in 1821. He collected local histories and surveyed historic sites "in order to better understand India's past and make governance of the colony easier". He wrote that the South "struggled long under the miseries of bad management" before it "came under the benign influence of the British government".</p></div>
+    <div class="n fig" id="f72"><s>PICTURE · FIG. 7.2</s><b>Mackenzie and his assistants</b><p>A copy by an unknown artist of an oil painting by the portrait painter Thomas Hickey, c. 1825, in the collection of the Royal Asiatic Society. On Mackenzie's left his peon Kistnaji holds a telescope; on his right are his Brahmana assistants, a Jaina pandit and, behind him, the Telugu Brahmana Cauvellery Ventak Letchmiah. NCERT asks: how has the artist portrayed Mackenzie and his indigenous informers?</p></div>
+    <div class="n inf" id="m1"><s>SO</s><b>The first survey was made in order to rule</b><p>Mackenzie believed the Company could gain "much useful information on many of these institutions, laws and customs whose influence still prevails". Read his account, and the painting, as the view of a colonial official who depended on Indian informants.</p></div>
+  </div>
+  <fc-arrow class="d" from="d2" to="s1" sides="b-t" label="in his own words"></fc-arrow>
+  <fc-arrow from="f72" to="s1" sides="l-r"></fc-arrow>
+  <fc-arrow class="so" from="s1" to="m1" sides="b-b"></fc-arrow>
+  <fc-arrow class="d" from="d1" to="d2"></fc-arrow><fc-arrow class="d" from="d2" to="d3"></fc-arrow><fc-arrow class="d" from="d3" to="d4"></fc-arrow>
+  <fc-arrow class="d" from="d4" to="d5"></fc-arrow><fc-arrow class="d" from="d5" to="d6"></fc-arrow><fc-arrow class="d" from="d6" to="d7"></fc-arrow>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:30px">
+<p class="band" data-fc-legend>READ THE ARROWS <span>· grey: this source reports that fact · orange: that fact leads historians to this inference · black: the inference explains a step of the political story · thick black: one step of the story causes the next · red dashed: the weak point</span></p>
+<div class="colhead">
+  <div><b>1 · Who tells us</b><span>A traveller's words, an inscription, a ruin, a picture in the book</span></div><i></i>
+  <div><b>2 · What is there</b><span>The fact you can state. Codes like W2 are used in the answers at the bottom</span></div><i></i>
+  <div><b>3 · What it means</b><span>The historian's inference: why the fact matters</span></div><i></i>
+  <div><b>4 · How the empire worked, and fell</b><span>The political story, top to bottom. The rows feed into it</span></div>
+</div>
+<div class="graph">
+<div class="rows">
+
+<div class="row"><h2>Water</h2><p class="rq">How did a capital in one of the driest parts of the peninsula get its water?</p>
+ <div class="cells">
+  <div class="cell">
+   <div class="n src" id="s4"><s>SOURCE 4 · DOMINGO PAES, 16TH CENTURY</s><b>How tanks were built</b><p>"The king made a tank … at the mouth of two hills so that all the water which comes from either one side or the other collects there." Water also came by pipes "from more than three leagues" (about 15 km). "There must have been fifteen or twenty thousand men, looking like ants."</p></div>
+   <div class="n fig" id="wf"><s>THE RUINS · FIG. 7.5</s><b>Canal, tank and aqueduct still stand</b><p>Fig. 7.5 shows an aqueduct leading into the royal centre.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n" id="W1"><s>W1</s><b>A natural basin in an arid zone</b><p>The Tungabhadra flows north-east. Granite hills form a girdle round the city and streams run down from them to the river. This is one of the most arid zones of the peninsula.</p></div>
+   <div class="n" id="W2"><s>W2</s><b>Kamalapuram tank</b><p>Embankments across the streams made reservoirs. The most important, built in the early 15th century, watered nearby fields and sent water by a channel to the royal centre.</p></div>
+   <div class="n" id="W3"><s>W3</s><b>Hiriya canal</b><p>Drew water from a dam across the Tungabhadra and irrigated the valley between the sacred centre and the urban core. Apparently built by the Sangama kings.</p></div>
+   <div class="n" id="W4"><s>W4</s><b>Krishnadeva Raya's tank</b><p>To make it "the said king broke down a hill". Three carved pillars joined pipes that watered gardens and rice fields.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n inf" id="Wm1"><s>SO</s><b>Rain had to be stored and led to the city</b><p>Because this is so dry a zone, "elaborate arrangements had to be made to store rainwater and conduct it to the city".</p></div>
+   <div class="n inf" id="Wm2"><s>SO · OUR INFERENCE</s><b>Waterworks measure the king's resources</b><p>Breaking a hill with thousands of workers needs a state that commands labour and wealth on a huge scale.</p></div>
+  </div>
+ </div>
+</div>
+
+<div class="row"><h2>Walls and roads</h2><p class="rq">Why did seven lines of walls go round fields and forests, not just houses?</p>
+ <div class="cells">
+  <div class="cell">
+   <div class="n wit" id="fr"><s>ABDUR RAZZAQ · AMBASSADOR SENT BY THE RULER OF PERSIA TO CALICUT, 15TH CENTURY</s><b>Seven lines of forts</b><p>"Between the first, second and the third walls there are cultivated fields, gardens and houses."</p></div>
+   <div class="n wit" id="fp"><s>DOMINGO PAES · PORTUGAL, 16TH CENTURY</s><b>A great distance inside the first circuit</b><p>"… in which are fields in which they sow rice and have many gardens and much water, in which water comes from two lakes."</p></div>
+   <div class="n fig" id="ff"><s>ARCHAEOLOGISTS · FIG. 7.1, 7.6, 7.8</s><b>The walls, a gateway, a pavement</b><p>Surveys corroborate both travellers. Roads are traced through gateways and from finds of pavements.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n key" id="F1"><s>F1 · THE LINE TO REMEMBER</s><b>Seven lines of fortification</b><p>Abdur Razzaq "mentioned seven lines of forts". They encircled not only the city but also its agricultural hinterland and forests. The outermost wall linked the hills surrounding the city.</p></div>
+   <div class="n" id="F2"><s>F2</s><b>Fields inside the walls</b><p>Rice fields, gardens and water between the circuits. Archaeologists also found a farmed tract between the sacred centre and the urban core, fed by canals from the Tungabhadra.</p></div>
+   <div class="n" id="F3"><s>F3</s><b>Built without mortar</b><p>Wedge-shaped stone blocks hold each other in place. The inside of the wall is earth packed with rubble. The masonry tapers slightly; square or rectangular bastions project outwards.</p></div>
+   <div class="n" id="F4"><s>F4</s><b>Walls within walls</b><p>A second line went round the inner core of the urban complex, a third round the royal centre, and each set of major buildings there had its own high walls.</p></div>
+   <div class="n" id="F5"><s>F5</s><b>Gates and roads</b><p>Well-guarded gates linked the city to the major roads. The gateway has an arch, and a dome over the gate. Roads wound through the valleys; the most important ran from temple gateways and were lined by bazaars.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n inf" id="Fm1"><s>SO</s><b>A city that could not be starved out</b><p>Medieval sieges aimed to starve the defenders and could last months or years. Most rulers built large granaries. Vijayanagara chose the more expensive and elaborate way: it protected the agricultural belt itself.</p></div>
+   <div class="n inf" id="Fm2"><s>SO · OUR INFERENCE</s><b>Power was layered</b><p>Each wall marks a more guarded zone: the farmland, then the town, then the king.</p></div>
+   <div class="n inf" id="Fm3"><s>SO</s><b>Indo-Islamic features on the gate</b><p>Arch and dome are typical of the architecture introduced by the Turkish Sultans. Art historians call the style Indo-Islamic: it grew through interaction with local building practices.</p></div>
+  </div>
+ </div>
+</div>
+
+<div class="row"><h2>Town and markets</h2><p class="rq">Who lived in the urban core, and what could you buy there?</p>
+ <div class="cells">
+  <div class="cell">
+   <div class="n src" id="s3"><s>SOURCE 3 · DOMINGO PAES</s><b>A sprawling city</b><p>It "cannot all be seen from any one spot": it lies between several ranges of hills. What he saw "seemed to me as large as Rome", with groves of trees, "many conduits of water" and lakes; the king had a palm-grove by his palace.</p></div>
+   <div class="n src" id="s5"><s>SOURCE 5 · DOMINGO PAES · WITH FERNAO NUNIZ</s><b>The bazaar</b><p>"A broad and beautiful street": rubies, diamonds, emeralds, pearls, cloths. Every evening a fair: horses, citrons, limes, oranges, grapes, wood. Paes: "the best-provided city in the world". Nuniz on "Bisnaga": fruit "all very cheap", and meat of every kind, even "sparrows, rats and cats and lizards".</p></div>
+   <div class="n wit" id="ub"><s>DUARTE BARBOSA · PORTUGAL, 16TH CENTURY</s><b>The houses of the people</b><p>"… are thatched, but nonetheless well built and arranged according to occupations, in long streets with many open places."</p></div>
+   <div class="n fig" id="uf"><s>FIELD SURVEYS · FIG. 7.9, 7.10</s><b>Porcelain shards and a mosque</b><p>Fig. 7.9: shards of Chinese porcelain. Fig. 7.10: a mosque in Vijayanagara.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n" id="U1"><s>U1</s><b>Gardens and water inside the city</b><p>Not a compact town: groves, conduits and lakes lay within it.</p></div>
+   <div class="n" id="U2"><s>U2</s><b>Luxuries and cheap food side by side</b><p>Precious stones and cloth in the bazaar; rice, wheat, grains, pulses and horse-gram "cheaply and abundantly available". Bazaars are located today from pillar bases and platforms.</p></div>
+   <div class="n" id="U3"><s>U3</s><b>Ordinary houses have vanished</b><p>There is relatively little archaeological evidence of the houses of ordinary people.</p></div>
+   <div class="n" id="U4"><s>U4</s><b>Chinese porcelain in the north-east corner</b><p>Found where rich traders may have lived. This was also the Muslim residential quarter; its tombs and mosques resemble the mandapas of Hampi's temples.</p></div>
+   <div class="n" id="U5"><s>U5</s><b>Shrines and wells everywhere</b><p>The whole area was dotted with shrines and small temples. Wells, rainwater tanks and temple tanks served the town dwellers.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n inf" id="Um1"><s>SO</s><b>Trade made the state rich</b><p>Markets dealt in spices, textiles and precious stones. Trade was a status symbol for such cities, and the revenue from it "contributed significantly to the prosperity of the state".</p></div>
+   <div class="n inf" id="Um2"><s>SO</s><b>A city of many communities</b><p>The shrines point to a variety of cults, perhaps supported by different communities; Muslims had their own quarter inside the capital.</p></div>
+   <div class="n lim" id="Um3"><s>BUT · OUR INFERENCE</s><b>Ordinary people left almost no trace</b><p>What we know of them comes from outsiders' words, not from anything they built.</p></div>
+  </div>
+ </div>
+</div>
+
+<div class="row"><h2>Royal centre</h2><p class="rq">What happened in the south-west of the city, and is "royal" the right word?</p>
+ <div class="cells">
+  <div class="cell">
+   <div class="n box" id="rb"><s>NCERT BOX · PAES</s><b>A House of Victory?</b><p>His name for the audience hall and the mahanavami dibba together: "two platforms one above the other, beautifully sculpted". On top the king has "a room made of cloth" with a shrine for the idol, and a dais with "a throne of state".</p></div>
+   <div class="n wit" id="rm"><s>MACKENZIE'S MAP · BRITISH TRAVELLERS, 19TH CENTURY</s><b>Where the names come from</b><p>British travellers named the "Lotus Mahal". A map drawn by Mackenzie suggests it may have been a council chamber.</p></div>
+   <div class="n fig" id="rf"><s>PICTURES · FIG. 7.11 TO 7.18</s><b>The buildings you must recognise</b><p>7.11-7.12 mahanavami dibba and its carvings · 7.13-7.15 Lotus Mahal: elevation, arch, photograph · 7.16-7.17 "elephant stables": elevation, plan, photograph · 7.18 Hazara Rama sculpture.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n" id="R1"><s>R1</s><b>Over 60 temples, about 30 "palaces"</b><p>Palaces are large structures with no ritual function. Temples were built entirely of masonry; the superstructure of secular buildings was of perishable materials.</p></div>
+   <div class="n" id="R2"><s>R2</s><b>The "king's palace" and the audience hall</b><p>The largest enclosure, inside high double walls with a street between them, yet with no definitive evidence that the king lived there. The audience hall is a high platform with slots for wooden pillars set so close that its use is not clear.</p></div>
+   <div class="n" id="R3"><s>R3</s><b>Mahanavami dibba</b><p>A massive platform on one of the highest points of the city: base about 11,000 sq. ft, height 40 ft. It carried a wooden structure. Its base is covered with relief carvings.</p></div>
+   <div class="n" id="R4"><s>R4</s><b>The Mahanavami festival, September-October</b><p>The great ninth day of the ten-day autumn festival: Dusehra in northern India, Durga Puja in Bengal, Navaratri or Mahanavami in peninsular India. Worship of the image and of the state horse; sacrifice of buffaloes; dances, wrestling, processions of horses, elephants, chariots and soldiers. Chief nayakas and subordinate kings made ritual presentations. On the last day the king inspected his army and the nayakas' armies; the nayakas brought rich gifts and the stipulated tribute.</p></div>
+   <div class="n" id="R5"><s>R5</s><b>Lotus Mahal, "elephant stables", Hazara Rama temple</b><p>Lotus Mahal: nine towers and arches probably inspired by Indo-Islamic techniques. Hazara Rama: probably only for the king and his family; Ramayana scenes on its inner walls.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n inf" id="Rm1"><s>SO</s><b>Gods stood at the centre of power</b><p>Rulers tried to establish and legitimise their authority through association with the divinities housed in these shrines.</p></div>
+   <div class="n inf" id="Rm2"><s>SO</s><b>Ritual displayed who ruled whom</b><p>The kings "displayed their prestige, power and suzerainty". Once a year every nayaka had to appear, pay and parade his troops.</p></div>
+   <div class="n lim" id="Rm3"><s>BUT</s><b>The labels are guesses</b><p>The space round the dibba looks too small for such processions: "it remains an enigma". The Lotus Mahal was named by British travellers, and NCERT itself asks whether the "elephant stables" were stables. Write "probably".</p></div>
+  </div>
+ </div>
+</div>
+
+<div class="row"><h2>Sacred centre</h2><p class="rq">Why build the capital here, and why build so big?</p>
+ <div class="cells">
+  <div class="cell">
+   <div class="n wit" id="st"><s>LOCAL TRADITION</s><b>Hills of the Ramayana and of Pampadevi</b><p>These hills sheltered the monkey kingdom of Vali and Sugriva. Pampadevi, the local mother goddess, did penance here to marry Virupaksha, guardian deity of the kingdom and a form of Shiva. The marriage is celebrated every year to this day.</p></div>
+   <div class="n box" id="si"><s>NCERT BOX · FINDING OUT ABOUT THE CITY</s><b>Inscriptions of kings and nayakas</b><p>A large number record donations to temples and describe important events. The same box names the six travellers. 15th century: Nicolo de Conti, an Italian trader; Abdur Razzaq, ambassador of the ruler of Persia; Afanasii Nikitin, a merchant from Russia. 16th century, from Portugal: Duarte Barbosa, Domingo Paes, Fernao Nuniz.</p></div>
+   <div class="n fig" id="sf"><s>PICTURES · FIG. 7.7, 7.20 TO 7.26</s><b>Temples you must recognise</b><p>7.7 a gopuram · 7.20-7.21 Virupaksha temple: aerial view and plan · 7.22 kalyana mandapa · 7.24 chariot of the Vitthala temple · 7.26 gopuram built by the nayakas of Madurai.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n" id="S1"><s>S1</s><b>Sacred long before the empire</b><p>Jaina temples older than Vijayanagara stand among these hills. Temple building in the region goes back to the Pallavas, Chalukyas, Hoysalas and Cholas: the Cholas of Tamil Nadu had patronised the Brihadishvara temple at Thanjavur (Fig. 7.3), the Hoysalas of Karnataka the Chennakeshava temple at Belur. The rayas "built on these traditions".</p></div>
+   <div class="n" id="S2"><s>S2</s><b>Kings ruled in the god's name</b><p>They claimed to rule on behalf of Virupaksha. All royal orders were signed "Shri Virupaksha", usually in the Kannada script. Their title "Hindu Suratrana" is a Sanskritisation of the Arabic term Sultan: literally, Hindu Sultan. Royal portrait sculpture now stood in temples, and the king's temple visits were state occasions with the chief nayakas.</p></div>
+   <div class="n" id="S3"><s>S3</s><b>Raya gopurams, mandapas, corridors</b><p>Royal gateways that often dwarfed the towers of the central shrines and showed the temple from a great distance; pavilions; long pillared corridors round the shrines.</p></div>
+   <div class="n" id="S4"><s>S4</s><b>Virupaksha temple</b><p>Earliest shrine: 9th-10th century. Krishnadeva Raya built the hall in front of the main shrine to mark his accession, and the eastern gopuram. Halls served music, dance and drama before the gods, the marriages of deities, and their swings.</p></div>
+   <div class="n" id="S5"><s>S5</s><b>Vitthala temple</b><p>Vitthala is a form of Vishnu generally worshipped in Maharashtra. A unique shrine designed as a chariot. Chariot streets ran straight from the gopuram, paved with stone and lined with pavilions where merchants kept shops.</p></div>
+  </div>
+  <div class="cell">
+   <div class="n inf" id="Sm1"><s>SO</s><b>The site was chosen for its gods</b><p>It is likely that the very choice of the site was inspired by the shrines of Virupaksha and Pampadevi.</p></div>
+   <div class="n inf" id="Sm2"><s>SO</s><b>Temples won support for the king</b><p>Building, repairing and maintaining temples won "support and recognition for their power, wealth and piety". Temples were religious, social, cultural and economic centres, and centres of learning.</p></div>
+   <div class="n inf" id="Sm3"><s>SO</s><b>Size was the message</b><p>The gopurams were "a mark of imperial authority": reminders that the king could command the resources, techniques and skills to raise them.</p></div>
+   <div class="n inf" id="Sm4"><s>SO</s><b>An imperial culture from many traditions</b><p>Bringing a god worshipped in Maharashtra to Karnataka shows how the rulers "drew on different traditions to create an imperial culture".</p></div>
+  </div>
+ </div>
+</div>
+
+</div>
+
+<div class="sysc">
+  <div class="n sys" id="P1"><s>1336 · P1</s><b>Harihara and Bukka found the empire</b><p>By tradition and epigraphic evidence. Its fluctuating frontiers held peoples of different languages and religious traditions. Contemporaries called it karnataka samrajyamu.</p></div>
+  <div class="n sys" id="P2"><s>P2</s><b>Rivals who also shared ideas</b><p>On the northern frontier: the Sultans of the Deccan and the Gajapati rulers of Orissa. They competed for fertile river valleys and the wealth of overseas trade, yet borrowed building ideas from each other.</p><p>NCERT box: Gajapati = lord of elephants; the Sultans = ashvapati, lord of horses; the rayas = narapati, lord of men.</p></div>
+  <div class="n src" id="s2"><s>SOURCE 2 · KRISHNADEVA RAYA, AMUKTAMALYADA (TELUGU)</s><b>Kings and traders</b><p>"A king should improve the harbours of his country and so encourage its commerce that horses, elephants, precious gems, sandalwood, pearls … are freely imported." Keep foreign merchants attached with audience, presents and decent profits: "Then those articles will never go to your enemies."</p></div>
+  <div class="n sys" id="P3"><s>P3</s><b>War needs cavalry; cavalry needs imported horses</b><p>Horses came from Arabia and Central Asia: first through Arab traders, then also local kudirai chettis. From 1498 the Portuguese, with muskets, became players too.</p></div>
+  <div class="n sys" id="P4"><s>P4</s><b>The amara-nayaka system</b><p>Military commanders were given territories to govern by the raya. They collected taxes and dues from peasants, craftspersons and traders, kept part for themselves and for a stipulated contingent of horses and elephants, and spent some on temples and irrigation. They sent tribute every year and came to court with gifts; kings transferred them from place to place.</p><p>Probably derived from the iqta system of the Delhi Sultanate. NCERT box: amara, from Sanskrit samara, battle; like Persian amir.</p></div>
+  <div class="n sys" id="P5"><s>1509-29 · P5</s><b>Krishnadeva Raya: expansion and consolidation</b><p>Tuluva dynasty. Raichur doab acquired 1512; rulers of Orissa subdued 1514; Sultan of Bijapur severely defeated 1520. "Unparalleled peace and prosperity". Temples, gopurams, and the suburb Nagalapuram, named after his mother.</p></div>
+  <div class="n sys" id="P6"><s>AFTER 1529 · P6</s><b>Strain: rebellious nayakas</b><p>His successors were troubled by rebellious nayakas. By 1542 control at the centre had shifted to the Aravidu lineage.</p></div>
+  <div class="n sys" id="P7"><s>P7</s><b>Rama Raya plays one Sultan against another</b><p>Until then rayas and Sultans had kept each other stable: Krishnadeva Raya was "establisher of the Yavana kingdom", and the Sultan of Bijapur settled succession disputes at Vijayanagara. Rama Raya's adventurous policy made the Sultans combine.</p><p>NCERT box: Yavana is a Sanskrit word for the Greeks and other peoples who entered the subcontinent from the north west.</p></div>
+  <div class="n sys" id="P8"><s>1565 · P8</s><b>Rakshasi-Tangadi (Talikota)</b><p>Rama Raya, the chief minister, was routed by the combined armies of Bijapur, Ahmadnagar and Golconda. The city was sacked and totally abandoned within a few years. The Aravidus ruled on from Penukonda, later Chandragiri (near Tirupati).</p></div>
+  <div class="n sys" id="P9"><s>17TH CENTURY · P9</s><b>The nayakas become kings</b><p>Many established independent kingdoms, which hastened the collapse of the central imperial structure. They kept building palaces and gopurams in the Vijayanagara manner, as at Madurai.</p><p>Centres of nayaka power named by NCERT: Chandragiri, Madurai, Ikkeri, Thanjavur and Mysore.</p></div>
+  <div class="n lim" id="P10"><s>SECTION 7 · FIG. 7.31</s><b>What buildings cannot tell</b><p>What ordinary men, women and children thought of them; who drew the plans; where the masons, stonecutters and sculptors came from; their wages; who supervised; how material was moved.</p><p>NCERT box: the statue of Krishnadeva Raya at Chidambaram is "the way in which the ruler wanted to project himself". Paes saw a man "of medium height … rather fat than thin", with "signs of smallpox".</p></div>
+</div>
+</div>
+</section>
+
+<!-- who tells us -> what is there -->
+<fc-arrow from="s4" to="W4"></fc-arrow><fc-arrow from="wf" to="W2"></fc-arrow><fc-arrow from="wf" to="W3"></fc-arrow>
+<fc-arrow from="fr" to="F1"></fc-arrow><fc-arrow from="fr" to="F2"></fc-arrow><fc-arrow from="fp" to="F2"></fc-arrow><fc-arrow from="ff" to="F3"></fc-arrow><fc-arrow from="ff" to="F5"></fc-arrow>
+<fc-arrow from="s3" to="U1"></fc-arrow><fc-arrow from="s5" to="U2"></fc-arrow><fc-arrow from="ub" to="U3"></fc-arrow><fc-arrow from="uf" to="U4"></fc-arrow>
+<fc-arrow from="rb" to="R3"></fc-arrow><fc-arrow from="rm" to="R5"></fc-arrow><fc-arrow from="rf" to="R3"></fc-arrow><fc-arrow from="rf" to="R5"></fc-arrow>
+<fc-arrow from="st" to="S1"></fc-arrow><fc-arrow from="si" to="S2"></fc-arrow><fc-arrow from="si" to="S4"></fc-arrow><fc-arrow from="sf" to="S3"></fc-arrow><fc-arrow from="sf" to="S5"></fc-arrow>
+<!-- what is there -> what it means -->
+<fc-arrow class="so" from="W1" to="Wm1"></fc-arrow><fc-arrow class="so" from="W2" to="Wm1"></fc-arrow><fc-arrow class="so" from="W3" to="Wm1"></fc-arrow><fc-arrow class="so" from="W4" to="Wm2"></fc-arrow>
+<fc-arrow class="so" from="F1" to="Fm1"></fc-arrow><fc-arrow class="so" from="F2" to="Fm1"></fc-arrow><fc-arrow class="so" from="F4" to="Fm2"></fc-arrow><fc-arrow class="so" from="F5" to="Fm3"></fc-arrow>
+<fc-arrow class="so" from="U2" to="Um1"></fc-arrow><fc-arrow class="so" from="U4" to="Um1"></fc-arrow><fc-arrow class="so" from="U4" to="Um2"></fc-arrow><fc-arrow class="so" from="U5" to="Um2"></fc-arrow><fc-arrow class="so" from="U3" to="Um3"></fc-arrow>
+<fc-arrow class="so" from="R1" to="Rm1"></fc-arrow><fc-arrow class="so" from="R4" to="Rm2"></fc-arrow><fc-arrow class="so" from="R2" to="Rm3"></fc-arrow><fc-arrow class="so" from="R5" to="Rm3"></fc-arrow>
+<fc-arrow class="so" from="S1" to="Sm1"></fc-arrow><fc-arrow class="so" from="S2" to="Sm2"></fc-arrow><fc-arrow class="so" from="S4" to="Sm2"></fc-arrow><fc-arrow class="so" from="S3" to="Sm3"></fc-arrow><fc-arrow class="so" from="S5" to="Sm4"></fc-arrow>
+<fc-arrow class="so" from="R3" to="R4" sides="b-t" label="stage for"></fc-arrow>
+<!-- what it means -> the political story -->
+<fc-arrow class="sy" from="Wm2" to="P5" label="his tank"></fc-arrow>
+<fc-arrow class="sy" from="Fm3" to="P2" label="borrowed from the rivals"></fc-arrow>
+<fc-arrow class="sy" from="Um1" to="P3" label="trade brings the horses"></fc-arrow>
+<fc-arrow class="sy" from="Rm2" to="P4" label="binds the nayakas each year"></fc-arrow>
+<fc-arrow class="sy" from="Sm2" to="P1" label="makes rule legitimate"></fc-arrow>
+<fc-arrow class="sy" from="Um3" to="P10"></fc-arrow><fc-arrow class="sy" from="Rm3" to="P10"></fc-arrow>
+<!-- the story, top to bottom -->
+<fc-arrow class="th" from="P1" to="P2" sides="b-t" label="at once faces"></fc-arrow>
+<fc-arrow class="th" from="P2" to="s2" sides="b-t" label="so the king courts traders"></fc-arrow>
+<fc-arrow class="th" from="s2" to="P3" sides="b-t" label="because"></fc-arrow>
+<fc-arrow class="th" from="P3" to="P4" sides="b-t" label="horses are kept by"></fc-arrow>
+<fc-arrow class="th" from="P4" to="P5" sides="b-t" label="gives the army for"></fc-arrow>
+<fc-arrow class="th" from="P5" to="P6" sides="b-t" label="his death exposes"></fc-arrow>
+<fc-arrow class="th" from="P6" to="P7" sides="b-t" label="under the Aravidus"></fc-arrow>
+<fc-arrow class="th" from="P7" to="P8" sides="b-t" label="unites the Sultans"></fc-arrow>
+<fc-arrow class="th" from="P8" to="P9" sides="b-t" label="in the next century"></fc-arrow>
+<fc-arrow class="bad" from="P4" to="P9" sides="r-r" dash="1" label="the same commanders"></fc-arrow>
+
+<section style="display:flex;flex-direction:column;gap:24px">
+  <p class="band">NAME THE PICTURE <span>· one MCQ in each paper prints a picture from the book and asks what it is · set on this chapter in 2023 (two series of sets) and in the 2026-27 sample paper · each figure by its number, page and NCERT's own caption, to look up in the book · grouped like the rows above</span></p>
+  <div class="pics">
+   <div class="pg"><h3>Water</h3><div>
+    <div class="pc"><s>FIG. 7.5 · p. 177</s><b>An aqueduct leading into the royal centre</b><p><u>W2</u>: water from the Kamalapuram tank was led through a channel to the royal centre.</p></div>
+   </div></div>
+   <div class="pg"><h3>Walls and roads</h3><div>
+    <div class="pc"><s>FIG. 7.1 · p. 170</s><b>A part of the stone wall that was built around the city of Vijayanagara</b><p><u>F3</u>: wedge-shaped stone blocks, no mortar or cementing agent.</p></div>
+    <div class="pc"><s>FIG. 7.6 · p. 178</s><b>A gateway in the fortification wall</b><p><u>F5</u>: the arch and the dome over the gate are typical of the architecture introduced by the Turkish Sultans, called Indo-Islamic.</p><p>NCERT asks: compare this arch with the arch of the Lotus Mahal.</p></div>
+    <div class="pc"><s>FIG. 7.8 · p. 179</s><b>Part of an excavated pavement</b><p><u>F5</u>: roads are traced through gateways and by finds of pavements.</p></div>
+   </div></div>
+   <div class="pg"><h3>Town and markets</h3><div>
+    <div class="pc"><s>FIG. 7.9 · p. 179</s><b>Shards of Chinese porcelain</b><p><u>U4</u>: found in the north-eastern corner of the urban core; rich traders may have lived there.</p><p>NCERT asks: what kinds of vessels were these shards parts of?</p></div>
+    <div class="pc"><s>FIG. 7.10 · p. 179</s><b>A mosque in Vijayanagara</b><p><u>U4</u>: the same corner was the Muslim residential quarter. Its tombs and mosques resemble the mandapas of the Hampi temples.</p></div>
+   </div></div>
+   <div class="pg"><h3>Royal centre</h3><div>
+    <div class="pc"><s>FIG. 7.11 · p. 180</s><b>The mahanavami dibba</b><p><u>R3</u>: a massive platform, from a base of about 11,000 sq. ft to a height of 40 ft. It supported a wooden structure.</p></div>
+    <div class="pc"><s>FIG. 7.12 · p. 180</s><b>Carvings on the mahanavami dibba</b><p><u>R3</u>: the base of the platform is covered with relief carvings.</p></div>
+    <div class="pc"><s>FIG. 7.15 · p. 182</s><b>A photograph of the Lotus Mahal</b><p><u>R5</u>: nine towers, a high central one and eight along the sides. A map drawn by Mackenzie suggests a council chamber.</p></div>
+    <div class="pc"><s>FIG. 7.17 · p. 182</s><b>"Elephant stables" located close to the Lotus Mahal</b><p><u>R5</u>. NCERT asks: do you think these were actually elephant stables?</p></div>
+    <div class="pc"><s>FIG. 7.18 · p. 183</s><b>Sculpture from the Hazara Rama temple</b><p><u>R5</u>: probably used only by the king and his family. NCERT asks: can you identify scenes of dancing? Why were elephants and horses depicted on the panels?</p></div>
+   </div></div>
+   <div class="pg"><h3>Sacred centre</h3><div>
+    <div class="pc asked"><s>FIG. 7.20 · p. 185 · ASKED 2023</s><b>An aerial view of the Virupaksha temple</b><p><u>S4</u>. In 2023 the answer to the picture question in one series of sets was the Virupaksha Temple. The other choices were Vitthala, Brihadeshwara and Kailasha.</p></div>
+    <div class="pc"><s>FIG. 7.7 · p. 178</s><b>A gopuram</b><p><u>S3</u>: raya gopurams, royal gateways that often dwarfed the towers on the central shrines.</p></div>
+    <div class="pc"><s>FIG. 7.22 · p. 186</s><b>A kalyana mandapa, meant to celebrate divine weddings</b><p><u>S3</u>: some halls were used to celebrate the marriages of deities.</p></div>
+    <div class="pc"><s>FIG. 7.24 · p. 187</s><b>The chariot of the Vitthala temple</b><p><u>S5</u>: a unique shrine designed as a chariot. NCERT asks: would chariots have actually been built like this?</p></div>
+   </div></div>
+   <div class="pg"><h3>Not at Vijayanagara <span>· do not mix them up with the Vijayanagara figures above</span></h3><div>
+    <div class="pc asked"><s>FIG. 7.3 · p. 172 · ASKED 2023 · SAMPLE PAPER 2026-27</s><b>The gopuram or gateway of the Brihadishvara temple at Thanjavur</b><p>The answer in 2023 (other choices: Hazara Rama, Kailashnatha, Chidambaram) and in the sample paper (other choices: a fortified gateway, the Lotus Mahal, a hall at Madurai).</p><p>Older than the empire: a temple that the ruling elites of the Chola country had patronised.</p></div>
+    <div class="pc"><s>FIG. 7.26 · p. 188</s><b>A gopuram built by the nayakas of Madurai</b><p><u>P9</u>: some of the most spectacular gopurams were built by the local nayakas.</p></div>
+    <div class="pc"><s>FIG. 7.19 · p. 183</s><b>Interior of the audience hall at Madurai</b><p>Note the arches in the book's picture. The nayakas continued the traditions of building palatial structures.</p></div>
+    <div class="pc"><s>FIG. 7.25 · p. 187</s><b>Swing pavilion from Gingee</b><p><u>S3</u>: some halls were meant for the deities to swing in.</p></div>
+   </div></div>
+   <div class="pg"><h3>Plans and elevations <span>· how to read the drawings in the book</span></h3><div>
+    <div class="pc"><s>FIG. 7.13 · p. 181</s><b>An elevation drawing of the Lotus Mahal</b><p>An elevation is a vertical view: it shows features that cannot be seen in a photograph. Notice the arches in the drawing, probably inspired by Indo-Islamic techniques.</p></div>
+    <div class="pc"><s>FIG. 7.16b · p. 182</s><b>Plan of the "elephant stables"</b><p>A plan gives a horizontal view of a structure.</p></div>
+    <div class="pc"><s>FIG. 7.21 · p. 185</s><b>A plan of the Virupaksha temple</b><p>On the plan in the book, most of the square structures are shrines, the two major gateways are shaded in black, and each tiny dot is a pillar.</p></div>
+   </div></div>
+   <div class="pg"><h3>The finder</h3><div>
+    <div class="pc"><s>FIG. 7.2 · p. 171</s><b>Mackenzie and his assistants</b><p>A copy of an oil painting by Thomas Hickey, c.1825. On his left his peon Kistnaji holds a telescope; on his right are Brahmana assistants.</p></div>
+   </div></div>
+  </div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:24px">
+  <p class="band">ASKED IN THE BOARD PAPERS, 2023 TO 2026 <span>· every 8-mark and 3-mark theme set on this chapter in those papers and the 2026-27 sample paper, with the years · follow the codes through the chart</span></p>
+  <div class="qs" style="grid-template-columns:repeat(4,1fr)">
+    <div class="q"><s>8 MARKS · 2023, 2024, 2026 (THREE SETS)</s><b>Reasons for the rise (apogee) and the decline of the empire</b><p>Rise: <u>P1 → P2 → P3 → P4 → P5</u>, with trade (<u>U2</u>, Source 2) and temples that won support (<u>S2</u>). Decline: <u>P6 → P7 → P8 → P9</u>. Write four points for each half.</p></div>
+    <div class="q"><s>8 MARKS · 2026 (TWO SETS) · 3 MARKS · 2024, 2025</s><b>Krishnadeva Raya: expansion, consolidation, architecture</b><p><u>P5</u>: Tuluva dynasty; Raichur doab 1512; rulers of Orissa subdued 1514; Sultan of Bijapur defeated 1520; peace and prosperity; Nagalapuram. Building: <u>W4</u> his tank, <u>S4</u> the hall and eastern gopuram at the Virupaksha temple. Writing: Source 2, the Amuktamalyada.</p></div>
+    <div class="q"><s>3 MARKS · 2023, 2025 (TWO SETS)</s><b>Role of Rama Raya; causes of the ruin of Vijayanagara</b><p><u>P6 → P7 → P8</u>: rebellious nayakas after 1529; Rama Raya plays one Sultan against another; the Sultans combine; Rakshasi-Tangadi 1565; the city is sacked and abandoned. Then <u>P9</u>.</p></div>
+    <div class="q"><s>3 MARKS · 2023</s><b>Relationship between the Sultans and the Vijayanagara kings</b><p><u>P2</u> rivals for river valleys and trade → <u>P7</u>: not always hostile; each helped keep the other stable → the yellow card on the gate (shared building ideas) → <u>P8</u> why it ended in war.</p></div>
+    <div class="q"><s>3 MARKS · 2024, 2025 (TWO SETS), 2026 (TWO SETS)</s><b>The amara-nayaka system: why a major political innovation?</b><p><u>P4</u> (territory, taxes, contingent of horses and elephants, tribute, transfers, the iqta model) → <u>R4</u> the yearly display at Mahanavami → <u>P9</u> how it ended.</p></div>
+    <div class="q"><s>8 MARKS · 2024, 2026, SAMPLE PAPER 2026-27 · 3 MARKS · 2024, 2026</s><b>Distinctive features of the fortification</b><p>Start with <u>F1</u>, the seven lines of forts (Abdur Razzaq). Then <u>F2 → F3 → F4 → F5</u>, and close with the two yellow cards: a city that could not be starved out; Indo-Islamic features on the gate.</p></div>
+    <div class="q"><s>8 MARKS · 2024, 2026 (THREE SETS) · 3 MARKS · 2025, 2026</s><b>Mahanavami dibba: structure and ceremonies</b><p><u>R3</u> structure → <u>R4</u> ceremonies → the yellow card on ritual → the red card (it remains an enigma). Quote the blue box, "House of Victory".</p></div>
+    <div class="q"><s>8 MARKS · 2023, 2026 · 3 MARKS · 2024</s><b>Distinctive features of the royal centre</b><p><u>R1 → R2 → R3 → R5</u>, the third wall (<u>F4</u>), water from the Kamalapuram tank (<u>W2</u>).</p></div>
+    <div class="q"><s>8 MARKS · 2025, 2026 (THREE SETS) · 3 MARKS · 2025, 2026</s><b>Temple architecture: Virupaksha and Vitthala</b><p><u>S3</u> gopurams, mandapas, corridors → <u>S4</u> Virupaksha → <u>S5</u> Vitthala → the yellow cards: size was the message; an imperial culture from many traditions.</p></div>
+    <div class="q"><s>3 MARKS · 2024, 2025, 2026 · SOURCE-BASED 4 MARKS · 2024 (SOURCE 4)</s><b>Water resources and their management</b><p><u>W1 → W2 → W3 → W4</u>. The 2024 source question printed Source 4, "How tanks were built".</p></div>
+    <div class="q"><s>8 MARKS · 2024 · 3 MARKS · 2023, 2025, 2026 COMPARTMENT</s><b>Why was this site chosen for the capital?</b><p><u>S1</u> → the yellow card: chosen for its gods (shrines of Virupaksha and Pampadevi). Add the natural basin and the girdle of hills (<u>W1</u>, <u>F1</u>).</p></div>
+    <div class="q"><s>8 MARKS · 2026 · 3 MARKS · 2026</s><b>Sources for Vijayanagara; foreign travellers; trade</b><p>Sources: the whole of column 1 and the strip on how the ruins became a source. Trade: Source 2 → <u>P3</u> horses, <u>U2</u> markets → the yellow card: trade made the state rich.</p></div>
+    <div class="q"><s>3 MARKS · 2024</s><b>How were the ruins of Hampi brought to light by Colin Mackenzie?</b><p>The 1800 step of the strip → Source 1 → the yellow card beside it.</p></div>
+    <div class="q" style="border-width:5px"><s>EVERY WAR AND BATTLE IN THE CHAPTER · ONE-MARK FACTS</s><b>Fights and battles, in order</b><p>Rayas against the Sultans of the Deccan and the Gajapatis of Orissa, for river valleys and trade (<u>P2</u>) · nayakas who rebelled "had to be subdued by military action" · 1512 Raichur doab acquired (the land between the Tungabhadra and the Krishna) · 1514 rulers of Orissa subdued · 1520 Sultan of Bijapur severely defeated (all <u>P5</u>) · 1565 Rakshasi-Tangadi, also called Talikota: Rama Raya against Bijapur, Ahmadnagar and Golconda (<u>P8</u>).</p></div>
+    <div class="q"><s>1 MARK · ASKED AS MCQ</s><b>Facts the MCQs have used</b><p>Raichur doab = between the Krishna and the Tungabhadra (2026) · who fought at Talikota (2026) · Amuktamalyada is by Krishnadeva Raya (2025) · the Brihadishvara temple is at Thanjavur (2023) · the Kamalapuram tank sent water by a channel to the royal centre (2023) · put events in order of time (2023, 2025): use the dates strip.</p></div>
+  </div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:24px">
+  <p class="band">THE NCERT EXERCISE QUESTIONS, ANSWERED AS PATHS <span>· from p. 194 · follow the codes through the chart, then write the yellow inference as your last line</span></p>
+  <div class="qs">
+    <div class="q"><s>100-150 WORDS · Q1</s><b>What methods have been used to study the ruins of Hampi over the last two centuries?</b><p>Walk the strip at the top, how the ruins became a source: Mackenzie's survey map and the priests' memories (1800) → inscriptions (1836, Fleet 1876) → photographs (1856) → conservation (1902) → detailed mapping (1980s). Our reading: the priests gave living tradition; the later methods checked and dated it.</p></div>
+    <div class="q"><s>100-150 WORDS · Q2</s><b>How were the water requirements of Vijayanagara met?</b><p><u>W1 → W2 → W3 → W4</u>, with Source 4 as the quotation. Close with: storing rain was the condition for a capital in an arid zone.</p></div>
+    <div class="q"><s>100-150 WORDS · Q3</s><b>Advantages and disadvantages of enclosing agricultural land within the fortified area?</b><p><u>F1 → F2</u> → the yellow card: a city that could not be starved out. Disadvantage, from the same card: it was the more expensive and elaborate strategy (our addition: far longer walls to build and defend).</p></div>
+    <div class="q"><s>100-150 WORDS · Q4</s><b>What was the significance of the rituals associated with the mahanavami dibba?</b><p><u>R3 → R4</u> → the yellow card on ritual → P4. Add the doubt from the red card: the labels are guesses.</p></div>
+    <div class="q"><s>250-300 WORDS · Q6</s><b>Is "royal centre" an appropriate description for that part of the city?</b><p>For: <u>R2, R3, R4, R5</u> and the third wall (<u>F4</u>). Against: <u>R1</u>, over 60 temples; no proof the "king's palace" was a residence. Conclude with the yellow card: gods stood at the centre of power, so royal and sacred were not separate.</p></div>
+    <div class="q"><s>250-300 WORDS · Q7</s><b>What does the architecture of the Lotus Mahal and elephant stables tell us about the rulers?</b><p><u>R5</u> with Fig. 7.13-7.17 → arches from Indo-Islamic techniques → the yellow card on the gate → P2: rulers who borrowed freely from rivals. Then the limit: the uses are uncertain.</p></div>
+    <div class="q"><s>250-300 WORDS · Q8</s><b>Which architectural traditions inspired the architects of Vijayanagara, and how did they transform them?</b><p>Inherited: <u>S1</u> (Pallava, Chalukya, Hoysala, Chola temples). Transformed: <u>S3, S4, S5</u> → the two yellow cards: size was the message; an imperial culture from many traditions. Borrowed: <u>F5</u>, <u>R5</u> (arch and dome).</p></div>
+    <div class="q"><s>250-300 WORDS · Q9</s><b>What impression of the lives of ordinary people can you cull from the chapter?</b><p><u>U3</u> (Barbosa's thatched houses), <u>U2</u> (cheap food), <u>U5</u> (wells and shrines), the fifteen or twenty thousand workers of Source 4 → the red cards: ordinary people left almost no trace; what buildings cannot tell.</p></div>
+    <div class="q"><s>SOURCE-BASED · 4 MARKS</s><b>For any purple box, answer in three steps</b><p>1. Who is speaking, from where, and when (column 1). 2. What exactly do they report (column 2). 3. What does a historian infer, and what can the source not show (column 3). One step per sub-question.</p></div>
+  </div>
+  <p class="foot">Every fact and quotation is from NCERT, Themes in Indian History Part II, theme 7, reprint 2026-27, pp. 170-195. Source and Fig. numbers are as printed there. Board questions and their years are from the CBSE question papers of 2023 to 2026 and the 2026-27 sample paper. Cards marked SO and BUT give the textbook's own reasoning, shortened; the three marked OUR INFERENCE, and the words on the black and red arrows, are conclusions drawn from those facts and are not sentences of the textbook.</p>
+</section>
+
+</div>
+<script>
+// the time strip is data: every item is placed by its year
+const tl = document.getElementById('tl');
+const add = (cls, style, html) => { const d = document.createElement('div'); d.className = cls; d.style.cssText = style; d.innerHTML = html; tl.appendChild(d); };
+[[1336, 1485, 'Sangama', '#57534e'], [1485, 1503, 'Saluva', '#78716c'], [1503, 1542, 'Tuluva', '#b45309'], [1542, 1610, 'Aravidu → to the end of the 17th century', '#57534e']]
+  .forEach(([a, b, n, c]) => add('dyn at', `--y:${a};--b:${b};background:${c}`, n));
+for (let y = 1200; y <= 1600; y += 50) add('tk at', `--y:${y}`, y);
+[[1336, 120, 'Harihara and Bukka found the empire (NCERT marks the year "1336?")'], [1485, 120, 'Sangama control ends; Saluvas, military commanders, rule till 1503, then the Tuluvas'],
+ [1498, 0, 'Portuguese arrive on the west coast'], [1509, 120, 'Krishnadeva Raya (Tuluva) rules to 1529'],
+ [1520, 0, '1512 Raichur doab · 1514 Orissa subdued · 1520 Bijapur defeated'], [1542, 120, 'By now control has passed to the Aravidu lineage'],
+ [1565, 0, 'Rakshasi-Tangadi (Talikota): the city is sacked']]
+  .forEach(([y, t, s]) => { add('stem at', `--y:${y};--t:${t}px`, ''); add('e at', `--y:${y};--t:${t}px`, `<b>${y}</b>${s}`); });
+[[1206, 350, 'Delhi Sultanate established'], [1347, 350, 'Bahmani kingdom established. Same century: Sultanates in Jaunpur, Kashmir and Madura'], [1435, 350, 'Gajapati kingdom of Orissa established. Same century: Sultanates of Gujarat and Malwa'],
+ [1490, 440, 'Sultanates of Ahmadnagar, Bijapur and Berar emerge'], [1510, 350, 'Portuguese conquer Goa'], [1518, 440, 'Bahmani kingdom collapses; Sultanate of Golconda emerges'],
+ [1526, 556, 'Babur establishes the Mughal empire']]
+  .forEach(([y, t, s]) => { add('stem2 at', `--y:${y};--t:${t}px`, ''); add('o at', `--y:${y};--t:${t}px`, `<b>${y}</b>${s}`); });
+</script>
+<script src="../../kit/fc.js"></script>
+</body></html>

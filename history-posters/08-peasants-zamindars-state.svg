@@ -1,0 +1,969 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4840" height="4742" viewBox="-220 -215.55 4840 4742">
+<rect x="-220" y="-215.55" width="4840" height="4742" fill="#ffffff"/>
+<rect x="0.5" y="354.5" width="4399" height="457" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="391.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#166534" font-size="34" font-weight="bold">KEY DATES</tspan></text>
+<text x="6" y="414.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">in time order, not to scale · bold = year · grey = why it matters</tspan></text>
+<rect x="0.5" y="884.5" width="4399" height="641" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="921.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#166534" font-size="34" font-weight="bold">THE STORY IN 8 BLOCKS</tspan></text>
+<text x="6" y="944.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">NCERT section order · bold = keywords · arrow = what leads to what</tspan></text>
+<rect x="0.5" y="1598.5" width="1412" height="1217" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#1d4ed8" font-size="34" font-weight="bold">SOURCE BOXES</tspan></text>
+<text x="6" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">BLUE · primary-source extracts: 4-mark question material</tspan></text>
+<rect x="1493.5" y="1598.5" width="1412" height="1217" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1499" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#6d28d9" font-size="34" font-weight="bold">OTHER NCERT BOXES</tspan></text>
+<text x="1499" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">PURPLE · Box items and Discuss... prompts</tspan></text>
+<rect x="2987.5" y="1598.5" width="1412" height="1217" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2993" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#0f766e" font-size="34" font-weight="bold">PICTURE QUESTIONS</tspan></text>
+<text x="2993" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">TEAL · NCERT figures: identify it, give 3 facts</tspan></text>
+<rect x="0.5" y="2888.5" width="969" height="1348" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="2925.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#334155" font-size="34" font-weight="bold">3-MARK ANSWERS</tspan></text>
+<text x="6" y="2948.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">three points, one line each: about 60-80 words</tspan></text>
+<rect x="1030.5" y="2888.5" width="1260" height="1348" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1036" y="2925.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9d174d" font-size="34" font-weight="bold">8-MARK ANSWERS</tspan></text>
+<text x="1036" y="2948.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">intro line, 5-6 evidence points, conclusion: about 250 words</tspan></text>
+<rect x="2351.5" y="2888.5" width="969" height="1348" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2357" y="2925.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#a16207" font-size="34" font-weight="bold">RAPID-FIRE MCQ</tspan></text>
+<text x="2357" y="2948.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">one-mark facts: read these last</tspan></text>
+<rect x="3381.5" y="2888.5" width="1018" height="456" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3387" y="2925.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="34" font-weight="bold">TERMS AND PEOPLE</tspan></text>
+<text x="3387" y="2948.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">use these words in answers: examiners look for them</tspan></text>
+<rect x="3381.5" y="3369.5" width="1018" height="867" fill="#fff1f2" stroke="#8c8585" stroke-width="1"/>
+<text x="3387" y="3406.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#b91c1c" font-size="34" font-weight="bold">TRAPS</tspan></text>
+<text x="3387" y="3429.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">where marks are lost</tspan></text>
+<rect x="0.5" y="0.5" width="1759" height="201" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<text x="6" y="32.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">CHAPTER 8   ·   PART II   ·   MEDIEVAL</tspan></text>
+<text x="6" y="43.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="6"> </tspan></text>
+<text x="6" y="102.675" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="62" font-weight="bold">Peasants, Zamindars and the State</tspan></text>
+<text x="6" y="145.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="30">Agrarian Society and the Mughal Empire</tspan></text>
+<text x="6" y="161.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="10"> </tspan></text>
+<text x="6" y="186.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">c. sixteenth-seventeenth centuries</tspan></text>
+<rect x="1840.5" y="0.5" width="1479" height="201" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="1846" y="73.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#a16207" font-size="18" font-weight="bold">THE BIG IDEA</tspan></text>
+<text x="1846" y="81.432" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1846" y="107.437" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">Rural India was a world of individual peasant farming, caste inequality and panchayat rule, where </tspan></text>
+<text x="1846" y="138.867" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">zamindars and a revenue-hungry Mughal state competed for the surplus; the Ain shows it only from the top.</tspan></text>
+<rect x="3400.5" y="0.5" width="999" height="201" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3406" y="22.708" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">HOW IT IS ASKED</tspan></text>
+<text x="3406" y="30.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3406" y="47.389" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">8-mark: zamindars, panchayats and headmen, caste, forest dwellers. 4-mark: Source 5 (land classes), 6 (kankut, </tspan></text>
+<text x="3406" y="67.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">batai), 1, 2, 8. Map: Delhi, Agra, Panipat, Amber, Ajmer, Lahore, Goa. Pictures: Fig. 8.2, 8.9.</tspan></text>
+<text x="3406" y="78.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="8"> </tspan></text>
+<text x="3406" y="97.208" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">LINKS TO OTHER CHAPTERS</tspan></text>
+<text x="3406" y="116.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#166534" font-size="16" font-weight="bold">→ Ch 7  </tspan><tspan fill="#0f172a" font-size="16">Source 2 asks you to compare Babur's irrigation devices with Vijayanagara's water systems.</tspan></text>
+<text x="3406" y="134.93" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#166534" font-size="16" font-weight="bold">→ Ch 6  </tspan><tspan fill="#0f172a" font-size="16">Bhakti saints spared zamindars in their critique; Sufi pirs aided Islam in newly cleared agrarian lands.</tspan></text>
+<text x="3406" y="153.555" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#166534" font-size="16" font-weight="bold">→ Ch 9  </tspan><tspan fill="#0f172a" font-size="16">Zamindars, revenue settlements and East India Company records return in Colonialism and the Countryside.</tspan></text>
+<rect x="0.5" y="226.5" width="4399" height="55" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="260.578" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#1d4ed8" font-size="19" font-weight="bold">■ BLUE</tspan><tspan fill="#0f172a" font-size="19"> = NCERT Source box        </tspan><tspan fill="#6d28d9" font-size="19" font-weight="bold">■ PURPLE</tspan><tspan fill="#0f172a" font-size="19"> = other NCERT box / Discuss...        </tspan><tspan fill="#0f766e" font-size="19" font-weight="bold">■ TEAL</tspan><tspan fill="#0f172a" font-size="19"> = picture        </tspan><tspan fill="#15803d" font-size="19" font-weight="bold">✓</tspan><tspan fill="#0f172a" font-size="19"> = matched with NCERT-derived text        </tspan><tspan fill="#b45309" font-size="19" font-weight="bold">?</tspan><tspan fill="#0f172a" font-size="19"> = recalled: confirm in your book        </tspan><tspan fill="#0f172a" font-size="19" font-weight="bold">→ BLOCK n</tspan><tspan fill="#0f172a" font-size="19"> = which story card it belongs to</tspan></text>
+<rect x="56.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="62" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1526</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="62" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Babur defeats Ibrahim Lodi at Panipat and </tspan></text>
+<text x="62" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">becomes first Mughal emperor</tspan></text>
+<text x="62" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Start of the Mughal Empire; Map 1 shows Babur's reach </tspan></text>
+<text x="62" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">in 1530</tspan></text>
+<rect x="256.5" y="661.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="262" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1556-1605</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="262" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Reign of Akbar</tspan></text>
+<text x="262" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Ain-i Akbari, land classification and revenue rules </tspan></text>
+<text x="262" y="737.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">belong to his reign</tspan></text>
+<rect x="524.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="530" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">c. 1580</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="530" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Todar Mal's dahsala: revenue fixed on ten-year </tspan></text>
+<text x="530" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">averages of yield and prices</tspan></text>
+<text x="530" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Outside the NCERT 2023 text; recalled</tspan></text>
+<rect x="794.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="800" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">c. 1595</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="800" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Abu'l Fazl describes hill-plains trade in suba Awadh </tspan></text>
+<text x="800" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Source 4)</tspan></text>
+<text x="800" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Shows forest and hill people trading with the plains</tspan></text>
+<rect x="1062.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1068" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1598</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1068" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ain-i Akbari completed, in Akbar's 42nd regnal </tspan></text>
+<text x="1068" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">year, after five revisions</tspan></text>
+<text x="1068" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Third book of the Akbar Nama; the chapter's main </tspan></text>
+<text x="1068" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">source</tspan></text>
+<rect x="1332.5" y="661.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1338" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1604</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1338" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Akbar and his nobles first come across tobacco</tspan></text>
+<text x="1338" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Jahangir later banned it, but in vain</tspan></text>
+<rect x="1600.5" y="482.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1606" y="508.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1605-27</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1606" y="527.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Reign of Jahangir</tspan></text>
+<text x="1606" y="543.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Tobacco smoking spread despite his ban</tspan></text>
+<rect x="1870.5" y="661.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1876" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1628-58</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1876" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Reign of Shah Jahan</tspan></text>
+<text x="1876" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Repaired the shahnahr canal in the Punjab</tspan></text>
+<rect x="2138.5" y="482.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2144" y="508.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1658-1707</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2144" y="527.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Reign of Aurangzeb</tspan></text>
+<text x="2144" y="543.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Empire at its largest on Map 1 (1707)</tspan></text>
+<rect x="2408.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2414" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1665</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2414" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Aurangzeb orders annual records of cultivators, </tspan></text>
+<text x="2414" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">village by village</tspan></text>
+<text x="2414" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Source 7: assess jama with state interest and peasants' </tspan></text>
+<text x="2414" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">welfare in view</tspan></text>
+<rect x="2676.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2682" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">c. 1690</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2682" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Italian traveller Giovanni Careri passes through </tspan></text>
+<text x="2682" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">India</tspan></text>
+<text x="2682" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Source 8: his account of silver flowing into India</tspan></text>
+<rect x="2946.5" y="661.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2952" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1739</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2952" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Nadir Shah invades India and sacks Delhi</tspan></text>
+<text x="2952" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ NCERT timeline of the Mughal Empire</tspan></text>
+<rect x="3214.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3220" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1761</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3220" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ahmad Shah Abdali defeats the Marathas in the </tspan></text>
+<text x="3220" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">third battle of Panipat</tspan></text>
+<text x="3220" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Panipat is a map-work place</tspan></text>
+<rect x="3484.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3490" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1765</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3490" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Diwani of Bengal transferred to the East India </tspan></text>
+<text x="3490" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Company</tspan></text>
+<text x="3490" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Company records later describe agrarian relations in </tspan></text>
+<text x="3490" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">eastern India</tspan></text>
+<rect x="3752.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3758" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3758" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Bahadur Shah II deposed by the British, exiled to </tspan></text>
+<text x="3758" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rangoon</tspan></text>
+<text x="3758" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ End of the Mughal line</tspan></text>
+<rect x="3956.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3962" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1873</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3962" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Blochmann's English translation of Ain vol. 1 </tspan></text>
+<text x="3962" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">published, Calcutta</tspan></text>
+<text x="3962" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Vols 2 and 3: H.S. Jarrett, 1891 and 1894</tspan></text>
+<rect x="56.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="62" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 1</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.1 Looking for sources</tspan></text>
+<text x="62" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Looking for sources: the Ain as a </tspan></text>
+<text x="62" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">view from the top</tspan></text>
+<text x="62" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="62" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ About 85 per cent of Indians lived in villages; peasants </tspan></text>
+<text x="62" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and landed elites both claimed a share of the produce, </tspan></text>
+<text x="62" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and the Mughal state drew most of its income from </tspan></text>
+<text x="62" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">agriculture.</tspan></text>
+<text x="62" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Peasants did not write about themselves; the main </tspan></text>
+<text x="62" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sources are Mughal court chronicles and documents, </tspan></text>
+<text x="62" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">above all Abu'l Fazl's Ain-i Akbari.</tspan></text>
+<text x="62" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ The Ain meant to show social harmony under a strong </tspan></text>
+<text x="62" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ruling class; any revolt against the state was doomed in </tspan></text>
+<text x="62" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">its eyes, so it is a view from the top.</tspan></text>
+<text x="62" y="1248.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Revenue records of Gujarat, Maharashtra and </tspan></text>
+<text x="62" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rajasthan and East India Company records show </tspan></text>
+<text x="62" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">conflicts and peasants' expectation of fairness from the </tspan></text>
+<text x="62" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">state.</tspan></text>
+<text x="62" y="1322.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Ain-i Akbari</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">view from the top</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="62" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">revenue records</tspan></text>
+<rect x="606.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="612" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 2</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.2 Peasants and their lands; 1.3; 1.4</tspan></text>
+<text x="612" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Peasants, land, irrigation and </tspan></text>
+<text x="612" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">crops</tspan></text>
+<text x="612" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="612" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Peasant = raiyat (pl. riaya) or muzarian; also kisan, </tspan></text>
+<text x="612" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">asami. Khud-kashta lived in the village of their land; </tspan></text>
+<text x="612" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pahi-kashta were non-resident contract cultivators.</tspan></text>
+<text x="612" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Holdings were small: a pair of bullocks and two </tspan></text>
+<text x="612" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ploughs at most; 6 acres was affluent in Gujarat; in </tspan></text>
+<text x="612" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Bengal 5 acres was average and 10 acres a rich asami. </tspan></text>
+<text x="612" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Land was individually owned and sold.</tspan></text>
+<text x="612" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Abundant land, labour and peasant mobility spread </tspan></text>
+<text x="612" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cultivation. Monsoon was the backbone; wheels (Lahore, </tspan></text>
+<text x="612" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dipalpur) and buckets (Agra, Bayana) lifted water; state </tspan></text>
+<text x="612" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dug canals, repaired shahnahr.</tspan></text>
+<text x="612" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Two cycles, kharif and rabi: do-fasla, sometimes three </tspan></text>
+<text x="612" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">crops. Ain: Agra 39 crops, Delhi 43, Bengal 50 kinds of </tspan></text>
+<text x="612" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rice. Jins-i kamil (cotton, sugarcane, oilseeds) show it </tspan></text>
+<text x="612" y="1332.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">was not mere subsistence.</tspan></text>
+<text x="612" y="1340.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ New crops from the New World: maize, tomatoes, </tspan></text>
+<text x="612" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">potatoes, chillies, pineapple, papaya. Tobacco came in </tspan></text>
+<text x="612" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1604 and spread despite Jahangir's ban. Population rose </tspan></text>
+<text x="612" y="1407.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">c. 50 million, 1600-1800.</tspan></text>
+<text x="612" y="1414.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">raiyat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">khud-kashta / pahi-kashta</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="612" y="1446.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">jins-i kamil</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">do-fasla</tspan></text>
+<rect x="1157.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1163" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 3</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2. The Village Community</tspan></text>
+<text x="1163" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Village community: caste, </tspan></text>
+<text x="1163" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">panchayat, artisans</tspan></text>
+<text x="1163" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1163" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Three parts of the community: cultivators, panchayat, </tspan></text>
+<text x="1163" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">headman (muqaddam or mandal). Caste split </tspan></text>
+<text x="1163" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cultivators; menials (majur), halalkhoran and </tspan></text>
+<text x="1163" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mallahzadas were poorest.</tspan></text>
+<text x="1163" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Caste and rank were not fixed in the middle: Gauravas </tspan></text>
+<text x="1163" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sought Rajput status; Ahirs, Gujars, Malis rose through </tspan></text>
+<text x="1163" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cattle and horticulture; Sadgops, Kaivartas became </tspan></text>
+<text x="1163" y="1201.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">peasants.</tspan></text>
+<text x="1163" y="1208.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Panchayat: elders with hereditary property, an </tspan></text>
+<text x="1163" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">oligarchy (menials unrepresented). Headman chosen by </tspan></text>
+<text x="1163" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">elders, ratified by zamindar; kept accounts with the </tspan></text>
+<text x="1163" y="1275.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">patwari; fines, expulsion, caste norms.</tspan></text>
+<text x="1163" y="1283.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Peasants petitioned the panchayat against heavy tax </tspan></text>
+<text x="1163" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and begar; compromise first, desertion of the village as </tspan></text>
+<text x="1163" y="1332.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">last resort. Jati panchayats settled caste disputes.</tspan></text>
+<text x="1163" y="1340.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Artisans were up to 25 per cent of households; paid by </tspan></text>
+<text x="1163" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">harvest share or land (miras, watan) or goods for </tspan></text>
+<text x="1163" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">services (later jajmani). A cash nexus existed; the 'little </tspan></text>
+<text x="1163" y="1407.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">republic' view hides inequality.</tspan></text>
+<text x="1163" y="1414.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">muqaddam / mandal</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">patwari</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">jati </tspan></text>
+<text x="1163" y="1446.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">panchayat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">jajmani</tspan></text>
+<rect x="1708.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1714" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 4</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3. Women in Agrarian Society</tspan></text>
+<text x="1714" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Women in agrarian society</tspan></text>
+<text x="1714" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1714" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Men tilled and ploughed; women sowed, weeded, </tspan></text>
+<text x="1714" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">threshed, winnowed. Household-based farming meant </tspan></text>
+<text x="1714" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">no home-world split, yet menstruating women were kept </tspan></text>
+<text x="1714" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">from plough and potter's wheel.</tspan></text>
+<text x="1714" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Spinning, kneading clay and embroidery needed </tspan></text>
+<text x="1714" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">female labour; the more commercial the product, the </tspan></text>
+<text x="1714" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">greater the demand on women's labour.</tspan></text>
+<text x="1714" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Women were scarce because of high mortality, so </tspan></text>
+<text x="1714" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bride-price (not dowry) and remarriage of widows and </tspan></text>
+<text x="1714" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">divorcees were accepted; men still controlled women </tspan></text>
+<text x="1714" y="1232.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">strictly.</tspan></text>
+<text x="1714" y="1239.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Women petitioned panchayats in Rajasthan, Gujarat, </tspan></text>
+<text x="1714" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Maharashtra, but were named only as mother, sister or </tspan></text>
+<text x="1714" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">wife of the male head.</tspan></text>
+<text x="1714" y="1297.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Among landed gentry women inherited property: </tspan></text>
+<text x="1714" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Punjab widows sold land; Hindu and Muslim women held </tspan></text>
+<text x="1714" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindaris; Rajshahi in Bengal had a woman zamindar.</tspan></text>
+<text x="1714" y="1354.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">bride-price</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">grihasthi</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Rajshahi</tspan></text>
+<rect x="2258.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="2264" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 5</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 4. Forests and Tribes</tspan></text>
+<text x="2264" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Forests and tribes</tspan></text>
+<text x="2264" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2264" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Forest (jangal, kharbandi) averaged about 40 per cent </tspan></text>
+<text x="2264" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of land. Jangli = livelihood from forest produce, hunting, </tspan></text>
+<text x="2264" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">shifting agriculture; Bhils followed a seasonal cycle.</tspan></text>
+<text x="2264" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ To the state forests were mawas, refuge of rebels </tspan></text>
+<text x="2264" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Babur). Forest peshkash included elephants; the royal </tspan></text>
+<text x="2264" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hunt stood for the emperor's justice to all (Fig. 8.9).</tspan></text>
+<text x="2264" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Trade changed forest life: honey, beeswax, gum lac </tspan></text>
+<text x="2264" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(major export), elephants; Lohanis traded </tspan></text>
+<text x="2264" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">India-Afghanistan; Source 4: hill goods for plains cloth </tspan></text>
+<text x="2264" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and salt.</tspan></text>
+<text x="2264" y="1222.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Chiefs became zamindars, some kings: Sind tribes had </tspan></text>
+<text x="2264" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">6,000 cavalry and 7,000 infantry; Ahom paiks served for </tspan></text>
+<text x="2264" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">land; Koch kings fought neighbours.</tspan></text>
+<text x="2264" y="1279.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sufi pirs helped Islam spread in newly cleared areas; </tspan></text>
+<text x="2264" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Source 3 (Chandimangala) shows settlers clearing forest </tspan></text>
+<text x="2264" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and founding markets.</tspan></text>
+<text x="2264" y="1336.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1351.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">jangli</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">mawas</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">peshkash</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">paik</tspan></text>
+<rect x="2808.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="2814" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 6</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 5. The Zamindars</tspan></text>
+<text x="2814" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">The zamindars</tspan></text>
+<text x="2814" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2814" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Landed proprietors who lived off agriculture without </tspan></text>
+<text x="2814" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cultivating; status from caste and khidmat (service to </tspan></text>
+<text x="2814" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the state). Private milkiyat lands: hired or servile labour; </tspan></text>
+<text x="2814" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sell, bequeath, mortgage.</tspan></text>
+<text x="2814" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Power: they collected revenue for the state for a </tspan></text>
+<text x="2814" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">payment, and held qilachas and armed units. Ain: </tspan></text>
+<text x="2814" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">384,558 cavalry, 4,277,057 infantry, 1,863 elephants, </tspan></text>
+<text x="2814" y="1175.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">4,260 cannons, 4,500 boats.</tspan></text>
+<text x="2814" y="1182.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Brahmana-Rajput combine at the apex, with </tspan></text>
+<text x="2814" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">intermediate castes and some Muslim zamindars. </tspan></text>
+<text x="2814" y="1232.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Origins: conquest (needing a sanad), colonisation, </tspan></text>
+<text x="2814" y="1250.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">transfer, state order, purchase.</tspan></text>
+<text x="2814" y="1257.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ They colonised land, gave cash loans to settlers, set </tspan></text>
+<text x="2814" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">up haats; brisk buying and selling of zamindaris spread </tspan></text>
+<text x="2814" y="1307.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">monetisation and let lower castes enter.</tspan></text>
+<text x="2814" y="1314.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Exploiters but also patrons: bhakti saints blamed </tspan></text>
+<text x="2814" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenue officials, not zamindars; peasants often backed </tspan></text>
+<text x="2814" y="1364.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">zamindars in 17th-century north Indian uprisings.</tspan></text>
+<text x="2814" y="1371.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">milkiyat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">khidmat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">qilacha</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">sanad</tspan></text>
+<rect x="3359.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="3365" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 7</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 6. Land Revenue System; 7. The Flow of Silver</tspan></text>
+<text x="3365" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Land revenue, mansabdars and </tspan></text>
+<text x="3365" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">the flow of silver</tspan></text>
+<text x="3365" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3365" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Land revenue was the Mughal mainstay; the diwan's </tspan></text>
+<text x="3365" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">daftar ran it. Two stages: assessment (jama), then </tspan></text>
+<text x="3365" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">collection (hasil). Cash preferred, kind allowed; </tspan></text>
+<text x="3365" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Aurangzeb (1665) ordered village-wise records.</tspan></text>
+<text x="3365" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Source 5: polaj (never fallow), parauti (rests), chachar </tspan></text>
+<text x="3365" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(fallow 3-4 years), banjar (5+ years); one-third of the </tspan></text>
+<text x="3365" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">medium produce was the royal due. Source 6: kankut, </tspan></text>
+<text x="3365" y="1201.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">batai, khet-batai, lang batai.</tspan></text>
+<text x="3365" y="1208.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Mansabdari: military-bureaucratic apparatus; most </tspan></text>
+<text x="3365" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mansabdars were paid by jagirs, some in cash (naqdi), </tspan></text>
+<text x="3365" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and transferred often. Forests stayed unmeasured.</tspan></text>
+<text x="3365" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Zabt (measured land at cash rates), dahsala (c. 1580, </tspan></text>
+<text x="3365" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ten-year averages) and ghallah bakhshi (batai) are Todar </tspan></text>
+<text x="3365" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mal-era terms beyond the 2023 NCERT text.</tspan></text>
+<text x="3365" y="1322.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Ming, Safavid, Ottoman and Mughal stability fed trade; </tspan></text>
+<text x="3365" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">New World silver reached India (no silver mines), </tspan></text>
+<text x="3365" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">steadying the rupya, mints and cash revenue. Careri c. </tspan></text>
+<text x="3365" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1690.</tspan></text>
+<text x="3365" y="1397.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1412.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">jama / hasil</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">kankut</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">batai</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3365" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">mansabdar / jagir</tspan></text>
+<rect x="3910.5" y="980.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="3916" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 8</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 8. The Ain-i Akbari of Abu'l Fazl Allami</tspan></text>
+<text x="3916" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">The Ain-i Akbari of Abu'l Fazl </tspan></text>
+<text x="3916" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Allami</tspan></text>
+<text x="3916" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3916" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Compiled by Abu'l Fazl on Akbar's order; completed </tspan></text>
+<text x="3916" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1598 after five revisions; third book of the Akbar Nama </tspan></text>
+<text x="3916" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(books 1-2 narrative): a compendium of regulations and </tspan></text>
+<text x="3916" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">a gazetteer.</tspan></text>
+<text x="3916" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Five daftars: manzil-abadi (household), sipah-abadi </tspan></text>
+<text x="3916" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(army and officials), mulk-abadi (revenue, Account of the </tspan></text>
+<text x="3916" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Twelve Provinces); books 4-5 on traditions and Akbar's </tspan></text>
+<text x="3916" y="1201.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sayings.</tspan></text>
+<text x="3916" y="1208.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Tables for each sarkar have eight columns: pargana, </tspan></text>
+<text x="3916" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">qila, measured area, naqdi, suyurghal, zamindars, their </tspan></text>
+<text x="3916" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">castes and troops (sawar, piyada, fil).</tspan></text>
+<text x="3916" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Limits: totalling errors; skewed data (no zamindar </tspan></text>
+<text x="3916" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">castes for Bengal, Orissa); prices and wages mostly from </tspan></text>
+<text x="3916" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Agra region; a view from the apex.</tspan></text>
+<text x="3916" y="1322.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Blochmann edited it (Asiatic Society of Bengal) and </tspan></text>
+<text x="3916" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">translated vol. 1 (1873); Jarrett did vols 2-3. It broke </tspan></text>
+<text x="3916" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">from chronicles of wars with quantitative data.</tspan></text>
+<text x="3916" y="1379.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1394.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Abu'l Fazl</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">mulk-abadi</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Blochmann</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3916" y="1412.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">suba / sarkar / pargana</tspan></text>
+<rect x="48.5" y="1694.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 1   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Peasants on the move (Babur Nama)</tspan></text>
+<text x="54" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Babur says hamlets, villages, even towns in Hindustan are emptied and resettled </tspan></text>
+<text x="54" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">in a moment. Settlers need no water courses as crops are rain-grown; labour is </tspan></text>
+<text x="54" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">unlimited; they dig a tank or well and raise grass huts.</tspan></text>
+<text x="54" y="1801.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1816.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Peasants were highly mobile; abundant land and rain-fed crops made new </tspan></text>
+<text x="54" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">settlement easy, which explains pahi-kashta and desertion as resistance.</tspan></text>
+<text x="54" y="1841.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1855.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Describe the aspects of agricultural life that struck Babur as particular </tspan></text>
+<text x="54" y="1873.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">to regions in northern India.</tspan></text>
+<text x="54" y="1881.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1896.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Babur's account. What does it tell us about peasant </tspan></text>
+<text x="54" y="1914.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mobility and agriculture in northern India? Why did this matter to the state?</tspan></text>
+<rect x="726.5" y="1694.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 2   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Irrigating trees and fields (Babur Nama)</tspan></text>
+<text x="732" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Hindustan is mostly level, with no running waters; autumn crops grow by rain. </tspan></text>
+<text x="732" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Lahore and Dipalpur use a bullock-driven wheel with pitchers; Agra, Chandwar, </tspan></text>
+<text x="732" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Bayana use a bucket on a roller: one person drives the bullock, another empties it.</tspan></text>
+<text x="732" y="1801.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1816.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Irrigation was animal-powered and labour-intensive, varied by region, and </tspan></text>
+<text x="732" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">supplemented the monsoon rather than replacing it.</tspan></text>
+<text x="732" y="1841.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1855.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Compare Babur's devices with irrigation in Vijayanagara (Ch 7); which </tspan></text>
+<text x="732" y="1873.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">systems let peasants take part in improving technology?</tspan></text>
+<text x="732" y="1881.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1896.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Describe two irrigation devices Babur noted. What does the </tspan></text>
+<text x="732" y="1914.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">passage show about the monsoon and labour in Mughal agriculture?</tspan></text>
+<rect x="48.5" y="1962.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1981.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 3   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2003.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Clearance of forests for settlements (Chandimangala)</tspan></text>
+<text x="54" y="2011.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2026.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sixteenth-century Bengali poem by Mukundaram Chakrabarti: hero Kalaketu gives </tspan></text>
+<text x="54" y="2043.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">axes and knives to settlers who arrive from the north, south and west (Zafar Mian </tspan></text>
+<text x="54" y="2061.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">with 22,000 men), clear the forest, found markets; tigers flee.</tspan></text>
+<text x="54" y="2069.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2084.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Forest was cleared by migrant peasants of several communities, with </tspan></text>
+<text x="54" y="2101.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">markets following; forest dwellers saw the settlers as foreigners.</tspan></text>
+<text x="54" y="2109.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2123.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What forms of intrusion into the forest does the text evoke? Compare </tspan></text>
+<text x="54" y="2141.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">with Fig. 8.9; who are the 'foreigners'?</tspan></text>
+<text x="54" y="2149.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2164.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">How does the Chandimangala excerpt show forest turning into </tspan></text>
+<text x="54" y="2182.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">agricultural settlement? Name two groups of settlers mentioned.</tspan></text>
+<rect x="726.5" y="1980.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 5   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2021.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Classification of lands under Akbar (Ain)</tspan></text>
+<text x="732" y="2029.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2044.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Akbar classified land and fixed different revenue. Polaj: cultivated every year, </tspan></text>
+<text x="732" y="2061.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">never fallow. Parauti: left out for a time to recover. Chachar: fallow 3-4 years. </tspan></text>
+<text x="732" y="2079.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Banjar: uncultivated 5 years and more. Polaj and parauti have good, middling, bad </tspan></text>
+<text x="732" y="2096.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">classes; one-third of the medium produce is the royal due.</tspan></text>
+<text x="732" y="2104.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2119.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Land was graded by continuity of cultivation and fertility; assessment used </tspan></text>
+<text x="732" y="2137.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">an average produce, so it was systematic and graded.</tspan></text>
+<text x="732" y="2144.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2159.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What principles did the Mughal state follow while classifying lands? </tspan></text>
+<text x="732" y="2176.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">How was revenue assessed?</tspan></text>
+<text x="732" y="2185.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2200.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">(a) Define polaj and parauti. (b) Distinguish chachar from </tspan></text>
+<text x="732" y="2217.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">banjar. (c) How was the revenue assessed on polaj and parauti land?</tspan></text>
+<rect x="48.5" y="2230.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2249.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 6   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2271.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Cash or kind? (Ain on revenue collection)</tspan></text>
+<text x="54" y="2279.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2294.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Collector must not take only cash but also kind. Kankut: kan is grain, kut estimate; </tspan></text>
+<text x="54" y="2311.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">doubtful crops cut and estimated in three lots. Batai (bhaoli): crop reaped, stacked, </tspan></text>
+<text x="54" y="2329.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">divided before the parties; needs careful inspectors. Khet-batai: fields divided after </tspan></text>
+<text x="54" y="2346.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sowing. Lang batai: cut grain heaped and divided.</tspan></text>
+<text x="54" y="2354.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2369.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Several assessment and collection methods coexisted, so the system was </tspan></text>
+<text x="54" y="2387.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">flexible; batai needed supervision against fraud; cash was preferred.</tspan></text>
+<text x="54" y="2394.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2409.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What difference would each of the systems of assessment and </tspan></text>
+<text x="54" y="2426.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">collection of revenue have made to the cultivator?</tspan></text>
+<text x="54" y="2435.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2450.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Explain kankut and batai as described in Source 6. Which </tspan></text>
+<text x="54" y="2467.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">needed more supervision, and why?</tspan></text>
+<rect x="726.5" y="2266.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2285.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 7   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2307.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The jama (Aurangzeb's order, 1665)</tspan></text>
+<text x="732" y="2315.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2330.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Aurangzeb tells his revenue official to have pargana amins find the actual </tspan></text>
+<text x="732" y="2347.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">conditions of cultivation village by village and peasant-wise (asamiwar), then </tspan></text>
+<text x="732" y="2365.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">assess the jama, keeping in view the government's financial interests and the </tspan></text>
+<text x="732" y="2382.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">peasantry's welfare.</tspan></text>
+<text x="732" y="2390.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2405.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">The state wanted detailed, peasant-level information; jama was meant to </tspan></text>
+<text x="732" y="2423.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">balance revenue claims and cultivators' survival.</tspan></text>
+<text x="732" y="2430.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2445.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Why do you think the emperor insisted on a detailed survey?</tspan></text>
+<text x="732" y="2453.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2468.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">What did Aurangzeb order in 1665? Why did the Mughal state </tspan></text>
+<text x="732" y="2486.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">need detailed records of cultivation and cultivators?</tspan></text>
+<rect x="48.5" y="2516.5" width="639" height="215" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2535.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 8   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2557.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">How silver came to India (Careri)</tspan></text>
+<text x="54" y="2565.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2580.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Careri, drawing on Bernier, says the world's gold and silver finally centre in the </tspan></text>
+<text x="54" y="2597.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mughal Empire: American silver goes via Europe to Turkey and Persia, then through </tspan></text>
+<text x="54" y="2615.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mocha and Basra to India; Dutch carry Japanese silver; Europe pays ready money </tspan></text>
+<text x="54" y="2632.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">for Indian goods.</tspan></text>
+<text x="54" y="2640.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2655.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">India was a hub of global trade that earned bullion; silver sustained coinage </tspan></text>
+<text x="54" y="2673.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and cash taxation; a traveller's picture, partly generalised.</tspan></text>
+<text x="54" y="2681.461" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2696.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Trace the route by which silver reached India according to </tspan></text>
+<text x="54" y="2714.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Careri. Why did it matter for the Mughal economy?</tspan></text>
+<rect x="726.5" y="2534.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2553.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 9   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2575.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Moistening the rose garden of fortune (Abu'l Fazl)</tspan></text>
+<text x="732" y="2583.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2598.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Abu'l Fazl tells how he collected material for the Akbar Nama: questioned officials </tspan></text>
+<text x="732" y="2615.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and old and young witnesses, had provinces send notes, used the Record Office </tspan></text>
+<text x="732" y="2633.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(est. 19th year), copies of orders and reports of ministers.</tspan></text>
+<text x="732" y="2641.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2656.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">He used oral testimony and official records, cross-checked; but he wrote for </tspan></text>
+<text x="732" y="2673.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Akbar, so patronage could colour the account.</tspan></text>
+<text x="732" y="2681.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2695.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">List his sources; which suit agrarian relations best? How far did his </tspan></text>
+<text x="732" y="2713.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">relationship with Akbar influence his work?</tspan></text>
+<text x="732" y="2721.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2736.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">List four kinds of sources Abu'l Fazl used. Which helps most </tspan></text>
+<text x="732" y="2754.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">with agrarian relations? State one limitation of his work.</tspan></text>
+<rect x="1541.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MARGIN BOX   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The spread of tobacco</tspan></text>
+<text x="1547" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Reached the Deccan first, then north India early in the 17th century. The Ain does </tspan></text>
+<text x="1547" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">not list it. Akbar and nobles met it in 1604; Jahangir banned it in vain; by 1700 a </tspan></text>
+<text x="1547" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">major article of cultivation and trade.</tspan></text>
+<rect x="2219.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MARGIN BOX   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Agricultural prosperity and population growth</tspan></text>
+<text x="2225" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Varied, flexible farming gave slow demographic growth. Despite famines and </tspan></text>
+<text x="2225" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">epidemics, population rose by about 50 million between 1600 and 1800, about 33 </tspan></text>
+<text x="2225" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">per cent in 200 years.</tspan></text>
+<rect x="1541.5" y="1841.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MARGIN BOX   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Corrupt mandals</tspan></text>
+<text x="1547" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mandals were accused of defrauding village accounts with the patwari and of </tspan></text>
+<text x="1547" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">under-assessing the revenue on their own lands, passing the extra burden to </tspan></text>
+<text x="1547" y="1940.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">smaller cultivators.</tspan></text>
+<rect x="2219.5" y="1841.5" width="639" height="99" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MARGIN BOX   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">A parallel army!</tspan></text>
+<text x="2225" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ain: combined military strength of the zamindars was 384,558 cavalry, 4,277,057 </tspan></text>
+<text x="2225" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">infantry, 1,863 elephants, 4,260 cannons and 4,500 boats.</tspan></text>
+<rect x="2219.5" y="1971.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1990.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MARGIN BOX   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="2012.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The mansabdari system</tspan></text>
+<text x="2225" y="2020.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="2035.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Apex military-cum-bureaucratic apparatus for civil and military affairs. Some </tspan></text>
+<text x="2225" y="2052.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mansabdars were paid in cash (naqdi); most by assignments of revenue (jagirs) in </tspan></text>
+<text x="2225" y="2070.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">different regions, and transferred periodically.</tspan></text>
+<rect x="1541.5" y="1988.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="2007.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MARGIN BOX   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="2029.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Translating the Ain</tspan></text>
+<text x="1547" y="2037.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="2052.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Henry Blochmann edited it; Asiatic Society of Bengal, Calcutta, published it in </tspan></text>
+<text x="1547" y="2069.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Bibliotheca Indica. English translation in three volumes: vol. 1 Blochmann (1873); </tspan></text>
+<text x="1547" y="2087.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">vols 2-3 H.S. Jarrett (1891, 1894).</tspan></text>
+<rect x="3035.5" y="1694.5" width="639" height="230" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.2   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A reconstructed Persian wheel, described in Source 2</tspan></text>
+<text x="3041" y="1742.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1756.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Drawing: bullocks turn a geared wheel above; a vertical wheel with pots </tspan></text>
+<text x="3041" y="1774.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dips into the well; water runs to a trough.</tspan></text>
+<text x="3041" y="1781.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1796.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Babur saw such wheels at Lahore and Dipalpur.</tspan></text>
+<text x="3041" y="1814.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Two rope loops with wooden strips and pitchers go over the wheel-well; the </tspan></text>
+<text x="3041" y="1831.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bullock turns the gears.</tspan></text>
+<text x="3041" y="1848.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ It needed cattle, rope, masonry well and labour: a costly, animal-powered </tspan></text>
+<text x="3041" y="1866.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">device.</tspan></text>
+<text x="3041" y="1874.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="1889.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the device in Fig. 8.2. How did it work and what resources did it </tspan></text>
+<text x="3041" y="1907.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">need?</tspan></text>
+<rect x="3712.5" y="1694.5" width="639" height="195" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.3   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Early nineteenth-century painting of a village in the Punjab</tspan></text>
+<text x="3718" y="1742.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1756.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Mud houses and a walled structure behind; camels and cattle; storage </tspan></text>
+<text x="3718" y="1774.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">jars; women and children at household work in front.</tspan></text>
+<text x="3718" y="1781.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1796.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Prompt asks what women and men do and how the village looks.</tspan></text>
+<text x="3718" y="1814.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Livestock and stored grain show peasant household assets and mixed farming.</tspan></text>
+<text x="3718" y="1831.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ A 19th-century image: used for earlier centuries by assuming continuity.</tspan></text>
+<text x="3718" y="1839.672" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="1854.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Describe what women and men are shown doing in Fig. 8.3 and the </tspan></text>
+<text x="3718" y="1872.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">architecture of the village.</tspan></text>
+<rect x="3712.5" y="1920.5" width="639" height="216" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1939.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.4   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1960.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Early nineteenth-century painting: village elders and tax </tspan></text>
+<text x="3718" y="1981.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">collectors meet</tspan></text>
+<text x="3718" y="1989.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2003.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Men seated on the ground in a ring; account books and papers lie at </tspan></text>
+<text x="3718" y="2021.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">lower right near the tax collectors.</tspan></text>
+<text x="3718" y="2028.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2043.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Panchayat: elders with hereditary property rights; an oligarchy of castes.</tspan></text>
+<text x="3718" y="2060.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Headman and patwari prepared village accounts for the revenue officials.</tspan></text>
+<text x="3718" y="2078.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Panchayat funds paid for entertaining officials and for bunds and canals.</tspan></text>
+<text x="3718" y="2086.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2101.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How has the artist differentiated village elders from tax collectors in Fig. </tspan></text>
+<text x="3718" y="2119.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">8.4? State two panchayat functions.</tspan></text>
+<rect x="3035.5" y="1955.5" width="639" height="213" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1974.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.5   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1995.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Seventeenth-century painting of textile production</tspan></text>
+<text x="3041" y="2003.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2017.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Workers in the lower part handle long strips of cloth on the ground with </tspan></text>
+<text x="3041" y="2035.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">vessels; onlookers and a tree above.</tspan></text>
+<text x="3041" y="2042.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2057.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Peasant families did dyeing and textile printing in lulls of the farm calendar.</tspan></text>
+<text x="3041" y="2075.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Spinning and similar tasks depended on women; commercial goods raised </tspan></text>
+<text x="3041" y="2092.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">demand on their labour.</tspan></text>
+<text x="3041" y="2109.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Export weavers got advances or wages in cash.</tspan></text>
+<text x="3041" y="2118.133" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2133.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Describe the activities shown in Fig. 8.5 and link them to the </tspan></text>
+<text x="3041" y="2150.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">commercialisation of village crafts.</tspan></text>
+<rect x="3712.5" y="2167.5" width="639" height="216" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2186.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.8 A, B   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2207.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Fatehpur Sikri under construction: women crushing stones </tspan></text>
+<text x="3718" y="2228.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">and carrying loads</tspan></text>
+<text x="3718" y="2236.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2250.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">(a) women crushing stones, a man standing among them, cattle at lower </tspan></text>
+<text x="3718" y="2268.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">left; (b) women carrying loads up the building.</tspan></text>
+<text x="3718" y="2275.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2290.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Migrant women from nearby villages worked at such construction sites.</tspan></text>
+<text x="3718" y="2307.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Women worked outside the fields too: crafts, markets, employers' houses.</tspan></text>
+<text x="3718" y="2325.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Yet petitions to panchayats named women only as mother, sister or wife.</tspan></text>
+<text x="3718" y="2333.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2348.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What do Figs. 8.8 a and b show about women's labour in Mughal India?</tspan></text>
+<rect x="3035.5" y="2199.5" width="639" height="195" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2218.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.9   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2239.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Shah Jahan hunting nilgais (Badshah Nama)</tspan></text>
+<text x="3041" y="2247.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2261.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Haloed emperor seated on a mat aims a gun; attendants at right, fleeing </tspan></text>
+<text x="3041" y="2279.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">nilgai at left; a small inserted scene symbolises justice.</tspan></text>
+<text x="3041" y="2286.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2301.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ The hunt stood for the state's concern for all subjects, rich and poor.</tspan></text>
+<text x="3041" y="2319.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Hunts let the emperor travel and hear grievances in person.</tspan></text>
+<text x="3041" y="2336.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Court painters added a small scene as a symbol of a harmonious reign.</tspan></text>
+<text x="3041" y="2344.672" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2359.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Describe Fig. 8.9. How did the hunt symbolise ideal justice in Mughal </tspan></text>
+<text x="3041" y="2377.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">political ideology?</tspan></text>
+<rect x="3712.5" y="2414.5" width="639" height="195" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2433.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.11   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2454.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A silver rupya issued by Akbar (obverse and reverse)</tspan></text>
+<text x="3718" y="2462.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2476.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Two small silver coins with Persian lettering on both faces. Fig. 8.12 is </tspan></text>
+<text x="3718" y="2494.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Aurangzeb's rupya.</tspan></text>
+<text x="3718" y="2501.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2516.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ The silver rupya stayed stable from the 16th to 18th century.</tspan></text>
+<text x="3718" y="2534.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ India had no silver; bullion came through trade with Europe and Asia.</tspan></text>
+<text x="3718" y="2551.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Plenty of silver let the state collect revenue in cash and mint more coins.</tspan></text>
+<text x="3718" y="2559.672" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2574.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What do Figs. 8.11 and 8.12 show about monetisation? Explain how </tspan></text>
+<text x="3718" y="2592.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">silver reached India.</tspan></text>
+<rect x="3035.5" y="2425.5" width="639" height="216" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2444.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 8.14   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2465.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Abu'l Fazl presenting the completed Akbar Nama manuscript </tspan></text>
+<text x="3041" y="2486.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">to Akbar</tspan></text>
+<text x="3041" y="2494.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2508.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Court scene: Akbar seated on a raised dais with courtiers; Abu'l Fazl offers </tspan></text>
+<text x="3041" y="2526.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the manuscript.</tspan></text>
+<text x="3041" y="2533.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2548.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Akbar Nama had three books; the third is the Ain-i Akbari.</tspan></text>
+<text x="3041" y="2565.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Completed 1598 (Akbar's 42nd year) after five revisions.</tspan></text>
+<text x="3041" y="2583.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Court-sponsored history: patron's influence, a view from the apex.</tspan></text>
+<text x="3041" y="2591.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2606.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify Fig. 8.14. How might Abu'l Fazl's relation with Akbar have </tspan></text>
+<text x="3041" y="2624.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">shaped the Ain?</tspan></text>
+<rect x="48.5" y="2984.5" width="873" height="130" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3002.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3022.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Distinguish between khud-kashta and pahi-kashta peasants in Mughal India.</tspan></text>
+<text x="54" y="3029.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3044.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Khud-kashta were resident cultivators of the village in which they held their lands.</tspan></text>
+<text x="54" y="3062.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Pahi-kashta were non-resident cultivators from another village who farmed land on a contractual basis.</tspan></text>
+<text x="54" y="3079.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">People became pahi-kashta by choice (better revenue terms elsewhere) or by compulsion (distress after a </tspan></text>
+<text x="54" y="3097.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">famine).</tspan></text>
+<rect x="48.5" y="3137.5" width="873" height="185" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3155.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3175.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">What are the problems in using the Ain as a source for agrarian history? How do </tspan></text>
+<text x="54" y="3194.866" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">historians deal with them?</tspan></text>
+<text x="54" y="3202.588" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3217.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">It is a view from the top: Abu'l Fazl wrote to show harmony under a strong ruling class and treated revolts as </tspan></text>
+<text x="54" y="3234.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">doomed.</tspan></text>
+<text x="54" y="3252.376" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Data are skewed and flawed: totalling errors; zamindar castes missing for Bengal and Orissa; prices and wages </tspan></text>
+<text x="54" y="3269.837" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mainly from the Agra region.</tspan></text>
+<text x="54" y="3287.298" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Historians supplement it with revenue records of Gujarat, Maharashtra, Rajasthan and East India Company </tspan></text>
+<text x="54" y="3304.759" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">records.</tspan></text>
+<rect x="48.5" y="3345.5" width="873" height="185" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3363.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3383.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Describe the role played by women in agricultural production in the 16th-17th centuries.</tspan></text>
+<text x="54" y="3390.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3405.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Men tilled and ploughed; women sowed, weeded, threshed and winnowed, so the whole household was the </tspan></text>
+<text x="54" y="3423.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">unit of production.</tspan></text>
+<text x="54" y="3440.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Women did artisanal work (spinning, kneading clay, embroidery); commercial production raised demand on </tspan></text>
+<text x="54" y="3458.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">their labour.</tspan></text>
+<text x="54" y="3475.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Women also worked at construction sites and in markets; some inherited property and held zamindaris, as at </tspan></text>
+<text x="54" y="3492.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rajshahi.</tspan></text>
+<rect x="48.5" y="3553.5" width="873" height="148" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3571.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3591.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Discuss, with examples, the significance of monetary transactions in this period.</tspan></text>
+<text x="54" y="3598.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3613.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Silver from the New World and Japan reached India through trade, giving a steady supply of silver rupya and </tspan></text>
+<text x="54" y="3631.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">expanding minting.</tspan></text>
+<text x="54" y="3648.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">The state collected revenue in cash; weavers and producers of cotton, silk, indigo got cash advances or wages.</tspan></text>
+<text x="54" y="3666.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Tavernier found a money-changer (shroff) in almost every village; zamindari sales spread monetisation.</tspan></text>
+<rect x="48.5" y="3724.5" width="873" height="130" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3742.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3762.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">To what extent can agriculture of this period be called subsistence agriculture?</tspan></text>
+<text x="54" y="3769.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3784.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Staples (rice, wheat, millets) were most grown, and two or three crops a year gave a large variety of produce.</tspan></text>
+<text x="54" y="3802.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Jins-i kamil such as cotton, sugarcane and oilseeds were cash crops the state encouraged for higher revenue.</tspan></text>
+<text x="54" y="3819.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Subsistence and commercial production were intertwined in an average peasant's holding; villages sold in </tspan></text>
+<text x="54" y="3837.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">markets.</tspan></text>
+<rect x="48.5" y="3877.5" width="873" height="130" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3895.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3915.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Examine the evidence that land revenue was important for the Mughal fiscal system.</tspan></text>
+<text x="54" y="3922.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3937.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Land revenue was the economic mainstay, so the diwan's daftar supervised the fiscal system of the empire.</tspan></text>
+<text x="54" y="3955.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">The state measured cultivated and cultivable land; Aurangzeb (1665) asked for annual village-wise records of </tspan></text>
+<text x="54" y="3972.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cultivators.</tspan></text>
+<text x="54" y="3990.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">The Ain's mulk-abadi gives revenue rates and, for each suba, measured area and assessed jama.</tspan></text>
+<rect x="1078.5" y="2984.5" width="1164" height="313" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3002.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3023.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Examine the role played by zamindars in Mughal India.</tspan></text>
+<text x="1084" y="3030.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3045.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Who they were: landed proprietors who lived off agriculture without cultivating; status from caste and khidmat; private milkiyat lands worked by hired </tspan></text>
+<text x="1084" y="3063.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">or servile labour.</tspan></text>
+<text x="1084" y="3069.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3084.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Revenue agents: they collected revenue for the state and were paid for it; this gave them power and also made the state depend on them.</tspan></text>
+<text x="1084" y="3090.566" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3105.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Military force: qilachas and armed units; Ain counts 384,558 cavalry, 4,277,057 infantry, 1,863 elephants, 4,260 cannons, 4,500 boats.</tspan></text>
+<text x="1084" y="3111.519" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3126.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Origins and rise: conquest (confirmed by sanad), colonisation, transfer of rights, state order, purchase; Rajput and Jat lineages, Sadgops of Bengal </tspan></text>
+<text x="1084" y="3143.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">consolidated.</tspan></text>
+<text x="1084" y="3149.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3164.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Economic role: spearheaded colonisation, settled cultivators with cash loans, set up haats; trade in zamindaris quickened monetisation.</tspan></text>
+<text x="1084" y="3170.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3185.517" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Social place: narrow apex of the village pyramid (Brahmana-Rajput combine, intermediate castes, some Muslims); exploitative but with reciprocity </tspan></text>
+<text x="1084" y="3202.978" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and patronage.</tspan></text>
+<text x="1084" y="3209.3" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3223.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Evidence of patronage: bhakti saints blamed revenue officials, not zamindars; peasants backed zamindars in 17th-century uprisings against the state.</tspan></text>
+<text x="1084" y="3230.253" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3244.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Zamindars were the narrow apex of rural society: exploiters yet patrons, and intermediaries without whom the Mughal state could not rule </tspan></text>
+<text x="1084" y="3262.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the countryside.</tspan></text>
+<rect x="1078.5" y="3320.5" width="1164" height="348" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3338.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3359.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Discuss the ways in which panchayats and village headmen regulated rural society.</tspan></text>
+<text x="1084" y="3366.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3381.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Panchayat was an assembly of village elders with hereditary property; an oligarchy of castes in which the menial labourer was unrepresented; its </tspan></text>
+<text x="1084" y="3399.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">decisions bound members.</tspan></text>
+<text x="1084" y="3405.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3420.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Headman (muqaddam or mandal) was chosen by elders with zamindar's ratification, could be dismissed by them, and supervised accounts with the </tspan></text>
+<text x="1084" y="3437.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">patwari.</tspan></text>
+<text x="1084" y="3444.027" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3458.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Common funds met the cost of entertaining revenue officials, relief in floods and other calamities, and bunds and canals peasants could not afford </tspan></text>
+<text x="1084" y="3476.119" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">alone.</tspan></text>
+<text x="1084" y="3482.441" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3497.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Caste order: panchayat upheld caste boundaries (eastern marriages before the mandal), levied fines, and expelled offenders, who lost their </tspan></text>
+<text x="1084" y="3514.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">profession.</tspan></text>
+<text x="1084" y="3520.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3535.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Jati panchayats in Rajasthan settled civil disputes between castes, land claims, marriage norms and ritual precedence; the state respected most </tspan></text>
+<text x="1084" y="3552.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">decisions.</tspan></text>
+<text x="1084" y="3559.269" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3573.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Court of appeal: petitions against extortionate tax and begar (Rajasthan, Maharashtra); it suggested compromise, else peasants deserted the village.</tspan></text>
+<text x="1084" y="3580.222" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3594.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Limits: corrupt mandals cheated with the patwari; the village was not a little republic but unequal in caste and gender.</tspan></text>
+<text x="1084" y="3601.175" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3615.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Panchayats and headmen kept order, collected funds and mediated with the state, but they served the village elite and upheld caste </tspan></text>
+<text x="1084" y="3633.267" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hierarchy.</tspan></text>
+<rect x="1078.5" y="3691.5" width="1164" height="239" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3709.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3730.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">To what extent was caste a factor in social and economic relations in agrarian society?</tspan></text>
+<text x="1084" y="3737.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3752.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Cultivators were heterogeneous; menial castes did agricultural labour (majur), had the fewest resources and formed a large share of villagers, like </tspan></text>
+<text x="1084" y="3770.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">modern Dalits.</tspan></text>
+<text x="1084" y="3776.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3791.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Caste-like distinctions entered Muslim groups: halalkhoran were housed outside the village; mallahzadas in Bihar were comparable to slaves.</tspan></text>
+<text x="1084" y="3797.566" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3812.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Caste, poverty and status matched at the bottom but not in the middle: Rajputs and Jats were peasants together in Marwar; Gauravas of Vrindavan </tspan></text>
+<text x="1084" y="3829.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sought Rajput status.</tspan></text>
+<text x="1084" y="3835.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3850.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Mobility: Ahirs, Gujars, Malis rose through cattle rearing and horticulture; Sadgops and Kaivartas in the east gained peasant status.</tspan></text>
+<text x="1084" y="3856.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3871.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Zamindari status rested partly on caste: a Brahmana-Rajput combine controlled rural society, yet lower castes entered by purchase of zamindaris.</tspan></text>
+<text x="1084" y="3877.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3892.517" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Panchayats and jati panchayats enforced caste boundaries; the lowest castes had no seat and no say.</tspan></text>
+<text x="1084" y="3898.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3913.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Caste fixed labour and status at the bottom and top, but profit from cattle, horticulture and land purchase let middle groups rise.</tspan></text>
+<rect x="1078.5" y="3953.5" width="1164" height="239" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3971.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3992.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">How were the lives of forest dwellers transformed in the sixteenth and seventeenth centuries?</tspan></text>
+<text x="1084" y="3999.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="4014.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Forest (about 40 per cent of land) was home to jangli, who lived by forest produce, hunting and shifting agriculture, in a seasonal, mobile cycle </tspan></text>
+<text x="1084" y="4032.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Bhils).</tspan></text>
+<text x="1084" y="4038.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="4053.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">The state saw forests as mawas for rebels (Babur) and took elephants as peshkash; the royal hunt claimed to bring justice to all.</tspan></text>
+<text x="1084" y="4059.566" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="4074.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Commercial demand for honey, beeswax and gum lac (a major export) and sale of elephants drew forest people into trade; Lohanis traded overland.</tspan></text>
+<text x="1084" y="4080.519" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="4095.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Social change: tribal chiefs became zamindars and some kings, building armies (Sind 6,000 cavalry, 7,000 infantry; Ahom paiks).</tspan></text>
+<text x="1084" y="4101.472" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="4116.103" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Political change: tribal to monarchical systems matured by the 16th century; Koch kings subdued neighbouring tribes in repeated wars.</tspan></text>
+<text x="1084" y="4122.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="4137.056" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Cultural change: Sufi pirs aided the spread of Islam in newly cleared areas; Source 3 shows settlers clearing forest and founding markets.</tspan></text>
+<text x="1084" y="4143.378" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="4158.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Forest societies were drawn into markets, state politics and agrarian settlement; chiefs gained rank while old patterns of mobile life </tspan></text>
+<text x="1084" y="4175.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">changed.</tspan></text>
+<rect x="2399.5" y="2984.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3003.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who wrote the Ain-i Akbari, and when was it completed?</tspan></text>
+<text x="2405" y="3021.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Abu'l Fazl Allami; 1598</tspan></text>
+<rect x="2399.5" y="3061.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3080.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which book of the Ain deals with revenue and the Account of the Twelve Provinces?</tspan></text>
+<text x="2405" y="3098.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Third book, mulk-abadi</tspan></text>
+<rect x="2399.5" y="3138.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3157.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Land fallow for three or four years was called what?</tspan></text>
+<text x="2405" y="3175.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Chachar (banjar: five years or more)</tspan></text>
+<rect x="2399.5" y="3215.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3234.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">What were non-resident peasants farming on contract called?</tspan></text>
+<text x="2405" y="3252.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Pahi-kashta</tspan></text>
+<rect x="2399.5" y="3292.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3311.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">What does jins-i kamil mean, and give one example.</tspan></text>
+<text x="2405" y="3329.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Perfect crops; cotton or sugarcane</tspan></text>
+<rect x="2399.5" y="3369.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3388.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who translated vol. 1 of the Ain into English (Calcutta, 1873)?</tspan></text>
+<text x="2405" y="3406.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Henry Blochmann</tspan></text>
+<rect x="2399.5" y="3446.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3465.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">How many cavalry did the Ain give for the zamindars combined?</tspan></text>
+<text x="2405" y="3483.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">384,558</tspan></text>
+<rect x="2399.5" y="3523.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3542.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">What was the village headman called?</tspan></text>
+<text x="2405" y="3560.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Muqaddam or mandal</tspan></text>
+<rect x="3429.5" y="2984.5" width="922" height="324" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3435" y="3003.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Raiyat / muzarian</tspan><tspan fill="#0f172a">  —  Indo-Persian words for peasant; also kisan, asami</tspan></text>
+<text x="3435" y="3011.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3026.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Khud-kashta / pahi-kashta</tspan><tspan fill="#0f172a">  —  Resident cultivators / non-resident contract cultivators from another village</tspan></text>
+<text x="3435" y="3033.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3048.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Jins-i kamil</tspan><tspan fill="#0f172a">  —  Perfect crops (cotton, sugarcane, oilseeds): cash crops the state encouraged</tspan></text>
+<text x="3435" y="3055.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3070.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Muqaddam / mandal</tspan><tspan fill="#0f172a">  —  Village headman who headed the panchayat and kept accounts with the patwari</tspan></text>
+<text x="3435" y="3077.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3092.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Jama / hasil</tspan><tspan fill="#0f172a">  —  Amount assessed / amount actually collected</tspan></text>
+<text x="3435" y="3099.643" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3114.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Kankut, batai</tspan><tspan fill="#0f172a">  —  Crop estimate (kan grain, kut estimate) / crop division on the field or threshing floor (bhaoli)</tspan></text>
+<text x="3435" y="3121.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3136.626" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Zabt, dahsala</tspan><tspan fill="#0f172a">  —  Todar Mal's cash-rate system on measured land / ten-year average (c. 1580); outside the NCERT text</tspan></text>
+<text x="3435" y="3143.877" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3158.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mansabdar / jagir</tspan><tspan fill="#0f172a">  —  Rank-holder of the military-bureaucracy; most were paid by revenue assignments (jagirs)</tspan></text>
+<text x="3435" y="3165.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3180.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Milkiyat / khidmat</tspan><tspan fill="#0f172a">  —  Zamindar's private land / his service to the state</tspan></text>
+<text x="3435" y="3188.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3202.978" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Abu'l Fazl, Blochmann</tspan><tspan fill="#0f172a">  —  Abu'l Fazl wrote the Ain (1598); Henry Blochmann edited it and translated vol. 1 (1873)</tspan></text>
+<text x="3435" y="3210.229" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3225.095" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Peshkash</tspan><tspan fill="#0f172a">  —  Tribute collected by the Mughal state; from forest people it included elephants</tspan></text>
+<text x="3435" y="3232.346" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3247.212" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Jharokha</tspan><tspan fill="#0f172a">  —  Balcony where the emperor showed himself to subjects; not in the 2023 chapter text</tspan></text>
+<text x="3435" y="3254.463" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3269.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Taqavi</tspan><tspan fill="#0f172a">  —  State loan to peasants for seed and cattle, esp. after famine; recalled, not in NCERT text</tspan></text>
+<text x="3435" y="3276.58" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<rect x="3429.5" y="3465.5" width="922" height="37" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3484.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Jama is the amount assessed; hasil is the amount collected. Do not swap them.</tspan></text>
+<rect x="3429.5" y="3525.5" width="922" height="37" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3544.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Khud-kashta is resident, pahi-kashta is non-resident. Do not reverse them; both are cultivators.</tspan></text>
+<rect x="3429.5" y="3585.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3604.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">The Ain is the third book of the Akbar Nama, written by Abu'l Fazl, not Akbar. Blochmann 1873 is vol. 1 only; Jarrett </tspan></text>
+<text x="3435" y="3622.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">did vols 2-3.</tspan></text>
+<rect x="3429.5" y="3662.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3681.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Polaj is never fallow, parauti rests, chachar 3-4 years, banjar 5+ years. Only polaj and parauti have good, middling, </tspan></text>
+<text x="3435" y="3699.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bad classes.</tspan></text>
+<rect x="3429.5" y="3739.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3758.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Zamindars did not cultivate; they lived off agriculture. A jagir is a mansabdar's revenue assignment, not a zamindari. </tspan></text>
+<text x="3435" y="3776.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">The village was no egalitarian little republic.</tspan></text>
+<rect x="3429.5" y="3816.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3835.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Figs. 8.3 and 8.4 are early 19th-century paintings. NCERT's 'see Chapter 9/10' notes are stale; Kings and Chronicles </tspan></text>
+<text x="3435" y="3853.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">was dropped, Ch 9 is now Colonialism.</tspan></text>
+<rect x="0.5" y="4267.5" width="4399" height="43" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="4294.193" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="15">Study aid built from the NCERT chapter structure. ? items were recalled, not matched with the book: confirm them in your NCERT. Sources/figures: NCERT Themes in Indian History.</tspan></text>
+<rect x="48.5" y="450.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="248.5" y="661.5" width="7" height="93" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="516.5" y="465.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="786.5" y="661.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1054.5" y="450.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1324.5" y="661.5" width="7" height="78" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1592.5" y="482.5" width="7" height="78" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1862.5" y="661.5" width="7" height="78" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2130.5" y="482.5" width="7" height="78" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2400.5" y="661.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2668.5" y="465.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2938.5" y="661.5" width="7" height="78" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3206.5" y="465.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3476.5" y="661.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3744.5" y="465.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3948.5" y="661.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="48.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="598.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1149.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1700.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2250.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2800.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3351.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3902.5" y="980.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="40.5" y="1694.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1694.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="1962.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1980.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2230.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2266.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2516.5" width="7" height="215" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2534.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="1533.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1841.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1841.5" width="7" height="99" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1971.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1988.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="3027.5" y="1694.5" width="7" height="230" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1694.5" width="7" height="195" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1920.5" width="7" height="216" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="1955.5" width="7" height="213" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2167.5" width="7" height="216" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2199.5" width="7" height="195" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2414.5" width="7" height="195" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2425.5" width="7" height="216" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="40.5" y="2984.5" width="7" height="130" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3137.5" width="7" height="185" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3345.5" width="7" height="185" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3553.5" width="7" height="148" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3724.5" width="7" height="130" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3877.5" width="7" height="130" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="1070.5" y="2984.5" width="7" height="313" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3320.5" width="7" height="348" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3691.5" width="7" height="239" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3953.5" width="7" height="239" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="2391.5" y="2984.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3061.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3138.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3215.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3292.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3369.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3446.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3523.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="3421.5" y="2984.5" width="7" height="324" fill="#475569" stroke="#272f3a" stroke-width="1"/>
+<rect x="3421.5" y="3465.5" width="7" height="37" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3525.5" width="7" height="37" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3585.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3662.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3739.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3816.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="172.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="442.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="710.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="980.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1248.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1518.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1786.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2056.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2324.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2594.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2862.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3132.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3400.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3670.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3938.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="4208.5" y="601.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<path d="M48 611 C2193.695 611 2199.982 611 4333.141 611" fill="none" stroke="#166534" stroke-width="7"/>
+<polygon points="4352,611 4325,623.15 4325,598.85" fill="#166534"/>
+<path d="M182 611 C182 586 182 586 182 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M452 611 C452 636 452 636 452 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M720 611 C720 586 720 586 720 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M990 611 C990 636 990 636 990 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M1258 611 C1258 586 1258 586 1258 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M1528 611 C1528 636 1528 636 1528 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M1796 611 C1796 586 1796 586 1796 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2066 611 C2066 636 2066 636 2066 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2334 611 C2334 586 2334 586 2334 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2604 611 C2604 636 2604 636 2604 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2872 611 C2872 586 2872 586 2872 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3142 611 C3142 636 3142 636 3142 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3410 611 C3410 586 3410 586 3410 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3680 611 C3680 636 3680 636 3680 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3948 611 C3948 586 3948 586 3948 561" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M4218 611 C4218 636 4218 636 4218 661" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M498 1020.163 C547.436 1020.163 551.614 1020.163 593.4 1020.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="606,1020.163 588,1028.263 588,1012.063" fill="#166534"/>
+<path d="M1048 1020.163 C1097.939 1020.163 1102.118 1020.163 1144.399 1020.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="1157,1020.163 1139,1028.263 1139,1012.063" fill="#166534"/>
+<path d="M1599 1020.163 C1648.939 1020.163 1653.118 1020.163 1695.399 1020.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="1708,1020.163 1690,1028.263 1690,1012.063" fill="#166534"/>
+<path d="M2150 1020.163 C2199.436 1020.163 2203.614 1020.163 2245.4 1020.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="2258,1020.163 2240,1028.263 2240,1012.063" fill="#166534"/>
+<path d="M2700 1020.163 C2749.436 1020.163 2753.614 1020.163 2795.4 1020.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="2808,1020.163 2790,1028.263 2790,1012.063" fill="#166534"/>
+<path d="M3250 1020.163 C3299.939 1020.163 3304.118 1020.163 3346.399 1020.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="3359,1020.163 3341,1028.263 3341,1012.063" fill="#166534"/>
+<path d="M3801 1020.163 C3850.939 1020.163 3855.118 1020.163 3897.399 1020.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="3910,1020.163 3892,1028.263 3892,1012.063" fill="#166534"/>
+</svg>

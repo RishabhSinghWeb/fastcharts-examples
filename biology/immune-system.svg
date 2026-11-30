@@ -1,0 +1,806 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="5860" height="6503" viewBox="-2257.35 -2661.6 5860 6503">
+<rect x="-2257.35" y="-2661.6" width="5860" height="6503" fill="#ffffff"/>
+<rect x="-1461.5" y="115.5" width="251" height="86" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="-1412.34" y="141.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Skin and mucosa</tspan></text>
+<text x="-1448.436" y="157.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Physical wall plus acid, mucus and </tspan></text>
+<text x="-1447.969" y="172.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">normal flora. Stops most microbes </tspan></text>
+<text x="-1447.278" y="187.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">before any immune cell has to act</tspan></text>
+<rect x="19.5" y="-514.5" width="242" height="101" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="92.512" y="-488.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Neutrophil</tspan></text>
+<text x="32.91" y="-472.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">First cell to arrive at an infection. </tspan></text>
+<text x="37.887" y="-457.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Eats bacteria and releases DNA </tspan></text>
+<text x="37.17" y="-442.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">traps. Short-lived: pus is mostly </tspan></text>
+<text x="85.663" y="-427.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">dead neutrophils</tspan></text>
+<rect x="-237.5" y="1495.5" width="243" height="86" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="-171.516" y="1521.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Macrophage</tspan></text>
+<text x="-213.119" y="1537.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Eats microbes and dead cells, </tspan></text>
+<text x="-224.177" y="1552.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">releases cytokines to call in help, </tspan></text>
+<text x="-205.518" y="1567.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">then helps repair the tissue</tspan></text>
+<rect x="899.5" y="1079.5" width="241" height="86" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="976.145" y="1105.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Monocyte</tspan></text>
+<text x="913.702" y="1121.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Blood cell that moves into tissue </tspan></text>
+<text x="912.683" y="1136.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">and becomes a macrophage or a </tspan></text>
+<text x="977.972" y="1151.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">dendritic cell</tspan></text>
+<rect x="1810.5" y="235.5" width="254" height="101" fill="#2563eb" stroke="#143681" stroke-width="1"/>
+<text x="1877.578" y="261.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Dendritic cell</tspan></text>
+<text x="1823.579" y="277.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">The bridge from innate to adaptive </tspan></text>
+<text x="1817.488" y="292.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">immunity. Samples antigen in tissue, </tspan></text>
+<text x="1821.652" y="307.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">carries it to lymph nodes and starts </tspan></text>
+<text x="1885.303" y="322.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">T cell responses</tspan></text>
+<rect x="1418.5" y="-1733.5" width="241" height="86" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="1507.668" y="-1707.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">NK cell</tspan></text>
+<text x="1434.752" y="-1691.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Natural killer cell. Kills cells that </tspan></text>
+<text x="1438.133" y="-1676.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">have lost MHC class I, as many </tspan></text>
+<text x="1431.547" y="-1661.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">virus-infected and tumor cells do</tspan></text>
+<rect x="2376.5" y="1577.5" width="243" height="101" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="2457.617" y="1603.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Mast cell</tspan></text>
+<text x="2390.702" y="1619.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Stores histamine in granules and </tspan></text>
+<text x="2389.484" y="1634.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">releases it within minutes. Drives </tspan></text>
+<text x="2401.398" y="1649.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">swelling and the first stage of </tspan></text>
+<text x="2475.875" y="1664.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">allergy</tspan></text>
+<rect x="-1039.5" y="720.5" width="245" height="86" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="-963.562" y="746.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Eosinophil</tspan></text>
+<text x="-1032.045" y="762.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Attacks large parasites that are too </tspan></text>
+<text x="-1013.621" y="777.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">big to eat. Also drives allergic </tspan></text>
+<text x="-960.101" y="792.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">inflammation</tspan></text>
+<rect x="1055.5" y="2862.5" width="244" height="101" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="1117.379" y="2888.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Inflammation</tspan></text>
+<text x="1068.517" y="2904.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Redness, heat, swelling and pain. </tspan></text>
+<text x="1078.27" y="2919.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Vessels leak and immune cells </tspan></text>
+<text x="1062.379" y="2934.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">arrive. Helps at first, harms when it </tspan></text>
+<text x="1162.389" y="2949.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">lasts</tspan></text>
+<rect x="1518.5" y="974.5" width="254" height="101" fill="#059669" stroke="#03533a" stroke-width="1"/>
+<text x="1568.996" y="1000.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">CD4 helper T cell</tspan></text>
+<text x="1531.674" y="1016.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Coordinates the adaptive response </tspan></text>
+<text x="1542.065" y="1031.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">by releasing cytokines. Needs a </tspan></text>
+<text x="1532.658" y="1046.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">dendritic cell to show it an antigen </tspan></text>
+<text x="1632.798" y="1061.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">first</tspan></text>
+<rect x="548.5" y="1802.5" width="246" height="86" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="636.344" y="1828.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Th1 cell</tspan></text>
+<text x="561.835" y="1844.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Helper type for microbes that live </tspan></text>
+<text x="554.427" y="1859.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">inside cells. Releases IFN-gamma to </tspan></text>
+<text x="594.385" y="1874.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">switch macrophages on</tspan></text>
+<rect x="26.5" y="814.5" width="253" height="71" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="117.844" y="840.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Th2 cell</tspan></text>
+<text x="40.659" y="856.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Helper type for worms and allergy. </tspan></text>
+<text x="61.806" y="871.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Releases IL-4, IL-5 and IL-13</tspan></text>
+<rect x="1064.5" y="-317.5" width="241" height="86" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="1144.277" y="-291.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Th17 cell</tspan></text>
+<text x="1077.541" y="-275.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Helper type at mucosal surfaces. </tspan></text>
+<text x="1108.292" y="-260.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Releases IL-17 to call in </tspan></text>
+<text x="1148.463" y="-245.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">neutrophils</tspan></text>
+<rect x="948.5" y="698.5" width="243" height="101" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="1036.93" y="724.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Tfh cell</tspan></text>
+<text x="970.005" y="740.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Follicular helper T cell. Helps B </tspan></text>
+<text x="976.058" y="755.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cells in lymph node germinal </tspan></text>
+<text x="961.404" y="770.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">centers switch antibody type and </tspan></text>
+<text x="1046.488" y="785.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">mature</tspan></text>
+<rect x="2292.5" y="-720.5" width="244" height="71" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="2325.715" y="-694.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">CD8 cytotoxic T cell</tspan></text>
+<text x="2305.704" y="-678.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Kills any cell that shows a viral or </tspan></text>
+<text x="2325.833" y="-663.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">tumor piece on MHC class I</tspan></text>
+<rect x="1954.5" y="1864.5" width="224" height="86" fill="#059669" stroke="#03533a" stroke-width="1"/>
+<text x="1990.191" y="1890.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Regulatory T cell</tspan></text>
+<text x="1968.473" y="1906.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Treg. Calms the response with </tspan></text>
+<text x="1968.035" y="1921.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">IL-10 and TGF-beta. Keeps the </tspan></text>
+<text x="1967.775" y="1936.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">body tolerant of its own tissue</tspan></text>
+<rect x="522.5" y="-144.5" width="247" height="101" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="621.465" y="-111.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">B cell</tspan></text>
+<text x="547.668" y="-95.32" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Its surface antibody binds one </tspan></text>
+<text x="530.809" y="-80.187" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">matching antigen. Needs help from </tspan></text>
+<text x="542.438" y="-65.054" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">a helper T cell to fully switch on</tspan></text>
+<rect x="-293.5" y="-779.5" width="226" height="101" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="-231.438" y="-753.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Plasma cell</tspan></text>
+<text x="-276.705" y="-737.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Antibody factory. Makes large </tspan></text>
+<text x="-280.71" y="-722.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">amounts of one antibody type. </tspan></text>
+<text x="-280.526" y="-707.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Long-lived ones sit in the bone </tspan></text>
+<text x="-205.196" y="-692.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">marrow</tspan></text>
+<rect x="261.5" y="-999.5" width="244" height="86" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="328.684" y="-973.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Memory cell</tspan></text>
+<text x="278.275" y="-957.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Long-lived T and B cells. Answer </tspan></text>
+<text x="274.952" y="-942.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">faster and stronger the next time </tspan></text>
+<text x="297.956" y="-927.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">the same antigen appears</tspan></text>
+<rect x="902.5" y="-2062.5" width="244" height="101" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="949.402" y="-2036.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Type I interferon</tspan></text>
+<text x="947.671" y="-2020.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">IFN-alpha and IFN-beta. </tspan></text>
+<text x="915.746" y="-2005.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Virus-infected cells release them; </tspan></text>
+<text x="935.887" y="-1990.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">neighboring cells switch on </tspan></text>
+<text x="976.232" y="-1975.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">antiviral genes</tspan></text>
+<rect x="-306.5" y="2167.5" width="226" height="86" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="-216.027" y="2193.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IL-12</tspan></text>
+<text x="-283.031" y="2209.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Made by dendritic cells and </tspan></text>
+<text x="-293.409" y="2224.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">macrophages. Pushes helper T </tspan></text>
+<text x="-246.938" y="2239.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cells toward Th1</tspan></text>
+<rect x="-24.5" y="2196.5" width="242" height="86" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="44.848" y="2222.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IFN-gamma</tspan></text>
+<text x="-11.629" y="2238.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Made mainly by Th1 cells and NK </tspan></text>
+<text x="-2.108" y="2253.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cells. Tells macrophages to kill </tspan></text>
+<text x="25.222" y="2268.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">what they have eaten</tspan></text>
+<rect x="264.5" y="712.5" width="244" height="71" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="369.539" y="738.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IL-4</tspan></text>
+<text x="277.704" y="754.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Made by Th2 cells. Pushes B cells </tspan></text>
+<text x="305.751" y="769.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">to switch to IgE antibody</tspan></text>
+<rect x="757.5" y="-341.5" width="191" height="71" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="830.473" y="-315.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IL-17</tspan></text>
+<text x="770.528" y="-299.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Made by Th17 cells. Calls </tspan></text>
+<text x="781.332" y="-284.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">neutrophils to the site</tspan></text>
+<rect x="811.5" y="2050.5" width="239" height="86" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="908.473" y="2076.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IL-10</tspan></text>
+<text x="833.554" y="2092.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Anti-inflammatory signal from </tspan></text>
+<text x="826.838" y="2107.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Tregs. Turns down macrophages </tspan></text>
+<text x="896.097" y="2122.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">and T cells</tspan></text>
+<rect x="-196.5" y="2481.5" width="250" height="101" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="-117.152" y="2507.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">TNF-alpha</tspan></text>
+<text x="-177.173" y="2523.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Strong inflammatory signal from </tspan></text>
+<text x="-183.352" y="2538.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">macrophages. Causes fever, leaky </tspan></text>
+<text x="-181.146" y="2553.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">vessels and neutrophil activation. </tspan></text>
+<text x="-149.281" y="2568.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Target of anti-TNF drugs</tspan></text>
+<rect x="286.5" y="2492.5" width="228" height="71" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="383.539" y="2518.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IL-1</tspan></text>
+<text x="299.839" y="2534.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Early inflammatory signal from </tspan></text>
+<text x="309.948" y="2549.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">macrophages. Causes fever</tspan></text>
+<rect x="-1806.5" y="1090.5" width="251" height="71" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="-1697.961" y="1116.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IL-6</tspan></text>
+<text x="-1792.198" y="1132.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Triggers fever and makes the liver </tspan></text>
+<text x="-1778.259" y="1147.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">produce acute-phase proteins</tspan></text>
+<rect x="2305.5" y="720.5" width="242" height="71" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="2409.539" y="746.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">IL-2</tspan></text>
+<text x="2325.779" y="762.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Made by activated CD4 T cells. </tspan></text>
+<text x="2319.558" y="777.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Tells T cells to divide and survive</tspan></text>
+<rect x="-269.5" y="529.5" width="246" height="101" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="-201.27" y="555.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Chemokines</tspan></text>
+<text x="-239.874" y="571.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Chemical signals that form a </tspan></text>
+<text x="-238.138" y="586.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">gradient guiding cells to the </tspan></text>
+<text x="-256.533" y="601.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">infection. IL-8 is one example and </tspan></text>
+<text x="-208.339" y="616.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">pulls in neutrophils</tspan></text>
+<rect x="2022.5" y="2376.5" width="232" height="86" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="2092.879" y="2402.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Histamine</tspan></text>
+<text x="2036.131" y="2418.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Released by mast cells. Widens </tspan></text>
+<text x="2035.931" y="2433.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">vessels and leaks fluid, causing </tspan></text>
+<text x="2054.048" y="2448.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">itch, swelling and redness</tspan></text>
+<rect x="1511.5" y="-393.5" width="248" height="101" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1600.199" y="-360.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Antigen</tspan></text>
+<text x="1524.337" y="-344.32" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Any molecule the immune system </tspan></text>
+<text x="1536.899" y="-329.187" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">can recognize. The target that </tspan></text>
+<text x="1518.459" y="-314.054" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">antibodies and T cell receptors read</tspan></text>
+<rect x="2230.5" y="-1635.5" width="233" height="86" fill="#7c3aed" stroke="#442082" stroke-width="1"/>
+<text x="2295.52" y="-1609.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">MHC class I</tspan></text>
+<text x="2245.184" y="-1593.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">On nearly every nucleated cell. </tspan></text>
+<text x="2243.549" y="-1578.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Shows internal proteins, viral or </tspan></text>
+<text x="2278.274" y="-1563.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">tumor, to CD8 T cells</tspan></text>
+<rect x="2200.5" y="386.5" width="245" height="86" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2268.543" y="412.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">MHC class II</tspan></text>
+<text x="2218.016" y="428.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">On dendritic cells, macrophages </tspan></text>
+<text x="2213.744" y="443.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">and B cells. Shows proteins taken </tspan></text>
+<text x="2226.843" y="458.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">in from outside to CD4 T cells</tspan></text>
+<rect x="-771.5" y="-1450.5" width="249" height="86" fill="#7c3aed" stroke="#442082" stroke-width="1"/>
+<text x="-687.617" y="-1424.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Antibody</tspan></text>
+<text x="-757.684" y="-1408.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Y-shaped protein made by plasma </tspan></text>
+<text x="-756.929" y="-1393.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">cells. Binds an antigen to block it, </tspan></text>
+<text x="-739.688" y="-1378.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">tag it or trigger complement</tspan></text>
+<rect x="-1529.5" y="-843.5" width="246" height="86" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="-1463.379" y="-817.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Complement</tspan></text>
+<text x="-1513.623" y="-801.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Cascade of blood proteins. Coats </tspan></text>
+<text x="-1511.75" y="-786.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">microbes so phagocytes can eat </tspan></text>
+<text x="-1516.476" y="-771.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">them, and punches holes in some</tspan></text>
+<rect x="-831.5" y="1214.5" width="237" height="101" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="-793.789" y="1240.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Toll-like receptors</tspan></text>
+<text x="-809.326" y="1256.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Sensors on macrophages and </tspan></text>
+<text x="-818.193" y="1271.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">dendritic cells that spot microbe </tspan></text>
+<text x="-799.601" y="1286.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">patterns, such as bacterial </tspan></text>
+<text x="-773.693" y="1301.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">lipopolysaccharide</tspan></text>
+<rect x="617.5" y="-1071.5" width="236" height="86" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="675.488" y="-1045.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Bone marrow</tspan></text>
+<text x="635.417" y="-1029.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Makes blood cells: neutrophils, </tspan></text>
+<text x="630.323" y="-1014.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">monocytes, NK cells, B cells and </tspan></text>
+<text x="688.131" y="-999.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">red blood cells</tspan></text>
+<rect x="1739.5" y="2472.5" width="230" height="101" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="1819.34" y="2498.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Thymus</tspan></text>
+<text x="1753.899" y="2514.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Trains T cells. Keeps those that </tspan></text>
+<text x="1755.324" y="2529.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">can read self-MHC and deletes </tspan></text>
+<text x="1752.938" y="2544.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">those that react too strongly to </tspan></text>
+<text x="1843.02" y="2559.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">self</tspan></text>
+<rect x="1050.5" y="329.5" width="249" height="71" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="1120.344" y="355.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Lymph node</tspan></text>
+<text x="1063.849" y="371.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Filters lymph. Dendritic cells meet </tspan></text>
+<text x="1097.038" y="386.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">naive T and B cells here</tspan></text>
+<rect x="-1625.5" y="-551.5" width="245" height="86" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="-1533.777" y="-525.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Spleen</tspan></text>
+<text x="-1610.939" y="-509.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Filters blood. Traps microbes that </tspan></text>
+<text x="-1610.088" y="-494.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">enter the blood and holds B cells </tspan></text>
+<text x="-1561.43" y="-479.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">and macrophages</tspan></text>
+<rect x="1540.5" y="-14.5" width="251" height="71" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="1583.887" y="11.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Lymphatic vessels</tspan></text>
+<text x="1562.263" y="27.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Carry lymph, and dendritic cells </tspan></text>
+<text x="1553.64" y="42.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">leaving tissue, to the lymph nodes</tspan></text>
+<rect x="-668.5" y="-1641.5" width="248" height="120" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="-655.758" y="-1615.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Mucosal lymphoid tissue </tspan></text>
+<text x="-575.195" y="-1596.914" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">(MALT)</tspan></text>
+<text x="-644.723" y="-1581.074" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Gut, airway and tonsil immune </tspan></text>
+<text x="-655.336" y="-1565.941" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">tissue. Samples what you swallow </tspan></text>
+<text x="-659.656" y="-1550.808" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">or breathe; plasma cells here make </tspan></text>
+<text x="-575.2" y="-1535.675" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">much IgA</tspan></text>
+<rect x="-1990.5" y="30.5" width="239" height="86" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="-1893.426" y="56.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Liver</tspan></text>
+<text x="-1977.241" y="72.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Makes complement proteins and </tspan></text>
+<text x="-1972.521" y="87.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">C-reactive protein (CRP), which </tspan></text>
+<text x="-1951.066" y="102.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">rise during inflammation</tspan></text>
+<rect x="-878.5" y="-181.5" width="243" height="101" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="-794.574" y="-155.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Bacteria</tspan></text>
+<text x="-865.447" y="-139.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Some stay outside cells and form </tspan></text>
+<text x="-853.716" y="-124.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">pus or abscesses; others hide </tspan></text>
+<text x="-849.6" y="-109.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">inside cells, like tuberculosis </tspan></text>
+<text x="-783.692" y="-94.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">bacteria</tspan></text>
+<rect x="333.5" y="-2190.5" width="237" height="101" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="428.805" y="-2164.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Virus</tspan></text>
+<text x="358.947" y="-2148.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Multiplies inside cells, where </tspan></text>
+<text x="364.977" y="-2133.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">antibodies cannot reach it. </tspan></text>
+<text x="346.648" y="-2118.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Infected cells must signal, and T </tspan></text>
+<text x="388.663" y="-2103.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cells must kill them</tspan></text>
+<rect x="884.5" y="-1044.5" width="250" height="86" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="976.859" y="-1018.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Fungus</tspan></text>
+<text x="900.768" y="-1002.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Candida is one example. Mucosal </tspan></text>
+<text x="897.251" y="-987.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">infections depend heavily on Th17 </tspan></text>
+<text x="962.527" y="-972.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cells and IL-17</tspan></text>
+<rect x="-966.5" y="270.5" width="251" height="86" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="-882.156" y="296.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Helminth</tspan></text>
+<text x="-938.649" y="312.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Parasitic worm, too big to eat. </tspan></text>
+<text x="-952.668" y="327.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Triggers Th2 cells, eosinophils and </tspan></text>
+<text x="-851.15" y="342.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">IgE</tspan></text>
+<rect x="2458.5" y="-1491.5" width="254" height="86" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2539.012" y="-1465.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Tumor cell</tspan></text>
+<text x="2471.963" y="-1449.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Own cell gone wrong. Often lowers </tspan></text>
+<text x="2466.523" y="-1434.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">MHC class I to hide, but NK cells and </tspan></text>
+<text x="2501.159" y="-1419.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">CD8 T cells can still find it</tspan></text>
+<rect x="1556.5" y="-1912.5" width="254" height="86" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1627.766" y="-1886.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Infected cell</tspan></text>
+<text x="1583.918" y="-1870.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Virus-infected cell. Shows viral </tspan></text>
+<text x="1569.712" y="-1855.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">pieces on MHC class I and releases </tspan></text>
+<text x="1630.872" y="-1840.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">type I interferon</tspan></text>
+<rect x="-110.5" y="-1001.5" width="235" height="117" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-60.32" y="-975.293" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed" font-size="16" font-weight="bold">Gut microbiota</tspan></text>
+<text x="-97.419" y="-959.453" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">Harmless gut bacteria that train </tspan></text>
+<text x="-84.939" y="-944.32" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">immune cells and crowd out </tspan></text>
+<text x="-76.202" y="-929.187" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">pathogens. How early-life </tspan></text>
+<text x="-87.345" y="-914.054" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">microbes set lasting immune </tspan></text>
+<text x="-63.491" y="-898.921" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">tuning is still debated</tspan></text>
+<rect x="1248.5" y="927.5" width="239" height="86" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1330.105" y="953.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Allergen</tspan></text>
+<text x="1261.823" y="969.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Harmless protein, such as pollen </tspan></text>
+<text x="1271.446" y="984.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">or peanut, that triggers IgE in </tspan></text>
+<text x="1320.243" y="999.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">allergic people</tspan></text>
+<rect x="-172.5" y="-1813.5" width="223" height="101" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="-95.5" y="-1787.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Vaccine</tspan></text>
+<text x="-155.047" y="-1771.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Shows the immune system a </tspan></text>
+<text x="-159.652" y="-1756.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">harmless piece of a pathogen. </tspan></text>
+<text x="-140.139" y="-1741.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Trains memory cells and </tspan></text>
+<text x="-151.683" y="-1726.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">antibodies without infection</tspan></text>
+<rect x="2315.5" y="2798.5" width="250" height="86" fill="#4f46e5" stroke="#2b277e" stroke-width="1"/>
+<text x="2377.215" y="2824.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Self-tolerance</tspan></text>
+<text x="2323.979" y="2840.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">The thymus deletes and Tregs quiet </tspan></text>
+<text x="2321.462" y="2855.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">self-reactive cells. When this breaks, </tspan></text>
+<text x="2370.339" y="2870.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">autoimmunity follows</tspan></text>
+<rect x="3015.5" y="-751.5" width="253" height="101" fill="#e0e7ff" stroke="#7b7f8c" stroke-width="1"/>
+<text x="3092.074" y="-725.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">PD-1 brake</tspan></text>
+<text x="3037.308" y="-709.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Brake on T cells, switched on by </tspan></text>
+<text x="3023.261" y="-694.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">PD-L1. Tumors use PD-L1 to switch T </tspan></text>
+<text x="3030.681" y="-679.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cells off; checkpoint drugs release </tspan></text>
+<text x="3110.954" y="-664.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">the brake</tspan></text>
+<rect x="1904.5" y="3293.5" width="230" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1925.035" y="3319.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Autoimmune disease</tspan></text>
+<text x="1917.528" y="3335.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Immune cells attack the body's </tspan></text>
+<text x="1924.079" y="3350.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">own tissue. Examples: type 1 </tspan></text>
+<text x="1922.216" y="3365.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">diabetes, rheumatoid arthritis</tspan></text>
+<rect x="3105.5" y="2023.5" width="230" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="3188.512" y="2049.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Allergy</tspan></text>
+<text x="3128.507" y="2065.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">IgE on mast cells reacts to a </tspan></text>
+<text x="3118.865" y="2080.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">harmless allergen. Anaphylaxis </tspan></text>
+<text x="3146.423" y="2095.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">can be life-threatening</tspan></text>
+<rect x="2130.5" y="1709.5" width="255" height="101" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="2175.527" y="1735.273" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Immunodeficiency</tspan></text>
+<text x="2139.651" y="1751.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Too few or broken immune cells. HIV </tspan></text>
+<text x="2157.307" y="1766.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">depletes CD4 helper T cells, so </tspan></text>
+<text x="2143.466" y="1781.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">infections a healthy body stops get </tspan></text>
+<text x="2232.46" y="1796.512" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">through</tspan></text>
+<rect x="-1104.5" y="1867.5" width="243" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="-1051.738" y="1893.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Cytokine storm</tspan></text>
+<text x="-1087.914" y="1909.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Runaway loop of TNF-alpha, IL-6 </tspan></text>
+<text x="-1091.342" y="1924.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">and IFN damages the body's own </tspan></text>
+<text x="-1002.246" y="1939.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">tissue</tspan></text>
+<rect x="-1006.5" y="992.5" width="235" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="-918.18" y="1018.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Sepsis</tspan></text>
+<text x="-980.92" y="1034.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Infection drives a body-wide </tspan></text>
+<text x="-993.292" y="1049.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">inflammatory response that can </tspan></text>
+<text x="-951.49" y="1064.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">cause organ failure</tspan></text>
+<rect x="-1274.5" y="-102.5" width="70" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1260.133" y="-79" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">blocks</tspan></text>
+<rect x="-649.5" y="1539.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-634.675" y="1563" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">activates</tspan></text>
+<rect x="-511.5" y="687.5" width="76" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-497.345" y="711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">engulfs</tspan></text>
+<rect x="-214.5" y="2051.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-199.589" y="2075" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="62.5" y="2056.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="77.411" y="2080" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="-369.5" y="1891.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-354.589" y="1915" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="-242.5" y="1060.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-227.589" y="1084" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="424.5" y="1366.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="439.107" y="1390" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">becomes</tspan></text>
+<rect x="1493.5" y="721.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1508.107" y="745" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">becomes</tspan></text>
+<rect x="-403.5" y="-385.5" width="55" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-388.568" y="-362" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">kills</tspan></text>
+<rect x="502.5" y="-829.5" width="55" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="517.432" y="-806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">kills</tspan></text>
+<rect x="-105.5" y="25.5" width="78" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-91.135" y="49" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">recruits</tspan></text>
+<rect x="515.5" y="-511.5" width="78" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="529.865" y="-488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">recruits</tspan></text>
+<rect x="489.5" y="2827.5" width="73" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="503.552" y="2851" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">causes</tspan></text>
+<rect x="683.5" y="2849.5" width="73" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="697.552" y="2873" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">causes</tspan></text>
+<rect x="1758.5" y="2730.5" width="73" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1772.552" y="2754" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">causes</tspan></text>
+<rect x="2435.5" y="2075.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2450.411" y="2099" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="2978.5" y="1811.5" width="68" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2992.664" y="1835" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">drives</tspan></text>
+<rect x="-1233.5" y="525.5" width="76" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1219.288" y="549" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">attacks</tspan></text>
+<rect x="1634.5" y="-2058.5" width="55" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1649.432" y="-2035" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">kills</tspan></text>
+<rect x="2084.5" y="-1709.5" width="55" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2099.432" y="-1686" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">kills</tspan></text>
+<rect x="1356.5" y="-2054.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1371.325" y="-2031" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">activates</tspan></text>
+<rect x="738.5" y="-2365.5" width="70" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="752.867" y="-2342" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">blocks</tspan></text>
+<rect x="1918.5" y="-107.5" width="86" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1933.234" y="-84" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">captures</tspan></text>
+<rect x="2050.5" y="68.5" width="70" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2064.775" y="92" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">enters</tspan></text>
+<rect x="1429.5" y="166.5" width="91" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1444.43" y="190" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">carries to</tspan></text>
+<rect x="1860.5" y="659.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1875.325" y="683" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">activates</tspan></text>
+<rect x="2242.5" y="-223.5" width="73" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2256.678" y="-200" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">primes</tspan></text>
+<rect x="2050.5" y="736.5" width="145" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2067.455" y="760" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">shows antigen to</tspan></text>
+<rect x="2397.5" y="-1178.5" width="145" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2414.455" y="-1155" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">shows antigen to</tspan></text>
+<rect x="2116.5" y="-1949.5" width="153" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2133.678" y="-1926" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">shows viral pieces</tspan></text>
+<rect x="2669.5" y="-1755.5" width="71" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2683.843" y="-1732" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">lowers</tspan></text>
+<rect x="1406.5" y="-2214.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1421.411" y="-2191" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="1064.5" y="-2165.5" width="72" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1078.778" y="-2142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">infects</tspan></text>
+<rect x="2971.5" y="-1170.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2986.325" y="-1147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">activates</tspan></text>
+<rect x="2837.5" y="-827.5" width="109" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2853.244" y="-804" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">switches off</tspan></text>
+<rect x="1153.5" y="1467.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1168.107" y="1491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">becomes</tspan></text>
+<rect x="839.5" y="950.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="854.107" y="974" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">becomes</tspan></text>
+<rect x="1412.5" y="348.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1427.107" y="372" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">becomes</tspan></text>
+<rect x="1273.5" y="1073.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1288.107" y="1097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">becomes</tspan></text>
+<rect x="2126.5" y="958.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2141.411" y="982" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="260.5" y="2131.5" width="68" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="274.664" y="2155" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">drives</tspan></text>
+<rect x="458.5" y="2176.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="473.411" y="2200" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="-184.5" y="1912.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-169.675" y="1936" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">activates</tspan></text>
+<rect x="140.5" y="1754.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="155.325" y="1778" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">activates</tspan></text>
+<rect x="34.5" y="946.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="49.411" y="970" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="-493.5" y="841.5" width="78" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-479.135" y="865" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">recruits</tspan></text>
+<rect x="400.5" y="323.5" width="131" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="417.056" y="347" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">switches to IgE</tspan></text>
+<rect x="-452.5" y="560.5" width="80" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-437.837" y="584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">triggers</tspan></text>
+<rect x="707.5" y="905.5" width="80" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="722.163" y="929" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">triggers</tspan></text>
+<rect x="1911.5" y="1276.5" width="125" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1927.703" y="1300" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">cross-links IgE</tspan></text>
+<rect x="1180.5" y="-505.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1195.411" y="-482" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="1168.5" y="-727.5" width="80" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1183.163" y="-704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">triggers</tspan></text>
+<rect x="798.5" y="353.5" width="63" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="812.563" y="377" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">helps</tspan></text>
+<rect x="1117.5" y="-214.5" width="63" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1131.436" y="-191" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">binds</tspan></text>
+<rect x="147.5" y="-396.5" width="88" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="162.107" y="-373" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">becomes</tspan></text>
+<rect x="433.5" y="-524.5" width="65" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="447.458" y="-501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">forms</tspan></text>
+<rect x="-521.5" y="-1133.5" width="71" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-507.233" y="-1110" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">makes</tspan></text>
+<rect x="-242.5" y="-1898.5" width="102" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-227.352" y="-1875" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">neutralizes</tspan></text>
+<rect x="-809.5" y="-829.5" width="55" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-796.044" y="-806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">tags</tspan></text>
+<rect x="-1242.5" y="-1230.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1227.675" y="-1207" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">activates</tspan></text>
+<rect x="-1177.5" y="-526.5" width="63" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1163.469" y="-503" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">coats</tspan></text>
+<rect x="2065.5" y="-1317.5" width="55" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2080.432" y="-1294" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">kills</tspan></text>
+<rect x="2602.5" y="-1094.5" width="55" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2617.432" y="-1071" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">kills</tspan></text>
+<rect x="2473.5" y="16.5" width="85" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2488.527" y="40" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">expands</tspan></text>
+<rect x="2295.5" y="1344.5" width="104" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2310.95" y="1368" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">keeps alive</tspan></text>
+<rect x="1823.5" y="1492.5" width="104" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1839.055" y="1516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">suppresses</tspan></text>
+<rect x="1478.5" y="2106.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1493.411" y="2130" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">releases</tspan></text>
+<rect x="297.5" y="1854.5" width="104" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="313.163" y="1878" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">turns down</tspan></text>
+<rect x="2308.5" y="2389.5" width="94" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2323.416" y="2413" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">maintains</tspan></text>
+<rect x="2040.5" y="2269.5" width="65" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2054.484" y="2293" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">trains</tspan></text>
+<rect x="2091.5" y="2846.5" width="67" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2105.63" y="2870" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">builds</tspan></text>
+<rect x="286.5" y="-836.5" width="71" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="300.767" y="-813" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">makes</tspan></text>
+<rect x="1075.5" y="-1448.5" width="71" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1089.767" y="-1425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">makes</tspan></text>
+<rect x="696.5" y="-594.5" width="71" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="710.767" y="-571" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">makes</tspan></text>
+<rect x="872.5" y="130.5" width="63" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="886.582" y="154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">hosts</tspan></text>
+<rect x="1353.5" y="690.5" width="63" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1367.582" y="714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">hosts</tspan></text>
+<rect x="-1277.5" y="-356.5" width="61" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1263.717" y="-333" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">traps</tspan></text>
+<rect x="-915.5" y="-1741.5" width="98" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-900.289" y="-1718" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">makes IgA</tspan></text>
+<rect x="-293.5" y="-1353.5" width="65" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-279.516" y="-1330" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">trains</tspan></text>
+<rect x="624.5" y="-683.5" width="65" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="638.484" y="-660" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">trains</tspan></text>
+<rect x="-531.5" y="-609.5" width="102" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-516.12" y="-586" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">crowds out</tspan></text>
+<rect x="-1828.5" y="-438.5" width="71" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1814.233" y="-415" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">makes</tspan></text>
+<rect x="-1936.5" y="591.5" width="80" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1921.837" y="615" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">triggers</tspan></text>
+<rect x="-1486.5" y="1551.5" width="63" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1472.799" y="1575" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">feeds</tspan></text>
+<rect x="-711.5" y="2301.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-696.532" y="2325" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">amplifies</tspan></text>
+<rect x="-1101.5" y="1474.5" width="80" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1086.837" y="1498" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">triggers</tspan></text>
+<rect x="-941.5" y="429.5" width="73" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-927.448" y="453" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">causes</tspan></text>
+<rect x="2394.5" y="3214.5" width="87" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2409.445" y="3238" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">prevents</tspan></text>
+<rect x="1516.5" y="3243.5" width="73" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1530.552" y="3267" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">causes</tspan></text>
+<rect x="1973.5" y="1389.5" width="85" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1988.01" y="1413" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">depletes</tspan></text>
+<rect x="147.5" y="-1439.5" width="65" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="161.484" y="-1416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">trains</tspan></text>
+<rect x="-547.5" y="-1805.5" width="79" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-533.13" y="-1782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">induces</tspan></text>
+<rect x="-1990.5" y="3470.5" width="149" height="31" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="-1953.324" y="3490.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Innate cells</tspan></text>
+<rect x="-1828.5" y="3470.5" width="149" height="31" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="-1799.405" y="3490.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Adaptive cells</tspan></text>
+<rect x="-1666.5" y="3470.5" width="149" height="31" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="-1647.031" y="3490.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Signal molecules</tspan></text>
+<rect x="-1504.5" y="3470.5" width="149" height="31" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="-1468.276" y="3482.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Recognition </tspan></text>
+<text x="-1462.998" y="3498.067" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">molecules</tspan></text>
+<rect x="-1342.5" y="3470.5" width="149" height="31" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="-1330.283" y="3490.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Organs and tissues</tspan></text>
+<rect x="-1180.5" y="3470.5" width="149" height="31" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="-1172.235" y="3490.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Threats and triggers</tspan></text>
+<rect x="-1018.5" y="3470.5" width="149" height="31" fill="#e0e7ff" stroke="#7b7f8c" stroke-width="1"/>
+<text x="-993.004" y="3482.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Regulation and </tspan></text>
+<text x="-964.531" y="3498.067" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">failure</tspan></text>
+<rect x="-856.5" y="3470.5" width="149" height="31" fill="#374151" stroke="#1e242d" stroke-width="1"/>
+<text x="-839.922" y="3482.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">key idea = darker </tspan></text>
+<text x="-793.75" y="3498.067" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">box</tspan></text>
+<rect x="-1990.5" y="3514.5" width="149" height="31" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="-1934.364" y="3534.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">pitfall</tspan></text>
+<rect x="-1828.5" y="3514.5" width="149" height="31" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="-1800.37" y="3534.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">open question</tspan></text>
+<rect x="-1666.5" y="3514.5" width="149" height="31" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="-1619.977" y="3534.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">example</tspan></text>
+<path d="M-1336 115 C-1336 33 -1240 17 -1239.5 -64" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M-1204 -83.5 C-1075.669 -83.99 -1013.555 -129.104 -886.981 -130.942" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="-879,-131 -890.346,-125.753 -890.452,-136.012" fill="#2563eb"/>
+<path d="M-713 1316 C-713 1415 -605 1440 -605 1539" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M-560 1558.5 C-433.687 1558.99 -369.694 1539.824 -245.977 1538.556" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<polygon points="-238,1538.5 -249.356,1543.726 -249.443,1533.466" fill="#7c3aed"/>
+<path d="M-116 1495 C-116 1155 -94 707 -435 706.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M-473.5 687 C-473.004 362.674 -752.373 248.863 -756.943 -72.019" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="-757,-80 -751.755,-68.653 -762.014,-68.549" fill="#2563eb"/>
+<path d="M-116 1582 C-116 1778 65 2071 -130 2070.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M-130 2070.5 C32.377 2070.992 -68.666 2307.302 -71.444 2473.024" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="-71.5,2481 -76.502,2469.543 -66.243,2469.658" fill="#2563eb"/>
+<path d="M-116 1582 C-116 1791 105 1847 104.5 2056" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M104.5 2056 C104.994 1807.781 750.458 2512.101 522.976 2527.736" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="515,2528 526.141,2522.33 526.633,2532.578" fill="#2563eb"/>
+<path d="M-116 1582 C-116 1732 -328 1741 -327.5 1891" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M-327.5 1930 C-327.988 2035.312 -200.587 2056.95 -193.781 2159.024" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="-193.5,2167 -199.176,2155.862 -188.928,2155.365" fill="#2563eb"/>
+<path d="M-116 1495 C-116 1333 -200 1261 -200.5 1099" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M-200.5 1060 C-200.008 890.667 -147.661 806.626 -146.516 638.983" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="-146.5,631 -141.416,642.421 -151.676,642.379" fill="#2563eb"/>
+<path d="M899 1122.5 C712 1123 700 1386 513 1385.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M424 1385.5 C248.686 1385.992 185.898 1534.417 13.98 1538.419" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="6,1538.5 17.318,1533.191 17.479,1543.45" fill="#2563eb"/>
+<path d="M1020 1079 C1020 846 1260 741 1493 740.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M1582 740.5 C1783.261 740.993 1611.738 298.137 1802.027 286.244" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="1810,286 1798.837,291.626 1798.385,281.376" fill="#2563eb"/>
+<path d="M19 -464 C-133 -464 -196 -366 -348 -366.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M-404 -366.5 C-533.273 -366.01 -504.293 -140.61 -627.027 -131.297" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="-635,-131 -623.89,-136.731 -623.342,-126.486" fill="#2563eb"/>
+<path d="M262 -464 C431 -464 333 -811 502 -810.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M558 -810.5 C745.292 -810.993 1002.547 -769.217 1009.362 -950.018" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="1009.5,-958 1014.333,-946.471 1004.077,-946.737" fill="#2563eb"/>
+<path d="M-146.5 529 C-146 341 -67 253 -66.5 64" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M-66.5 25 C-66.993 -166.312 135.276 -217.587 140.402 -405.018" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="140.5,-413 145.416,-401.506 135.158,-401.698" fill="#ea580c"/>
+<path d="M757 -306 C658 -306 693 -492 594 -492.5" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M554.5 -473 C554.011 -358.632 386.784 -459.256 269.98 -463.84" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="262,-464 273.54,-468.806 273.251,-458.55" fill="#ea580c"/>
+<path d="M54 2532 C269 2532 274 2847 489 2846.5" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M526 2866 C526 3076.354 834.199 2917.065 1047.016 2913.076" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="1055,2913 1043.67,2918.283 1043.532,2908.024" fill="#ea580c"/>
+<path d="M515 2528 C667 2528 720 2696 720 2849" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M757 2868.5 C875.308 2868.011 931.476 2911.02 1047.019 2912.934" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="1055,2913 1043.54,2917.996 1043.661,2907.736" fill="#ea580c"/>
+<path d="M2138.5 2463 C2139 2631 2000 2750 1832 2749.5" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M1758 2749.5 C1565.684 2749.993 1496.896 2908.544 1307.98 2912.908" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="1300,2913 1311.314,2907.683 1311.483,2917.942" fill="#ea580c"/>
+<path d="M2498 1679 C2498 1837 2477 1916 2477.5 2075" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M2435 2094.5 C2273.673 2094.008 2143.311 2208.185 2138.629 2368.019" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="2138.5,2376 2133.619,2364.491 2143.877,2364.714" fill="#2563eb"/>
+<path d="M2620 1628 C2785 1628 2814 1831 2978 1830.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M3012.5 1850 C3012.985 1941.26 3011.114 2059.855 3097.023 2066.233" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="3105,2066.5 3093.355,2071.048 3093.874,2060.801" fill="#2563eb"/>
+<path d="M-1040 763.5 C-1139 764 -1057 545 -1157 544.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M-1157 544.5 C-1039.769 544.988 -1083.829 324.536 -974.972 313.897" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="-967,313.5 -978.015,319.411 -978.73,309.176" fill="#2563eb"/>
+<path d="M1539 -1734 C1539 -1862 1505 -2040 1634 -2039.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M1662 -2020 C1662 -1979.685 1680.459 -1959.587 1683.177 -1920.973" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="1683.5,-1913 1677.776,-1924.113 1688.021,-1924.655" fill="#2563eb"/>
+<path d="M1660 -1690.5 C1829 -1691 1914 -1691 2084 -1690.5" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M2112 -1671 C2112 -1508.656 2287.219 -1449.895 2450.02 -1448.522" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="2458,-1448.5 2446.574,-1443.429 2446.627,-1453.689" fill="#2563eb"/>
+<path d="M1147 -2012 C1231 -2012 1272 -2036 1356 -2035.5" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M1401 -2016 C1401 -1893.682 1533.142 -1861.373 1538.812 -1741.98" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="1539,-1734 1533.49,-1745.221 1543.744,-1745.566" fill="#ea580c"/>
+<path d="M902 -2012 C765 -2012 773 -2191 773.5 -2327" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M738 -2346.5 C634.756 -2346.013 674.762 -2150.574 578.967 -2140.411" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="571,-2140 581.989,-2145.96 582.748,-2135.728" fill="#ea580c"/>
+<path d="M1937.5 235 C1938 113 1962 53 1961.5 -69" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M1918 -88.5 C1801.738 -88.988 1876.378 -331.445 1767.969 -342.603" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="1760,-343 1771.739,-347.299 1771.003,-337.065" fill="#2563eb"/>
+<path d="M2065 286 C2137 286 2085 179 2085.5 107" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M2050 87.5 C1945.699 87.013 1901.26 24.288 1799.978 21.124" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="1792,21 1803.511,16.124 1803.284,26.381" fill="#2563eb"/>
+<path d="M1540 21 C1476 21 1475 102 1475 166" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M1429 185.5 C1342.819 185.984 1385.096 353.838 1307.962 364.472" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="1300,365 1310.859,358.807 1311.837,369.02" fill="#0d9488"/>
+<path d="M1937.5 337 C1938 466 1905 529 1905 659" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M1905 698 C1905 836.285 1913.657 1017.853 1780.98 1024.795" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="1773,1025 1784.203,1019.453 1784.582,1029.706" fill="#2563eb"/>
+<path d="M1937.5 235 C1938 18 2279 31 2279 -185" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M2279 -224 C2279 -400.301 2410.93 -468.924 2414.43 -641.024" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<polygon points="2414.5,-649 2419.474,-637.531 2409.215,-637.671" fill="#2563eb"/>
+<path d="M2323 473 C2323 606 2123 604 2123 736" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M2050 755.5 C1897.734 755.991 1925.929 1015.594 1780.978 1024.752" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<polygon points="1773,1025 1784.16,1019.367 1784.617,1029.617" fill="#7c3aed"/>
+<path d="M2347 -1549 C2347 -1393 2470 -1335 2470 -1179" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M2470 -1140 C2470 -973.682 2416.732 -892.593 2414.565 -728.98" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<polygon points="2414.5,-721 2409.487,-732.452 2419.747,-732.347" fill="#7c3aed"/>
+<path d="M1811 -1869.5 C1935 -1870 1992 -1931 2116 -1930.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M2193 -1911 C2193 -1787.705 2340.458 -1763.035 2346.79 -1643.975" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="2347,-1636 2341.445,-1647.199 2351.698,-1647.585" fill="#e11d48"/>
+<path d="M2585.5 -1492 C2585 -1594 2705 -1615 2705 -1717" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M2669 -1736.5 C2570.754 -1736.986 2564.29 -1600.746 2471.97 -1592.855" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="2464,-1592.5 2475.063,-1598.322 2475.694,-1588.082" fill="#e11d48"/>
+<path d="M1683.5 -1913 C1683 -2054 1449 -2035 1448.5 -2176" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M1406 -2195.5 C1281.713 -2195.989 1274.269 -2019.777 1154.975 -2012.248" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="1147,-2012 1158.16,-2017.633 1158.617,-2007.383" fill="#e11d48"/>
+<path d="M571 -2140 C768 -2140 867 -2146 1064 -2146.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M1137 -2146.5 C1335.307 -2146.007 1354.511 -1877.346 1548.02 -1869.667" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="1556,-1869.5 1544.457,-1864.701 1544.753,-1874.957" fill="#e11d48"/>
+<path d="M2713 -1448.5 C2870 -1448 2813 -1151 2971 -1151.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M3016 -1132 C3016 -974.688 3137.802 -914.044 3141.895 -759.98" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="3142,-752 3136.656,-763.301 3146.914,-763.495" fill="#e11d48"/>
+<path d="M3015 -701 C2964 -701 2998 -808 2947 -808.5" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<path d="M2837 -808.5 C2710.677 -808.01 2668.74 -690.052 2544.98 -685.157" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<polygon points="2537,-685 2548.252,-690.448 2548.539,-680.192" fill="#4f46e5"/>
+<path d="M1518 1025 C1302 1025 1457 1487 1242 1486.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M1153 1486.5 C952.704 1486.993 996.766 1836.499 802.98 1845.33" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="795,1845.5 806.233,1840.013 806.556,1850.268" fill="#059669"/>
+<path d="M1645.5 974 C1645 687 1215 969 928 969.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M839 969.5 C612.677 969.006 511.379 852.766 287.978 850.048" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="280,850 291.444,844.969 291.355,855.229" fill="#059669"/>
+<path d="M1645.5 974 C1645 724 1751 367 1501 367.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M1456.5 348 C1456.995 94.68 1190.665 26.423 1185.089 -223.022" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="1185,-231 1190.311,-219.683 1180.052,-219.52" fill="#059669"/>
+<path d="M1518 1025 C1450 1025 1430 1093 1362 1092.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M1273 1092.5 C1132.675 1092.991 1072.274 947.597 1070.063 807.978" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="1070,800 1075.259,811.341 1064.999,811.457" fill="#059669"/>
+<path d="M1773 1025 C1915 1025 1984 977 2126 977.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M2168.5 958 C2168.986 862.732 2205.855 761.794 2297.022 756.24" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="2305,756 2293.832,761.616 2293.39,751.366" fill="#059669"/>
+<path d="M-193.5 2254 C-194 2452 294 2368 294.5 2170" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M329 2150.5 C476.267 2150.991 400.875 1857.012 540.029 1845.827" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="548,1845.5 536.913,1851.276 536.324,1841.033" fill="#ea580c"/>
+<path d="M671.5 1889 C672 2023 501 2042 500.5 2176" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M458 2195.5 C363.672 2195.014 318.518 2237.556 225.979 2239.44" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="218,2239.5 229.333,2234.223 229.465,2244.482" fill="#059669"/>
+<path d="M96.5 2196 C97 2060 -140 2088 -140 1951" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M-140 1912 C-140 1782.667 -116.96 1717.654 -116.029 1589.979" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="-116,1582 -110.929,1593.426 -121.189,1593.373" fill="#ea580c"/>
+<path d="M548 1845.5 C418 1846 361 1774 230 1773.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M140 1773.5 C34.778 1773.987 109.907 1550.936 13.965 1538.996" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="6,1538.5 17.806,1534.389 16.906,1544.61" fill="#059669"/>
+<path d="M153 886 C153 926 159 965 119 965.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M119 965.5 C245.307 965.01 380.243 915.148 386.29 791.978" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="386.5,784 391.217,795.577 380.964,795.208" fill="#059669"/>
+<path d="M26 850 C-151 850 -239 860 -415 860.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M-494 860.5 C-617.304 860.011 -665.911 768.064 -786.019 763.661" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="-794,763.5 -782.465,758.681 -782.744,768.938" fill="#059669"/>
+<path d="M386.5 712 C386 568 466 506 466 362" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M466 323 C466 162.676 640.138 122.314 645.856 -35.022" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="646,-43 650.834,-31.472 640.578,-31.736" fill="#ea580c"/>
+<path d="M-715 313.5 C-566 314 -602 579 -453 579.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M-412.5 599 C-412.993 798.346 -182.186 848.686 18.021 849.974" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="26,850 14.577,855.078 14.624,844.818" fill="#e11d48"/>
+<path d="M1248 970.5 C1063 971 973 925 788 924.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M707 924.5 C536.682 924.992 455.534 852.307 287.98 850.054" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="280,850 291.449,844.979 291.35,855.239" fill="#e11d48"/>
+<path d="M1368 1014 C1368 1259 1666 1296 1911 1295.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M2037 1295.5 C2224.295 1295.993 2187.121 1618.614 2368.024 1627.8" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="2376,1628 2364.423,1632.717 2364.792,1622.464" fill="#e11d48"/>
+<path d="M1185 -318 C1185 -379 1222 -406 1222.5 -467" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M1180 -486.5 C1065.723 -486.988 1065.925 -314.325 956.976 -306.289" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="949,-306 960.118,-311.715 960.651,-301.469" fill="#059669"/>
+<path d="M1135 -1001.5 C1249 -1002 1208 -841 1208.5 -728" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M1168 -708.5 C1014.637 -708.008 1179.244 -481.846 1184.854 -325.978" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="1185,-318 1179.577,-329.264 1189.834,-329.529" fill="#e11d48"/>
+<path d="M1070 698 C1070 542 830 547 830 392" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M830 353 C830 180.689 651.611 133.444 646.129 -35.023" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="646,-43 651.392,-31.722 641.135,-31.485" fill="#059669"/>
+<path d="M770 -94 C915 -94 972 -196 1117 -195.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M1149 -176 C1149 -18.664 1345.297 -332.247 1503.024 -342.732" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="1511,-343 1499.857,-337.333 1499.369,-347.582" fill="#059669"/>
+<path d="M522 -94 C361 -94 397 -377 236 -377.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M147 -377.5 C-28.327 -377.008 -176.489 -496.334 -180.421 -670.019" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="-180.5,-678 -175.196,-666.68 -185.455,-666.523" fill="#059669"/>
+<path d="M646 -145 C646 -299 466 -332 466 -486" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M466 -525 C466 -681.297 386.764 -752.561 383.595 -905.017" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="383.5,-913 388.808,-901.682 378.55,-901.521" fill="#059669"/>
+<path d="M-294 -729 C-460 -729 -486 -930 -486 -1095" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M-486 -1134 C-486 -1243.279 -639.273 -1251.646 -646.72 -1356.022" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="-647,-1364 -641.303,-1352.872 -651.55,-1352.356" fill="#059669"/>
+<path d="M-522 -1407.5 C-302 -1407 -462 -1879 -243 -1879.5" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M-140 -1879.5 C73.314 -1879.006 115.953 -2133.549 325.022 -2139.88" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<polygon points="333,-2140 321.713,-2134.626 321.492,-2144.884" fill="#7c3aed"/>
+<path d="M-647 -1364 C-647 -1144 -782 -1051 -782 -830" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M-782 -791 C-782 -549.673 -757.545 -428.666 -757.009 -189.976" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<polygon points="-757,-182 -762.148,-193.392 -751.888,-193.408" fill="#7c3aed"/>
+<path d="M-772 -1407.5 C-943 -1407 -981 -1212 -1153 -1211.5" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M-1198 -1192 C-1198 -1032.68 -1399.176 -1007.799 -1406.307 -851.975" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<polygon points="-1406.5,-844 -1411.247,-855.565 -1400.993,-855.223" fill="#7c3aed"/>
+<path d="M-1283 -800.5 C-1160 -801 -1146 -650 -1146 -527" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M-1114 -507.5 C-939.712 -507.992 -1053.393 -142.463 -886.973 -131.263" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<polygon points="-879,-131 -890.63,-126.415 -890.144,-136.664" fill="#7c3aed"/>
+<path d="M2414.5 -721 C2415 -979 2093 -1021 2093 -1279" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M2093 -1318 C2093 -1576.312 1691.402 -1565.259 1683.614 -1818.022" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="1683.5,-1826 1688.872,-1814.712 1678.614,-1814.493" fill="#059669"/>
+<path d="M2414.5 -721 C2415 -880 2630 -897 2630 -1056" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M2630 -1095 C2630 -1217.332 2586.901 -1276.451 2585.529 -1397.021" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="2585.5,-1405 2590.709,-1393.636 2580.449,-1393.565" fill="#059669"/>
+<path d="M2426.5 720 C2426 451 2516 323 2516 55" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M2516 16 C2516 -250.328 2416.997 -377.463 2414.544 -641.025" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="2414.5,-649 2419.712,-637.637 2409.452,-637.564" fill="#ea580c"/>
+<path d="M2426.5 792 C2426 1015 2348 1121 2347.5 1344" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M2347.5 1383 C2347.994 1603.312 2072.758 1640.129 2066.604 1856.017" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="2066.5,1864 2061.594,1852.502 2071.852,1852.703" fill="#ea580c"/>
+<path d="M2066.5 1864 C2066 1711 1876 1685 1875.5 1531" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M1875.5 1492 C1875.993 1304.69 1651.496 1267.05 1645.617 1083.98" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="1645.5,1076 1650.88,1087.284 1640.622,1087.51" fill="#059669"/>
+<path d="M1954 1907.5 C1775 1908 1742 2126 1563 2125.5" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M1478 2125.5 C1309.68 2125.992 1224.685 2094.026 1058.977 2093.501" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="1051,2093.5 1062.407,2088.386 1062.393,2098.646" fill="#059669"/>
+<path d="M811 2093.5 C625 2093 588 1874 402 1873.5" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M349.5 1854 C349.007 1670.665 196.467 1542.708 13.977 1538.6" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="6,1538.5 17.485,1533.563 17.312,1543.821" fill="#ea580c"/>
+<path d="M2066.5 1951 C2066 2161 2356 2179 2355.5 2389" fill="none" stroke="#059669" stroke-width="1.8"/>
+<path d="M2355.5 2428 C2355.991 2577.314 2438.022 2643.641 2440.447 2790.022" fill="none" stroke="#059669" stroke-width="1.8"/>
+<polygon points="2440.5,2798 2435.247,2786.656 2445.506,2786.545" fill="#059669"/>
+<path d="M1970 2523 C2068 2523 1942 2289 2040 2288.5" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M2073 2269 C2073 2144.688 2066.293 2080.737 2066.478 1958.98" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="2066.5,1951 2071.605,1962.411 2061.345,1962.389" fill="#0d9488"/>
+<path d="M1970 2523 C2113 2523 2125 2703 2125 2846" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M2159 2865.5 C2219.28 2865.978 2249.348 2843.111 2307.02 2841.574" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="2315,2841.5 2303.686,2846.817 2303.517,2836.559" fill="#0d9488"/>
+<path d="M735.5 -985 C736 -804 322 -617 322 -798" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M322 -798 C322 -666.707 148.24 -649.655 140.748 -522.978" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="140.5,-515 135.864,-526.61 146.114,-526.169" fill="#0d9488"/>
+<path d="M735.5 -1072 C736 -1274 1111 -1208 1111 -1410" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M1147 -1429.5 C1294.301 -1429.009 1268.021 -1681.658 1410.024 -1690.275" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="1418,-1690.5 1406.825,-1684.898 1406.395,-1695.149" fill="#0d9488"/>
+<path d="M735.5 -985 C736 -829 732 -751 732 -595" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M732 -556 C732 -390.684 648.726 -315.42 646.065 -152.982" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="646,-145 641.003,-156.459 651.262,-156.339" fill="#0d9488"/>
+<path d="M1050 365 C952 365 1033 149 936 149.5" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M904 130 C904 28.709 875.542 -87.76 777.977 -93.758" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="770,-94 781.612,-98.63 781.166,-88.38" fill="#0d9488"/>
+<path d="M1175 401 C1175 544 1385 547 1385 690" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M1385 729 C1385 869.277 1635.192 832.495 1645.193 966.028" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="1645.5,974 1639.765,962.892 1650.01,962.341" fill="#0d9488"/>
+<path d="M-1380 -508.5 C-1301 -508 -1358 -337 -1278 -337.5" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M-1216 -337.5 C-1060.698 -337.009 -1037.757 -137.975 -886.975 -131.178" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="-879,-131 -890.558,-126.237 -890.23,-136.491" fill="#0d9488"/>
+<path d="M-669 -1581.5 C-751 -1581 -735 -1723 -817 -1722.5" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M-866.5 -1703 C-866.989 -1581.732 -894.736 -1414.556 -779.976 -1407.716" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="-772,-1407.5 -783.599,-1402.838 -783.182,-1413.09" fill="#0d9488"/>
+<path d="M7 -1002 C7 -1167 -261 -1150 -261 -1315" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M-261 -1354 C-261 -1462.304 -306.696 -1575.367 -412.022 -1581.261" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="-420,-1581.5 -408.399,-1586.159 -408.82,-1575.907" fill="#e11d48"/>
+<path d="M7 -884 C7 -622 362 -664 624 -664.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M690 -664.5 C929.323 -664.006 1179.404 -562.288 1184.907 -325.981" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="1185,-318 1179.682,-329.313 1189.94,-329.483" fill="#e11d48"/>
+<path d="M-111 -943 C-310 -943 -480 -809 -480.5 -610" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M-480.5 -571 C-480.007 -382.696 -749.236 -373.234 -756.836 -189.979" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="-757,-182 -761.793,-193.546 -751.537,-193.244" fill="#e11d48"/>
+<path d="M-1871 30 C-1871 -145 -1793 -225 -1793 -400" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<path d="M-1757 -419.5 C-1581.746 -419.992 -1703.124 -789.335 -1537.976 -800.254" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+<polygon points="-1530,-800.5 -1541.154,-794.855 -1541.622,-805.104" fill="#0d9488"/>
+<path d="M-1681 1090 C-1681 887 -1896 833 -1896.5 630" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M-1896.5 591 C-1896.007 403.679 -1871.7 309.67 -1871.015 124.98" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="-1871,117 -1865.9,128.414 -1876.16,128.386" fill="#ea580c"/>
+<path d="M-1681 1162 C-1681 1342 -1455 1371 -1455 1551" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M-1423 1570.5 C-1239.71 1570.993 -1289.477 1900.192 -1112.98 1910.265" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<polygon points="-1105,1910.5 -1116.601,1915.157 -1116.18,1904.906" fill="#ea580c"/>
+<path d="M-861 1910.5 C-686 1910 -667 2127 -667 2301" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<path d="M-622 2320.5 C-434.688 2320.007 -388.302 2526.045 -204.977 2531.874" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<polygon points="-197,2532 -208.513,2536.871 -208.281,2526.614" fill="#4f46e5"/>
+<path d="M-889 1079 C-889 1251 -1061 1302 -1061.5 1474" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<path d="M-1061.5 1513 C-1061.009 1655.312 -985.866 1719.599 -983.079 1859.018" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<polygon points="-983,1867 -988.291,1855.674 -978.032,1855.528" fill="#4f46e5"/>
+<path d="M-879 -131 C-1112 -131 -1175 449 -942 448.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M-942 448.5 C-1175.303 448.994 -1241.492 1021.682 -1014.974 1035.255" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="-1007,1035.5 -1018.61,1040.135 -1018.169,1029.884" fill="#e11d48"/>
+<path d="M2440.5 2885 C2441 3016 2438 3082 2438 3214" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<path d="M2394 3233.5 C2284.728 3233.012 2247.799 3331.045 2142.978 3336.284" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<polygon points="2135,3336.5 2146.204,3330.955 2146.581,3341.208" fill="#4f46e5"/>
+<path d="M1904 3336.5 C1775 3336 1719 3263 1590 3262.5" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<path d="M1516 3262.5 C1354.735 3262.992 1460.341 2924.577 1307.978 2913.289" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<polygon points="1300,2913 1311.651,2908.47 1311.118,2918.716" fill="#4f46e5"/>
+<path d="M2258 1709 C2258 1560 2016 1576 2016 1428" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<path d="M1973 1408.5 C1802.737 1408.008 1941.459 1037.025 1780.975 1025.285" fill="none" stroke="#4f46e5" stroke-width="1.8"/>
+<polygon points="1773,1025 1784.648,1020.462 1784.122,1030.708" fill="#4f46e5"/>
+<path d="M-61 -1712 C-61 -1567 180 -1586 180 -1440" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M180 -1401 C180 -1223.692 377.944 -1181.257 383.387 -1007.983" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="383.5,-1000 378.126,-1011.287 388.384,-1011.508" fill="#e11d48"/>
+<path d="M-173 -1763 C-291 -1763 -350 -1786 -468 -1786.5" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<path d="M-468 -1786.5 C-317.689 -1786.009 -367.165 -1420.207 -514.024 -1407.821" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+<polygon points="-522,-1407.5 -510.922,-1413.292 -510.318,-1403.05" fill="#e11d48"/>
+</svg>

@@ -1,0 +1,999 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="5950" height="10011" viewBox="-60 -60 5950 10011">
+<rect x="-60" y="-60" width="5950" height="10011" fill="#ffffff"/>
+<rect x="0" y="0" width="5830" height="9891.02" fill="#fafaf7"/>
+<text x="90" y="207.929" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="150" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Vijayanagara: how we know, and what it means</tspan></text>
+<text x="90" y="285.848" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve"><tspan fill="#57534e">NCERT Class 12 History, theme 7, &quot;An Imperial Capital&quot;. The chapter is one long chain of reasoning: someone reports or a ruin survives, historians read it, and a picture of how the empire worked appears. Read</tspan></text>
+<text x="90" y="335.848" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve"><tspan fill="#57534e">every row left to right and you have the answer the examiner wants.</tspan></text>
+<rect x="90" y="381" width="1393" height="98.19" rx="16" fill="#ede9fe"/>
+<text x="110" y="457.309" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">The 4-mark source question is set from these. Know who is speaking.</tspan></text>
+<text x="110" y="424.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">Purple = an NCERT Source box, as in the book</tspan></text>
+<rect x="1509" y="381" width="1393" height="98.19" rx="16" fill="#dbeafe"/>
+<text x="1529" y="457.309" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">Side boxes and definitions: favourite 1-mark facts.</tspan></text>
+<text x="1529" y="424.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1d4ed8">Blue = another NCERT box, as in the book</tspan></text>
+<rect x="2928" y="381" width="1393" height="98.19" rx="16" fill="#ccfbf1"/>
+<text x="2948" y="457.309" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">Picture questions: the Fig. numbers, pages and captions to look up in the book.</tspan></text>
+<text x="2948" y="424.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">Teal = NCERT figures</tspan></text>
+<rect x="4347" y="381" width="1393" height="98.19" rx="16" fill="#fef3c7"/>
+<text x="4367" y="457.309" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">The sentence that earns the mark after you state the fact.</tspan></text>
+<text x="4367" y="424.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Yellow = what historians infer</tspan></text>
+<text x="90" y="579.076" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">THE DATES, TO SCALE</tspan><tspan fill="#57534e"> · above the bar: Vijayanagara · below the bar: its neighbours (NCERT Timeline 1) · bar: the four dynasties</tspan></text>
+<rect x="2017.19" y="829.98" width="1961.8" height="70" rx="10" fill="#57534e"/>
+<text x="2031.19" y="872.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Sangama</tspan></text>
+<rect x="3984" y="829.98" width="232.59" height="70" rx="10" fill="#78716c"/>
+<text x="3998" y="872.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Saluva</tspan></text>
+<rect x="4221.59" y="829.98" width="509.8" height="70" rx="10" fill="#b45309"/>
+<text x="4235.59" y="872.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Tuluva</tspan></text>
+<rect x="4736.39" y="829.98" width="892.59" height="70" rx="10" fill="#57534e"/>
+<text x="4750.39" y="872.979" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Aravidu → to the end of the 17th century</tspan></text>
+<text x="196.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1200</tspan></text>
+<text x="856.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1250</tspan></text>
+<text x="1516.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1300</tspan></text>
+<text x="2176.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1350</tspan></text>
+<text x="2836.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1400</tspan></text>
+<text x="3496.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1450</tspan></text>
+<text x="4156.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1500</tspan></text>
+<text x="4816.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1550</tspan></text>
+<text x="5476.551" y="925.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">1600</tspan></text>
+<rect x="2017.19" y="719.98" width="3" height="110" fill="#1c1917"/>
+<rect x="2018.19" y="720.98" width="288" height="106.14" rx="9" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2030.19" y="770.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Harihara and Bukka found the</tspan></text>
+<text x="2030.19" y="791.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">empire (NCERT marks the year</tspan></text>
+<text x="2030.19" y="812.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">&quot;1336?&quot;)</tspan></text>
+<text x="2030.19" y="749.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1336</tspan></text>
+<rect x="3984" y="719.98" width="3" height="110" fill="#1c1917"/>
+<rect x="3985" y="720.98" width="288" height="106.14" rx="9" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3997" y="770.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Sangama control ends;</tspan></text>
+<text x="3997" y="791.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Saluvas, military commanders,</tspan></text>
+<text x="3997" y="812.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">rule till 1503, then the Tuluvas</tspan></text>
+<text x="3997" y="749.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1485</tspan></text>
+<rect x="4155.59" y="599.98" width="3" height="230" fill="#1c1917"/>
+<rect x="4156.59" y="600.98" width="288" height="84.89" rx="9" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4168.59" y="650.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Portuguese arrive on the west</tspan></text>
+<text x="4168.59" y="671.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">coast</tspan></text>
+<text x="4168.59" y="629.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1498</tspan></text>
+<rect x="4300.8" y="719.98" width="3" height="110" fill="#1c1917"/>
+<rect x="4301.8" y="720.98" width="288" height="84.89" rx="9" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4313.8" y="770.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Krishnadeva Raya (Tuluva)</tspan></text>
+<text x="4313.8" y="791.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">rules to 1529</tspan></text>
+<text x="4313.8" y="749.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1509</tspan></text>
+<rect x="4446" y="599.98" width="3" height="230" fill="#1c1917"/>
+<rect x="4447" y="600.98" width="288" height="106.14" rx="9" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4459" y="650.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">1512 Raichur doab · 1514</tspan></text>
+<text x="4459" y="671.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Orissa subdued · 1520 Bijapur</tspan></text>
+<text x="4459" y="692.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">defeated</tspan></text>
+<text x="4459" y="629.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1520</tspan></text>
+<rect x="4736.39" y="719.98" width="3" height="110" fill="#1c1917"/>
+<rect x="4737.39" y="720.98" width="288" height="84.89" rx="9" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4749.39" y="770.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">By now control has passed to</tspan></text>
+<text x="4749.39" y="791.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">the Aravidu lineage</tspan></text>
+<text x="4749.39" y="749.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1542</tspan></text>
+<rect x="5040" y="599.98" width="3" height="230" fill="#1c1917"/>
+<rect x="5041" y="600.98" width="288" height="84.89" rx="9" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="5053" y="650.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Rakshasi-Tangadi (Talikota):</tspan></text>
+<text x="5053" y="671.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">the city is sacked</tspan></text>
+<text x="5053" y="629.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1565</tspan></text>
+<rect x="301.19" y="899.98" width="3" height="50" fill="#334155"/>
+<rect x="301.19" y="949.98" width="290" height="61.64" rx="10" fill="#e2e8f0"/>
+<text x="312.19" y="998.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Delhi Sultanate established</tspan></text>
+<text x="312.19" y="977.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1206</tspan></text>
+<rect x="2162.39" y="899.98" width="3" height="50" fill="#334155"/>
+<rect x="2162.39" y="949.98" width="290" height="104.14" rx="10" fill="#e2e8f0"/>
+<text x="2173.39" y="998.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Bahmani kingdom established.</tspan></text>
+<text x="2173.39" y="1019.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Same century: Sultanates in</tspan></text>
+<text x="2173.39" y="1040.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Jaunpur, Kashmir and Madura</tspan></text>
+<text x="2173.39" y="977.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1347</tspan></text>
+<rect x="3324" y="899.98" width="3" height="50" fill="#334155"/>
+<rect x="3324" y="949.98" width="290" height="125.39" rx="10" fill="#e2e8f0"/>
+<text x="3335" y="998.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Gajapati kingdom of Orissa</tspan></text>
+<text x="3335" y="1019.51" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">established. Same century:</tspan></text>
+<text x="3335" y="1040.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Sultanates of Gujarat and</tspan></text>
+<text x="3335" y="1062.01" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Malwa</tspan></text>
+<text x="3335" y="977.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1435</tspan></text>
+<rect x="4050" y="899.98" width="3" height="140" fill="#334155"/>
+<rect x="4050" y="1039.98" width="290" height="82.89" rx="10" fill="#e2e8f0"/>
+<text x="4061" y="1088.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Sultanates of Ahmadnagar,</tspan></text>
+<text x="4061" y="1109.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Bijapur and Berar emerge</tspan></text>
+<text x="4061" y="1067.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1490</tspan></text>
+<rect x="4314" y="899.98" width="3" height="50" fill="#334155"/>
+<rect x="4314" y="949.98" width="290" height="61.64" rx="10" fill="#e2e8f0"/>
+<text x="4325" y="998.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Portuguese conquer Goa</tspan></text>
+<text x="4325" y="977.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1510</tspan></text>
+<rect x="4419.59" y="899.98" width="3" height="140" fill="#334155"/>
+<rect x="4419.59" y="1039.98" width="290" height="104.14" rx="10" fill="#e2e8f0"/>
+<text x="4430.59" y="1088.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Bahmani kingdom collapses;</tspan></text>
+<text x="4430.59" y="1109.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Sultanate of Golconda</tspan></text>
+<text x="4430.59" y="1130.77" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">emerges</tspan></text>
+<text x="4430.59" y="1067.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1518</tspan></text>
+<rect x="4525.19" y="899.98" width="3" height="256" fill="#334155"/>
+<rect x="4525.19" y="1155.98" width="290" height="82.89" rx="10" fill="#e2e8f0"/>
+<text x="4536.19" y="1204.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Babur establishes the Mughal</tspan></text>
+<text x="4536.19" y="1225.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">empire</tspan></text>
+<text x="4536.19" y="1183.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1526</tspan></text>
+<text x="90" y="1349.866" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">HOW THE RUINS BECAME A SOURCE</tspan><tspan fill="#57534e"> · NCERT Timeline 2 and section 6 · each step added a kind of evidence used in the rows below</tspan></text>
+<rect x="91" y="1383.78" width="767.42" height="100.5" rx="13" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="106" y="1443.665" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Sacked, then deserted, the city falls into ruin. People of the Krishna-Tungabhadra</tspan></text>
+<text x="106" y="1465.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">doab remember it as Hampi, from the mother goddess Pampadevi.</tspan></text>
+<text x="106" y="1421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1565 to 1700s</tspan></text>
+<rect x="904.42" y="1383.78" width="767.44" height="100.5" rx="13" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="919.42" y="1443.665" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Colonel Colin Mackenzie, East India Company engineer, makes the first survey map.</tspan></text>
+<text x="919.42" y="1465.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">His informants: priests of the Virupaksha temple and the Pampadevi shrine.</tspan></text>
+<text x="919.42" y="1421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1800</tspan></text>
+<rect x="1717.86" y="1383.78" width="767.42" height="100.5" rx="13" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1732.86" y="1443.665" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Epigraphists begin collecting several dozen inscriptions from the temples of Hampi.</tspan></text>
+<text x="1732.86" y="1421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1836</tspan></text>
+<rect x="2531.28" y="1383.78" width="767.44" height="100.5" rx="13" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="2546.28" y="1443.665" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Alexander Greenlaw takes the first detailed photographs of the remains.</tspan></text>
+<text x="2546.28" y="1421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1856</tspan></text>
+<rect x="3344.72" y="1383.78" width="767.42" height="100.5" rx="13" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="3359.72" y="1443.665" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">J.F. Fleet begins documenting the inscriptions on the temple walls.</tspan></text>
+<text x="3359.72" y="1421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1876</tspan></text>
+<rect x="4158.14" y="1383.78" width="767.44" height="100.5" rx="13" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="4173.14" y="1443.665" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Conservation begins under John Marshall. Later the ASI and the Karnataka</tspan></text>
+<text x="4173.14" y="1465.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">department preserve the site.</tspan></text>
+<text x="4173.14" y="1421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1902</tspan></text>
+<rect x="4971.58" y="1383.78" width="767.42" height="100.5" rx="13" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="4986.58" y="1443.665" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">1976: site of national importance. Early 1980s: a survey lasting nearly twenty years</tspan></text>
+<text x="4986.58" y="1465.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">maps it in 25 lettered squares. 1986: UNESCO World Heritage site.</tspan></text>
+<text x="4986.58" y="1421.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#334155">1976 to 1986</tspan></text>
+<rect x="91" y="1568.28" width="1498" height="167.97" rx="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="110" y="1597.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">SOURCE 1 · P. 171</tspan></text>
+<text x="110" y="1627.531" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Colin Mackenzie</tspan></text>
+<text x="110" y="1658.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Born 1754; engineer, surveyor and cartographer; first Surveyor General of India from 1815 till his death in 1821. He collected local histories and</tspan></text>
+<text x="110" y="1685.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">surveyed historic sites &quot;in order to better understand India's past and make governance of the colony easier&quot;. He wrote that the South</tspan></text>
+<text x="110" y="1713.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">&quot;struggled long under the miseries of bad management&quot; before it &quot;came under the benign influence of the British government&quot;.</tspan></text>
+<rect x="1891" y="1568.28" width="1498" height="167.97" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="1910" y="1597.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">PICTURE · FIG. 7.2</tspan></text>
+<text x="1910" y="1627.531" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Mackenzie and his assistants</tspan></text>
+<text x="1910" y="1658.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A copy by an unknown artist of an oil painting by the portrait painter Thomas Hickey, c. 1825, in the collection of the Royal Asiatic Society. On</tspan></text>
+<text x="1910" y="1685.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Mackenzie's left his peon Kistnaji holds a telescope; on his right are his Brahmana assistants, a Jaina pandit and, behind him, the Telugu</tspan></text>
+<text x="1910" y="1713.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Brahmana Cauvellery Ventak Letchmiah. NCERT asks: how has the artist portrayed Mackenzie and his indigenous informers?</tspan></text>
+<rect x="3691" y="1568.28" width="1498" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="3710" y="1597.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="3710" y="1627.531" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The first survey was made in order to rule</tspan></text>
+<text x="3710" y="1658.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Mackenzie believed the Company could gain &quot;much useful information on many of these institutions, laws and customs whose influence still</tspan></text>
+<text x="3710" y="1685.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">prevails&quot;. Read his account, and the painting, as the view of a colonial official who depended on Indian informants.</tspan></text>
+<text x="90" y="1837.136" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">READ THE ARROWS</tspan><tspan fill="#57534e"> · grey: this source reports that fact · orange: that fact leads historians to this inference · black: the inference explains a step of the political story · thick black: one step of the story causes the next · red dashed: the weak point</tspan></text>
+<text x="90" y="2004.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1 · Who tells us</tspan></text>
+<text x="90" y="2045.949" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">A traveller's words, an inscription, a ruin, a picture in the book</tspan></text>
+<text x="1420" y="2004.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">2 · What is there</tspan></text>
+<text x="1420" y="2045.949" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">The fact you can state. Codes like W2 are used in the answers at the bottom</tspan></text>
+<text x="2870" y="2004.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">3 · What it means</tspan></text>
+<text x="2870" y="2045.949" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">The historian's inference: why the fact matters</tspan></text>
+<text x="4440" y="1935.399" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">4 · How the empire worked,</tspan></text>
+<text x="4440" y="2004.699" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">and fell</tspan></text>
+<text x="4440" y="2045.949" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">The political story, top to bottom. The rows feed into it</tspan></text>
+<rect x="90" y="2082.64" width="3830" height="810.73" fill="#1c1917"/>
+<rect x="90" y="2088.64" width="3830" height="804.73" fill="#fafaf7"/>
+<text x="90" y="2195.721" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="110" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Water</tspan></text>
+<text x="90" y="2246.526" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">How did a capital in one of the driest parts of the peninsula get its water?</tspan></text>
+<rect x="91" y="2435.63" width="1078" height="167.97" rx="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="110" y="2464.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">SOURCE 4 · DOMINGO PAES, 16TH CENTURY</tspan></text>
+<text x="110" y="2494.881" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">How tanks were built</tspan></text>
+<text x="110" y="2525.954" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">&quot;The king made a tank … at the mouth of two hills so that all the water which comes from either one</tspan></text>
+<text x="110" y="2553.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">side or the other collects there.&quot; Water also came by pipes &quot;from more than three leagues&quot; (about 15</tspan></text>
+<text x="110" y="2580.354" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">km). &quot;There must have been fifteen or twenty thousand men, looking like ants.&quot;</tspan></text>
+<rect x="91" y="2627.59" width="1078" height="113.59" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="110" y="2656.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">THE RUINS · FIG. 7.5</tspan></text>
+<text x="110" y="2686.841" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Canal, tank and aqueduct still stand</tspan></text>
+<text x="110" y="2717.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Fig. 7.5 shows an aqueduct leading into the royal centre.</tspan></text>
+<rect x="1421" y="2284.44" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="2313.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">W1</tspan></text>
+<text x="1440" y="2343.691" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A natural basin in an arid zone</tspan></text>
+<text x="1440" y="2374.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The Tungabhadra flows north-east. Granite hills form a girdle round the city and streams run down from them to</tspan></text>
+<text x="1440" y="2401.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the river. This is one of the most arid zones of the peninsula.</tspan></text>
+<rect x="1421" y="2449.22" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="2478.1" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">W2</tspan></text>
+<text x="1440" y="2508.471" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Kamalapuram tank</tspan></text>
+<text x="1440" y="2539.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Embankments across the streams made reservoirs. The most important, built in the early 15th century, watered</tspan></text>
+<text x="1440" y="2566.754" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">nearby fields and sent water by a channel to the royal centre.</tspan></text>
+<rect x="1421" y="2614" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="2642.89" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">W3</tspan></text>
+<text x="1440" y="2673.251" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Hiriya canal</tspan></text>
+<text x="1440" y="2704.334" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Drew water from a dam across the Tungabhadra and irrigated the valley between the sacred centre and the urban</tspan></text>
+<text x="1440" y="2731.534" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">core. Apparently built by the Sangama kings.</tspan></text>
+<rect x="1421" y="2778.78" width="1198" height="113.59" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="2807.67" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">W4</tspan></text>
+<text x="1440" y="2838.031" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Krishnadeva Raya's tank</tspan></text>
+<text x="1440" y="2869.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">To make it &quot;the said king broke down a hill&quot;. Three carved pillars joined pipes that watered gardens and rice fields.</tspan></text>
+<rect x="2871" y="2435.63" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="2464.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="2494.881" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Rain had to be stored and led to the city</tspan></text>
+<text x="2890" y="2525.954" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Because this is so dry a zone, &quot;elaborate arrangements had to be made to store rainwater and</tspan></text>
+<text x="2890" y="2553.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">conduct it to the city&quot;.</tspan></text>
+<rect x="2871" y="2600.41" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="2629.29" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO · OUR INFERENCE</tspan></text>
+<text x="2890" y="2659.661" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Waterworks measure the king's resources</tspan></text>
+<text x="2890" y="2690.734" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Breaking a hill with thousands of workers needs a state that commands labour and wealth on a</tspan></text>
+<text x="2890" y="2717.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">huge scale.</tspan></text>
+<rect x="90" y="2949.38" width="3830" height="1013.34" fill="#1c1917"/>
+<rect x="90" y="2955.38" width="3830" height="1007.34" fill="#fafaf7"/>
+<text x="90" y="3062.461" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="110" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Walls and roads</tspan></text>
+<text x="90" y="3113.266" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">Why did seven lines of walls go round fields and forests, not just houses?</tspan></text>
+<rect x="91" y="3348.45" width="1078" height="113.59" rx="13" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="3377.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#334155">ABDUR RAZZAQ · AMBASSADOR SENT BY THE RULER OF PERSIA TO CALICUT, 15TH CENTURY</tspan></text>
+<text x="110" y="3407.701" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Seven lines of forts</tspan></text>
+<text x="110" y="3438.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">&quot;Between the first, second and the third walls there are cultivated fields, gardens and houses.&quot;</tspan></text>
+<rect x="91" y="3486.05" width="1078" height="140.78" rx="13" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="3514.94" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#334155">DOMINGO PAES · PORTUGAL, 16TH CENTURY</tspan></text>
+<text x="110" y="3545.301" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A great distance inside the first circuit</tspan></text>
+<text x="110" y="3576.374" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">&quot;… in which are fields in which they sow rice and have many gardens and much water, in which water</tspan></text>
+<text x="110" y="3603.574" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">comes from two lakes.&quot;</tspan></text>
+<rect x="91" y="3650.83" width="1078" height="113.59" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="110" y="3679.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">ARCHAEOLOGISTS · FIG. 7.1, 7.6, 7.8</tspan></text>
+<text x="110" y="3710.081" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The walls, a gateway, a pavement</tspan></text>
+<text x="110" y="3741.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Surveys corroborate both travellers. Roads are traced through gateways and from finds of pavements.</tspan></text>
+<rect x="1422.5" y="3152.67" width="1195" height="148.42" rx="11.5" fill="#ffffff" stroke="#1c1917" stroke-width="5"/>
+<text x="1443" y="3183.06" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">F1 · THE LINE TO REMEMBER</tspan></text>
+<text x="1443" y="3216.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Seven lines of fortification</tspan></text>
+<text x="1443" y="3249.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Abdur Razzaq &quot;mentioned seven lines of forts&quot;. They encircled not only the city but also its agricultural hinterland</tspan></text>
+<text x="1443" y="3276.344" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and forests. The outermost wall linked the hills surrounding the city.</tspan></text>
+<rect x="1421" y="3326.59" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="3355.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">F2</tspan></text>
+<text x="1440" y="3385.841" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Fields inside the walls</tspan></text>
+<text x="1440" y="3416.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Rice fields, gardens and water between the circuits. Archaeologists also found a farmed tract between the sacred</tspan></text>
+<text x="1440" y="3444.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">centre and the urban core, fed by canals from the Tungabhadra.</tspan></text>
+<rect x="1421" y="3491.38" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="3520.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">F3</tspan></text>
+<text x="1440" y="3550.631" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Built without mortar</tspan></text>
+<text x="1440" y="3581.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Wedge-shaped stone blocks hold each other in place. The inside of the wall is earth packed with rubble. The</tspan></text>
+<text x="1440" y="3608.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">masonry tapers slightly; square or rectangular bastions project outwards.</tspan></text>
+<rect x="1421" y="3656.16" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="3685.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">F4</tspan></text>
+<text x="1440" y="3715.411" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Walls within walls</tspan></text>
+<text x="1440" y="3746.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A second line went round the inner core of the urban complex, a third round the royal centre, and each set of</tspan></text>
+<text x="1440" y="3773.684" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">major buildings there had its own high walls.</tspan></text>
+<rect x="1421" y="3820.94" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="3849.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">F5</tspan></text>
+<text x="1440" y="3880.191" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Gates and roads</tspan></text>
+<text x="1440" y="3911.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Well-guarded gates linked the city to the major roads. The gateway has an arch, and a dome over the gate. Roads</tspan></text>
+<text x="1440" y="3938.464" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">wound through the valleys; the most important ran from temple gateways and were lined by bazaars.</tspan></text>
+<rect x="2871" y="3321.27" width="1048" height="167.97" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="3350.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="3380.521" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A city that could not be starved out</tspan></text>
+<text x="2890" y="3411.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Medieval sieges aimed to starve the defenders and could last months or years. Most rulers built</tspan></text>
+<text x="2890" y="3438.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">large granaries. Vijayanagara chose the more expensive and elaborate way: it protected the</tspan></text>
+<text x="2890" y="3465.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">agricultural belt itself.</tspan></text>
+<rect x="2871" y="3513.23" width="1048" height="113.59" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="3542.12" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO · OUR INFERENCE</tspan></text>
+<text x="2890" y="3572.481" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Power was layered</tspan></text>
+<text x="2890" y="3603.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Each wall marks a more guarded zone: the farmland, then the town, then the king.</tspan></text>
+<rect x="2871" y="3650.83" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="3679.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="3710.081" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Indo-Islamic features on the gate</tspan></text>
+<text x="2890" y="3741.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Arch and dome are typical of the architecture introduced by the Turkish Sultans. Art historians call</tspan></text>
+<text x="2890" y="3768.354" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the style Indo-Islamic: it grew through interaction with local building practices.</tspan></text>
+<rect x="90" y="4018.72" width="3830" height="948.33" fill="#1c1917"/>
+<rect x="90" y="4024.72" width="3830" height="942.33" fill="#fafaf7"/>
+<text x="90" y="4131.801" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="110" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Town and markets</tspan></text>
+<text x="90" y="4182.606" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">Who lived in the urban core, and what could you buy there?</tspan></text>
+<rect x="91" y="4262.13" width="1078" height="167.97" rx="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="110" y="4291.02" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">SOURCE 3 · DOMINGO PAES</tspan></text>
+<text x="110" y="4321.381" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A sprawling city</tspan></text>
+<text x="110" y="4352.454" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">It &quot;cannot all be seen from any one spot&quot;: it lies between several ranges of hills. What he saw &quot;seemed</tspan></text>
+<text x="110" y="4379.654" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">to me as large as Rome&quot;, with groves of trees, &quot;many conduits of water&quot; and lakes; the king had a</tspan></text>
+<text x="110" y="4406.854" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">palm-grove by his palace.</tspan></text>
+<rect x="91" y="4454.09" width="1078" height="167.97" rx="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="110" y="4482.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">SOURCE 5 · DOMINGO PAES · WITH FERNAO NUNIZ</tspan></text>
+<text x="110" y="4513.341" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The bazaar</tspan></text>
+<text x="110" y="4544.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">&quot;A broad and beautiful street&quot;: rubies, diamonds, emeralds, pearls, cloths. Every evening a fair: horses,</tspan></text>
+<text x="110" y="4571.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">citrons, limes, oranges, grapes, wood. Paes: &quot;the best-provided city in the world&quot;. Nuniz on &quot;Bisnaga&quot;:</tspan></text>
+<text x="110" y="4598.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">fruit &quot;all very cheap&quot;, and meat of every kind, even &quot;sparrows, rats and cats and lizards&quot;.</tspan></text>
+<rect x="91" y="4646.06" width="1078" height="140.78" rx="13" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="4674.95" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#334155">DUARTE BARBOSA · PORTUGAL, 16TH CENTURY</tspan></text>
+<text x="110" y="4705.311" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The houses of the people</tspan></text>
+<text x="110" y="4736.394" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">&quot;… are thatched, but nonetheless well built and arranged according to occupations, in long streets with</tspan></text>
+<text x="110" y="4763.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">many open places.&quot;</tspan></text>
+<rect x="91" y="4810.84" width="1078" height="113.59" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="110" y="4839.73" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIELD SURVEYS · FIG. 7.9, 7.10</tspan></text>
+<text x="110" y="4870.091" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Porcelain shards and a mosque</tspan></text>
+<text x="110" y="4901.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Fig. 7.9: shards of Chinese porcelain. Fig. 7.10: a mosque in Vijayanagara.</tspan></text>
+<rect x="1421" y="4220.52" width="1198" height="113.59" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="4249.41" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">U1</tspan></text>
+<text x="1440" y="4279.771" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Gardens and water inside the city</tspan></text>
+<text x="1440" y="4310.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Not a compact town: groves, conduits and lakes lay within it.</tspan></text>
+<rect x="1421" y="4358.11" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="4386.99" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">U2</tspan></text>
+<text x="1440" y="4417.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Luxuries and cheap food side by side</tspan></text>
+<text x="1440" y="4448.444" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Precious stones and cloth in the bazaar; rice, wheat, grains, pulses and horse-gram &quot;cheaply and abundantly</tspan></text>
+<text x="1440" y="4475.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">available&quot;. Bazaars are located today from pillar bases and platforms.</tspan></text>
+<rect x="1421" y="4522.89" width="1198" height="113.59" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="4551.78" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">U3</tspan></text>
+<text x="1440" y="4582.141" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Ordinary houses have vanished</tspan></text>
+<text x="1440" y="4613.224" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">There is relatively little archaeological evidence of the houses of ordinary people.</tspan></text>
+<rect x="1421" y="4660.48" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="4689.36" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">U4</tspan></text>
+<text x="1440" y="4719.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Chinese porcelain in the north-east corner</tspan></text>
+<text x="1440" y="4750.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Found where rich traders may have lived. This was also the Muslim residential quarter; its tombs and mosques</tspan></text>
+<text x="1440" y="4778.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">resemble the mandapas of Hampi's temples.</tspan></text>
+<rect x="1421" y="4825.27" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="4854.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">U5</tspan></text>
+<text x="1440" y="4884.521" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Shrines and wells everywhere</tspan></text>
+<text x="1440" y="4915.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The whole area was dotted with shrines and small temples. Wells, rainwater tanks and temple tanks served the</tspan></text>
+<text x="1440" y="4942.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">town dwellers.</tspan></text>
+<rect x="2871" y="4371.7" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="4400.58" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="4430.951" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Trade made the state rich</tspan></text>
+<text x="2890" y="4462.034" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Markets dealt in spices, textiles and precious stones. Trade was a status symbol for such cities, and</tspan></text>
+<text x="2890" y="4489.234" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the revenue from it &quot;contributed significantly to the prosperity of the state&quot;.</tspan></text>
+<rect x="2871" y="4536.48" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="4565.36" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="4595.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A city of many communities</tspan></text>
+<text x="2890" y="4626.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The shrines point to a variety of cults, perhaps supported by different communities; Muslims had</tspan></text>
+<text x="2890" y="4654.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">their own quarter inside the capital.</tspan></text>
+<rect x="2871" y="4701.27" width="1048" height="113.59" rx="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="2890" y="4730.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">BUT · OUR INFERENCE</tspan></text>
+<text x="2890" y="4760.521" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Ordinary people left almost no trace</tspan></text>
+<text x="2890" y="4791.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">What we know of them comes from outsiders' words, not from anything they built.</tspan></text>
+<rect x="90" y="5023.05" width="3830" height="1111.45" fill="#1c1917"/>
+<rect x="90" y="5029.05" width="3830" height="1105.45" fill="#fafaf7"/>
+<text x="90" y="5136.131" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="110" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Royal centre</tspan></text>
+<text x="90" y="5186.936" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">What happened in the south-west of the city, and is &quot;royal&quot; the right word?</tspan></text>
+<rect x="91" y="5430.41" width="1078" height="167.97" rx="13" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="110" y="5459.29" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1d4ed8">NCERT BOX · PAES</tspan></text>
+<text x="110" y="5489.661" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A House of Victory?</tspan></text>
+<text x="110" y="5520.734" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">His name for the audience hall and the mahanavami dibba together: &quot;two platforms one above the</tspan></text>
+<text x="110" y="5547.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">other, beautifully sculpted&quot;. On top the king has &quot;a room made of cloth&quot; with a shrine for the idol, and</tspan></text>
+<text x="110" y="5575.134" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">a dais with &quot;a throne of state&quot;.</tspan></text>
+<rect x="91" y="5622.38" width="1078" height="140.78" rx="13" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="5651.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#334155">MACKENZIE'S MAP · BRITISH TRAVELLERS, 19TH CENTURY</tspan></text>
+<text x="110" y="5681.631" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Where the names come from</tspan></text>
+<text x="110" y="5712.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">British travellers named the &quot;Lotus Mahal&quot;. A map drawn by Mackenzie suggests it may have been a</tspan></text>
+<text x="110" y="5739.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">council chamber.</tspan></text>
+<rect x="91" y="5787.16" width="1078" height="140.78" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="110" y="5816.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">PICTURES · FIG. 7.11 TO 7.18</tspan></text>
+<text x="110" y="5846.411" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The buildings you must recognise</tspan></text>
+<text x="110" y="5877.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">7.11-7.12 mahanavami dibba and its carvings · 7.13-7.15 Lotus Mahal: elevation, arch, photograph ·</tspan></text>
+<text x="110" y="5904.684" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">7.16-7.17 &quot;elephant stables&quot;: elevation, plan, photograph · 7.18 Hazara Rama sculpture.</tspan></text>
+<rect x="1421" y="5224.84" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="5253.73" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">R1</tspan></text>
+<text x="1440" y="5284.091" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Over 60 temples, about 30 &quot;palaces&quot;</tspan></text>
+<text x="1440" y="5315.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Palaces are large structures with no ritual function. Temples were built entirely of masonry; the superstructure of</tspan></text>
+<text x="1440" y="5342.374" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">secular buildings was of perishable materials.</tspan></text>
+<rect x="1421" y="5389.63" width="1198" height="167.97" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="5418.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">R2</tspan></text>
+<text x="1440" y="5448.881" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The &quot;king's palace&quot; and the audience hall</tspan></text>
+<text x="1440" y="5479.954" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The largest enclosure, inside high double walls with a street between them, yet with no definitive evidence that</tspan></text>
+<text x="1440" y="5507.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the king lived there. The audience hall is a high platform with slots for wooden pillars set so close that its use is not</tspan></text>
+<text x="1440" y="5534.354" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">clear.</tspan></text>
+<rect x="1421" y="5581.59" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="5610.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">R3</tspan></text>
+<text x="1440" y="5640.841" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Mahanavami dibba</tspan></text>
+<text x="1440" y="5671.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A massive platform on one of the highest points of the city: base about 11,000 sq. ft, height 40 ft. It carried a</tspan></text>
+<text x="1440" y="5699.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">wooden structure. Its base is covered with relief carvings.</tspan></text>
+<rect x="1421" y="5746.38" width="1198" height="222.34" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="5775.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">R4</tspan></text>
+<text x="1440" y="5805.631" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The Mahanavami festival, September-October</tspan></text>
+<text x="1440" y="5836.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The great ninth day of the ten-day autumn festival: Dusehra in northern India, Durga Puja in Bengal, Navaratri or</tspan></text>
+<text x="1440" y="5863.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Mahanavami in peninsular India. Worship of the image and of the state horse; sacrifice of buffaloes; dances,</tspan></text>
+<text x="1440" y="5891.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">wrestling, processions of horses, elephants, chariots and soldiers. Chief nayakas and subordinate kings made ritual</tspan></text>
+<text x="1440" y="5918.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">presentations. On the last day the king inspected his army and the nayakas' armies; the nayakas brought rich gifts</tspan></text>
+<text x="1440" y="5945.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and the stipulated tribute.</tspan></text>
+<rect x="1421" y="5992.72" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="6021.61" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">R5</tspan></text>
+<text x="1440" y="6051.971" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Lotus Mahal, &quot;elephant stables&quot;, Hazara Rama temple</tspan></text>
+<text x="1440" y="6083.054" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Lotus Mahal: nine towers and arches probably inspired by Indo-Islamic techniques. Hazara Rama: probably only for</tspan></text>
+<text x="1440" y="6110.254" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the king and his family; Ramayana scenes on its inner walls.</tspan></text>
+<rect x="2871" y="5430.41" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="5459.29" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="5489.661" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Gods stood at the centre of power</tspan></text>
+<text x="2890" y="5520.734" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Rulers tried to establish and legitimise their authority through association with the divinities housed</tspan></text>
+<text x="2890" y="5547.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">in these shrines.</tspan></text>
+<rect x="2871" y="5595.19" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="5624.07" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="5654.441" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Ritual displayed who ruled whom</tspan></text>
+<text x="2890" y="5685.514" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The kings &quot;displayed their prestige, power and suzerainty&quot;. Once a year every nayaka had to</tspan></text>
+<text x="2890" y="5712.714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">appear, pay and parade his troops.</tspan></text>
+<rect x="2871" y="5759.97" width="1048" height="167.97" rx="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="2890" y="5788.86" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">BUT</tspan></text>
+<text x="2890" y="5819.221" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The labels are guesses</tspan></text>
+<text x="2890" y="5850.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The space round the dibba looks too small for such processions: &quot;it remains an enigma&quot;. The Lotus</tspan></text>
+<text x="2890" y="5877.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Mahal was named by British travellers, and NCERT itself asks whether the &quot;elephant stables&quot; were</tspan></text>
+<text x="2890" y="5904.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">stables. Write &quot;probably&quot;.</tspan></text>
+<rect x="90" y="6190.5" width="3830" height="1138.64" fill="#1c1917"/>
+<rect x="90" y="6196.5" width="3830" height="1132.64" fill="#fafaf7"/>
+<text x="90" y="6303.581" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="110" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Sacred centre</tspan></text>
+<text x="90" y="6354.386" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">Why build the capital here, and why build so big?</tspan></text>
+<rect x="91" y="6584.27" width="1078" height="167.97" rx="13" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="6613.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#334155">LOCAL TRADITION</tspan></text>
+<text x="110" y="6643.521" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Hills of the Ramayana and of Pampadevi</tspan></text>
+<text x="110" y="6674.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">These hills sheltered the monkey kingdom of Vali and Sugriva. Pampadevi, the local mother goddess,</tspan></text>
+<text x="110" y="6701.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">did penance here to marry Virupaksha, guardian deity of the kingdom and a form of Shiva. The</tspan></text>
+<text x="110" y="6728.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">marriage is celebrated every year to this day.</tspan></text>
+<rect x="91" y="6776.23" width="1078" height="195.16" rx="13" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="110" y="6805.11" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1d4ed8">NCERT BOX · FINDING OUT ABOUT THE CITY</tspan></text>
+<text x="110" y="6835.481" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Inscriptions of kings and nayakas</tspan></text>
+<text x="110" y="6866.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A large number record donations to temples and describe important events. The same box names the</tspan></text>
+<text x="110" y="6893.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">six travellers. 15th century: Nicolo de Conti, an Italian trader; Abdur Razzaq, ambassador of the ruler of</tspan></text>
+<text x="110" y="6920.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Persia; Afanasii Nikitin, a merchant from Russia. 16th century, from Portugal: Duarte Barbosa, Domingo</tspan></text>
+<text x="110" y="6948.164" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Paes, Fernao Nuniz.</tspan></text>
+<rect x="91" y="6995.39" width="1078" height="140.78" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="110" y="7024.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">PICTURES · FIG. 7.7, 7.20 TO 7.26</tspan></text>
+<text x="110" y="7054.641" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Temples you must recognise</tspan></text>
+<text x="110" y="7085.724" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">7.7 a gopuram · 7.20-7.21 Virupaksha temple: aerial view and plan · 7.22 kalyana mandapa · 7.24</tspan></text>
+<text x="110" y="7112.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">chariot of the Vitthala temple · 7.26 gopuram built by the nayakas of Madurai.</tspan></text>
+<rect x="1421" y="6392.3" width="1198" height="195.16" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="6421.19" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">S1</tspan></text>
+<text x="1440" y="6451.551" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Sacred long before the empire</tspan></text>
+<text x="1440" y="6482.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Jaina temples older than Vijayanagara stand among these hills. Temple building in the region goes back to the</tspan></text>
+<text x="1440" y="6509.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Pallavas, Chalukyas, Hoysalas and Cholas: the Cholas of Tamil Nadu had patronised the Brihadishvara temple at</tspan></text>
+<text x="1440" y="6537.024" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Thanjavur (Fig. 7.3), the Hoysalas of Karnataka the Chennakeshava temple at Belur. The rayas &quot;built on these</tspan></text>
+<text x="1440" y="6564.224" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">traditions&quot;.</tspan></text>
+<rect x="1421" y="6611.45" width="1198" height="195.16" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="6640.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">S2</tspan></text>
+<text x="1440" y="6670.701" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Kings ruled in the god's name</tspan></text>
+<text x="1440" y="6701.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">They claimed to rule on behalf of Virupaksha. All royal orders were signed &quot;Shri Virupaksha&quot;, usually in the</tspan></text>
+<text x="1440" y="6728.984" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Kannada script. Their title &quot;Hindu Suratrana&quot; is a Sanskritisation of the Arabic term Sultan: literally, Hindu Sultan.</tspan></text>
+<text x="1440" y="6756.184" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Royal portrait sculpture now stood in temples, and the king's temple visits were state occasions with the chief</tspan></text>
+<text x="1440" y="6783.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">nayakas.</tspan></text>
+<rect x="1421" y="6830.61" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="6859.49" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">S3</tspan></text>
+<text x="1440" y="6889.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Raya gopurams, mandapas, corridors</tspan></text>
+<text x="1440" y="6920.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Royal gateways that often dwarfed the towers of the central shrines and showed the temple from a great distance;</tspan></text>
+<text x="1440" y="6948.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">pavilions; long pillared corridors round the shrines.</tspan></text>
+<rect x="1421" y="6995.39" width="1198" height="167.97" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="7024.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">S4</tspan></text>
+<text x="1440" y="7054.641" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Virupaksha temple</tspan></text>
+<text x="1440" y="7085.724" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Earliest shrine: 9th-10th century. Krishnadeva Raya built the hall in front of the main shrine to mark his accession,</tspan></text>
+<text x="1440" y="7112.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and the eastern gopuram. Halls served music, dance and drama before the gods, the marriages of deities, and</tspan></text>
+<text x="1440" y="7140.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">their swings.</tspan></text>
+<rect x="1421" y="7187.36" width="1198" height="140.78" rx="13" fill="#ffffff" stroke="#d6d3d1" stroke-width="2"/>
+<text x="1440" y="7216.24" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">S5</tspan></text>
+<text x="1440" y="7246.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Vitthala temple</tspan></text>
+<text x="1440" y="7277.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Vitthala is a form of Vishnu generally worshipped in Maharashtra. A unique shrine designed as a chariot. Chariot</tspan></text>
+<text x="1440" y="7304.894" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">streets ran straight from the gopuram, paved with stone and lined with pavilions where merchants kept shops.</tspan></text>
+<rect x="2871" y="6556.25" width="1048" height="113.59" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="6585.13" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="6615.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The site was chosen for its gods</tspan></text>
+<text x="2890" y="6646.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">It is likely that the very choice of the site was inspired by the shrines of Virupaksha and Pampadevi.</tspan></text>
+<rect x="2871" y="6693.84" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="6722.73" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="6753.091" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Temples won support for the king</tspan></text>
+<text x="2890" y="6784.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Building, repairing and maintaining temples won &quot;support and recognition for their power, wealth</tspan></text>
+<text x="2890" y="6811.374" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and piety&quot;. Temples were religious, social, cultural and economic centres, and centres of learning.</tspan></text>
+<rect x="2871" y="6858.63" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="6887.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="6917.881" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Size was the message</tspan></text>
+<text x="2890" y="6948.954" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The gopurams were &quot;a mark of imperial authority&quot;: reminders that the king could command the</tspan></text>
+<text x="2890" y="6976.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">resources, techniques and skills to raise them.</tspan></text>
+<rect x="2871" y="7023.41" width="1048" height="140.78" rx="13" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="2890" y="7052.29" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">SO</tspan></text>
+<text x="2890" y="7082.661" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">An imperial culture from many traditions</tspan></text>
+<text x="2890" y="7113.734" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Bringing a god worshipped in Maharashtra to Karnataka shows how the rulers &quot;drew on different</tspan></text>
+<text x="2890" y="7140.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">traditions to create an imperial culture&quot;.</tspan></text>
+<rect x="4440" y="2082.64" width="1120" height="5246.5" fill="#1c1917"/>
+<rect x="4440" y="2088.64" width="1120" height="5240.5" fill="#fafaf7"/>
+<rect x="4441" y="2115.64" width="1118" height="145.42" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="2144.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1336 · P1</tspan></text>
+<text x="4460" y="2177.776" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Harihara and Bukka found the empire</tspan></text>
+<text x="4460" y="2210.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">By tradition and epigraphic evidence. Its fluctuating frontiers held peoples of different languages and</tspan></text>
+<text x="4460" y="2237.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">religious traditions. Contemporaries called it karnataka samrajyamu.</tspan></text>
+<rect x="4441" y="2579.5" width="1118" height="205.8" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="2608.39" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">P2</tspan></text>
+<text x="4460" y="2641.636" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Rivals who also shared ideas</tspan></text>
+<text x="4460" y="2674.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">On the northern frontier: the Sultans of the Deccan and the Gajapati rulers of Orissa. They competed for</tspan></text>
+<text x="4460" y="2701.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">fertile river valleys and the wealth of overseas trade, yet borrowed building ideas from each other.</tspan></text>
+<text x="4460" y="2734.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">NCERT box: Gajapati = lord of elephants; the Sultans = ashvapati, lord of horses; the rayas = narapati, lord</tspan></text>
+<text x="4460" y="2762.044" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">of men.</tspan></text>
+<rect x="4441" y="3103.72" width="1118" height="167.97" rx="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="4460" y="3132.6" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">SOURCE 2 · KRISHNADEVA RAYA, AMUKTAMALYADA (TELUGU)</tspan></text>
+<text x="4460" y="3162.971" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Kings and traders</tspan></text>
+<text x="4460" y="3194.054" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">&quot;A king should improve the harbours of his country and so encourage its commerce that horses, elephants,</tspan></text>
+<text x="4460" y="3221.254" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">precious gems, sandalwood, pearls … are freely imported.&quot; Keep foreign merchants attached with</tspan></text>
+<text x="4460" y="3248.454" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">audience, presents and decent profits: &quot;Then those articles will never go to your enemies.&quot;</tspan></text>
+<rect x="4441" y="3590.13" width="1118" height="145.42" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="3619.02" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">P3</tspan></text>
+<text x="4460" y="3652.266" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">War needs cavalry; cavalry needs imported horses</tspan></text>
+<text x="4460" y="3685.094" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Horses came from Arabia and Central Asia: first through Arab traders, then also local kudirai chettis. From</tspan></text>
+<text x="4460" y="3712.294" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">1498 the Portuguese, with muskets, became players too.</tspan></text>
+<rect x="4441" y="4053.98" width="1118" height="260.17" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="4082.87" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">P4</tspan></text>
+<text x="4460" y="4116.116" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">The amara-nayaka system</tspan></text>
+<text x="4460" y="4148.954" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Military commanders were given territories to govern by the raya. They collected taxes and dues from</tspan></text>
+<text x="4460" y="4176.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">peasants, craftspersons and traders, kept part for themselves and for a stipulated contingent of horses and</tspan></text>
+<text x="4460" y="4203.354" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">elephants, and spent some on temples and irrigation. They sent tribute every year and came to court with</tspan></text>
+<text x="4460" y="4230.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">gifts; kings transferred them from place to place.</tspan></text>
+<text x="4460" y="4263.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Probably derived from the iqta system of the Delhi Sultanate. NCERT box: amara, from Sanskrit samara,</tspan></text>
+<text x="4460" y="4290.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">battle; like Persian amir.</tspan></text>
+<rect x="4441" y="4632.59" width="1118" height="172.61" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="4661.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1509-29 · P5</tspan></text>
+<text x="4460" y="4694.726" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Krishnadeva Raya: expansion and consolidation</tspan></text>
+<text x="4460" y="4727.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Tuluva dynasty. Raichur doab acquired 1512; rulers of Orissa subdued 1514; Sultan of Bijapur severely</tspan></text>
+<text x="4460" y="4754.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">defeated 1520. &quot;Unparalleled peace and prosperity&quot;. Temples, gopurams, and the suburb Nagalapuram,</tspan></text>
+<text x="4460" y="4781.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">named after his mother.</tspan></text>
+<rect x="4441" y="5123.63" width="1118" height="145.42" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="5152.52" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">AFTER 1529 · P6</tspan></text>
+<text x="4460" y="5185.766" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Strain: rebellious nayakas</tspan></text>
+<text x="4460" y="5218.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">His successors were troubled by rebellious nayakas. By 1542 control at the centre had shifted to the</tspan></text>
+<text x="4460" y="5245.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Aravidu lineage.</tspan></text>
+<rect x="4441" y="5587.48" width="1118" height="232.98" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="5616.36" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">P7</tspan></text>
+<text x="4460" y="5649.616" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Rama Raya plays one Sultan against another</tspan></text>
+<text x="4460" y="5682.454" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Until then rayas and Sultans had kept each other stable: Krishnadeva Raya was &quot;establisher of the Yavana</tspan></text>
+<text x="4460" y="5709.654" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">kingdom&quot;, and the Sultan of Bijapur settled succession disputes at Vijayanagara. Rama Raya's adventurous</tspan></text>
+<text x="4460" y="5736.854" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">policy made the Sultans combine.</tspan></text>
+<text x="4460" y="5770.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">NCERT box: Yavana is a Sanskrit word for the Greeks and other peoples who entered the subcontinent from</tspan></text>
+<text x="4460" y="5797.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">the north west.</tspan></text>
+<rect x="4441" y="6138.91" width="1118" height="172.61" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="6167.79" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1565 · P8</tspan></text>
+<text x="4460" y="6201.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Rakshasi-Tangadi (Talikota)</tspan></text>
+<text x="4460" y="6233.874" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Rama Raya, the chief minister, was routed by the combined armies of Bijapur, Ahmadnagar and Golconda.</tspan></text>
+<text x="4460" y="6261.074" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">The city was sacked and totally abandoned within a few years. The Aravidus ruled on from Penukonda,</tspan></text>
+<text x="4460" y="6288.274" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">later Chandragiri (near Tirupati).</tspan></text>
+<rect x="4441" y="6629.94" width="1118" height="178.61" rx="13" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="4460" y="6658.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">17TH CENTURY · P9</tspan></text>
+<text x="4460" y="6692.076" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">The nayakas become kings</tspan></text>
+<text x="4460" y="6724.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Many established independent kingdoms, which hastened the collapse of the central imperial structure.</tspan></text>
+<text x="4460" y="6752.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">They kept building palaces and gopurams in the Vijayanagara manner, as at Madurai.</tspan></text>
+<text x="4460" y="6785.284" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Centres of nayaka power named by NCERT: Chandragiri, Madurai, Ikkeri, Thanjavur and Mysore.</tspan></text>
+<rect x="4441" y="7126.98" width="1118" height="201.16" rx="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="4460" y="7155.86" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">SECTION 7 · FIG. 7.31</tspan></text>
+<text x="4460" y="7186.231" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">What buildings cannot tell</tspan></text>
+<text x="4460" y="7217.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">What ordinary men, women and children thought of them; who drew the plans; where the masons,</tspan></text>
+<text x="4460" y="7244.514" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">stonecutters and sculptors came from; their wages; who supervised; how material was moved.</tspan></text>
+<text x="4460" y="7277.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">NCERT box: the statue of Krishnadeva Raya at Chidambaram is &quot;the way in which the ruler wanted to</tspan></text>
+<text x="4460" y="7304.894" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">project himself&quot;. Paes saw a man &quot;of medium height … rather fat than thin&quot;, with &quot;signs of smallpox&quot;.</tspan></text>
+<text x="90" y="7429.026" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">NAME THE PICTURE</tspan><tspan fill="#57534e"> · one MCQ in each paper prints a picture from the book and asks what it is · set on this chapter in 2023 (two series of sets) and in the 2026-27 sample paper · each figure by its number, page and NCERT's own caption, to look up in the book · grouped like the rows above</tspan></text>
+<text x="90" y="7499.788" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Water</tspan></text>
+<rect x="91" y="7520.94" width="398" height="172.19" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="104" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.5 · p. 177</tspan></text>
+<text x="104" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">An aqueduct leading into</tspan></text>
+<text x="104" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">the royal centre</tspan></text>
+<text x="104" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">W2</tspan><tspan fill="#1c1917">: water from the Kamalapuram tank</tspan></text>
+<text x="104" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">was led through a channel to the royal</tspan></text>
+<text x="104" y="7674.925" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">centre.</tspan></text>
+<text x="550" y="7499.788" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Walls and roads</tspan></text>
+<rect x="551" y="7520.94" width="398" height="177.92" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="564" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.1 · p. 170</tspan></text>
+<text x="564" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A part of the stone wall</tspan></text>
+<text x="564" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">that was built around the</tspan></text>
+<text x="564" y="7631.179" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">city of Vijayanagara</tspan></text>
+<text x="564" y="7658.555" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">F3</tspan><tspan fill="#1c1917">: wedge-shaped stone blocks, no mortar</tspan></text>
+<text x="564" y="7680.655" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">or cementing agent.</tspan></text>
+<rect x="971" y="7520.94" width="398" height="220.38" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="984" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.6 · p. 178</tspan></text>
+<text x="984" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A gateway in the</tspan></text>
+<text x="984" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">fortification wall</tspan></text>
+<text x="984" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">F5</tspan><tspan fill="#1c1917">: the arch and the dome over the gate</tspan></text>
+<text x="984" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">are typical of the architecture introduced</tspan></text>
+<text x="984" y="7674.925" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">by the Turkish Sultans, called Indo-Islamic.</tspan></text>
+<text x="984" y="7701.015" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">NCERT asks: compare this arch with the</tspan></text>
+<text x="984" y="7723.115" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">arch of the Lotus Mahal.</tspan></text>
+<rect x="1391" y="7520.94" width="398" height="150.09" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="1404" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.8 · p. 179</tspan></text>
+<text x="1404" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Part of an excavated</tspan></text>
+<text x="1404" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">pavement</tspan></text>
+<text x="1404" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">F5</tspan><tspan fill="#1c1917">: roads are traced through gateways and</tspan></text>
+<text x="1404" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">by finds of pavements.</tspan></text>
+<text x="1850" y="7499.788" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Town and markets</tspan></text>
+<rect x="1851" y="7520.94" width="398" height="220.38" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="1864" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.9 · p. 179</tspan></text>
+<text x="1864" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Shards of Chinese</tspan></text>
+<text x="1864" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">porcelain</tspan></text>
+<text x="1864" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">U4</tspan><tspan fill="#1c1917">: found in the north-eastern corner of</tspan></text>
+<text x="1864" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">the urban core; rich traders may have lived</tspan></text>
+<text x="1864" y="7674.925" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">there.</tspan></text>
+<text x="1864" y="7701.015" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">NCERT asks: what kinds of vessels were</tspan></text>
+<text x="1864" y="7723.115" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">these shards parts of?</tspan></text>
+<rect x="2271" y="7520.94" width="398" height="166.45" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="2284" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.10 · p. 179</tspan></text>
+<text x="2284" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A mosque in Vijayanagara</tspan></text>
+<text x="2284" y="7602.905" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">U4</tspan><tspan fill="#1c1917">: the same corner was the Muslim</tspan></text>
+<text x="2284" y="7625.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">residential quarter. Its tombs and mosques</tspan></text>
+<text x="2284" y="7647.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">resemble the mandapas of the Hampi</tspan></text>
+<text x="2284" y="7669.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">temples.</tspan></text>
+<text x="2730" y="7499.788" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Royal centre</tspan></text>
+<rect x="2731" y="7520.94" width="398" height="144.36" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="2744" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.11 · p. 180</tspan></text>
+<text x="2744" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The mahanavami dibba</tspan></text>
+<text x="2744" y="7602.905" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R3</tspan><tspan fill="#1c1917">: a massive platform, from a base of</tspan></text>
+<text x="2744" y="7625.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">about 11,000 sq. ft to a height of 40 ft. It</tspan></text>
+<text x="2744" y="7647.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">supported a wooden structure.</tspan></text>
+<rect x="3151" y="7520.94" width="398" height="150.09" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="3164" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.12 · p. 180</tspan></text>
+<text x="3164" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Carvings on the</tspan></text>
+<text x="3164" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">mahanavami dibba</tspan></text>
+<text x="3164" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R3</tspan><tspan fill="#1c1917">: the base of the platform is covered</tspan></text>
+<text x="3164" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">with relief carvings.</tspan></text>
+<rect x="3571" y="7520.94" width="398" height="172.19" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="3584" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.15 · p. 182</tspan></text>
+<text x="3584" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A photograph of the Lotus</tspan></text>
+<text x="3584" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Mahal</tspan></text>
+<text x="3584" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R5</tspan><tspan fill="#1c1917">: nine towers, a high central one and</tspan></text>
+<text x="3584" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">eight along the sides. A map drawn by</tspan></text>
+<text x="3584" y="7674.925" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Mackenzie suggests a council chamber.</tspan></text>
+<rect x="3991" y="7520.94" width="398" height="150.09" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="4004" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.17 · p. 182</tspan></text>
+<text x="4004" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">&quot;Elephant stables&quot; located</tspan></text>
+<text x="4004" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">close to the Lotus Mahal</tspan></text>
+<text x="4004" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R5</tspan><tspan fill="#1c1917">. NCERT asks: do you think these were</tspan></text>
+<text x="4004" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">actually elephant stables?</tspan></text>
+<rect x="4411" y="7520.94" width="398" height="194.28" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="4424" y="7547.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.18 · p. 183</tspan></text>
+<text x="4424" y="7575.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Sculpture from the Hazara</tspan></text>
+<text x="4424" y="7603.339" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Rama temple</tspan></text>
+<text x="4424" y="7630.725" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R5</tspan><tspan fill="#1c1917">: probably used only by the king and his</tspan></text>
+<text x="4424" y="7652.825" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">family. NCERT asks: can you identify</tspan></text>
+<text x="4424" y="7674.925" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">scenes of dancing? Why were elephants</tspan></text>
+<text x="4424" y="7697.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">and horses depicted on the panels?</tspan></text>
+<text x="90" y="7824.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Sacred centre</tspan></text>
+<rect x="92.5" y="7846.81" width="395" height="219.38" rx="11.5" fill="#ccfbf1" stroke="#1c1917" stroke-width="5"/>
+<text x="107" y="7875.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">FIG. 7.20 · p. 185 · ASKED 2023</tspan></text>
+<text x="107" y="7902.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">An aerial view of the</tspan></text>
+<text x="107" y="7930.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Virupaksha temple</tspan></text>
+<text x="107" y="7958.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">S4</tspan><tspan fill="#1c1917">. In 2023 the answer to the picture</tspan></text>
+<text x="107" y="7980.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">question in one series of sets was the</tspan></text>
+<text x="107" y="8002.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Virupaksha Temple. The other choices</tspan></text>
+<text x="107" y="8024.405" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">were Vitthala, Brihadeshwara and</tspan></text>
+<text x="107" y="8046.505" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Kailasha.</tspan></text>
+<rect x="511" y="7845.31" width="398" height="144.36" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="524" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.7 · p. 178</tspan></text>
+<text x="524" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A gopuram</tspan></text>
+<text x="524" y="7927.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">S3</tspan><tspan fill="#1c1917">: raya gopurams, royal gateways that</tspan></text>
+<text x="524" y="7949.375" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">often dwarfed the towers on the central</tspan></text>
+<text x="524" y="7971.475" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">shrines.</tspan></text>
+<rect x="931" y="7845.31" width="398" height="177.92" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="944" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.22 · p. 186</tspan></text>
+<text x="944" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A kalyana mandapa, meant</tspan></text>
+<text x="944" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">to celebrate divine</tspan></text>
+<text x="944" y="7955.549" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">weddings</tspan></text>
+<text x="944" y="7982.935" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">S3</tspan><tspan fill="#1c1917">: some halls were used to celebrate the</tspan></text>
+<text x="944" y="8005.035" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">marriages of deities.</tspan></text>
+<rect x="1351" y="7845.31" width="398" height="172.19" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="1364" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.24 · p. 187</tspan></text>
+<text x="1364" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The chariot of the Vitthala</tspan></text>
+<text x="1364" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">temple</tspan></text>
+<text x="1364" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">S5</tspan><tspan fill="#1c1917">: a unique shrine designed as a chariot.</tspan></text>
+<text x="1364" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">NCERT asks: would chariots have actually</tspan></text>
+<text x="1364" y="7999.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">been built like this?</tspan></text>
+<text x="1810" y="7824.439" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="40" font-weight="bold">Not at Vijayanagara</tspan></text>
+<text x="2272.3" y="7824.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">· do not mix them up with the Vijayanagara figures above</tspan></text>
+<rect x="1812.5" y="7846.81" width="395" height="338.73" rx="11.5" fill="#ccfbf1" stroke="#1c1917" stroke-width="5"/>
+<text x="1827" y="7875.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">FIG. 7.3 · p. 172 · ASKED 2023 ·</tspan></text>
+<text x="1827" y="7896.45" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">SAMPLE PAPER 2026-27</tspan></text>
+<text x="1827" y="7924.119" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The gopuram or gateway</tspan></text>
+<text x="1827" y="7951.959" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">of the Brihadishvara</tspan></text>
+<text x="1827" y="7979.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">temple at Thanjavur</tspan></text>
+<text x="1827" y="8007.185" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">The answer in 2023 (other choices: Hazara</tspan></text>
+<text x="1827" y="8029.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Rama, Kailashnatha, Chidambaram) and in</tspan></text>
+<text x="1827" y="8051.385" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">the sample paper (other choices: a</tspan></text>
+<text x="1827" y="8073.485" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">fortified gateway, the Lotus Mahal, a hall</tspan></text>
+<text x="1827" y="8095.585" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">at Madurai).</tspan></text>
+<text x="1827" y="8121.655" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Older than the empire: a temple that the</tspan></text>
+<text x="1827" y="8143.755" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">ruling elites of the Chola country had</tspan></text>
+<text x="1827" y="8165.855" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">patronised.</tspan></text>
+<rect x="2231" y="7845.31" width="398" height="150.09" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="2244" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.26 · p. 188</tspan></text>
+<text x="2244" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A gopuram built by the</tspan></text>
+<text x="2244" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">nayakas of Madurai</tspan></text>
+<text x="2244" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">P9</tspan><tspan fill="#1c1917">: some of the most spectacular</tspan></text>
+<text x="2244" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">gopurams were built by the local nayakas.</tspan></text>
+<rect x="2651" y="7845.31" width="398" height="172.19" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="2664" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.19 · p. 183</tspan></text>
+<text x="2664" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Interior of the audience</tspan></text>
+<text x="2664" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">hall at Madurai</tspan></text>
+<text x="2664" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Note the arches in the book's picture. The</tspan></text>
+<text x="2664" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">nayakas continued the traditions of</tspan></text>
+<text x="2664" y="7999.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">building palatial structures.</tspan></text>
+<rect x="3071" y="7845.31" width="398" height="150.09" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="3084" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.25 · p. 187</tspan></text>
+<text x="3084" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Swing pavilion from</tspan></text>
+<text x="3084" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Gingee</tspan></text>
+<text x="3084" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">S3</tspan><tspan fill="#1c1917">: some halls were meant for the deities</tspan></text>
+<text x="3084" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">to swing in.</tspan></text>
+<text x="3530" y="7824.439" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="40" font-weight="bold">Plans and elevations</tspan></text>
+<text x="4011.83" y="7824.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">· how to read the drawings in the book</tspan></text>
+<rect x="3531" y="7845.31" width="398" height="216.38" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="3544" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.13 · p. 181</tspan></text>
+<text x="3544" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">An elevation drawing of</tspan></text>
+<text x="3544" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">the Lotus Mahal</tspan></text>
+<text x="3544" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">An elevation is a vertical view: it shows</tspan></text>
+<text x="3544" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">features that cannot be seen in a</tspan></text>
+<text x="3544" y="7999.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">photograph. Notice the arches in the</tspan></text>
+<text x="3544" y="8021.405" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">drawing, probably inspired by Indo-Islamic</tspan></text>
+<text x="3544" y="8043.505" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">techniques.</tspan></text>
+<rect x="3951" y="7845.31" width="398" height="150.09" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="3964" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.16b · p. 182</tspan></text>
+<text x="3964" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Plan of the &quot;elephant</tspan></text>
+<text x="3964" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">stables&quot;</tspan></text>
+<text x="3964" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">A plan gives a horizontal view of a</tspan></text>
+<text x="3964" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">structure.</tspan></text>
+<rect x="4371" y="7845.31" width="398" height="194.28" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="4384" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.21 · p. 185</tspan></text>
+<text x="4384" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A plan of the Virupaksha</tspan></text>
+<text x="4384" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">temple</tspan></text>
+<text x="4384" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">On the plan in the book, most of the</tspan></text>
+<text x="4384" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">square structures are shrines, the two</tspan></text>
+<text x="4384" y="7999.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">major gateways are shaded in black, and</tspan></text>
+<text x="4384" y="8021.405" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">each tiny dot is a pillar.</tspan></text>
+<text x="4830" y="7824.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="40" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The finder</tspan></text>
+<rect x="4831" y="7845.31" width="398" height="194.28" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="4844" y="7872.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0f766e">FIG. 7.2 · p. 171</tspan></text>
+<text x="4844" y="7899.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Mackenzie and his</tspan></text>
+<text x="4844" y="7927.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">assistants</tspan></text>
+<text x="4844" y="7955.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">A copy of an oil painting by Thomas</tspan></text>
+<text x="4844" y="7977.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Hickey, c.1825. On his left his peon Kistnaji</tspan></text>
+<text x="4844" y="7999.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">holds a telescope; on his right are</tspan></text>
+<text x="4844" y="8021.405" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#1c1917">Brahmana assistants.</tspan></text>
+<text x="90" y="8287.936" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">ASKED IN THE BOARD PAPERS, 2023 TO 2026</tspan><tspan fill="#57534e"> · every 8-mark and 3-mark theme set on this chapter in those papers and the 2026-27 sample paper, with the years · follow the codes through the chart</tspan></text>
+<rect x="91" y="8323.84" width="1391" height="177.86" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="8355.726" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2023, 2024, 2026 (THREE SETS)</tspan></text>
+<text x="112" y="8387.951" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Reasons for the rise (apogee) and the decline of the empire</tspan></text>
+<text x="112" y="8423.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Rise: </tspan><tspan fill="#92400e" font-weight="bold">P1 → P2 → P3 → P4 → P5</tspan><tspan fill="#1c1917">, with trade (</tspan><tspan fill="#92400e" font-weight="bold">U2</tspan><tspan fill="#1c1917">, Source 2) and temples that won support (</tspan><tspan fill="#92400e" font-weight="bold">S2</tspan><tspan fill="#1c1917">). Decline: </tspan><tspan fill="#92400e" font-weight="bold">P6 → P7 → P8 → P9</tspan><tspan fill="#1c1917">. Write</tspan></text>
+<text x="112" y="8450.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">four points for each half.</tspan></text>
+<rect x="1510" y="8323.84" width="1391" height="177.86" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="1531" y="8355.726" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2026 (TWO SETS) · 3 MARKS · 2024, 2025</tspan></text>
+<text x="1531" y="8387.951" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Krishnadeva Raya: expansion, consolidation, architecture</tspan></text>
+<text x="1531" y="8423.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">P5</tspan><tspan fill="#1c1917">: Tuluva dynasty; Raichur doab 1512; rulers of Orissa subdued 1514; Sultan of Bijapur defeated 1520; peace and prosperity;</tspan></text>
+<text x="1531" y="8450.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Nagalapuram. Building: </tspan><tspan fill="#92400e" font-weight="bold">W4</tspan><tspan fill="#1c1917"> his tank, </tspan><tspan fill="#92400e" font-weight="bold">S4</tspan><tspan fill="#1c1917"> the hall and eastern gopuram at the Virupaksha temple. Writing: Source 2, the</tspan></text>
+<text x="1531" y="8477.464" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Amuktamalyada.</tspan></text>
+<rect x="2929" y="8323.84" width="1391" height="177.86" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2950" y="8355.726" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">3 MARKS · 2023, 2025 (TWO SETS)</tspan></text>
+<text x="2950" y="8387.951" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Role of Rama Raya; causes of the ruin of Vijayanagara</tspan></text>
+<text x="2950" y="8423.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">P6 → P7 → P8</tspan><tspan fill="#1c1917">: rebellious nayakas after 1529; Rama Raya plays one Sultan against another; the Sultans combine; Rakshasi-Tangadi</tspan></text>
+<text x="2950" y="8450.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1565; the city is sacked and abandoned. Then </tspan><tspan fill="#92400e" font-weight="bold">P9</tspan><tspan fill="#1c1917">.</tspan></text>
+<rect x="4348" y="8323.84" width="1391" height="177.86" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4369" y="8355.726" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">3 MARKS · 2023</tspan></text>
+<text x="4369" y="8387.951" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Relationship between the Sultans and the Vijayanagara kings</tspan></text>
+<text x="4369" y="8423.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">P2</tspan><tspan fill="#1c1917"> rivals for river valleys and trade → </tspan><tspan fill="#92400e" font-weight="bold">P7</tspan><tspan fill="#1c1917">: not always hostile; each helped keep the other stable → the yellow card on the gate</tspan></text>
+<text x="4369" y="8450.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(shared building ideas) → </tspan><tspan fill="#92400e" font-weight="bold">P8</tspan><tspan fill="#1c1917"> why it ended in war.</tspan></text>
+<rect x="91" y="8529.7" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="8561.585" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">3 MARKS · 2024, 2025 (TWO SETS), 2026 (TWO SETS)</tspan></text>
+<text x="112" y="8593.811" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The amara-nayaka system: why a major political innovation?</tspan></text>
+<text x="112" y="8628.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">P4</tspan><tspan fill="#1c1917"> (territory, taxes, contingent of horses and elephants, tribute, transfers, the iqta model) → </tspan><tspan fill="#92400e" font-weight="bold">R4</tspan><tspan fill="#1c1917"> the yearly display at Mahanavami →</tspan></text>
+<text x="112" y="8656.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">P9</tspan><tspan fill="#1c1917"> how it ended.</tspan></text>
+<rect x="1510" y="8529.7" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="1531" y="8561.585" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2024, 2026, SAMPLE PAPER 2026-27 · 3 MARKS · 2024, 2026</tspan></text>
+<text x="1531" y="8593.811" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Distinctive features of the fortification</tspan></text>
+<text x="1531" y="8628.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Start with </tspan><tspan fill="#92400e" font-weight="bold">F1</tspan><tspan fill="#1c1917">, the seven lines of forts (Abdur Razzaq). Then </tspan><tspan fill="#92400e" font-weight="bold">F2 → F3 → F4 → F5</tspan><tspan fill="#1c1917">, and close with the two yellow cards: a city that</tspan></text>
+<text x="1531" y="8656.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">could not be starved out; Indo-Islamic features on the gate.</tspan></text>
+<rect x="2929" y="8529.7" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2950" y="8561.585" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2024, 2026 (THREE SETS) · 3 MARKS · 2025, 2026</tspan></text>
+<text x="2950" y="8593.811" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Mahanavami dibba: structure and ceremonies</tspan></text>
+<text x="2950" y="8628.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R3</tspan><tspan fill="#1c1917"> structure → </tspan><tspan fill="#92400e" font-weight="bold">R4</tspan><tspan fill="#1c1917"> ceremonies → the yellow card on ritual → the red card (it remains an enigma). Quote the blue box, &quot;House of</tspan></text>
+<text x="2950" y="8656.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Victory&quot;.</tspan></text>
+<rect x="4348" y="8529.7" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4369" y="8561.585" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2023, 2026 · 3 MARKS · 2024</tspan></text>
+<text x="4369" y="8593.811" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Distinctive features of the royal centre</tspan></text>
+<text x="4369" y="8628.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R1 → R2 → R3 → R5</tspan><tspan fill="#1c1917">, the third wall (</tspan><tspan fill="#92400e" font-weight="bold">F4</tspan><tspan fill="#1c1917">), water from the Kamalapuram tank (</tspan><tspan fill="#92400e" font-weight="bold">W2</tspan><tspan fill="#1c1917">).</tspan></text>
+<rect x="91" y="8708.38" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="8740.266" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2025, 2026 (THREE SETS) · 3 MARKS · 2025, 2026</tspan></text>
+<text x="112" y="8772.481" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Temple architecture: Virupaksha and Vitthala</tspan></text>
+<text x="112" y="8807.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">S3</tspan><tspan fill="#1c1917"> gopurams, mandapas, corridors → </tspan><tspan fill="#92400e" font-weight="bold">S4</tspan><tspan fill="#1c1917"> Virupaksha → </tspan><tspan fill="#92400e" font-weight="bold">S5</tspan><tspan fill="#1c1917"> Vitthala → the yellow cards: size was the message; an imperial culture</tspan></text>
+<text x="112" y="8834.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">from many traditions.</tspan></text>
+<rect x="1510" y="8708.38" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="1531" y="8740.266" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">3 MARKS · 2024, 2025, 2026 · SOURCE-BASED 4 MARKS · 2024 (SOURCE 4)</tspan></text>
+<text x="1531" y="8772.481" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Water resources and their management</tspan></text>
+<text x="1531" y="8807.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">W1 → W2 → W3 → W4</tspan><tspan fill="#1c1917">. The 2024 source question printed Source 4, &quot;How tanks were built&quot;.</tspan></text>
+<rect x="2929" y="8708.38" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2950" y="8740.266" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2024 · 3 MARKS · 2023, 2025, 2026 COMPARTMENT</tspan></text>
+<text x="2950" y="8772.481" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Why was this site chosen for the capital?</tspan></text>
+<text x="2950" y="8807.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">S1</tspan><tspan fill="#1c1917"> → the yellow card: chosen for its gods (shrines of Virupaksha and Pampadevi). Add the natural basin and the girdle of hills (</tspan><tspan fill="#92400e" font-weight="bold">W1</tspan><tspan fill="#1c1917">,</tspan></text>
+<text x="2950" y="8834.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">F1</tspan><tspan fill="#1c1917">).</tspan></text>
+<rect x="4348" y="8708.38" width="1391" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4369" y="8740.266" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 MARKS · 2026 · 3 MARKS · 2026</tspan></text>
+<text x="4369" y="8772.481" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Sources for Vijayanagara; foreign travellers; trade</tspan></text>
+<text x="4369" y="8807.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Sources: the whole of column 1 and the strip on how the ruins became a source. Trade: Source 2 → </tspan><tspan fill="#92400e" font-weight="bold">P3</tspan><tspan fill="#1c1917"> horses, </tspan><tspan fill="#92400e" font-weight="bold">U2</tspan><tspan fill="#1c1917"> markets → the</tspan></text>
+<text x="4369" y="8834.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">yellow card: trade made the state rich.</tspan></text>
+<rect x="91" y="8887.05" width="1391" height="211.05" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="8918.935" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">3 MARKS · 2024</tspan></text>
+<text x="112" y="8951.161" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">How were the ruins of Hampi brought to light by Colin Mackenzie?</tspan></text>
+<text x="112" y="8986.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The 1800 step of the strip → Source 1 → the yellow card beside it.</tspan></text>
+<rect x="1511.5" y="8888.55" width="1388" height="208.05" rx="11.5" fill="#ffffff" stroke="#1c1917" stroke-width="5"/>
+<text x="1534" y="8921.935" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">EVERY WAR AND BATTLE IN THE CHAPTER · ONE-MARK FACTS</tspan></text>
+<text x="1534" y="8954.161" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Fights and battles, in order</tspan></text>
+<text x="1534" y="8989.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Rayas against the Sultans of the Deccan and the Gajapatis of Orissa, for river valleys and trade (</tspan><tspan fill="#92400e" font-weight="bold">P2</tspan><tspan fill="#1c1917">) · nayakas who rebelled &quot;had to</tspan></text>
+<text x="1534" y="9016.464" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">be subdued by military action&quot; · 1512 Raichur doab acquired (the land between the Tungabhadra and the Krishna) · 1514 rulers of</tspan></text>
+<text x="1534" y="9043.664" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Orissa subdued · 1520 Sultan of Bijapur severely defeated (all </tspan><tspan fill="#92400e" font-weight="bold">P5</tspan><tspan fill="#1c1917">) · 1565 Rakshasi-Tangadi, also called Talikota: Rama Raya against</tspan></text>
+<text x="1534" y="9070.864" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Bijapur, Ahmadnagar and Golconda (</tspan><tspan fill="#92400e" font-weight="bold">P8</tspan><tspan fill="#1c1917">).</tspan></text>
+<rect x="2929" y="8887.05" width="1391" height="211.05" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2950" y="8918.935" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">1 MARK · ASKED AS MCQ</tspan></text>
+<text x="2950" y="8951.161" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Facts the MCQs have used</tspan></text>
+<text x="2950" y="8986.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Raichur doab = between the Krishna and the Tungabhadra (2026) · who fought at Talikota (2026) · Amuktamalyada is by Krishnadeva</tspan></text>
+<text x="2950" y="9013.464" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Raya (2025) · the Brihadishvara temple is at Thanjavur (2023) · the Kamalapuram tank sent water by a channel to the royal centre</tspan></text>
+<text x="2950" y="9040.664" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(2023) · put events in order of time (2023, 2025): use the dates strip.</tspan></text>
+<text x="90" y="9198.976" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">THE NCERT EXERCISE QUESTIONS, ANSWERED AS PATHS</tspan><tspan fill="#57534e"> · from p. 194 · follow the codes through the chart, then write the yellow inference as your last line</tspan></text>
+<rect x="91" y="9234.89" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="9266.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">100-150 WORDS · Q1</tspan></text>
+<text x="112" y="9299.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">What methods have been used to study the ruins of Hampi over the last two centuries?</tspan></text>
+<text x="112" y="9334.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Walk the strip at the top, how the ruins became a source: Mackenzie's survey map and the priests' memories (1800) → inscriptions (1836, Fleet 1876) → photographs (1856) →</tspan></text>
+<text x="112" y="9361.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">conservation (1902) → detailed mapping (1980s). Our reading: the priests gave living tradition; the later methods checked and dated it.</tspan></text>
+<rect x="1983" y="9234.89" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2004" y="9266.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">100-150 WORDS · Q2</tspan></text>
+<text x="2004" y="9299.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">How were the water requirements of Vijayanagara met?</tspan></text>
+<text x="2004" y="9334.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">W1 → W2 → W3 → W4</tspan><tspan fill="#1c1917">, with Source 4 as the quotation. Close with: storing rain was the condition for a capital in an arid zone.</tspan></text>
+<rect x="3875" y="9234.89" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3896" y="9266.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">100-150 WORDS · Q3</tspan></text>
+<text x="3896" y="9299.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Advantages and disadvantages of enclosing agricultural land within the fortified area?</tspan></text>
+<text x="3896" y="9334.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">F1 → F2</tspan><tspan fill="#1c1917"> → the yellow card: a city that could not be starved out. Disadvantage, from the same card: it was the more expensive and elaborate strategy (our addition: far longer walls</tspan></text>
+<text x="3896" y="9361.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">to build and defend).</tspan></text>
+<rect x="91" y="9413.56" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="9445.445" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">100-150 WORDS · Q4</tspan></text>
+<text x="112" y="9477.671" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">What was the significance of the rituals associated with the mahanavami dibba?</tspan></text>
+<text x="112" y="9512.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R3 → R4</tspan><tspan fill="#1c1917"> → the yellow card on ritual → P4. Add the doubt from the red card: the labels are guesses.</tspan></text>
+<rect x="1983" y="9413.56" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2004" y="9445.445" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">250-300 WORDS · Q6</tspan></text>
+<text x="2004" y="9477.671" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Is &quot;royal centre&quot; an appropriate description for that part of the city?</tspan></text>
+<text x="2004" y="9512.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">For: </tspan><tspan fill="#92400e" font-weight="bold">R2, R3, R4, R5</tspan><tspan fill="#1c1917"> and the third wall (</tspan><tspan fill="#92400e" font-weight="bold">F4</tspan><tspan fill="#1c1917">). Against: </tspan><tspan fill="#92400e" font-weight="bold">R1</tspan><tspan fill="#1c1917">, over 60 temples; no proof the &quot;king's palace&quot; was a residence. Conclude with the yellow card: gods stood at the centre of</tspan></text>
+<text x="2004" y="9539.984" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">power, so royal and sacred were not separate.</tspan></text>
+<rect x="3875" y="9413.56" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3896" y="9445.445" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">250-300 WORDS · Q7</tspan></text>
+<text x="3896" y="9477.671" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">What does the architecture of the Lotus Mahal and elephant stables tell us about the rulers?</tspan></text>
+<text x="3896" y="9512.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">R5</tspan><tspan fill="#1c1917"> with Fig. 7.13-7.17 → arches from Indo-Islamic techniques → the yellow card on the gate → P2: rulers who borrowed freely from rivals. Then the limit: the uses are uncertain.</tspan></text>
+<rect x="91" y="9592.23" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="9624.115" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">250-300 WORDS · Q8</tspan></text>
+<text x="112" y="9656.341" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Which architectural traditions inspired the architects of Vijayanagara, and how did they transform them?</tspan></text>
+<text x="112" y="9691.454" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Inherited: </tspan><tspan fill="#92400e" font-weight="bold">S1</tspan><tspan fill="#1c1917"> (Pallava, Chalukya, Hoysala, Chola temples). Transformed: </tspan><tspan fill="#92400e" font-weight="bold">S3, S4, S5</tspan><tspan fill="#1c1917"> → the two yellow cards: size was the message; an imperial culture from many traditions.</tspan></text>
+<text x="112" y="9718.654" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Borrowed: </tspan><tspan fill="#92400e" font-weight="bold">F5</tspan><tspan fill="#1c1917">, </tspan><tspan fill="#92400e" font-weight="bold">R5</tspan><tspan fill="#1c1917"> (arch and dome).</tspan></text>
+<rect x="1983" y="9592.23" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2004" y="9624.115" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">250-300 WORDS · Q9</tspan></text>
+<text x="2004" y="9656.341" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">What impression of the lives of ordinary people can you cull from the chapter?</tspan></text>
+<text x="2004" y="9691.454" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">U3</tspan><tspan fill="#1c1917"> (Barbosa's thatched houses), </tspan><tspan fill="#92400e" font-weight="bold">U2</tspan><tspan fill="#1c1917"> (cheap food), </tspan><tspan fill="#92400e" font-weight="bold">U5</tspan><tspan fill="#1c1917"> (wells and shrines), the fifteen or twenty thousand workers of Source 4 → the red cards: ordinary people left almost no trace;</tspan></text>
+<text x="2004" y="9718.654" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">what buildings cannot tell.</tspan></text>
+<rect x="3875" y="9592.23" width="1864" height="150.67" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3896" y="9624.115" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">SOURCE-BASED · 4 MARKS</tspan></text>
+<text x="3896" y="9656.341" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="26" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">For any purple box, answer in three steps</tspan></text>
+<text x="3896" y="9691.454" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1. Who is speaking, from where, and when (column 1). 2. What exactly do they report (column 2). 3. What does a historian infer, and what can the source not show (column 3). One</tspan></text>
+<text x="3896" y="9718.654" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">step per sub-question.</tspan></text>
+<text x="90" y="9784.795" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#57534e">Every fact and quotation is from NCERT, Themes in Indian History Part II, theme 7, reprint 2026-27, pp. 170-195. Source and Fig. numbers are as printed there. Board questions and their years are from the CBSE question papers of 2023 to 2026 and the 2026-27 sample paper. Cards marked SO and BUT give the textbook's own reasoning, shortened; the three marked OUR INFERENCE, and the words on the black and red arrows, are conclusions drawn from those facts and are not sentences of the textbook.</tspan></text>
+<text x="983.43" y="1515.11" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#475569">in his own words</tspan></text>
+<text x="1925.45" y="5739.49" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">stage for</tspan></text>
+<text x="3938" y="2660.39" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">his tank</tspan></text>
+<text x="4160.15" y="3197.14" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">borrowed from the</tspan></text>
+<text x="4160.15" y="3216.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">rivals</tspan></text>
+<text x="4178.55" y="4057.58" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">trade brings the horses</tspan></text>
+<text x="3938" y="5635.61" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">binds the nayakas each</tspan></text>
+<text x="3938" y="5655.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">year</tspan></text>
+<text x="3938" y="6753.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">makes rule legitimate</tspan></text>
+<text x="4863.08" y="2425.39" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">at once faces</tspan></text>
+<text x="4760.5" y="2939.85" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">so the king courts</tspan></text>
+<text x="4760.5" y="2959.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">traders</tspan></text>
+<text x="4911.5" y="3436.02" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">because</tspan></text>
+<text x="4811.5" y="3899.88" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">horses are kept by</tspan></text>
+<text x="4814.14" y="4478.49" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">gives the army for</tspan></text>
+<text x="4817.09" y="4969.53" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">his death exposes</tspan></text>
+<text x="4806.3" y="5433.38" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">under the Aravidus</tspan></text>
+<text x="4815.09" y="5984.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">unites the Sultans</tspan></text>
+<text x="4806.92" y="6475.84" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">in the next century</tspan></text>
+<text x="5350.11" y="5456.77" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">the same commanders</tspan></text>
+<path d="M1288.14 1485.28 C1288.14 1493.95 1288.14 1502.61 1288.14 1511.28 C1288.14 1519.56 1281.42 1526.28 1273.14 1526.28 C1133.76 1526.28 994.38 1526.28 855 1526.28 C846.72 1526.28 840 1533 840 1541.28 C840 1545.048 840 1548.814 840 1552.58" fill="none" stroke="#334155" stroke-width="5"/>
+<polygon points="840,1567.28 830.55,1546.28 849.45,1546.28" fill="#334155"/>
+<path d="M1890 1652.27 C1793.85 1652.27 1697.7 1652.27 1601.55 1652.27" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1590,1652.27 1606.5,1644.845 1606.5,1659.695" fill="#64748b"/>
+<path d="M840 1737.25 C840 1739.92 840 1742.58 840 1745.25 C840 1749.67 843.58 1753.25 848 1753.25 C2041.83 1753.25 3235.67 1753.25 4429.5 1753.25 C4435.3 1753.25 4440 1748.55 4440 1742.75 C4440 1735.701 4440 1728.656 4440 1721.61" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="4440,1710.06 4447.425,1726.56 4432.575,1726.56" fill="#b45309"/>
+<path d="M859.42 1434.03 C869.189 1434.03 878.954 1434.03 888.72 1434.03" fill="none" stroke="#334155" stroke-width="5"/>
+<polygon points="903.42,1434.03 882.42,1443.48 882.42,1424.58" fill="#334155"/>
+<path d="M1672.86 1434.03 C1682.629 1434.03 1692.394 1434.03 1702.16 1434.03" fill="none" stroke="#334155" stroke-width="5"/>
+<polygon points="1716.86,1434.03 1695.86,1443.48 1695.86,1424.58" fill="#334155"/>
+<path d="M2486.28 1434.03 C2496.049 1434.03 2505.814 1434.03 2515.58 1434.03" fill="none" stroke="#334155" stroke-width="5"/>
+<polygon points="2530.28,1434.03 2509.28,1443.48 2509.28,1424.58" fill="#334155"/>
+<path d="M3299.72 1434.03 C3309.489 1434.03 3319.254 1434.03 3329.02 1434.03" fill="none" stroke="#334155" stroke-width="5"/>
+<polygon points="3343.72,1434.03 3322.72,1443.48 3322.72,1424.58" fill="#334155"/>
+<path d="M4113.14 1434.03 C4122.909 1434.03 4132.674 1434.03 4142.44 1434.03" fill="none" stroke="#334155" stroke-width="5"/>
+<polygon points="4157.14,1434.03 4136.14,1443.48 4136.14,1424.58" fill="#334155"/>
+<path d="M4926.58 1434.03 C4936.349 1434.03 4946.114 1434.03 4955.88 1434.03" fill="none" stroke="#334155" stroke-width="5"/>
+<polygon points="4970.58,1434.03 4949.58,1443.48 4949.58,1424.58" fill="#334155"/>
+<path d="M1170 2519.61 C1204.08 2519.61 1238.15 2519.61 1272.23 2519.61 C1278.03 2519.61 1282.73 2524.31 1282.73 2530.11 C1282.73 2628.43 1282.73 2726.76 1282.73 2825.08 C1282.73 2830.88 1287.43 2835.58 1293.23 2835.58 C1331.64 2835.58 1370.041 2835.58 1408.449 2835.58" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,2835.58 1403.5,2843.005 1403.5,2828.155" fill="#64748b"/>
+<path d="M1170 2675.19 C1210.21 2675.19 1250.42 2675.19 1290.63 2675.19 C1296.43 2675.19 1301.13 2670.49 1301.13 2664.69 C1301.13 2619.83 1301.13 2574.97 1301.13 2530.11 C1301.13 2524.31 1305.83 2519.61 1311.63 2519.61 C1343.9 2519.61 1376.178 2519.61 1408.45 2519.61" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,2519.61 1403.5,2527.035 1403.5,2512.185" fill="#64748b"/>
+<path d="M1170 2693.59 C1212.18 2693.59 1254.35 2693.59 1296.53 2693.59 C1299.07 2693.59 1301.13 2691.53 1301.13 2688.99 C1301.13 2686.45 1303.19 2684.39 1305.73 2684.39 C1339.97 2684.39 1374.21 2684.39 1408.45 2684.39" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,2684.39 1403.5,2691.815 1403.5,2676.965" fill="#64748b"/>
+<path d="M630 3347.45 C630 3310.76 630 3274.07 630 3237.38 C630 3231.58 634.7 3226.88 640.5 3226.88 C896.48 3226.88 1152.47 3226.88 1408.451 3226.88" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,3226.88 1403.5,3234.305 1403.5,3219.455" fill="#64748b"/>
+<path d="M1170 3405.25 C1205.69 3405.25 1241.38 3405.25 1277.07 3405.25 C1281.89 3405.25 1285.8 3401.34 1285.8 3396.52 C1285.8 3391.69 1289.71 3387.78 1294.53 3387.78 C1332.509 3387.78 1370.48 3387.78 1408.45 3387.78" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,3387.78 1403.5,3395.205 1403.5,3380.355" fill="#64748b"/>
+<path d="M1170 3549.91 C1211.23 3549.91 1252.47 3549.91 1293.7 3549.91 C1299.5 3549.91 1304.2 3545.21 1304.2 3539.41 C1304.2 3498.5 1304.2 3457.59 1304.2 3416.68 C1304.2 3410.88 1308.9 3406.18 1314.7 3406.18 C1345.95 3406.18 1377.2 3406.18 1408.451 3406.18" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,3406.18 1403.5,3413.605 1403.5,3398.755" fill="#64748b"/>
+<path d="M1170 3707.63 C1208.17 3707.63 1246.33 3707.63 1284.5 3707.63 C1290.3 3707.63 1295 3702.93 1295 3697.13 C1295 3657.69 1295 3618.25 1295 3578.81 C1295 3573.01 1299.7 3568.31 1305.5 3568.31 C1339.82 3568.31 1374.132 3568.31 1408.451 3568.31" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,3568.31 1403.5,3575.735 1403.5,3560.885" fill="#64748b"/>
+<path d="M630 3765.42 C630 3803.89 630 3842.36 630 3880.83 C630 3886.63 634.7 3891.33 640.5 3891.33 C896.48 3891.33 1152.47 3891.33 1408.451 3891.33" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,3891.33 1403.5,3898.755 1403.5,3883.905" fill="#64748b"/>
+<path d="M1170 4346.12 C1208.17 4346.12 1246.33 4346.12 1284.5 4346.12 C1290.3 4346.12 1295 4341.42 1295 4335.62 C1295 4319.69 1295 4303.75 1295 4287.82 C1295 4282.02 1299.7 4277.32 1305.5 4277.32 C1339.82 4277.32 1374.132 4277.32 1408.451 4277.32" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,4277.32 1403.5,4284.745 1403.5,4269.895" fill="#64748b"/>
+<path d="M1170 4538.08 C1208.17 4538.08 1246.33 4538.08 1284.5 4538.08 C1290.3 4538.08 1295 4533.38 1295 4527.58 C1295 4498.05 1295 4468.53 1295 4439 C1295 4433.2 1299.7 4428.5 1305.5 4428.5 C1339.82 4428.5 1374.132 4428.5 1408.451 4428.5" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,4428.5 1403.5,4435.925 1403.5,4421.075" fill="#64748b"/>
+<path d="M1170 4716.45 C1208.17 4716.45 1246.33 4716.45 1284.5 4716.45 C1290.3 4716.45 1295 4711.75 1295 4705.95 C1295 4667.36 1295 4628.78 1295 4590.19 C1295 4584.39 1299.7 4579.69 1305.5 4579.69 C1339.82 4579.69 1374.132 4579.69 1408.451 4579.69" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,4579.69 1403.5,4587.115 1403.5,4572.265" fill="#64748b"/>
+<path d="M1170 4867.64 C1208.17 4867.64 1246.33 4867.64 1284.5 4867.64 C1290.3 4867.64 1295 4862.94 1295 4857.14 C1295 4818.55 1295 4779.96 1295 4741.37 C1295 4735.57 1299.7 4730.87 1305.5 4730.87 C1339.82 4730.87 1374.132 4730.87 1408.451 4730.87" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,4730.87 1403.5,4738.295 1403.5,4723.445" fill="#64748b"/>
+<path d="M1170 5514.4 C1208.17 5514.4 1246.33 5514.4 1284.5 5514.4 C1290.3 5514.4 1295 5519.1 1295 5524.9 C1295 5560.69 1295 5596.49 1295 5632.28 C1295 5638.08 1299.7 5642.78 1305.5 5642.78 C1339.82 5642.78 1374.132 5642.78 1408.451 5642.78" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,5642.78 1403.5,5650.205 1403.5,5635.355" fill="#64748b"/>
+<path d="M1170 5692.77 C1205.1 5692.77 1240.2 5692.77 1275.3 5692.77 C1281.1 5692.77 1285.8 5697.47 1285.8 5703.27 C1285.8 5816.65 1285.8 5930.03 1285.8 6043.41 C1285.8 6049.21 1290.5 6053.91 1296.3 6053.91 C1333.68 6053.91 1371.068 6053.91 1408.449 6053.91" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,6053.91 1403.5,6061.335 1403.5,6046.485" fill="#64748b"/>
+<path d="M1170 5857.55 C1211.23 5857.55 1252.47 5857.55 1293.7 5857.55 C1299.5 5857.55 1304.2 5852.85 1304.2 5847.05 C1304.2 5788.59 1304.2 5730.14 1304.2 5671.68 C1304.2 5665.88 1308.9 5661.18 1314.7 5661.18 C1345.95 5661.18 1377.2 5661.18 1408.451 5661.18" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,5661.18 1403.5,5668.605 1403.5,5653.755" fill="#64748b"/>
+<path d="M630 5928.94 C630 5973.23 630 6017.52 630 6061.81 C630 6067.61 634.7 6072.31 640.5 6072.31 C896.48 6072.31 1152.47 6072.31 1408.451 6072.31" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,6072.31 1403.5,6079.735 1403.5,6064.885" fill="#64748b"/>
+<path d="M630 6583.27 C630 6555.64 630 6528.01 630 6500.38 C630 6494.58 634.7 6489.88 640.5 6489.88 C896.48 6489.88 1152.47 6489.88 1408.451 6489.88" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,6489.88 1403.5,6497.305 1403.5,6482.455" fill="#64748b"/>
+<path d="M1170 6864.61 C1208.17 6864.61 1246.33 6864.61 1284.5 6864.61 C1290.3 6864.61 1295 6859.91 1295 6854.11 C1295 6809.25 1295 6764.39 1295 6719.53 C1295 6713.73 1299.7 6709.03 1305.5 6709.03 C1339.82 6709.03 1374.132 6709.03 1408.451 6709.03" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,6709.03 1403.5,6716.455 1403.5,6701.605" fill="#64748b"/>
+<path d="M1170 6883.01 C1205.1 6883.01 1240.2 6883.01 1275.3 6883.01 C1281.1 6883.01 1285.8 6887.71 1285.8 6893.51 C1285.8 6952.77 1285.8 7012.02 1285.8 7071.28 C1285.8 7077.08 1290.5 7081.78 1296.3 7081.78 C1333.68 7081.78 1371.068 7081.78 1408.449 7081.78" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,7081.78 1403.5,7089.205 1403.5,7074.355" fill="#64748b"/>
+<path d="M1170 7063.38 C1211.23 7063.38 1252.47 7063.38 1293.7 7063.38 C1299.5 7063.38 1304.2 7058.68 1304.2 7052.88 C1304.2 7005.75 1304.2 6958.63 1304.2 6911.5 C1304.2 6905.7 1308.9 6901 1314.7 6901 C1345.95 6901 1377.2 6901 1408.451 6901" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,6901 1403.5,6908.425 1403.5,6893.575" fill="#64748b"/>
+<path d="M630 7137.17 C630 7173.86 630 7210.56 630 7247.25 C630 7253.05 634.7 7257.75 640.5 7257.75 C896.48 7257.75 1152.47 7257.75 1408.451 7257.75" fill="none" stroke="#64748b" stroke-width="3.5"/>
+<polygon points="1420,7257.75 1403.5,7265.175 1403.5,7250.325" fill="#64748b"/>
+<path d="M2620 2354.83 C2658.17 2354.83 2696.33 2354.83 2734.5 2354.83 C2740.3 2354.83 2745 2359.53 2745 2365.33 C2745 2402.59 2745 2439.86 2745 2477.12 C2745 2482.92 2749.7 2487.62 2755.5 2487.62 C2789.82 2487.62 2824.132 2487.62 2858.451 2487.62" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,2487.62 2853.5,2495.045 2853.5,2480.195" fill="#b45309"/>
+<path d="M2620 2519.61 C2653.27 2519.61 2686.54 2519.61 2719.8 2519.61 C2723.56 2519.61 2726.6 2516.57 2726.6 2512.82 C2726.6 2509.06 2729.64 2506.02 2733.39 2506.02 C2775.079 2506.02 2816.768 2506.02 2858.449 2506.02" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,2506.02 2853.5,2513.445 2853.5,2498.595" fill="#b45309"/>
+<path d="M2620 2684.39 C2658.17 2684.39 2696.33 2684.39 2734.5 2684.39 C2740.3 2684.39 2745 2679.69 2745 2673.89 C2745 2627.57 2745 2581.24 2745 2534.92 C2745 2529.12 2749.7 2524.42 2755.5 2524.42 C2789.82 2524.42 2824.132 2524.42 2858.451 2524.42" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,2524.42 2853.5,2531.845 2853.5,2516.995" fill="#b45309"/>
+<path d="M2620 2835.58 C2664.3 2835.58 2708.6 2835.58 2752.9 2835.58 C2758.7 2835.58 2763.4 2830.88 2763.4 2825.08 C2763.4 2777.15 2763.4 2729.23 2763.4 2681.3 C2763.4 2675.5 2768.1 2670.8 2773.9 2670.8 C2802.08 2670.8 2830.268 2670.8 2858.45 2670.8" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,2670.8 2853.5,2678.225 2853.5,2663.375" fill="#b45309"/>
+<path d="M2620 3226.88 C2661.23 3226.88 2702.47 3226.88 2743.7 3226.88 C2749.5 3226.88 2754.2 3231.58 2754.2 3237.38 C2754.2 3286.77 2754.2 3336.17 2754.2 3385.56 C2754.2 3391.36 2758.9 3396.06 2764.7 3396.06 C2795.95 3396.06 2827.2 3396.06 2858.45 3396.06" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,3396.06 2853.5,3403.485 2853.5,3388.635" fill="#b45309"/>
+<path d="M2620 3396.98 C2655.69 3396.98 2691.37 3396.98 2727.06 3396.98 C2731.89 3396.98 2735.8 3400.89 2735.8 3405.72 C2735.8 3410.55 2739.71 3414.46 2744.54 3414.46 C2782.51 3414.46 2820.48 3414.46 2858.45 3414.46" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,3414.46 2853.5,3421.885 2853.5,3407.035" fill="#b45309"/>
+<path d="M2620 3726.55 C2655.1 3726.55 2690.2 3726.55 2725.3 3726.55 C2731.1 3726.55 2735.8 3721.85 2735.8 3716.05 C2735.8 3670.88 2735.8 3625.7 2735.8 3580.53 C2735.8 3574.73 2740.5 3570.03 2746.3 3570.03 C2783.68 3570.03 2821.069 3570.03 2858.451 3570.03" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,3570.03 2853.5,3577.455 2853.5,3562.605" fill="#b45309"/>
+<path d="M2620 3891.33 C2661.23 3891.33 2702.47 3891.33 2743.7 3891.33 C2749.5 3891.33 2754.2 3886.63 2754.2 3880.83 C2754.2 3831.13 2754.2 3781.42 2754.2 3731.72 C2754.2 3725.92 2758.9 3721.22 2764.7 3721.22 C2795.95 3721.22 2827.2 3721.22 2858.45 3721.22" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,3721.22 2853.5,3728.645 2853.5,3713.795" fill="#b45309"/>
+<path d="M2620 4428.5 C2660.93 4428.5 2701.87 4428.5 2742.8 4428.5 C2744.02 4428.5 2745 4429.48 2745 4430.69 C2745 4431.91 2745.98 4432.89 2747.2 4432.89 C2784.28 4432.89 2821.369 4432.89 2858.451 4432.89" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,4432.89 2853.5,4440.315 2853.5,4425.465" fill="#b45309"/>
+<path d="M2620 4721.67 C2648.97 4721.67 2677.93 4721.67 2706.9 4721.67 C2712.7 4721.67 2717.4 4716.97 2717.4 4711.17 C2717.4 4628.04 2717.4 4544.92 2717.4 4461.79 C2717.4 4455.99 2722.1 4451.29 2727.9 4451.29 C2771.42 4451.29 2814.931 4451.29 2858.449 4451.29" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,4451.29 2853.5,4458.715 2853.5,4443.865" fill="#b45309"/>
+<path d="M2620 4740.07 C2655.1 4740.07 2690.2 4740.07 2725.3 4740.07 C2731.1 4740.07 2735.8 4735.37 2735.8 4729.57 C2735.8 4689.15 2735.8 4648.73 2735.8 4608.31 C2735.8 4602.51 2740.5 4597.81 2746.3 4597.81 C2783.68 4597.81 2821.069 4597.81 2858.451 4597.81" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,4597.81 2853.5,4605.235 2853.5,4590.385" fill="#b45309"/>
+<path d="M2620 4895.66 C2661.23 4895.66 2702.47 4895.66 2743.7 4895.66 C2749.5 4895.66 2754.2 4890.96 2754.2 4885.16 C2754.2 4799.01 2754.2 4712.86 2754.2 4626.71 C2754.2 4620.91 2758.9 4616.21 2764.7 4616.21 C2795.95 4616.21 2827.2 4616.21 2858.45 4616.21" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,4616.21 2853.5,4623.635 2853.5,4608.785" fill="#b45309"/>
+<path d="M2620 4579.41 C2667.37 4579.41 2714.73 4579.41 2762.1 4579.41 C2767.9 4579.41 2772.6 4584.11 2772.6 4589.91 C2772.6 4642.46 2772.6 4695.02 2772.6 4747.57 C2772.6 4753.37 2777.3 4758.07 2783.1 4758.07 C2808.22 4758.07 2833.332 4758.07 2858.45 4758.07" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,4758.07 2853.5,4765.495 2853.5,4750.645" fill="#b45309"/>
+<path d="M2620 5295.23 C2664.3 5295.23 2708.6 5295.23 2752.9 5295.23 C2758.7 5295.23 2763.4 5299.93 2763.4 5305.73 C2763.4 5367.25 2763.4 5428.78 2763.4 5490.3 C2763.4 5496.1 2768.1 5500.8 2773.9 5500.8 C2802.08 5500.8 2830.268 5500.8 2858.45 5500.8" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,5500.8 2853.5,5508.225 2853.5,5493.375" fill="#b45309"/>
+<path d="M2620 5857.55 C2652.03 5857.55 2684.07 5857.55 2716.1 5857.55 C2721.9 5857.55 2726.6 5852.85 2726.6 5847.05 C2726.6 5790.06 2726.6 5733.07 2726.6 5676.08 C2726.6 5670.28 2731.3 5665.58 2737.1 5665.58 C2777.55 5665.58 2817.999 5665.58 2858.449 5665.58" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,5665.58 2853.5,5673.005 2853.5,5658.155" fill="#b45309"/>
+<path d="M2620 5473.62 C2658.17 5473.62 2696.33 5473.62 2734.5 5473.62 C2740.3 5473.62 2745 5478.32 2745 5484.12 C2745 5597.5 2745 5710.88 2745 5824.26 C2745 5830.06 2749.7 5834.76 2755.5 5834.76 C2789.82 5834.76 2824.132 5834.76 2858.451 5834.76" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,5834.76 2853.5,5842.185 2853.5,5827.335" fill="#b45309"/>
+<path d="M2620 6063.11 C2658.17 6063.11 2696.33 6063.11 2734.5 6063.11 C2740.3 6063.11 2745 6058.41 2745 6052.61 C2745 5989.63 2745 5926.64 2745 5863.66 C2745 5857.86 2749.7 5853.16 2755.5 5853.16 C2789.82 5853.16 2824.132 5853.16 2858.451 5853.16" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,5853.16 2853.5,5860.585 2853.5,5845.735" fill="#b45309"/>
+<path d="M2620 6489.88 C2658.17 6489.88 2696.33 6489.88 2734.5 6489.88 C2740.3 6489.88 2745 6494.58 2745 6500.38 C2745 6534.44 2745 6568.49 2745 6602.55 C2745 6608.35 2749.7 6613.05 2755.5 6613.05 C2789.82 6613.05 2824.132 6613.05 2858.451 6613.05" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,6613.05 2853.5,6620.475 2853.5,6605.625" fill="#b45309"/>
+<path d="M2620 6709.03 C2658.17 6709.03 2696.33 6709.03 2734.5 6709.03 C2740.3 6709.03 2745 6713.73 2745 6719.53 C2745 6727.86 2745 6736.2 2745 6744.53 C2745 6750.33 2749.7 6755.03 2755.5 6755.03 C2789.82 6755.03 2824.132 6755.03 2858.451 6755.03" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,6755.03 2853.5,6762.455 2853.5,6747.605" fill="#b45309"/>
+<path d="M2620 7079.38 C2655.1 7079.38 2690.2 7079.38 2725.3 7079.38 C2731.1 7079.38 2735.8 7074.68 2735.8 7068.88 C2735.8 6973.9 2735.8 6878.91 2735.8 6783.93 C2735.8 6778.13 2740.5 6773.43 2746.3 6773.43 C2783.68 6773.43 2821.069 6773.43 2858.451 6773.43" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,6773.43 2853.5,6780.855 2853.5,6766.005" fill="#b45309"/>
+<path d="M2620 6901 C2661.23 6901 2702.47 6901 2743.7 6901 C2749.5 6901 2754.2 6905.7 2754.2 6911.5 C2754.2 6913.84 2754.2 6916.18 2754.2 6918.52 C2754.2 6924.32 2758.9 6929.02 2764.7 6929.02 C2795.95 6929.02 2827.2 6929.02 2858.45 6929.02" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,6929.02 2853.5,6936.445 2853.5,6921.595" fill="#b45309"/>
+<path d="M2620 7257.75 C2658.17 7257.75 2696.33 7257.75 2734.5 7257.75 C2740.3 7257.75 2745 7253.05 2745 7247.25 C2745 7199.6 2745 7151.95 2745 7104.3 C2745 7098.5 2749.7 7093.8 2755.5 7093.8 C2789.82 7093.8 2824.132 7093.8 2858.451 7093.8" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2870,7093.8 2853.5,7101.225 2853.5,7086.375" fill="#b45309"/>
+<path d="M2020 5723.37 C2020 5726.858 2020 5730.344 2020 5733.83" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<polygon points="2020,5745.38 2012.575,5728.88 2027.425,5728.88" fill="#b45309"/>
+<path d="M3920 2670.8 C3987.83 2670.8 4055.67 2670.8 4123.5 2670.8 C4129.3 2670.8 4134 2675.5 4134 2681.3 C4134 3357 4134 4032.7 4134 4708.4 C4134 4714.2 4138.7 4718.9 4144.5 4718.9 C4239.149 4718.9 4333.799 4718.9 4428.448 4718.9" fill="none" stroke="#1c1917" stroke-width="3.5"/>
+<polygon points="4440,4718.9 4423.5,4726.325 4423.5,4711.475" fill="#1c1917"/>
+<path d="M3920 3721.22 C3993.97 3721.22 4067.93 3721.22 4141.9 3721.22 C4147.7 3721.22 4152.4 3716.52 4152.4 3710.72 C4152.4 3371.45 4152.4 3032.17 4152.4 2692.9 C4152.4 2687.1 4157.1 2682.4 4162.9 2682.4 C4251.419 2682.4 4339.929 2682.4 4428.448 2682.4" fill="none" stroke="#1c1917" stroke-width="3.5"/>
+<polygon points="4440,2682.4 4423.5,2689.825 4423.5,2674.975" fill="#1c1917"/>
+<path d="M3920 4442.09 C4000.1 4442.09 4080.2 4442.09 4160.3 4442.09 C4166.1 4442.09 4170.8 4437.39 4170.8 4431.59 C4170.8 4178.84 4170.8 3926.09 4170.8 3673.34 C4170.8 3667.54 4175.5 3662.84 4181.3 3662.84 C4263.68 3662.84 4346.069 3662.84 4428.45 3662.84" fill="none" stroke="#1c1917" stroke-width="3.5"/>
+<polygon points="4440,3662.84 4423.5,3670.265 4423.5,3655.415" fill="#1c1917"/>
+<path d="M3920 5665.58 C4006.23 5665.58 4092.47 5665.58 4178.7 5665.58 C4184.5 5665.58 4189.2 5660.88 4189.2 5655.08 C4189.2 5168.24 4189.2 4681.4 4189.2 4194.56 C4189.2 4188.76 4193.9 4184.06 4199.7 4184.06 C4275.95 4184.06 4352.2 4184.06 4428.45 4184.06" fill="none" stroke="#1c1917" stroke-width="3.5"/>
+<polygon points="4440,4184.06 4423.5,4191.485 4423.5,4176.635" fill="#1c1917"/>
+<path d="M3920 6764.23 C4018.5 6764.23 4117 6764.23 4215.5 6764.23 C4221.3 6764.23 4226 6768.93 4226 6774.73 C4226 6788.17 4226 6801.61 4226 6815.05 C4226 6820.85 4230.7 6825.55 4236.5 6825.55 C4685.63 6825.55 5134.77 6825.55 5583.9 6825.55 C5589.7 6825.55 5594.4 6820.85 5594.4 6815.05 C5594.4 5276.32 5594.4 3737.58 5594.4 2198.85 C5594.4 2193.05 5589.7 2188.35 5583.9 2188.35 C5579.782 2188.35 5575.666 2188.35 5571.55 2188.35" fill="none" stroke="#1c1917" stroke-width="3.5"/>
+<polygon points="5560,2188.35 5576.5,2180.925 5576.5,2195.775" fill="#1c1917"/>
+<path d="M3920 4758.07 C4012.37 4758.07 4104.73 4758.07 4197.1 4758.07 C4202.9 4758.07 4207.6 4762.77 4207.6 4768.57 C4207.6 5581.67 4207.6 6394.76 4207.6 7207.86 C4207.6 7213.66 4212.3 7218.36 4218.1 7218.36 C4288.22 7218.36 4358.331 7218.36 4428.45 7218.36" fill="none" stroke="#1c1917" stroke-width="3.5"/>
+<polygon points="4440,7218.36 4423.5,7225.785 4423.5,7210.935" fill="#1c1917"/>
+<path d="M3920 5843.96 C4003.17 5843.96 4086.33 5843.96 4169.5 5843.96 C4175.3 5843.96 4180 5848.66 4180 5854.46 C4180 6311.73 4180 6768.99 4180 7226.26 C4180 7232.06 4184.7 7236.76 4190.5 7236.76 C4269.819 7236.76 4349.13 7236.76 4428.449 7236.76" fill="none" stroke="#1c1917" stroke-width="3.5"/>
+<polygon points="4440,7236.76 4423.5,7244.185 4423.5,7229.335" fill="#1c1917"/>
+<path d="M5000 2262.06 C5000 2361.24 5000 2460.421 5000 2559.601" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,2578.5 4987.85,2551.5 5012.15,2551.5" fill="#1c1917"/>
+<path d="M5000 2786.3 C5000 2885.469 5000 2984.647 5000 3083.818" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,3102.72 4987.85,3075.72 5012.15,3075.72" fill="#1c1917"/>
+<path d="M5000 3272.69 C5000 3371.87 5000 3471.051 5000 3570.231" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,3589.13 4987.85,3562.13 5012.15,3562.13" fill="#1c1917"/>
+<path d="M5000 3736.55 C5000 3835.73 5000 3934.902 5000 4034.081" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,4052.98 4987.85,4025.98 5012.15,4025.98" fill="#1c1917"/>
+<path d="M5000 4315.15 C5000 4414.33 5000 4513.511 5000 4612.691" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,4631.59 4987.85,4604.59 5012.15,4604.59" fill="#1c1917"/>
+<path d="M5000 4806.2 C5000 4905.381 5000 5004.552 5000 5103.731" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,5122.63 4987.85,5095.63 5012.15,5095.63" fill="#1c1917"/>
+<path d="M5000 5270.05 C5000 5369.23 5000 5468.402 5000 5567.581" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,5586.48 4987.85,5559.48 5012.15,5559.48" fill="#1c1917"/>
+<path d="M5000 5821.46 C5000 5920.64 5000 6019.83 5000 6119.011" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,6137.91 4987.85,6110.91 5012.15,6110.91" fill="#1c1917"/>
+<path d="M5000 6312.52 C5000 6411.69 5000 6510.868 5000 6610.038" fill="none" stroke="#1c1917" stroke-width="7"/>
+<polygon points="5000,6628.94 4987.85,6601.94 5012.15,6601.94" fill="#1c1917"/>
+<path d="M5560 4184.06 C5562.67 4184.06 5565.33 4184.06 5568 4184.06 C5572.42 4184.06 5576 4187.64 5576 4192.06 C5576 5031.79 5576 5871.52 5576 6711.25 C5576 6715.67 5572.42 6719.25 5568 6719.25" fill="none" stroke="#b91c1c" stroke-width="5" stroke-dasharray="15 10" stroke-dashoffset="12.672"/>
+<polygon points="5560,6719.25 5581,6709.8 5581,6728.7" fill="#b91c1c"/>
+</svg>

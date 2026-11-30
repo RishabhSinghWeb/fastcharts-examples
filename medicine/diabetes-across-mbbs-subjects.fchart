@@ -1,0 +1,231 @@
+fastchart 1
+box id=1 x=-48 y=669 w=496 h=1818 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=34][color=#94a3b8]8[/color]  Drugs[/size][/b]\n[size=19][color=#64748b]each beside the step it acts on[/color][/size]"
+box id=2 x=562 y=669 w=496 h=1818 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=34][color=#94a3b8]1[/color]  Normal glucose control[/size][/b]\n[size=19][color=#64748b]what keeps glucose at 70-140[/color][/size]"
+box id=3 x=1172 y=669 w=496 h=1818 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=34][color=#94a3b8]2[/color]  How it starts[/size][/b]\n[size=19][color=#64748b]the routes into high glucose[/color][/size]"
+box id=4 x=1172 y=0 w=1106 h=573 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=46][color=#94a3b8]7[/color]  Pregnancy and the newborn[/size][/b]\n[size=19][color=#64748b]two patients at once[/color][/size]"
+box id=5 x=3002 y=0 w=2326 h=573 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=46][color=#94a3b8]3[/color]  Acute emergencies[/size][/b]\n[size=19][color=#64748b]hours to days: what kills quickly[/color][/size]"
+box id=6 x=3002 y=669 w=2326 h=1818 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=46][color=#94a3b8]4[/color]  Long-term complications[/size][/b]\n[size=19][color=#64748b]years: glucose damages proteins, small vessels, then organs[/color][/size]"
+box id=7 x=1172 y=2583 w=1716 h=750 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=46][color=#94a3b8]6[/color]  Screening, diagnosis, prevention[/size][/b]\n[size=19][color=#64748b]finding it early, in one patient and in India[/color][/size]"
+box id=8 x=3002 y=2583 w=1106 h=750 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=46][color=#94a3b8]5[/color]  Infections[/size][/b]\n[size=19][color=#64748b]the ones that point to diabetes[/color][/size]"
+box id=9 x=-48 y=0 w=1106 h=573 fill=#ffffff00 color=#0f172a size=22 align=left valign=middle lock=1 text="[b][size=84]Diabetes mellitus[/size][/b]\n[size=44][color=#475569]across the MBBS subjects[/color][/size]\n[size=14] [/size]\n[size=23]One disease read through 19 subjects: 66 facts and how they connect.\nStart at [b]1[/b] and follow the arrows to the right. Zoom in to read a box.[/size]"
+box id=10 x=4222 y=2583 w=1106 h=750 fill=#f1f5f9 color=#0f172a size=19 align=left valign=top lock=1 text="[b][size=34]Colour = where the fact is taught[/size][/b]\n[size=19][color=#64748b]the subject is printed at the top of every box[/color][/size]"
+box id=11 x=4270 y=2687 w=490 h=78 fill=#dbeafe color=#0f172a size=13 align=left lock=1 text="[b][size=17][color=#1e40af]Pre-clinical[/color][/size][/b]\nAnatomy, Physiology, Biochemistry"
+box id=12 x=4790 y=2687 w=490 h=78 fill=#ede9fe color=#0f172a size=13 align=left lock=1 text="[b][size=17][color=#5b21b6]Para-clinical[/color][/size][/b]\nPathology, Pharmacology, Microbiology, Forensic Medicine"
+box id=13 x=4270 y=2779 w=490 h=78 fill=#dcfce7 color=#0f172a size=13 align=left lock=1 text="[b][size=17][color=#166534]Community Medicine[/color][/size][/b]\nEpidemiology, national programmes, prevention"
+box id=14 x=4790 y=2779 w=490 h=78 fill=#fef3c7 color=#0f172a size=13 align=left lock=1 text="[b][size=17][color=#92400e]Medicine and allied[/color][/size][/b]\nMedicine, Paediatrics, Psychiatry, Dermatology"
+box id=15 x=4270 y=2871 w=490 h=78 fill=#ccfbf1 color=#0f172a size=13 align=left lock=1 text="[b][size=17][color=#115e59]Surgery and allied[/color][/size][/b]\nSurgery, Orthopaedics, ENT, Ophthalmology, Anaesthesia, Radiology"
+box id=16 x=4790 y=2871 w=490 h=78 fill=#fce7f3 color=#0f172a size=13 align=left lock=1 text="[b][size=17][color=#9d174d]Obstetrics[/color][/size][/b]\nPregnancy and the newborn"
+box id=17 x=4270 y=2971 w=490 h=58 fill=#b45309 color=#ffffff size=14 align=left lock=1 text="[b]Solid box[/b] = core idea: learn this one first"
+box id=18 x=4790 y=2971 w=490 h=58 fill=#ffffff color=#0f172a size=14 align=left lock=1 text="[b][color=#dc2626]⚠ PITFALL[/color][/b] = dangerous or commonly missed"
+box id=19 x=4270 y=3043 w=1010 h=56 fill=#ffffff00 color=#334155 size=15 align=left valign=top lock=1 text="[b]Arrow A → B[/b]: A leads to B or acts on B. The small label on an arrow says how."
+box id=20 x=-48 y=2583 w=1106 h=750 fill=#ffffff00 color=#475569 size=17 align=left valign=top lock=1 text="[b][size=26][color=#0f172a]How to read it[/color][/size][/b]\n[size=8] [/size]\n[b]Left to right is the story:[/b] normal control (1), how it fails (2), the hub of high glucose, then what it does in hours (3) and in years (4, 5).\n[size=8] [/size]\n[b]Top and bottom rows[/b] are the special settings: pregnancy (7) and the public health view (6).\n[size=8] [/size]\n[b]Drugs (8)[/b] stand beside the exact step of normal control that each one changes.\n[size=8] [/size]\n[color=#64748b]Cut-offs: ADA and WHO criteria. India: ICMR-INDIAB 2023, DIPSI, NP-NCD. A study aid, not a treatment protocol.[/color]"
+box id=21 x=0 y=807 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Alpha-glucosidase inhibitors[/size][/b]\nAcarbose, voglibose. Block carbohydrate digestion at the brush border and blunt the after-meal peak. Flatulence. Hypoglycaemia on them needs glucose, not table sugar"
+box id=22 x=0 y=1024 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]DPP-4 inhibitors[/size][/b]\nSitagliptin, vildagliptin, linagliptin, teneligliptin. Protect the body's own incretins. Weight neutral, rarely cause hypoglycaemia. Linagliptin needs no dose change in kidney disease"
+box id=23 x=0 y=1241 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]GLP-1 receptor agonists[/size][/b]\nSemaglutide, liraglutide, dulaglutide. Slow gastric emptying and reduce appetite: large weight loss, fewer heart attacks and strokes. Nausea. Avoid with a history of medullary thyroid cancer"
+box id=24 x=0 y=1458 w=400 h=113 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Sulfonylureas[/size][/b]\nGlimepiride, gliclazide. Close the beta cell K-ATP channel, so insulin is released whatever the glucose level. Hypoglycaemia and weight gain"
+box id=25 x=0 y=1659 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Insulin therapy[/size][/b]\nRapid: lispro, aspart. Short: regular, the one given IV. Intermediate: NPH. Long: glargine, detemir, degludec. Basal-bolus copies the pancreas. Hypoglycaemia, weight gain, lipohypertrophy"
+box id=26 x=0 y=1876 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Pioglitazone[/size][/b]\nPPAR-gamma agonist that makes fat and muscle more insulin sensitive. Fluid retention, so contraindicated in heart failure. Weight gain, fractures"
+box id=27 x=0 y=2093 w=400 h=129 fill=#6d28d9 color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Metformin[/size][/b]\nActivates AMPK and cuts hepatic glucose output. No hypoglycaemia, no weight gain, cheap: first-line. Causes B12 deficiency. Lactic acidosis risk, so stop when eGFR falls under 30"
+box id=28 x=0 y=2310 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PHARMACOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]SGLT2 inhibitors[/size][/b]\nEmpagliflozin, dapagliflozin. Pass glucose out in urine. Slow heart failure and diabetic kidney disease beyond their glucose effect. Genital candida, euglycaemic DKA"
+box id=29 x=610 y=815 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]ANATOMY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Islets of Langerhans[/size][/b]\nAbout 1 million islets, 1-2% of pancreatic mass, densest in the tail. Beta cells make insulin, alpha cells glucagon, delta cells somatostatin"
+box id=30 x=610 y=1032 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]PHYSIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Incretins GLP-1 and GIP[/size][/b]\nGut hormones released after a meal. They boost insulin release only when glucose is high. DPP-4 destroys them within minutes"
+box id=31 x=610 y=1249 w=400 h=113 fill=#1d4ed8 color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]PHYSIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Beta cell glucose sensing[/size][/b]\nGlucose enters by GLUT2, glucokinase traps it, ATP rises, K-ATP channels close, the cell depolarizes, calcium enters and insulin granules are released"
+box id=32 x=610 y=1458 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]BIOCHEMISTRY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Insulin[/size][/b]\n51 amino acids in A and B chains, cut from proinsulin. C-peptide is released in equal amounts, so it measures the body's own insulin output"
+box id=33 x=610 y=1659 w=400 h=129 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]PHYSIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]GLUT4 uptake in muscle and fat[/size][/b]\nThe insulin receptor, a tyrosine kinase, signals through IRS and PI3K to move GLUT4 to the cell surface. Brain, liver and red cells take up glucose without insulin"
+box id=34 x=610 y=1892 w=400 h=97 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]BIOCHEMISTRY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Hepatic glucose output[/size][/b]\nGlycogenolysis and gluconeogenesis. Insulin switches it off after a meal; glucagon switches it on in fasting"
+box id=35 x=610 y=2101 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]PHYSIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Counter-regulatory hormones[/size][/b]\nGlucagon, adrenaline, cortisol and growth hormone raise glucose when it falls. Glucagon is the first defence against hypoglycaemia"
+box id=36 x=610 y=2318 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]PHYSIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Renal glucose reabsorption[/size][/b]\nSGLT2 in the early proximal tubule reclaims about 90% of filtered glucose. Glucose spills into urine above a plasma level of about 180 mg/dL"
+box id=37 x=1220 y=815 w=400 h=113 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PATHOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Type 1 diabetes[/size][/b]\nT cells destroy beta cells. Antibodies to GAD65, IA-2, ZnT8 and insulin mark it; HLA-DR3 and DR4 raise the risk. Insulin is absent and C-peptide is low"
+box id=38 x=1220 y=1024 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Secondary diabetes[/size][/b]\nChronic pancreatitis (fibrocalculous pancreatic diabetes in India), Cushing syndrome, acromegaly, haemochromatosis. Drugs: steroids, thiazides, olanzapine, clozapine, tacrolimus"
+box id=39 x=1220 y=1241 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]MODY[/size][/b]\nMonogenic, autosomal dominant, onset usually before 25, no autoantibodies, often not obese. The HNF1A type responds to low-dose sulfonylurea; the GCK type is mild and needs no drugs"
+box id=40 x=1220 y=1458 w=400 h=113 fill=#dcfce7 color=#0f172a size=14 align=left text="[size=11][b][color=#166534]COMMUNITY MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Asian Indian phenotype[/size][/b]\nMore visceral fat at the same BMI, so diabetes comes younger and at lower BMI. Indian cutoffs: overweight from BMI 23, waist 90 cm in men, 80 cm in women"
+box id=41 x=1220 y=1659 w=400 h=129 fill=#6d28d9 color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]PATHOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Insulin resistance[/size][/b]\nVisceral fat releases free fatty acids and cytokines such as TNF-alpha that block insulin signalling in liver and muscle. Beta cells first compensate with more insulin"
+box id=42 x=1220 y=1876 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Prediabetes[/size][/b]\nFasting 100-125 mg/dL (WHO uses 110-125), 2-hour value 140-199, or HbA1c 5.7-6.4% (ADA). Lifestyle change at this stage cut new diabetes by 58% in the Diabetes Prevention Program; metformin by 31%"
+box id=43 x=1220 y=2101 w=400 h=113 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]PATHOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Type 2 diabetes[/size][/b]\nInsulin resistance plus beta cells that slowly fail. Over 90% of all diabetes. Islets show amyloid made from amylin"
+box id=44 x=1220 y=150 w=400 h=129 fill=#fce7f3 color=#0f172a size=14 align=left text="[size=11][b][color=#9d174d]OBSTETRICS[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]DIPSI test[/size][/b]\nIndian national guideline. 75 g oral glucose whatever the last meal; 2-hour plasma glucose 140 mg/dL or more means gestational diabetes. At the first antenatal visit and again at 24-28 weeks"
+box id=45 x=1830 y=142 w=400 h=146 fill=#fce7f3 color=#0f172a size=14 align=left text="[size=11][b][color=#9d174d]OBSTETRICS[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Gestational diabetes[/size][/b]\nPlacental hormones such as human placental lactogen cause insulin resistance from mid-pregnancy. Diet first, then insulin; metformin is the alternative. Up to half of these mothers get type 2 diabetes later"
+box id=46 x=1220 y=379 w=400 h=146 fill=#fce7f3 color=#0f172a size=14 align=left text="[size=11][b][color=#9d174d]OBSTETRICS[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Birth defects[/size][/b]\nType 1 or type 2 diabetes present before conception and poorly controlled in the first 8 weeks. Heart defects are commonest; caudal regression is the most specific. Gestational diabetes starts after organs form"
+box id=47 x=1830 y=388 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]PAEDIATRICS[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Infant of diabetic mother[/size][/b]\nMaternal glucose crosses the placenta, insulin does not. Fetal hyperinsulinaemia: macrosomia, shoulder dystocia, then neonatal hypoglycaemia, respiratory distress, polycythaemia"
+box id=48 x=3050 y=138 w=400 h=153 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Hyperosmolar hyperglycaemic state[/size][/b]\nOlder type 2 patients. Glucose 600 mg/dL or more, severe dehydration, high osmolality, little or no ketosis because some insulin remains. Death rate higher than in DKA"
+box id=49 x=3660 y=150 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]DKA treatment order[/size][/b]\nSaline first, then insulin infusion 0.1 unit/kg/hour, with potassium added early. If potassium is under 3.5 mmol/L, replace it before starting insulin: insulin drives potassium into cells and can stop the heart"
+box id=50 x=4270 y=150 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]PAEDIATRICS[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Cerebral oedema in children[/size][/b]\nMain cause of death in childhood DKA. Appears 4-12 hours into treatment as headache and falling consciousness. Treat with mannitol or hypertonic saline"
+box id=51 x=4880 y=150 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Euglycaemic DKA[/size][/b]\nKetoacidosis with glucose under 200 mg/dL (older texts say 250). Seen with SGLT2 inhibitors, in pregnancy and in starvation. Missed because the glucose looks fine: check ketones"
+box id=52 x=3050 y=379 w=400 h=146 fill=#b45309 color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Diabetic ketoacidosis[/size][/b]\nNo insulin plus high glucagon: fat breaks down to ketone bodies. Glucose 200 mg/dL or more (or known diabetes), ketones up, pH under 7.3 or bicarbonate under 18. High anion gap, Kussmaul breathing, fruity breath"
+box id=53 x=3660 y=388 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]FORENSIC MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Diabetes at autopsy[/size][/b]\nBlood glucose is unreliable after death. Vitreous humour glucose and beta-hydroxybutyrate support a diagnosis of fatal ketoacidosis. Insulin murder: high insulin with low C-peptide"
+box id=54 x=4270 y=379 w=400 h=146 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Hypoglycaemia[/size][/b]\nUnder 70 mg/dL is the alert level, under 54 is significant. Awake: 15-20 g oral glucose. Unconscious: IV dextrose or glucagon injection. Commoner with insulin, sulfonylureas and failing kidneys, which clear insulin slowly"
+box id=55 x=4880 y=388 w=400 h=129 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]ANAESTHESIA · SURGERY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Perioperative glucose plan[/size][/b]\nFirst case on the morning list. Stop SGLT2 inhibitors 3 days before, hold metformin on the day. Keep glucose about 100-180 mg/dL. Expect a difficult airway if the prayer sign is positive"
+box id=56 x=3050 y=1116 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]BIOCHEMISTRY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Advanced glycation end products[/size][/b]\nGlucose binds permanently to long-lived proteins such as collagen. Vessel walls stiffen and basement membranes thicken"
+box id=57 x=3050 y=2026 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]BIOCHEMISTRY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Polyol pathway[/size][/b]\nAldose reductase turns excess glucose into sorbitol in lens, nerve and retina, which take up glucose without insulin. Sorbitol pulls in water and uses up NADPH"
+box id=58 x=3660 y=815 w=400 h=113 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]ORTHOPAEDICS · ANAESTHESIA[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Stiff joints[/size][/b]\nGlycated collagen gives frozen shoulder, trigger finger and the prayer sign (palms cannot meet flat), which warns of difficult intubation"
+box id=59 x=3660 y=1099 w=400 h=146 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Atherosclerotic disease[/size][/b]\nHeart attack and stroke cause most deaths in diabetes. Typical lipids: high triglycerides, low HDL, small dense LDL. Leg disease affects arteries below the knee. Risk multiplies once the kidneys are involved"
+box id=60 x=3660 y=1409 w=400 h=146 fill=#6d28d9 color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]PATHOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Small vessel disease[/size][/b]\nDiabetic microangiopathy. Capillary basement membranes thicken and arterioles turn hyaline in the retina, the glomerulus and the vessels that feed nerves. The shared lesion behind eye, kidney and nerve damage"
+box id=61 x=3660 y=1722 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]DERMATOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Skin signs[/size][/b]\nDiabetic dermopathy, brown shin spots, is the commonest. Necrobiosis lipoidica: yellow atrophic shin plaques. Acanthosis nigricans on the neck marks insulin resistance, not damage"
+box id=62 x=3660 y=2318 w=400 h=113 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]OPHTHALMOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Cataract[/size][/b]\nSenile cataract comes earlier. The true diabetic snowflake cataract is rare, seen in young poorly controlled type 1, from sorbitol in the lens"
+box id=63 x=4270 y=807 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Autonomic neuropathy[/size][/b]\nResting tachycardia, postural hypotension, gastroparesis, erectile dysfunction, neurogenic bladder, loss of hypoglycaemia warning signs, painless heart attack"
+box id=64 x=4270 y=1108 w=400 h=129 fill=#0f766e color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]OPHTHALMOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Diabetic retinopathy[/size][/b]\nFirst change is loss of pericytes, then microaneurysms, dot and blot haemorrhages, hard exudates, cotton wool spots. No symptoms until late, so screening finds it"
+box id=65 x=4270 y=1417 w=400 h=129 fill=#b45309 color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Diabetic kidney disease[/size][/b]\nHyperfiltration, then urine albumin 30 mg/g or more, then falling eGFR. Kimmelstiel-Wilson nodules are the specific lesion. Top cause of kidney failure. ACE inhibitor or ARB plus SGLT2 inhibitor slow it"
+box id=66 x=4270 y=1718 w=400 h=136 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]OPHTHALMOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Third nerve palsy with normal pupil[/size][/b]\nInfarct of the nerve core spares the pupil fibres on its surface. A dilated pupil points instead to compression by a posterior communicating artery aneurysm"
+box id=67 x=4270 y=2018 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Peripheral neuropathy[/size][/b]\nThe commonest complication. Longest nerves fail first, giving a glove and stocking pattern. Vibration sense and ankle jerks are lost early. Burning feet at night"
+box id=68 x=4270 y=2310 w=400 h=129 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]ORTHOPAEDICS[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Charcot foot[/size][/b]\nNumb joints break down under repeated unnoticed injury, usually in the midfoot. Hot, swollen, little pain; ends as a rocker-bottom foot. Often mistaken for cellulitis"
+box id=69 x=4880 y=807 w=400 h=129 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]OPHTHALMOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Proliferative retinopathy[/size][/b]\nIschaemic retina releases VEGF and fragile new vessels grow. They bleed into the vitreous and pull the retina off. Treated with pan-retinal laser and anti-VEGF injections"
+box id=70 x=4880 y=1108 w=400 h=129 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]OPHTHALMOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Diabetic macular oedema[/size][/b]\nLeaking capillaries thicken the macula. The commonest cause of vision loss in diabetes, at any stage of retinopathy. Anti-VEGF injection is first-line when the centre is involved"
+box id=71 x=4880 y=1570 w=400 h=129 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Yearly complication screen[/size][/b]\nDilated fundus exam, urine albumin-creatinine ratio with eGFR, 10 g monofilament foot test, lipids, blood pressure. Start at diagnosis in type 2, after 5 years in type 1"
+box id=72 x=4880 y=2034 w=400 h=97 fill=#fef3c7 color=#0f172a size=14 align=left text="[size=11][b][color=#92400e]PSYCHIATRY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Depression[/size][/b]\nAbout twice as common in diabetes. It lowers self-care, so glucose control worsens"
+box id=73 x=4880 y=2310 w=400 h=129 fill=#0f766e color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]SURGERY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Diabetic foot ulcer[/size][/b]\nNumbness, ischaemia and infection together. Neuropathic ulcers are painless, punched out, under the metatarsal heads, ringed by callus. Offloading with a total contact cast heals them"
+box id=74 x=3050 y=2729 w=400 h=113 fill=#dcfce7 color=#0f172a size=14 align=left text="[size=11][b][color=#166534]COMMUNITY MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Tuberculosis[/size][/b]\nDiabetes raises TB risk 2-3 times and worsens outcomes; TB in turn worsens glucose control. India's TB programme screens every TB patient for diabetes"
+box id=75 x=3050 y=2955 w=400 h=113 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]MICROBIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Impaired host defence[/size][/b]\nHigh glucose slows neutrophil chemotaxis, phagocytosis and killing. With poor blood supply and numb skin, infections spread fast and with little pain"
+box id=76 x=3050 y=3172 w=400 h=113 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]MICROBIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Candida infections[/size][/b]\nVulvovaginal candidiasis, balanitis, oral thrush, intertrigo. Glucose in urine feeds it. Recurrent candida is a reason to test glucose"
+box id=77 x=3660 y=2721 w=400 h=129 fill=#ede9fe color=#0f172a size=14 align=left text="[size=11][b][color=#5b21b6]MICROBIOLOGY · ENT[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Mucormycosis[/size][/b]\nRhizopus invades vessels from nose to orbit to brain and leaves black dead tissue. Broad hyphae with few septa, branching at right angles. Ketoacidosis frees the iron it needs. Amphotericin B plus surgery"
+box id=78 x=3660 y=2947 w=400 h=129 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]ENT[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Malignant otitis externa[/size][/b]\nPseudomonas aeruginosa in an elderly diabetic. Severe ear pain, granulations on the canal floor at the bone-cartilage junction, then skull base osteomyelitis and facial nerve palsy"
+box id=79 x=3660 y=3180 w=400 h=97 fill=#ccfbf1 color=#0f172a size=14 align=left text="[size=11][b][color=#115e59]SURGERY · RADIOLOGY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Emphysematous pyelonephritis[/size][/b]\nGas-forming E. coli or Klebsiella in the kidney; about 90% of cases are in diabetics. CT shows the gas"
+box id=80 x=1220 y=2729 w=400 h=113 fill=#dcfce7 color=#0f172a size=14 align=left text="[size=11][b][color=#166534]COMMUNITY MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]India's diabetes burden[/size][/b]\nICMR-INDIAB study, 2023: 101 million people with diabetes (11.4%) and 136 million with prediabetes (15.3%)"
+box id=81 x=1220 y=2938 w=400 h=146 fill=#dcfce7 color=#0f172a size=14 align=left text="[size=11][b][color=#166534]COMMUNITY MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]NP-NCD programme[/size][/b]\nNational programme for non-communicable diseases, called NPCDCS until 2023. Everyone aged 30 and over is screened at Ayushman Arogya Mandirs (formerly Health and Wellness Centres); NCD clinics at CHC and district level"
+box id=82 x=1220 y=3172 w=400 h=113 fill=#dcfce7 color=#0f172a size=14 align=left text="[size=11][b][color=#166534]COMMUNITY MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Levels of prevention[/size][/b]\nPrimordial: stop obesity developing. Primary: lifestyle change in prediabetes. Secondary: screening and early treatment. Tertiary: foot care, laser, dialysis"
+box id=83 x=1830 y=2729 w=400 h=113 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]BIOCHEMISTRY[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]HbA1c[/size][/b]\nGlucose bound without an enzyme to the N-terminal valine of the haemoglobin beta chain. Reflects the last 8-12 weeks"
+box id=84 x=1830 y=2947 w=400 h=129 fill=#b45309 color=#ffffff size=14 align=left text="[size=11][b][color=#ffffff]MEDICINE[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]Diagnostic thresholds[/size][/b]\nFasting plasma glucose 126 mg/dL or more, 2-hour value after 75 g glucose 200 or more, HbA1c 6.5% or more, or random 200 with symptoms. No symptoms: confirm with a second test"
+box id=85 x=2440 y=2721 w=400 h=129 fill=#dbeafe color=#0f172a size=14 align=left text="[size=11][b][color=#1e40af]BIOCHEMISTRY[/color][/b][b][color=#dc2626]   ⚠ PITFALL[/color][/b][/size]\n[size=3] [/size]\n[b][size=20]HbA1c misleads[/size][/b]\nFalsely low in haemolysis, blood loss and after transfusion. Falsely high in iron deficiency anaemia. Unreliable with haemoglobin variants such as HbS and HbE. All are common in India"
+box id=86 x=2085 y=1488 w=500 h=270 fill=#0f172a color=#ffffff size=16 text="[b][size=34]Chronic hyperglycaemia[/size][/b]\n[size=6] [/size]\nThe common end of every type. Osmotic diuresis gives polyuria and thirst; lost calories give weight loss. High glucose also poisons beta cells (glucotoxicity), so it feeds itself. Years of it damage proteins, vessels and nerves"
+box id=87 x=446 y=950 w=119 h=26 fill=#ffffff color=#334155 size=12 text="may raise GLP-1"
+arrow from=21 fa=1.00,0.50 to=87 ta=0.5,0 c0=452,872 c1=505,890 color=#5b21b6 width=2.2 heads=none
+arrow from=87 fa=0.5,1 to=30 ta=0.00,0.20 c0=505,1036 c1=558,1055 color=#5b21b6 width=2.2 heads=end
+box id=88 x=473 y=1092 w=64 h=26 fill=#ffffff color=#334155 size=12 text="protect"
+arrow from=22 fa=1.00,0.50 to=88 ta=0,0.5 c0=452,1088 c1=420,1105 color=#5b21b6 width=2.2 heads=none
+arrow from=88 fa=1,0.5 to=30 ta=0.00,0.80 c0=590,1105 c1=558,1122 color=#5b21b6 width=2.2 heads=end
+box id=89 x=448 y=1276 w=113 h=26 fill=#ffffff color=#334155 size=12 text="mimic incretins"
+arrow from=23 fa=1.00,0.50 to=89 ta=0,0.5 c0=452,1306 c1=395,1289 color=#5b21b6 width=2.2 heads=none
+arrow from=89 fa=1,0.5 to=31 ta=0.00,0.20 c0=615,1289 c1=558,1272 color=#5b21b6 width=2.2 heads=end
+box id=90 x=460 y=1414 w=90 h=26 fill=#ffffff color=#334155 size=12 text="close K-ATP"
+arrow from=24 fa=1.00,0.50 to=90 ta=0.5,1 c0=452,1514 c1=505,1500 color=#5b21b6 width=2.2 heads=none
+arrow from=90 fa=0.5,0 to=31 ta=0.00,0.80 c0=505,1354 c1=558,1339 color=#5b21b6 width=2.2 heads=end
+box id=91 x=470 y=1606 w=71 h=26 fill=#ffffff color=#334155 size=12 text="replaces"
+arrow from=25 fa=1.00,0.50 to=91 ta=0.5,1 c0=452,1724 c1=505,1692 color=#5b21b6 width=2.2 heads=none
+arrow from=91 fa=0.5,0 to=32 ta=0.00,0.50 c0=505,1546 c1=558,1514 color=#5b21b6 width=2.2 heads=end
+box id=92 x=466 y=1819 w=79 h=26 fill=#ffffff color=#334155 size=12 text="sensitizes"
+arrow from=26 fa=1.00,0.50 to=92 ta=0.5,1 c0=452,1940 c1=505,1905 color=#5b21b6 width=2.2 heads=none
+arrow from=92 fa=0.5,0 to=33 ta=0.00,0.50 c0=505,1759 c1=558,1724 color=#5b21b6 width=2.2 heads=end
+box id=93 x=475 y=2036 w=60 h=26 fill=#ffffff color=#334155 size=12 text="lowers"
+arrow from=27 fa=1.00,0.50 to=93 ta=0.5,1 c0=452,2158 c1=505,2122 color=#5b21b6 width=2.2 heads=none
+arrow from=93 fa=0.5,0 to=34 ta=0.00,0.50 c0=505,1976 c1=558,1940 color=#5b21b6 width=2.2 heads=end
+box id=94 x=479 y=2362 w=52 h=26 fill=#ffffff color=#334155 size=12 text="block"
+arrow from=28 fa=1.00,0.50 to=94 ta=0,0.5 c0=452,2374 c1=426,2374 color=#5b21b6 width=2.2 heads=none
+arrow from=94 fa=1,0.5 to=36 ta=0.00,0.50 c0=584,2374 c1=558,2374 color=#5b21b6 width=2.2 heads=end
+arrow from=29 fa=1.00,0.80 to=31 ta=1.00,0.20 c0=1105,905 c1=1105,1272 color=#1e40af width=2.2 heads=end
+arrow from=30 fa=0.50,1.00 to=31 ta=0.50,0.00 c0=810,1197 c1=810,1197 color=#1e40af width=2.2 heads=end
+arrow from=31 fa=0.50,1.00 to=32 ta=0.50,0.00 c0=810,1410 c1=810,1410 color=#1e40af width=2.2 heads=end
+arrow from=32 fa=0.50,1.00 to=33 ta=0.50,0.00 c0=810,1616 c1=810,1614 color=#1e40af width=2.2 heads=end
+arrow from=32 fa=1.00,0.50 to=34 ta=1.00,0.20 c0=1105,1514 c1=1105,1911 color=#1e40af width=2.2 heads=end
+arrow from=35 fa=0.50,0.00 to=34 ta=0.50,1.00 c0=810,2045 c1=810,2045 color=#1e40af width=2.2 heads=end
+box id=95 x=1048 y=842 w=134 h=26 fill=#ffffff color=#334155 size=12 text="destroys beta cells"
+arrow from=37 fa=0.00,0.50 to=95 ta=1,0.5 c0=1168,872 c1=1235,855 color=#5b21b6 width=2.2 heads=none
+arrow from=95 fa=0,0.5 to=29 ta=1.00,0.20 c0=995,855 c1=1062,838 color=#5b21b6 width=2.2 heads=end
+box id=96 x=1069 y=1309 w=92 h=26 fill=#ffffff color=#334155 size=12 text="gene defect"
+arrow from=39 fa=0.00,0.50 to=96 ta=1,0.5 c0=1168,1306 c1=1214,1322 color=#92400e width=2.2 heads=none
+arrow from=96 fa=0,0.5 to=31 ta=1.00,0.80 c0=1016,1322 c1=1062,1339 color=#92400e width=2.2 heads=end
+box id=97 x=1086 y=1691 w=59 h=26 fill=#ffffff color=#334155 size=12 text="blocks"
+arrow from=41 fa=0.00,0.20 to=97 ta=1,0.5 c0=1168,1685 c1=1198,1704 color=#5b21b6 width=2.2 heads=none
+arrow from=97 fa=0,0.5 to=33 ta=1.00,0.50 c0=1032,1704 c1=1062,1724 color=#5b21b6 width=2.2 heads=end
+box id=98 x=1051 y=1853 w=128 h=26 fill=#ffffff color=#334155 size=12 text="leaves unchecked"
+arrow from=41 fa=0.00,0.80 to=98 ta=0.5,0 c0=1168,1762 c1=1115,1793 color=#5b21b6 width=2.2 heads=none
+arrow from=98 fa=0.5,1 to=34 ta=1.00,0.80 c0=1115,1939 c1=1062,1970 color=#5b21b6 width=2.2 heads=end
+arrow from=40 fa=0.50,1.00 to=41 ta=0.50,0.00 c0=1420,1616 c1=1420,1614 color=#166534 width=2.2 heads=end
+arrow from=41 fa=0.50,1.00 to=42 ta=0.50,0.00 c0=1420,1833 c1=1420,1831 color=#5b21b6 width=2.2 heads=end
+arrow from=42 fa=0.50,1.00 to=43 ta=0.50,0.00 c0=1420,2053 c1=1420,2053 color=#92400e width=2.2 heads=end
+arrow from=37 fa=1.00,0.80 to=86 ta=0.00,0.20 c0=1852,905 c1=1852,1542 color=#5b21b6 width=2.2 heads=end
+arrow from=38 fa=1.00,0.50 to=86 ta=0.00,0.40 c0=1852,1088 c1=1852,1596 color=#92400e width=2.2 heads=end
+arrow from=39 fa=1.00,0.50 to=86 ta=0.00,0.60 c0=1852,1306 c1=1852,1650 color=#92400e width=2.2 heads=end
+arrow from=43 fa=1.00,0.50 to=86 ta=0.00,0.80 c0=1852,2158 c1=1852,1704 color=#5b21b6 width=2.2 heads=end
+box id=99 x=1790 y=2302 w=112 h=26 fill=#ffffff color=#334155 size=12 text="spills into urine"
+arrow from=86 fa=0.20,1.00 to=99 ta=1,0.5 c0=2185,2090 c1=1962,2315 color=#334155 width=2.2 heads=none
+arrow from=99 fa=0,0.5 to=36 ta=1.00,0.50 c0=1730,2315 c1=1342,2374 color=#334155 width=2.2 heads=end
+box id=100 x=2181 y=2231 w=153 h=26 fill=#ffffff color=#334155 size=12 text="glycates haemoglobin"
+arrow from=86 fa=0.80,1.00 to=100 ta=0.5,0 c0=2485,2001 c1=2258,2171 color=#334155 width=2.2 heads=none
+arrow from=100 fa=0.5,1 to=83 ta=0.50,0.00 c0=2258,2317 c1=2030,2486 color=#334155 width=2.2 heads=end
+arrow from=86 fa=1.00,0.20 to=56 ta=0.00,0.50 c0=2818,1542 c1=2818,1172 color=#334155 width=2.2 heads=end
+arrow from=86 fa=1.00,0.50 to=57 ta=0.00,0.50 c0=2818,1623 c1=2818,2082 color=#334155 width=2.2 heads=end
+arrow from=86 fa=1.00,0.80 to=75 ta=0.00,0.50 c0=2818,1704 c1=2818,3011 color=#334155 width=2.2 heads=end
+box id=101 x=1692 y=202 w=65 h=26 fill=#ffffff color=#334155 size=12 text="detects"
+arrow from=44 fa=1.00,0.50 to=101 ta=0,0.5 c0=1672,214 c1=1640,214 color=#9d174d width=2.2 heads=none
+arrow from=101 fa=1,0.5 to=45 ta=0.00,0.50 c0=1810,214 c1=1778,214 color=#9d174d width=2.2 heads=end
+arrow from=45 fa=0.50,1.00 to=47 ta=0.50,0.00 c0=2030,338 c1=2030,338 color=#9d174d width=2.2 heads=end
+box id=102 x=1484 y=606 w=193 h=26 fill=#ffffff color=#334155 size=12 text="if uncontrolled at conception"
+arrow from=37 fa=0.90,0.00 to=102 ta=0.5,1 c0=1580,711 c1=1580,692 color=#5b21b6 width=2.2 heads=none
+arrow from=102 fa=0.5,0 to=46 ta=0.90,1.00 c0=1580,546 c1=1580,566 color=#5b21b6 width=2.2 heads=end
+box id=103 x=2270 y=632 w=131 h=26 fill=#ffffff color=#334155 size=12 text="often the first sign"
+arrow from=37 fa=1.00,0.20 to=103 ta=0,0.5 c0=1978,838 c1=2210,645 color=#5b21b6 width=2.2 heads=none
+arrow from=103 fa=1,0.5 to=52 ta=0.00,0.50 c0=2460,645 c1=2692,452 color=#5b21b6 width=2.2 heads=end
+box id=104 x=3204 y=322 w=91 h=26 fill=#ffffff color=#334155 size=12 text="can overlap"
+arrow from=48 fa=0.50,1.00 to=104 ta=0.5,0 c0=3250,314 c1=3250,300 color=#92400e width=2.2 heads=start
+arrow from=104 fa=0.5,1 to=52 ta=0.50,0.00 c0=3250,370 c1=3250,356 color=#92400e width=2.2 heads=end
+arrow from=52 fa=1.00,0.20 to=49 ta=0.00,0.50 c0=3555,408 c1=3555,214 color=#92400e width=2.2 heads=end
+box id=105 x=4126 y=202 w=77 h=26 fill=#ffffff color=#334155 size=12 text="watch for"
+arrow from=49 fa=1.00,0.50 to=105 ta=0,0.5 c0=4112,214 c1=4074,214 color=#92400e width=2.2 heads=none
+arrow from=105 fa=1,0.5 to=50 ta=0.00,0.50 c0=4256,214 c1=4218,214 color=#92400e width=2.2 heads=end
+box id=106 x=3494 y=461 w=121 h=26 fill=#ffffff color=#334155 size=12 text="vitreous ketones"
+arrow from=52 fa=1.00,0.80 to=106 ta=0,0.5 c0=3502,496 c1=3441,474 color=#92400e width=2.2 heads=none
+arrow from=106 fa=1,0.5 to=53 ta=0.00,0.50 c0=3669,474 c1=3608,452 color=#92400e width=2.2 heads=end
+box id=107 x=4106 y=439 w=119 h=26 fill=#ffffff color=#334155 size=12 text="insulin overdose"
+arrow from=54 fa=0.00,0.50 to=107 ta=1,0.5 c0=4218,452 c1=4277,452 color=#92400e width=2.2 heads=none
+arrow from=107 fa=0,0.5 to=53 ta=1.00,0.50 c0=4053,452 c1=4112,452 color=#92400e width=2.2 heads=end
+box id=108 x=5044 y=320 w=73 h=26 fill=#ffffff color=#334155 size=12 text="prevents"
+arrow from=55 fa=0.50,0.00 to=108 ta=0.5,1 c0=5080,360 c1=5080,373 color=#115e59 width=2.2 heads=none
+arrow from=108 fa=0.5,0 to=51 ta=0.50,1.00 c0=5080,293 c1=5080,306 color=#115e59 width=2.2 heads=end
+box id=109 x=4738 y=439 w=73 h=26 fill=#ffffff color=#334155 size=12 text="prevents"
+arrow from=55 fa=0.00,0.50 to=109 ta=1,0.5 c0=4828,452 c1=4864,452 color=#115e59 width=2.2 heads=none
+arrow from=109 fa=0,0.5 to=54 ta=1.00,0.50 c0=4686,452 c1=4722,452 color=#115e59 width=2.2 heads=end
+box id=110 x=4340 y=653 w=140 h=26 fill=#ffffff color=#334155 size=12 text="hides warning signs"
+arrow from=63 fa=0.20,0.00 to=110 ta=0.5,1 c0=4350,736 c1=4410,739 color=#92400e width=2.2 heads=none
+arrow from=110 fa=0.5,0 to=54 ta=0.50,1.00 c0=4410,593 c1=4470,596 color=#92400e width=2.2 heads=end
+box id=111 x=4756 y=649 w=159 h=26 fill=#ffffff color=#334155 size=12 text="aspiration, unstable BP"
+arrow from=63 fa=0.80,0.00 to=111 ta=0,0.5 c0=4590,734 c1=4696,662 color=#92400e width=2.2 heads=none
+arrow from=111 fa=1,0.5 to=55 ta=0.50,1.00 c0=4974,662 c1=5080,589 color=#92400e width=2.2 heads=end
+arrow from=56 fa=1.00,0.20 to=58 ta=0.00,0.50 c0=3555,1138 c1=3555,872 color=#1e40af width=2.2 heads=end
+arrow from=56 fa=1.00,0.50 to=59 ta=0.00,0.50 c0=3555,1172 c1=3555,1172 color=#1e40af width=2.2 heads=end
+arrow from=56 fa=1.00,0.80 to=60 ta=0.00,0.50 c0=3555,1206 c1=3555,1482 color=#1e40af width=2.2 heads=end
+arrow from=60 fa=1.00,0.20 to=63 ta=0.00,0.50 c0=4165,1438 c1=4165,872 color=#5b21b6 width=2.2 heads=end
+arrow from=60 fa=1.00,0.35 to=64 ta=0.00,0.50 c0=4165,1460 c1=4165,1172 color=#5b21b6 width=2.2 heads=end
+arrow from=60 fa=1.00,0.50 to=65 ta=0.00,0.50 c0=4165,1482 c1=4165,1482 color=#5b21b6 width=2.2 heads=end
+arrow from=60 fa=1.00,0.65 to=66 ta=0.00,0.50 c0=4165,1504 c1=4165,1786 color=#5b21b6 width=2.2 heads=end
+arrow from=60 fa=1.00,0.80 to=67 ta=0.00,0.20 c0=4165,1526 c1=4165,2043 color=#5b21b6 width=2.2 heads=end
+box id=112 x=3820 y=1625 w=81 h=26 fill=#ffffff color=#334155 size=12 text="shin spots"
+arrow from=60 fa=0.50,1.00 to=112 ta=0.5,0 c0=3860,1597 c1=3860,1584 color=#5b21b6 width=2.2 heads=none
+arrow from=112 fa=0.5,1 to=61 ta=0.50,0.00 c0=3860,1693 c1=3860,1680 color=#5b21b6 width=2.2 heads=end
+box id=113 x=3801 y=2072 w=118 h=26 fill=#ffffff color=#334155 size=12 text="sorbitol in nerve"
+arrow from=57 fa=1.00,0.20 to=113 ta=0,0.5 c0=3655,2048 c1=3741,2084 color=#1e40af width=2.2 heads=none
+arrow from=113 fa=1,0.5 to=67 ta=0.00,0.80 c0=3979,2084 c1=4065,2121 color=#1e40af width=2.2 heads=end
+box id=114 x=3500 y=2232 w=109 h=26 fill=#ffffff color=#334155 size=12 text="sorbitol in lens"
+arrow from=57 fa=1.00,0.80 to=114 ta=0.5,0 c0=3502,2116 c1=3555,2172 color=#1e40af width=2.2 heads=none
+arrow from=114 fa=0.5,1 to=62 ta=0.00,0.50 c0=3555,2318 c1=3608,2375 color=#1e40af width=2.2 heads=end
+box id=115 x=4714 y=990 w=121 h=26 fill=#ffffff color=#334155 size=12 text="ischaemia, VEGF"
+arrow from=64 fa=1.00,0.20 to=115 ta=0.5,1 c0=4722,1134 c1=4775,1076 color=#115e59 width=2.2 heads=none
+arrow from=115 fa=0.5,0 to=69 ta=0.00,0.50 c0=4775,930 c1=4828,872 color=#115e59 width=2.2 heads=end
+box id=116 x=4741 y=1159 w=68 h=26 fill=#ffffff color=#334155 size=12 text="leakage"
+arrow from=64 fa=1.00,0.50 to=116 ta=0,0.5 c0=4722,1172 c1=4688,1172 color=#115e59 width=2.2 heads=none
+arrow from=116 fa=1,0.5 to=70 ta=0.00,0.50 c0=4862,1172 c1=4828,1172 color=#115e59 width=2.2 heads=end
+arrow from=71 fa=0.00,0.20 to=64 ta=1.00,0.80 c0=4775,1595 c1=4775,1211 color=#92400e width=2.2 heads=end
+box id=117 x=4726 y=1545 w=99 h=26 fill=#ffffff color=#334155 size=12 text="detects early"
+arrow from=71 fa=0.00,0.50 to=117 ta=0.5,1 c0=4828,1634 c1=4775,1631 color=#92400e width=2.2 heads=none
+arrow from=117 fa=0.5,0 to=65 ta=1.00,0.50 c0=4775,1485 c1=4722,1482 color=#92400e width=2.2 heads=end
+arrow from=71 fa=0.00,0.80 to=67 ta=1.00,0.20 c0=4775,1673 c1=4775,2043 color=#92400e width=2.2 heads=end
+box id=118 x=4728 y=2069 w=94 h=26 fill=#ffffff color=#334155 size=12 text="chronic pain"
+arrow from=67 fa=1.00,0.50 to=118 ta=0,0.5 c0=4722,2082 c1=4676,2082 color=#92400e width=2.2 heads=none
+arrow from=118 fa=1,0.5 to=72 ta=0.00,0.50 c0=4874,2082 c1=4828,2082 color=#92400e width=2.2 heads=end
+arrow from=67 fa=0.50,1.00 to=68 ta=0.50,0.00 c0=4470,2228 c1=4470,2228 color=#92400e width=2.2 heads=end
+arrow from=67 fa=1.00,0.80 to=73 ta=0.00,0.20 c0=4775,2121 c1=4775,2336 color=#92400e width=2.2 heads=end
+arrow from=68 fa=1.00,0.50 to=73 ta=0.00,0.80 c0=4775,2375 c1=4775,2413 color=#115e59 width=2.2 heads=end
+arrow from=75 fa=0.50,0.00 to=74 ta=0.50,1.00 c0=3250,2898 c1=3250,2898 color=#5b21b6 width=2.2 heads=end
+arrow from=75 fa=0.50,1.00 to=76 ta=0.50,0.00 c0=3250,3120 c1=3250,3120 color=#5b21b6 width=2.2 heads=end
+arrow from=75 fa=1.00,0.20 to=77 ta=0.00,0.50 c0=3555,2977 c1=3555,2786 color=#5b21b6 width=2.2 heads=end
+arrow from=75 fa=1.00,0.50 to=78 ta=0.00,0.50 c0=3555,3011 c1=3555,3011 color=#5b21b6 width=2.2 heads=end
+arrow from=75 fa=1.00,0.80 to=79 ta=0.00,0.50 c0=3555,3045 c1=3555,3229 color=#5b21b6 width=2.2 heads=end
+arrow from=43 fa=0.50,1.00 to=80 ta=0.50,0.00 c0=1420,2472 c1=1420,2472 color=#5b21b6 width=2.2 heads=end
+arrow from=80 fa=0.50,1.00 to=81 ta=0.50,0.00 c0=1420,2890 c1=1420,2890 color=#166534 width=2.2 heads=end
+box id=119 x=1653 y=2998 w=144 h=26 fill=#ffffff color=#334155 size=12 text="screens from age 30"
+arrow from=81 fa=1.00,0.50 to=119 ta=0,0.5 c0=1672,3011 c1=1600,3011 color=#166534 width=2.2 heads=none
+arrow from=119 fa=1,0.5 to=84 ta=0.00,0.50 c0=1850,3011 c1=1778,3011 color=#166534 width=2.2 heads=end
+arrow from=81 fa=0.50,1.00 to=82 ta=0.50,0.00 c0=1420,3129 c1=1420,3127 color=#166534 width=2.2 heads=end
+box id=120 x=1982 y=2881 w=97 h=26 fill=#ffffff color=#334155 size=12 text="one criterion"
+arrow from=83 fa=0.50,1.00 to=120 ta=0.5,0 c0=2030,2868 c1=2030,2855 color=#1e40af width=2.2 heads=none
+arrow from=120 fa=0.5,1 to=84 ta=0.50,0.00 c0=2030,2933 c1=2030,2920 color=#1e40af width=2.2 heads=end
+box id=121 x=2302 y=2773 w=66 h=26 fill=#ffffff color=#334155 size=12 text="distorts"
+arrow from=85 fa=0.00,0.50 to=121 ta=1,0.5 c0=2388,2786 c1=2420,2786 color=#1e40af width=2.2 heads=none
+arrow from=121 fa=0,0.5 to=83 ta=1.00,0.50 c0=2250,2786 c1=2282,2786 color=#1e40af width=2.2 heads=end

@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2879" height="9915" viewBox="-402.85 -4896.7 2879 9915">
+<rect x="-402.85" y="-4896.7" width="2879" height="9915" fill="#ffffff"/>
+<rect x="-271.5" y="-52.5" width="544" height="105" fill="#1f2937" stroke="#11171e" stroke-width="1"/>
+<text x="-221.156" y="-6.854" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff" font-size="34" font-weight="bold">TCP congestion control</tspan></text>
+<text x="-254.73" y="16.016" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">How a sender finds spare capacity on a shared network without </tspan></text>
+<text x="-240.777" y="34.641" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">being told: it grows until it sees loss or delay, then backs off</tspan></text>
+<rect x="532.5" y="-4214.5" width="408" height="99" fill="#2563eb" stroke="#143681" stroke-width="1"/>
+<text x="655.998" y="-4181.829" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Why it exists</tspan></text>
+<text x="541.515" y="-4163.646" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Routers have finite buffers and drop packets when they </tspan></text>
+<text x="548.064" y="-4147.349" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">fill. The network never tells a sender how much it can </tspan></text>
+<text x="718.586" y="-4131.052" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">carry</tspan></text>
+<rect x="998.5" y="-4445.5" width="345" height="86" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1004" y="-4419.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">The loop in one line</tspan></text>
+<text x="1004" y="-4403.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Grow the window while the path looks clear, cut it </tspan></text>
+<text x="1004" y="-4388.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">when it does not, repeat for the life of the </tspan></text>
+<text x="1004" y="-4373.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">connection</tspan></text>
+<rect x="998.5" y="-4330.5" width="345" height="86" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1004" y="-4304.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Congestion collapse, 1986</tspan></text>
+<text x="1004" y="-4288.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Senders kept resending packets that were queued, </tspan></text>
+<text x="1004" y="-4273.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">not lost. On one link throughput fell from 32 kbit/s </tspan></text>
+<text x="1004" y="-4258.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">to 40 bit/s</tspan></text>
+<rect x="998.5" y="-4215.5" width="345" height="86" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1004" y="-4182.094" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Flow control is a different limit</tspan></text>
+<text x="1004" y="-4166.253" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Flow control protects the receiver's buffer (rwnd). </tspan></text>
+<text x="1004" y="-4151.121" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Congestion control protects the network (cwnd)</tspan></text>
+<rect x="998.5" y="-4100.5" width="345" height="86" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="1004" y="-4074.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">The sender decides alone</tspan></text>
+<text x="1004" y="-4058.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The receiver only returns ACKs. All the logic runs in </tspan></text>
+<text x="1004" y="-4043.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">the sender, so the algorithm can be changed per </tspan></text>
+<text x="1004" y="-4028.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">host</tspan></text>
+<rect x="998.5" y="-3985.5" width="345" height="101" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1004" y="-3959.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Origin</tspan></text>
+<text x="1004" y="-3943.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Van Jacobson's 1988 SIGCOMM paper, Congestion </tspan></text>
+<text x="1004" y="-3928.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Avoidance and Control, came after the 1986 </tspan></text>
+<text x="1004" y="-3913.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">collapse and introduced slow start and congestion </tspan></text>
+<text x="1004" y="-3898.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">avoidance</tspan></text>
+<rect x="532.5" y="-3308.5" width="408" height="82" fill="#059669" stroke="#03533a" stroke-width="1"/>
+<text x="546.729" y="-3276.181" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">The window and the ACK clock</tspan></text>
+<text x="548.006" y="-3257.997" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">One number decides most of it: how many bytes may </tspan></text>
+<text x="637.769" y="-3241.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">be unacknowledged at once</tspan></text>
+<rect x="1052.5" y="-3819.5" width="339" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1058" y="-3793.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">cwnd</tspan></text>
+<text x="1058" y="-3777.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Congestion window: bytes the sender may keep </tspan></text>
+<text x="1058" y="-3762.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">in the network. The variable this chart is about</tspan></text>
+<rect x="1052.5" y="-3719.5" width="339" height="86" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1058" y="-3693.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">rwnd</tspan></text>
+<text x="1058" y="-3677.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Receive window: free buffer the receiver </tspan></text>
+<text x="1058" y="-3662.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">advertises in each ACK. The sender keeps bytes </tspan></text>
+<text x="1058" y="-3647.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">in flight at or below min(cwnd, rwnd)</tspan></text>
+<rect x="1052.5" y="-3604.5" width="339" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1058" y="-3578.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">ssthresh</tspan></text>
+<text x="1058" y="-3562.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Slow-start threshold. Below it the window grows </tspan></text>
+<text x="1058" y="-3547.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">fast, above it slowly. Set again on every loss</tspan></text>
+<rect x="1052.5" y="-3504.5" width="339" height="86" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1058" y="-3478.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">MSS</tspan></text>
+<text x="1058" y="-3462.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Maximum segment size: payload per packet. </tspan></text>
+<text x="1058" y="-3447.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">1460 bytes on Ethernet (1500 minus 20 IP and 20 </tspan></text>
+<text x="1058" y="-3432.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">TCP header bytes)</tspan></text>
+<rect x="1052.5" y="-3389.5" width="339" height="86" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="1058" y="-3363.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">RTT</tspan></text>
+<text x="1058" y="-3347.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Round-trip time, sampled from ACKs. Its minimum </tspan></text>
+<text x="1058" y="-3332.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">is the propagation delay; anything above it is </tspan></text>
+<text x="1058" y="-3317.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">queueing</tspan></text>
+<rect x="1052.5" y="-3268.5" width="339" height="56" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1058" y="-3242.527" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Bandwidth-delay product (BDP)</tspan></text>
+<text x="1058" y="-3226.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Bandwidth x RTT: the bytes that fit in the pipe</tspan></text>
+<rect x="1448.5" y="-3274.5" width="305" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1454" y="-3250.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">BDP in numbers</tspan></text>
+<text x="1454" y="-3235.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">100 Mbit/s x 100 ms = 1.25 MB, about 856 </tspan></text>
+<text x="1454" y="-3220.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">segments of 1460 bytes</tspan></text>
+<rect x="1052.5" y="-3177.5" width="339" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1058" y="-3151.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Pipe plus queue</tspan></text>
+<text x="1058" y="-3135.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cwnd = BDP + queue. A window above the BDP </tspan></text>
+<text x="1058" y="-3120.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">only waits in a buffer, adding delay, until a loss</tspan></text>
+<rect x="1448.5" y="-3175.5" width="364" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1454" y="-3151.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Queue delay</tspan></text>
+<text x="1454" y="-3136.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Buffer bytes divided by link rate. A 1 MB buffer on a </tspan></text>
+<text x="1454" y="-3121.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">10 Mbit/s link adds 0.8 s when full</tspan></text>
+<rect x="1052.5" y="-2931.5" width="339" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1058" y="-2905.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">ACK clock</tspan></text>
+<text x="1058" y="-2889.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Each ACK says one packet left the network, so the </tspan></text>
+<text x="1058" y="-2874.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">sender may send one more</tspan></text>
+<rect x="1448.5" y="-3077.5" width="361" height="68" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="1454" y="-3053.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Self-clocking</tspan></text>
+<text x="1454" y="-3038.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Sending follows the arrival rate of ACKs, so a whole </tspan></text>
+<text x="1454" y="-3023.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">window never leaves at once</tspan></text>
+<rect x="1448.5" y="-2994.5" width="361" height="83" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="1454" y="-2963.286" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Cumulative ACK</tspan></text>
+<text x="1454" y="-2947.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">An ACK names the next byte expected. One ACK can </tspan></text>
+<text x="1454" y="-2932.785" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cover many segments; a repeated ACK means a hole</tspan></text>
+<rect x="1448.5" y="-2896.5" width="361" height="83" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="1454" y="-2872.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Bottleneck spacing</tspan></text>
+<text x="1454" y="-2857.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Packets leave the slowest link spaced by its speed. </tspan></text>
+<text x="1454" y="-2842.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">ACKs keep that spacing, so the sender copies the </tspan></text>
+<text x="1454" y="-2827.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">bottleneck's rhythm</tspan></text>
+<rect x="1448.5" y="-2798.5" width="361" height="83" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="1454" y="-2774.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Delayed ACK</tspan></text>
+<text x="1454" y="-2759.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">At least one ACK per two full segments, and within </tspan></text>
+<text x="1454" y="-2744.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">500 ms of the first unacknowledged one (RFC 5681 </tspan></text>
+<text x="1454" y="-2729.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">section 4.2)</tspan></text>
+<rect x="532.5" y="-2321.5" width="408" height="82" fill="#ea580c" stroke="#813007" stroke-width="1"/>
+<text x="609.286" y="-2289.181" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Growing the window</tspan></text>
+<text x="552.518" y="-2270.997" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Two phases, one rule: keep adding until a loss signal </tspan></text>
+<text x="712.537" y="-2254.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">arrives</tspan></text>
+<rect x="1016.5" y="-2650.5" width="339" height="71" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1022" y="-2624.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Initial window</tspan></text>
+<text x="1022" y="-2608.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">IW10 (RFC 6928): 10 segments, which is 14600 </tspan></text>
+<text x="1022" y="-2593.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">bytes at MSS 1460, before the first ACK</tspan></text>
+<rect x="1016.5" y="-2503.5" width="339" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1022" y="-2477.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Slow start</tspan></text>
+<text x="1022" y="-2461.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One MSS added per ACK. That doubles cwnd each </tspan></text>
+<text x="1022" y="-2446.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">RTT: exponential growth</tspan></text>
+<rect x="1412.5" y="-2550.5" width="364" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1418" y="-2526.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Doubling in numbers</tspan></text>
+<text x="1418" y="-2511.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">From 10 segments it takes 7 RTTs to pass 856 (10 x </tspan></text>
+<text x="1418" y="-2496.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">2^7 = 1280)</tspan></text>
+<rect x="1412.5" y="-2467.5" width="364" height="83" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="1418" y="-2443.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Exit</tspan></text>
+<text x="1418" y="-2428.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Slow start ends at ssthresh or at the first loss. Linux </tspan></text>
+<text x="1418" y="-2413.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">CUBIC's HyStart can leave early when delay starts </tspan></text>
+<text x="1418" y="-2398.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">rising</tspan></text>
+<rect x="1016.5" y="-2315.5" width="339" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1022" y="-2289.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Congestion avoidance</tspan></text>
+<text x="1022" y="-2273.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Above ssthresh, cwnd grows about one MSS per </tspan></text>
+<text x="1022" y="-2258.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">RTT</tspan></text>
+<rect x="1412.5" y="-2355.5" width="365" height="68" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1418" y="-2331.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Why linear</tspan></text>
+<text x="1418" y="-2316.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Doubling again would overshoot the pipe within one </tspan></text>
+<text x="1418" y="-2301.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">RTT. One MSS per RTT probes gently</tspan></text>
+<rect x="1412.5" y="-2272.5" width="365" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1418" y="-2248.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Per-ACK form</tspan></text>
+<text x="1418" y="-2233.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">cwnd += MSS x MSS / cwnd for each ACK. Over one </tspan></text>
+<text x="1418" y="-2218.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">RTT that adds about one MSS</tspan></text>
+<rect x="1016.5" y="-2135.5" width="339" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1022" y="-2109.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">AIMD</tspan></text>
+<text x="1022" y="-2093.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Additive increase, multiplicative decrease: +1 </tspan></text>
+<text x="1022" y="-2078.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">MSS per RTT, then cut the window on loss</tspan></text>
+<rect x="1412.5" y="-2175.5" width="358" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1418" y="-2151.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Sawtooth</tspan></text>
+<text x="1418" y="-2136.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">The window climbs, a loss cuts it, and it climbs </tspan></text>
+<text x="1418" y="-2121.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">again. For Reno the average is 3/4 of the peak</tspan></text>
+<rect x="1412.5" y="-2092.5" width="358" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1418" y="-2068.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Refill is slow on fast long links</tspan></text>
+<text x="1418" y="-2053.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Reno halves 856 segments to 428, then needs 428 </tspan></text>
+<text x="1418" y="-2038.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">RTTs to recover: about 43 s at 100 ms RTT</tspan></text>
+<rect x="1016.5" y="-1995.5" width="339" height="86" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1022" y="-1969.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Idle restart</tspan></text>
+<text x="1022" y="-1953.82" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">After idle longer than the RTO, cwnd is capped at </tspan></text>
+<text x="1022" y="-1938.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">min(IW, cwnd) (RFC 5681 section 4.1). A new </tspan></text>
+<text x="1022" y="-1923.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">burst starts small</tspan></text>
+<rect x="532.5" y="-1219.5" width="408" height="82" fill="#7c3aed" stroke="#442082" stroke-width="1"/>
+<text x="570.114" y="-1187.181" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Loss: detect it and recover</tspan></text>
+<text x="563.5" y="-1168.997" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">The sender infers loss from ACKs. ECN is the only </tspan></text>
+<text x="579.772" y="-1152.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">explicit signal, and it is not used everywhere</tspan></text>
+<rect x="1075.5" y="-1513.5" width="319" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1081" y="-1487.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Detecting loss</tspan></text>
+<text x="1081" y="-1471.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">How the sender notices that something went </tspan></text>
+<text x="1081" y="-1456.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">wrong</tspan></text>
+<rect x="1468.5" y="-1803.5" width="363" height="83" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1474" y="-1779.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Duplicate ACKs</tspan></text>
+<text x="1474" y="-1764.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A later segment arrives, so the receiver repeats the </tspan></text>
+<text x="1474" y="-1749.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">last in-order ACK. Three duplicates signal a probable </tspan></text>
+<text x="1474" y="-1734.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">loss</tspan></text>
+<rect x="1888.5" y="-1844.5" width="352" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1894" y="-1820.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Why three</tspan></text>
+<text x="1894" y="-1805.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">One duplicate can be reordering. Three is the RFC </tspan></text>
+<text x="1894" y="-1790.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">5681 threshold</tspan></text>
+<rect x="1888.5" y="-1761.5" width="352" height="83" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1894" y="-1737.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Spurious retransmit</tspan></text>
+<text x="1894" y="-1722.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A retransmit that was not needed, e.g. after </tspan></text>
+<text x="1894" y="-1707.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">reordering. DSACK (RFC 2883) reports it, so the </tspan></text>
+<text x="1894" y="-1692.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">sender can learn the cut was not needed</tspan></text>
+<rect x="1468.5" y="-1563.5" width="363" height="68" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1474" y="-1539.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Retransmission timeout</tspan></text>
+<text x="1474" y="-1524.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">No ACK within the RTO. RTO = SRTT + 4 x RTTVAR </tspan></text>
+<text x="1474" y="-1509.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">(RFC 6298): at least 1 s in the RFC, 200 ms in Linux</tspan></text>
+<rect x="1888.5" y="-1653.5" width="344" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1894" y="-1629.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Backoff</tspan></text>
+<text x="1894" y="-1614.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Each further timeout doubles the RTO. A timeout </tspan></text>
+<text x="1894" y="-1599.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">costs far more than dup ACKs</tspan></text>
+<rect x="1888.5" y="-1570.5" width="344" height="83" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1894" y="-1546.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Timeout path</tspan></text>
+<text x="1894" y="-1531.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">ssthresh = max(FlightSize/2, 2 MSS), cwnd = 1 </tspan></text>
+<text x="1894" y="-1516.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">MSS, then slow start up to ssthresh (RFC 5681 </tspan></text>
+<text x="1894" y="-1501.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">section 3.1)</tspan></text>
+<rect x="1888.5" y="-1472.5" width="344" height="68" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1894" y="-1448.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Karn's rule</tspan></text>
+<text x="1894" y="-1433.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">No RTT sample from a retransmitted segment, </tspan></text>
+<text x="1894" y="-1418.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">since the ACK could match either copy</tspan></text>
+<rect x="1468.5" y="-1379.5" width="363" height="68" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1474" y="-1355.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">SACK</tspan></text>
+<text x="1474" y="-1340.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The receiver reports the blocks it did get, so the </tspan></text>
+<text x="1474" y="-1325.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">sender knows exactly which holes exist (RFC 2018)</tspan></text>
+<rect x="1468.5" y="-1286.5" width="363" height="68" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1474" y="-1262.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">ECN</tspan></text>
+<text x="1474" y="-1247.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Routers set the CE bit instead of dropping (RFC </tspan></text>
+<text x="1474" y="-1232.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">3168). A congestion signal with no loss</tspan></text>
+<rect x="1468.5" y="-1193.5" width="363" height="83" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1474" y="-1169.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Tail loss probe</tspan></text>
+<text x="1474" y="-1154.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">If the end of the window stalls, a probe goes out after </tspan></text>
+<text x="1474" y="-1139.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">about 2 RTTs instead of waiting for the full RTO (RFC </tspan></text>
+<text x="1474" y="-1124.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">8985)</tspan></text>
+<rect x="1075.5" y="-825.5" width="319" height="56" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1081" y="-799.527" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Recovering after loss</tspan></text>
+<text x="1081" y="-783.687" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">What the window does once a loss is known</tspan></text>
+<rect x="1452.5" y="-1081.5" width="365" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1458" y="-1057.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Tahoe, 1988</tspan></text>
+<text x="1458" y="-1042.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Any loss sets cwnd to 1 MSS and restarts slow start. </tspan></text>
+<text x="1458" y="-1027.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Simple, but it throws away the window's progress</tspan></text>
+<rect x="1452.5" y="-939.5" width="365" height="68" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1458" y="-915.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Reno, 1990</tspan></text>
+<text x="1458" y="-900.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Three dup ACKs halve the window and enter fast </tspan></text>
+<text x="1458" y="-885.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">recovery. A timeout still restarts from 1 MSS</tspan></text>
+<rect x="1874.5" y="-988.5" width="356" height="68" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1880" y="-964.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Fast retransmit</tspan></text>
+<text x="1880" y="-949.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Resend the missing segment at once, without </tspan></text>
+<text x="1880" y="-934.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">waiting for the RTO</tspan></text>
+<rect x="1874.5" y="-905.5" width="356" height="83" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1880" y="-881.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Fast recovery</tspan></text>
+<text x="1880" y="-866.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">cwnd = ssthresh + 3 MSS, plus 1 MSS per extra dup </tspan></text>
+<text x="1880" y="-851.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">ACK (each is a segment that left the network). On </tspan></text>
+<text x="1880" y="-836.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">the new ACK, cwnd = ssthresh</tspan></text>
+<rect x="1452.5" y="-797.5" width="365" height="83" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1458" y="-773.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">NewReno, RFC 6582</tspan></text>
+<text x="1458" y="-758.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A partial ACK reveals the next hole in the same </tspan></text>
+<text x="1458" y="-743.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">window. Resend it and stay in recovery. Reno often </tspan></text>
+<text x="1458" y="-728.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">needed a timeout for two losses in one window</tspan></text>
+<rect x="1452.5" y="-689.5" width="365" height="68" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1458" y="-665.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">SACK recovery, RFC 6675</tspan></text>
+<text x="1458" y="-650.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A scoreboard of holes lets the sender repair many </tspan></text>
+<text x="1458" y="-635.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">losses in one window without a timeout</tspan></text>
+<rect x="1874.5" y="-689.5" width="331" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1880" y="-665.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Pipe count</tspan></text>
+<text x="1880" y="-650.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Segments believed to be in the network. The </tspan></text>
+<text x="1880" y="-635.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">sender transmits whenever pipe is below cwnd</tspan></text>
+<rect x="1452.5" y="-596.5" width="365" height="83" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1458" y="-572.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">RACK-TLP, RFC 8985</tspan></text>
+<text x="1458" y="-557.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Decides loss by elapsed time, not by dup count. Its </tspan></text>
+<text x="1458" y="-542.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">reordering window adapts, so reordering causes </tspan></text>
+<text x="1458" y="-527.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">fewer false retransmits</tspan></text>
+<rect x="532.5" y="-106.5" width="408" height="108" fill="#0d9488" stroke="#07514b" stroke-width="1"/>
+<text x="558.889" y="-73.985" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Fairness and the throughput </tspan></text>
+<text x="704.526" y="-48.376" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">math</tspan></text>
+<text x="555.618" y="-30.192" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Independent senders share a link without talking to </tspan></text>
+<text x="591.185" y="-13.896" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">each other. The math shows why it works</tspan></text>
+<rect x="1021.5" y="-325.5" width="343" height="101" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1027" y="-299.727" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Chiu and Jain, 1989</tspan></text>
+<text x="1027" y="-283.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Additive increase keeps the gap between two </tspan></text>
+<text x="1027" y="-268.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">flows constant, and multiplicative decrease </tspan></text>
+<text x="1027" y="-253.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">shrinks it. Two AIMD flows converge toward equal </tspan></text>
+<text x="1027" y="-238.488" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">rates</tspan></text>
+<rect x="1421.5" y="-448.5" width="356" height="68" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="1427" y="-424.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Why not multiplicative increase</tspan></text>
+<text x="1427" y="-409.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Multiplying both flows by the same factor keeps </tspan></text>
+<text x="1427" y="-394.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">their ratio, so the unfair split never closes</tspan></text>
+<rect x="1421.5" y="-365.5" width="356" height="68" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="1427" y="-341.786" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Why not additive decrease</tspan></text>
+<text x="1427" y="-326.417" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Subtracting the same amount from both keeps the </tspan></text>
+<text x="1427" y="-311.285" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">gap too, so the split never closes either</tspan></text>
+<rect x="1421.5" y="-282.5" width="356" height="83" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="1427" y="-258.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Efficiency and fairness</tspan></text>
+<text x="1427" y="-243.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Efficiency means the pipe stays full. Fairness means </tspan></text>
+<text x="1427" y="-228.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">equal shares. AIMD aims at both with no central </tspan></text>
+<text x="1427" y="-213.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">control</tspan></text>
+<rect x="1421.5" y="-184.5" width="356" height="83" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1427" y="-160.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Convergence picture</tspan></text>
+<text x="1427" y="-145.484" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Two flows zig-zag in a plane of their rates toward the </tspan></text>
+<text x="1427" y="-130.351" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">equal-rate line. Each cut multiplies the gap by the </tspan></text>
+<text x="1427" y="-115.218" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">cut factor (0.5 for Reno)</tspan></text>
+<rect x="1021.5" y="-72.5" width="343" height="71" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1027" y="-46.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Jain's index</tspan></text>
+<text x="1027" y="-30.753" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">(sum x)^2 / (n x sum x^2). 1 means equal shares; </tspan></text>
+<text x="1027" y="-15.621" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">1/n means one flow has all of it</tspan></text>
+<rect x="1021.5" y="27.5" width="343" height="86" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1027" y="53.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Mathis formula, 1997</tspan></text>
+<text x="1027" y="69.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Rate is about (MSS / RTT) x 1.22 / sqrt(p), where p </tspan></text>
+<text x="1027" y="84.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">is the loss rate. Quarter the loss rate and the rate </tspan></text>
+<text x="1027" y="99.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">doubles</tspan></text>
+<rect x="1021.5" y="142.5" width="343" height="86" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1027" y="168.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">RTT unfairness</tspan></text>
+<text x="1027" y="184.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Rate is roughly inversely proportional to RTT. At </tspan></text>
+<text x="1027" y="199.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">equal loss, a 10 ms flow gets about 20 times the </tspan></text>
+<text x="1027" y="214.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">rate of a 200 ms flow</tspan></text>
+<rect x="1021.5" y="257.5" width="343" height="86" fill="#99f6e4" stroke="#54877d" stroke-width="1"/>
+<text x="1027" y="290.906" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Buffer rule of thumb</tspan></text>
+<text x="1027" y="306.747" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One BDP of buffer keeps a Reno link busy through </tspan></text>
+<text x="1027" y="321.879" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">its sawtooth (Villamizar and Song, 1994)</tspan></text>
+<rect x="1421.5" y="266.5" width="341" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1427" y="290.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Many flows need less</tspan></text>
+<text x="1427" y="305.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">With N long flows, about BDP / sqrt(N) is enough </tspan></text>
+<text x="1427" y="320.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">(Appenzeller et al., 2004)</tspan></text>
+<rect x="532.5" y="1391.5" width="408" height="82" fill="#e11d48" stroke="#7c1028" stroke-width="1"/>
+<text x="622.219" y="1423.819" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Algorithm families</tspan></text>
+<text x="546.198" y="1442.003" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Each answers one question: what does a signal mean, </tspan></text>
+<text x="601.401" y="1458.3" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">and how far should the window move?</tspan></text>
+<rect x="1146.5" y="538.5" width="345" height="71" fill="#fecdd3" stroke="#8c7174" stroke-width="1"/>
+<text x="1152" y="564.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Trade-offs at a glance</tspan></text>
+<text x="1152" y="580.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The same questions for four algorithms: what they </tspan></text>
+<text x="1152" y="595.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">read, and what they do to queues</tspan></text>
+<rect x="1548.5" y="408.5" width="360" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1554" y="432.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Reno at a glance</tspan></text>
+<text x="1554" y="447.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Reads loss and halves the window. Simple and well </tspan></text>
+<text x="1554" y="462.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">understood, but slow to fill fast long links</tspan></text>
+<rect x="1548.5" y="491.5" width="360" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1554" y="515.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">CUBIC at a glance</tspan></text>
+<text x="1554" y="530.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Reads loss and cuts to 0.7. Fills fast long links </tspan></text>
+<text x="1554" y="545.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">quickly, but also fills buffers</tspan></text>
+<rect x="1548.5" y="574.5" width="360" height="83" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1554" y="598.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">BBR at a glance</tspan></text>
+<text x="1554" y="613.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Reads a bandwidth and RTT model and paces. Keeps </tspan></text>
+<text x="1554" y="628.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">queues short, but can take a large share from </tspan></text>
+<text x="1554" y="643.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">loss-based flows</tspan></text>
+<rect x="1548.5" y="672.5" width="360" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1554" y="696.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">DCTCP at a glance</tspan></text>
+<text x="1554" y="711.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Reads ECN marks and cuts by the fraction marked. </tspan></text>
+<text x="1554" y="726.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Short queues, but needs ECN in the network</tspan></text>
+<rect x="1146.5" y="980.5" width="345" height="71" fill="#fecdd3" stroke="#8c7174" stroke-width="1"/>
+<text x="1152" y="1006.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Loss-based: Reno and CUBIC</tspan></text>
+<text x="1152" y="1022.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Loss is the only signal. The sender fills the buffer </tspan></text>
+<text x="1152" y="1037.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">until something drops</tspan></text>
+<rect x="1548.5" y="769.5" width="362" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1554" y="793.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Reno</tspan></text>
+<text x="1554" y="808.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">AIMD with fast recovery: the reference point for the </tspan></text>
+<text x="1554" y="823.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">others</tspan></text>
+<rect x="1548.5" y="1028.5" width="362" height="68" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1554" y="1052.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">CUBIC</tspan></text>
+<text x="1554" y="1067.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Window follows W = C x (t - K)^3 + W_max, with C = </tspan></text>
+<text x="1554" y="1082.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">0.4 and beta = 0.7 (RFC 9438)</tspan></text>
+<rect x="1967.5" y="862.5" width="360" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1973" y="886.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Concave, then convex</tspan></text>
+<text x="1973" y="901.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Slow near the last maximum, faster far from it. It </tspan></text>
+<text x="1973" y="916.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">probes new capacity gently</tspan></text>
+<rect x="1967.5" y="945.5" width="360" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1973" y="969.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">K</tspan></text>
+<text x="1973" y="984.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Time to climb back to W_max: K = cube root of </tspan></text>
+<text x="1973" y="999.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">(W_max x (1 - beta) / C)</tspan></text>
+<rect x="1967.5" y="1028.5" width="360" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1973" y="1052.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Fast convergence</tspan></text>
+<text x="1973" y="1067.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">If the peak is lower than last time, W_max is reduced </tspan></text>
+<text x="1973" y="1082.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">further, so a newcomer gets room sooner</tspan></text>
+<rect x="1967.5" y="1111.5" width="360" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1973" y="1135.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">TCP-friendly region</tspan></text>
+<text x="1973" y="1150.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Grows at least as fast as a Reno flow would, so it </tspan></text>
+<text x="1973" y="1165.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">does not starve Reno</tspan></text>
+<rect x="1967.5" y="1194.5" width="360" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1973" y="1218.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Default since Linux 2.6.19</tspan></text>
+<text x="1973" y="1233.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Replaced BIC in 2006. RFC 9438 (2023) says Linux, </tspan></text>
+<text x="1973" y="1248.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Windows and Apple stacks use it</tspan></text>
+<rect x="1146.5" y="1291.5" width="345" height="71" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1152" y="1317.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Delay-based: Vegas, 1994</tspan></text>
+<text x="1152" y="1333.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Watches RTT rise as the queue builds, and keeps </tspan></text>
+<text x="1152" y="1348.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">only a few packets queued</tspan></text>
+<rect x="1548.5" y="1292.5" width="359" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1554" y="1316.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Why it lost ground</tspan></text>
+<text x="1554" y="1331.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">It backs off early while loss-based flows keep filling </tspan></text>
+<text x="1554" y="1346.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">the buffer, so it gets a smaller share</tspan></text>
+<rect x="1146.5" y="1756.5" width="345" height="86" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1152" y="1789.906" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Model-based: BBR, 2016</tspan></text>
+<text x="1152" y="1805.747" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Estimates bottleneck bandwidth and min RTT, then </tspan></text>
+<text x="1152" y="1820.879" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">paces at that rate. Loss is not the main signal</tspan></text>
+<rect x="1574.5" y="1432.5" width="363" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1580" y="1463.78" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Two estimates</tspan></text>
+<text x="1580" y="1479.149" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Both come from ACK samples: delivery rate and RTT</tspan></text>
+<rect x="1994.5" y="1391.5" width="350" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2000" y="1415.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">BtlBw</tspan></text>
+<text x="2000" y="1430.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Bottleneck bandwidth: the max delivery rate over </tspan></text>
+<text x="2000" y="1445.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">about 10 round trips</tspan></text>
+<rect x="1994.5" y="1474.5" width="350" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2000" y="1498.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">RTprop</tspan></text>
+<text x="2000" y="1513.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Propagation RTT: the min RTT over about 10 </tspan></text>
+<text x="2000" y="1528.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">seconds</tspan></text>
+<rect x="1574.5" y="1567.5" width="363" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1580" y="1591.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Startup and drain</tspan></text>
+<text x="1580" y="1606.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Gain 2.885 (about 2/ln 2) ramps the rate up fast. </tspan></text>
+<text x="1580" y="1621.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Drain then empties the queue that built up</tspan></text>
+<rect x="1574.5" y="1660.5" width="363" height="68" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1580" y="1684.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">PROBE_BW</tspan></text>
+<text x="1580" y="1699.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Pacing gain cycles 1.25, 0.75, then 1 for six rounds: </tspan></text>
+<text x="1580" y="1714.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">probe up, drain, cruise</tspan></text>
+<rect x="1574.5" y="1753.5" width="363" height="83" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1580" y="1777.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">PROBE_RTT</tspan></text>
+<text x="1580" y="1792.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Every 10 s with no new min RTT, cwnd drops to 4 </tspan></text>
+<text x="1580" y="1807.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">packets for about 200 ms to re-measure the </tspan></text>
+<text x="1580" y="1822.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">propagation delay</tspan></text>
+<rect x="1574.5" y="1861.5" width="363" height="83" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1580" y="1885.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Pacing</tspan></text>
+<text x="1580" y="1900.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Spreads packets over the RTT instead of bursting. </tspan></text>
+<text x="1580" y="1915.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Linux pairs BBR with the fq qdisc or internal TCP </tspan></text>
+<text x="1580" y="1930.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">pacing</tspan></text>
+<rect x="1574.5" y="1969.5" width="363" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1580" y="1993.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Does not back off on loss</tspan></text>
+<text x="1580" y="2008.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">BBRv1 keeps its rate through loss, so it can take a </tspan></text>
+<text x="1580" y="2023.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">large share from CUBIC flows</tspan></text>
+<rect x="1574.5" y="2062.5" width="363" height="68" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1580" y="2086.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed" font-size="14" font-weight="bold">Later BBR versions</tspan></text>
+<text x="1580" y="2101.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">v2 and v3 respond to loss more than v1 does. Which </tspan></text>
+<text x="1580" y="2116.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">one your kernel runs varies, so check it</tspan></text>
+<rect x="1574.5" y="2155.5" width="363" height="53" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1580" y="2179.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed" font-size="14" font-weight="bold">Which default suits your path?</tspan></text>
+<text x="1580" y="2194.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">Open question. Measure both on your own link</tspan></text>
+<rect x="1146.5" y="2311.5" width="345" height="71" fill="#fecdd3" stroke="#8c7174" stroke-width="1"/>
+<text x="1152" y="2337.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Mark, do not drop</tspan></text>
+<text x="1152" y="2353.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">ECN-based control cuts before the queue </tspan></text>
+<text x="1152" y="2368.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">overflows</tspan></text>
+<rect x="1548.5" y="2237.5" width="356" height="68" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1554" y="2261.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">DCTCP, RFC 8257</tspan></text>
+<text x="1554" y="2276.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Cuts by the fraction of marked packets, so queues </tspan></text>
+<text x="1554" y="2291.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">stay short</tspan></text>
+<rect x="1548.5" y="2320.5" width="356" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1554" y="2344.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Needs ECN everywhere</tspan></text>
+<text x="1554" y="2359.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Routers on the path must mark, so it fits </tspan></text>
+<text x="1554" y="2374.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">datacenters better than the open Internet</tspan></text>
+<rect x="1548.5" y="2403.5" width="356" height="53" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1554" y="2427.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed" font-size="14" font-weight="bold">How widely is ECN deployed?</tspan></text>
+<text x="1554" y="2442.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">Open question. Check the path before relying on it</tspan></text>
+<rect x="532.5" y="2943.5" width="408" height="66" fill="#4f46e5" stroke="#2b277e" stroke-width="1"/>
+<text x="693.112" y="2975.968" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Pitfalls</tspan></text>
+<text x="578.795" y="2994.151" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Where people get hurt, and what it looks like</tspan></text>
+<rect x="1033.5" y="2689.5" width="343" height="56" fill="#c7d2fe" stroke="#6d748c" stroke-width="1"/>
+<text x="1039" y="2715.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Queues and buffers</tspan></text>
+<text x="1039" y="2731.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Where the queue itself does the damage</tspan></text>
+<rect x="1433.5" y="2521.5" width="363" height="83" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1439" y="2545.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Bufferbloat</tspan></text>
+<text x="1439" y="2560.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Loss-based senders fill every buffer before backing </tspan></text>
+<text x="1439" y="2575.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">off, so queueing delay reaches hundreds of ms. AQM </tspan></text>
+<text x="1439" y="2590.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">such as CoDel (RFC 8289) keeps queues short</tspan></text>
+<rect x="1433.5" y="2629.5" width="363" height="83" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1439" y="2653.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Synchronized backoff</tspan></text>
+<text x="1439" y="2668.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Tail drop hits many flows at once, so all of them halve </tspan></text>
+<text x="1439" y="2683.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">together and the link idles. RED or other AQM </tspan></text>
+<text x="1439" y="2698.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">spreads the drops (Floyd and Jacobson, 1993)</tspan></text>
+<rect x="1433.5" y="2737.5" width="363" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1439" y="2761.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Slow start overshoot</tspan></text>
+<text x="1439" y="2776.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Doubling can pass the BDP and the buffer within one </tspan></text>
+<text x="1439" y="2791.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">RTT, so many segments drop at once</tspan></text>
+<rect x="1853.5" y="2737.5" width="345" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1859" y="2761.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Several drops in one window</tspan></text>
+<text x="1859" y="2776.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">NewReno, SACK or RACK repair them; plain Reno </tspan></text>
+<text x="1859" y="2791.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">often falls back to a timeout</tspan></text>
+<rect x="1433.5" y="2830.5" width="363" height="83" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1439" y="2854.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Bursty senders</tspan></text>
+<text x="1439" y="2869.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Sending a whole window at once, instead of </tspan></text>
+<text x="1439" y="2884.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">spreading it over the RTT, can overflow a shallow </tspan></text>
+<text x="1439" y="2899.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">buffer in one burst</tspan></text>
+<rect x="1033.5" y="3046.5" width="343" height="71" fill="#c7d2fe" stroke="#6d748c" stroke-width="1"/>
+<text x="1039" y="3072.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Wrong signal</tspan></text>
+<text x="1039" y="3088.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Loss that is not congestion, or congestion that is </tspan></text>
+<text x="1039" y="3103.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">not loss</tspan></text>
+<rect x="1433.5" y="2942.5" width="364" height="83" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1439" y="2966.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Wireless loss read as congestion</tspan></text>
+<text x="1439" y="2981.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Radio losses are not queue overflow. A loss-based </tspan></text>
+<text x="1439" y="2996.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">sender halves for nothing, so throughput drops well </tspan></text>
+<text x="1439" y="3011.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">below the link rate on lossy Wi-Fi or cellular</tspan></text>
+<rect x="1433.5" y="3040.5" width="364" height="83" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1439" y="3064.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Reordering read as loss</tspan></text>
+<text x="1439" y="3079.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Out-of-order packets make three dup ACKs, so the </tspan></text>
+<text x="1439" y="3094.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">sender retransmits what already arrived. RACK and </tspan></text>
+<text x="1439" y="3109.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">DSACK (RFC 2883) reduce this</tspan></text>
+<rect x="1433.5" y="3138.5" width="364" height="83" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1439" y="3162.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Policing looks like congestion</tspan></text>
+<text x="1439" y="3177.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">A policer drops traffic above a fixed rate and has no </tspan></text>
+<text x="1439" y="3192.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">queue. TCP reads the drops as congestion and settles </tspan></text>
+<text x="1439" y="3207.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">near the policer's rate</tspan></text>
+<rect x="1033.5" y="3312.5" width="343" height="56" fill="#c7d2fe" stroke="#6d748c" stroke-width="1"/>
+<text x="1039" y="3338.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Sharing and workload</tspan></text>
+<text x="1039" y="3354.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Who gets the link, and how much data there is</tspan></text>
+<rect x="1433.5" y="3250.5" width="353" height="83" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1439" y="3274.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Parallel connections</tspan></text>
+<text x="1439" y="3289.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Fairness is per flow, so eight connections take about </tspan></text>
+<text x="1439" y="3304.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">eight shares of a shared bottleneck, if their RTTs </tspan></text>
+<text x="1439" y="3319.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">match</tspan></text>
+<rect x="1433.5" y="3348.5" width="353" height="83" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1439" y="3372.147" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Short transfers stay in slow start</tspan></text>
+<text x="1439" y="3387.516" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">A 100 KB object is about 70 segments. From IW10 it </tspan></text>
+<text x="1439" y="3402.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">takes 3 round trips, so latency, not bandwidth, sets </tspan></text>
+<text x="1439" y="3417.782" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">its time</tspan></text>
+<rect x="532.5" y="3938.5" width="408" height="66" fill="#65a30d" stroke="#385a07" stroke-width="1"/>
+<text x="570.361" y="3970.968" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Watch it on a real machine</tspan></text>
+<text x="550.515" y="3989.151" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Measure a live connection before trusting any theory</tspan></text>
+<rect x="1036.5" y="3570.5" width="340" height="86" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1042" y="3596.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">ss -ti</tspan></text>
+<text x="1042" y="3612.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Lists each TCP socket with cwnd, ssthresh, rtt and </tspan></text>
+<text x="1042" y="3627.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">the algorithm name. cwnd is in segments, not </tspan></text>
+<text x="1042" y="3642.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">bytes</tspan></text>
+<rect x="1434.5" y="3496.5" width="347" height="68" fill="#ecfccb" stroke="#828b70" stroke-width="1"/>
+<text x="1440" y="3520.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Read it over time</tspan></text>
+<text x="1440" y="3535.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">cwnd up by about 1 per RTT means congestion </tspan></text>
+<text x="1440" y="3550.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">avoidance; doubling each RTT means slow start</tspan></text>
+<rect x="1434.5" y="3579.5" width="347" height="68" fill="#ecfccb" stroke="#828b70" stroke-width="1"/>
+<text x="1440" y="3603.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="14" font-weight="bold">Fields to watch</tspan></text>
+<text x="1440" y="3618.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">unacked and retrans show what is in flight and </tspan></text>
+<text x="1440" y="3633.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">what was resent</tspan></text>
+<rect x="1434.5" y="3662.5" width="347" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1440" y="3686.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Sawtooth test</tspan></text>
+<text x="1440" y="3701.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Sample ss -ti every second for a minute. </tspan></text>
+<text x="1440" y="3716.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Loss-based flows show teeth, BBR a steadier rate</tspan></text>
+<rect x="1036.5" y="3759.5" width="340" height="71" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1042" y="3785.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Current default</tspan></text>
+<text x="1042" y="3801.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">cat /proc/sys/net/ipv4/tcp_congestion_control </tspan></text>
+<text x="1042" y="3816.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">shows the algorithm used by new sockets</tspan></text>
+<rect x="1036.5" y="3859.5" width="340" height="71" fill="#d9f99d" stroke="#778956" stroke-width="1"/>
+<text x="1042" y="3885.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Available algorithms</tspan></text>
+<text x="1042" y="3901.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">sysctl net.ipv4.tcp_available_congestion_control </tspan></text>
+<text x="1042" y="3916.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">lists the modules this kernel can use</tspan></text>
+<rect x="1036.5" y="3959.5" width="340" height="71" fill="#d9f99d" stroke="#778956" stroke-width="1"/>
+<text x="1042" y="3985.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Change the default</tspan></text>
+<text x="1042" y="4001.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">sysctl -w net.ipv4.tcp_congestion_control=bbr. </tspan></text>
+<text x="1042" y="4016.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Only sockets opened afterwards use it</tspan></text>
+<rect x="1036.5" y="4059.5" width="340" height="71" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1042" y="4085.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">iperf3 with a chosen algorithm</tspan></text>
+<text x="1042" y="4101.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">iperf3 -c HOST -C bbr runs a test with that </tspan></text>
+<text x="1042" y="4116.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">algorithm on the sender</tspan></text>
+<rect x="1036.5" y="4159.5" width="340" height="86" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1042" y="4185.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Compare two algorithms</tspan></text>
+<text x="1042" y="4201.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Run iperf3 with -C cubic, then -C bbr, on the same </tspan></text>
+<text x="1042" y="4216.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">path. Compare throughput and the rtt column in </tspan></text>
+<text x="1042" y="4231.446" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">ss -ti</tspan></text>
+<rect x="1036.5" y="4274.5" width="340" height="71" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1042" y="4300.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="16" font-weight="bold">Wireshark time-sequence graph</tspan></text>
+<text x="1042" y="4316.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Statistics, TCP Stream Graphs, Time-Sequence </tspan></text>
+<text x="1042" y="4331.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">(Stevens). The slope of the sent data is the rate</tspan></text>
+<rect x="1036.5" y="4374.5" width="340" height="71" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1042" y="4400.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Induce loss on a test link</tspan></text>
+<text x="1042" y="4416.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">tc qdisc add dev DEV root netem loss 1% on a </tspan></text>
+<text x="1042" y="4431.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">test host only. It hits all traffic on that device</tspan></text>
+<rect x="-271.5" y="4536.5" width="149" height="31" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="-224.358" y="4556.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">key idea</tspan></text>
+<rect x="-109.5" y="4536.5" width="149" height="31" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="-53.364" y="4556.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">pitfall</tspan></text>
+<rect x="52.5" y="4536.5" width="149" height="31" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="80.63" y="4556.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">open question</tspan></text>
+<rect x="214.5" y="4536.5" width="149" height="31" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="261.023" y="4556.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">example</tspan></text>
+<path d="M273 0 C402.5 0 402.5 -4165 532 -4165" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M273 0 C402.5 0 402.5 -3267.5 532 -3267.5" fill="none" stroke="#059669" stroke-width="4"/>
+<path d="M273 0 C402.5 0 402.5 -2280.5 532 -2280.5" fill="none" stroke="#ea580c" stroke-width="4"/>
+<path d="M273 0 C402.5 0 402.5 -1178.5 532 -1178.5" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<path d="M273 0 C402.5 0 402.5 -52.5 532 -52.5" fill="none" stroke="#0d9488" stroke-width="4"/>
+<path d="M273 0 C402.5 0 402.5 1432.5 532 1432.5" fill="none" stroke="#e11d48" stroke-width="4"/>
+<path d="M273 0 C402.5 0 402.5 2976.5 532 2976.5" fill="none" stroke="#4f46e5" stroke-width="4"/>
+<path d="M273 0 C402.5 0 402.5 3971.5 532 3971.5" fill="none" stroke="#65a30d" stroke-width="4"/>
+<path d="M941 -4165 C969.5 -4165 969.5 -4402.5 998 -4402.5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M941 -4165 C969.5 -4165 969.5 -4287.5 998 -4287.5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M941 -4165 C969.5 -4165 969.5 -4172.5 998 -4172.5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M941 -4165 C969.5 -4165 969.5 -4057.5 998 -4057.5" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M941 -4165 C969.5 -4165 969.5 -3935 998 -3935" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -3784 1052 -3784" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -3676.5 1052 -3676.5" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -3569 1052 -3569" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -3461.5 1052 -3461.5" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -3346.5 1052 -3346.5" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -3240.5 1052 -3240.5" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -3142 1052 -3142" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M941 -3267.5 C996.5 -3267.5 996.5 -2896 1052 -2896" fill="none" stroke="#059669" stroke-width="2.5"/>
+<path d="M1392 -3240.5 C1420 -3240.5 1420 -3240.5 1448 -3240.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M1392 -3142 C1420 -3142 1420 -3141.5 1448 -3141.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M1392 -2896 C1420 -2896 1420 -3043.5 1448 -3043.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M1392 -2896 C1420 -2896 1420 -2953 1448 -2953" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M1392 -2896 C1420 -2896 1420 -2855 1448 -2855" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M1392 -2896 C1420 -2896 1420 -2757 1448 -2757" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M941 -2280.5 C978.5 -2280.5 978.5 -2615 1016 -2615" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M941 -2280.5 C978.5 -2280.5 978.5 -2468 1016 -2468" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M941 -2280.5 C978.5 -2280.5 978.5 -2280 1016 -2280" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M941 -2280.5 C978.5 -2280.5 978.5 -2100 1016 -2100" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M941 -2280.5 C978.5 -2280.5 978.5 -1952.5 1016 -1952.5" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<path d="M1356 -2468 C1384 -2468 1384 -2516.5 1412 -2516.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1356 -2468 C1384 -2468 1384 -2426 1412 -2426" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1356 -2280 C1384 -2280 1384 -2321.5 1412 -2321.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1356 -2280 C1384 -2280 1384 -2238.5 1412 -2238.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1356 -2100 C1384 -2100 1384 -2141.5 1412 -2141.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1356 -2100 C1384 -2100 1384 -2058.5 1412 -2058.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M941 -1178.5 C1008 -1178.5 1008 -1478 1075 -1478" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M941 -1178.5 C1008 -1178.5 1008 -797.5 1075 -797.5" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M1395 -1478 C1431.5 -1478 1431.5 -1762 1468 -1762" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -1478 C1431.5 -1478 1431.5 -1529.5 1468 -1529.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -1478 C1431.5 -1478 1431.5 -1345.5 1468 -1345.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -1478 C1431.5 -1478 1431.5 -1252.5 1468 -1252.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -1478 C1431.5 -1478 1431.5 -1152 1468 -1152" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1832 -1762 C1860 -1762 1860 -1810.5 1888 -1810.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1832 -1762 C1860 -1762 1860 -1720 1888 -1720" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1832 -1529.5 C1860 -1529.5 1860 -1619.5 1888 -1619.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1832 -1529.5 C1860 -1529.5 1860 -1529 1888 -1529" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1832 -1529.5 C1860 -1529.5 1860 -1438.5 1888 -1438.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -797.5 C1423.5 -797.5 1423.5 -1047.5 1452 -1047.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -797.5 C1423.5 -797.5 1423.5 -905.5 1452 -905.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -797.5 C1423.5 -797.5 1423.5 -756 1452 -756" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -797.5 C1423.5 -797.5 1423.5 -655.5 1452 -655.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1395 -797.5 C1423.5 -797.5 1423.5 -555 1452 -555" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1818 -905.5 C1846 -905.5 1846 -954.5 1874 -954.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1818 -905.5 C1846 -905.5 1846 -864 1874 -864" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1818 -655.5 C1846 -655.5 1846 -655.5 1874 -655.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M941 -52.5 C981 -52.5 981 -275 1021 -275" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M941 -52.5 C981 -52.5 981 -37 1021 -37" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M941 -52.5 C981 -52.5 981 70.5 1021 70.5" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M941 -52.5 C981 -52.5 981 185.5 1021 185.5" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M941 -52.5 C981 -52.5 981 300.5 1021 300.5" fill="none" stroke="#0d9488" stroke-width="2.5"/>
+<path d="M1365 -275 C1393 -275 1393 -414.5 1421 -414.5" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M1365 -275 C1393 -275 1393 -331.5 1421 -331.5" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M1365 -275 C1393 -275 1393 -241 1421 -241" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M1365 -275 C1393 -275 1393 -143 1421 -143" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M1365 300.5 C1393 300.5 1393 300.5 1421 300.5" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M941 1432.5 C1043.5 1432.5 1043.5 574 1146 574" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M941 1432.5 C1043.5 1432.5 1043.5 1016 1146 1016" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M941 1432.5 C1043.5 1432.5 1043.5 1327 1146 1327" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M941 1432.5 C1043.5 1432.5 1043.5 1799.5 1146 1799.5" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M941 1432.5 C1043.5 1432.5 1043.5 2347 1146 2347" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+<path d="M1492 574 C1520 574 1520 442.5 1548 442.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 574 C1520 574 1520 525.5 1548 525.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 574 C1520 574 1520 616 1548 616" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 574 C1520 574 1520 706.5 1548 706.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1016 C1520 1016 1520 803.5 1548 803.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1016 C1520 1016 1520 1062.5 1548 1062.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1911 1062.5 C1939 1062.5 1939 896.5 1967 896.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1911 1062.5 C1939 1062.5 1939 979.5 1967 979.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1911 1062.5 C1939 1062.5 1939 1062.5 1967 1062.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1911 1062.5 C1939 1062.5 1939 1145.5 1967 1145.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1911 1062.5 C1939 1062.5 1939 1228.5 1967 1228.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1327 C1520 1327 1520 1326.5 1548 1326.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 1466.5 1574 1466.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 1601.5 1574 1601.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 1694.5 1574 1694.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 1795 1574 1795" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 1903 1574 1903" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 2003.5 1574 2003.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 2096.5 1574 2096.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 1799.5 C1533 1799.5 1533 2182 1574 2182" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1938 1466.5 C1966 1466.5 1966 1425.5 1994 1425.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1938 1466.5 C1966 1466.5 1966 1508.5 1994 1508.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 2347 C1520 2347 1520 2271.5 1548 2271.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 2347 C1520 2347 1520 2354.5 1548 2354.5" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M1492 2347 C1520 2347 1520 2430 1548 2430" fill="none" stroke="#e11d48" stroke-width="1.6"/>
+<path d="M941 2976.5 C987 2976.5 987 2717.5 1033 2717.5" fill="none" stroke="#4f46e5" stroke-width="2.5"/>
+<path d="M941 2976.5 C987 2976.5 987 3082 1033 3082" fill="none" stroke="#4f46e5" stroke-width="2.5"/>
+<path d="M941 2976.5 C987 2976.5 987 3340.5 1033 3340.5" fill="none" stroke="#4f46e5" stroke-width="2.5"/>
+<path d="M1377 2717.5 C1405 2717.5 1405 2563 1433 2563" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 2717.5 C1405 2717.5 1405 2671 1433 2671" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 2717.5 C1405 2717.5 1405 2771.5 1433 2771.5" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 2717.5 C1405 2717.5 1405 2872 1433 2872" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1797 2771.5 C1825 2771.5 1825 2771.5 1853 2771.5" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 3082 C1405 3082 1405 2984 1433 2984" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 3082 C1405 3082 1405 3082 1433 3082" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 3082 C1405 3082 1405 3180 1433 3180" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 3340.5 C1405 3340.5 1405 3292 1433 3292" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M1377 3340.5 C1405 3340.5 1405 3390 1433 3390" fill="none" stroke="#4f46e5" stroke-width="1.6"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 3613.5 1036 3613.5" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 3795 1036 3795" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 3895 1036 3895" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 3995 1036 3995" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 4095 1036 4095" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 4202.5 1036 4202.5" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 4310 1036 4310" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M941 3971.5 C988.5 3971.5 988.5 4410 1036 4410" fill="none" stroke="#65a30d" stroke-width="2.5"/>
+<path d="M1377 3613.5 C1405.5 3613.5 1405.5 3530.5 1434 3530.5" fill="none" stroke="#65a30d" stroke-width="1.6"/>
+<path d="M1377 3613.5 C1405.5 3613.5 1405.5 3613.5 1434 3613.5" fill="none" stroke="#65a30d" stroke-width="1.6"/>
+<path d="M1377 3613.5 C1405.5 3613.5 1405.5 3696.5 1434 3696.5" fill="none" stroke="#65a30d" stroke-width="1.6"/>
+<path d="M1468 -1762 C1328.548 -1762 1491.928 -2087.978 1363.345 -2099.677" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<polygon points="1356,-2100 1366.778,-2104.05 1366.179,-2094.619" fill="#6b7280"/>
+</svg>

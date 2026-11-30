@@ -1,0 +1,62 @@
+fastchart 1
+box id=1 x=614 y=-226 w=546 h=106 fill=#1f2937 color=#ffffff size=16 text="[b][size=34]Which kind of database?[/size][/b]\nSame five questions for each: data shape, queries, consistency, scaling, when to pick it"
+box id=2 x=0 y=0 w=254 h=67 fill=#2563eb color=#ffffff size=14 text="[b][size=22]Relational[/size][/b]\nPostgreSQL, MySQL, SQLite"
+box id=3 x=30 y=77 w=342 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Data shape[/size][/b]\nTables of rows with a fixed schema; relations by foreign key"
+box id=4 x=30 y=159 w=342 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Queries[/size][/b]\nAny question at any time: joins, aggregates, ad hoc SQL"
+box id=5 x=30 y=241 w=342 h=57 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Consistency[/size][/b]\nACID transactions across many rows and tables"
+box id=6 x=30 y=308 w=342 h=72 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Scaling[/size][/b]\nUp first (bigger machine), read replicas next. Sharding is manual and painful"
+box id=7 x=30 y=402 w=342 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nYou do not yet know every query, or money and correctness are involved"
+box id=8 x=60 y=484 w=345 h=69 fill=#facc15 color=#111827 size=13 align=left text="[b][size=14]The safe default[/size][/b]\nOne PostgreSQL server carries most products for years"
+box id=9 x=485 y=0 w=254 h=67 fill=#059669 color=#ffffff size=14 text="[b][size=22]Document[/size][/b]\nMongoDB, Couchbase, Firestore"
+box id=10 x=515 y=77 w=346 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Data shape[/size][/b]\nJSON documents; each may differ. Related data is nested inside"
+box id=11 x=515 y=159 w=346 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Queries[/size][/b]\nFast by id or indexed field inside one collection; joins are weak"
+box id=12 x=515 y=241 w=346 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Consistency[/size][/b]\nAtomic per document; multi-document transactions exist but cost speed"
+box id=13 x=515 y=335 w=346 h=57 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Scaling[/size][/b]\nBuilt-in sharding by a shard key"
+box id=14 x=545 y=402 w=338 h=39 fill=#dc2626 color=#ffffff size=14 align=left text="A bad shard key cannot be changed cheaply"
+box id=15 x=515 y=463 w=346 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nYou read and write whole objects (profiles, carts, CMS pages) and fields vary a lot"
+box id=16 x=963 y=0 w=254 h=67 fill=#ea580c color=#ffffff size=14 text="[b][size=22]Key-value[/size][/b]\nRedis, DynamoDB, etcd"
+box id=17 x=993 y=77 w=331 h=57 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Data shape[/size][/b]\nAn opaque value behind one key"
+box id=18 x=993 y=144 w=331 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Queries[/size][/b]\nget / put / delete by key. Nothing else, so no surprises"
+box id=19 x=993 y=226 w=331 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Consistency[/size][/b]\nPer key; ranges from strong (etcd) to eventual (Dynamo-style)"
+box id=20 x=993 y=308 w=331 h=57 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Scaling[/size][/b]\nEasiest of all: hash the key to choose the node"
+box id=21 x=993 y=387 w=331 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nCaches, sessions, counters, feature flags, rate limits"
+box id=22 x=1023 y=469 w=261 h=54 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Redis in front of PostgreSQL[/size][/b]\ncache the 5 slowest queries for 60 s"
+box id=23 x=1404 y=0 w=254 h=67 fill=#7c3aed color=#ffffff size=14 text="[b][size=22]Wide-column[/size][/b]\nCassandra, ScyllaDB, HBase"
+box id=24 x=1434 y=77 w=340 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Data shape[/size][/b]\nRows found by partition key, sorted inside the partition by clustering key"
+box id=25 x=1434 y=159 w=340 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Queries[/size][/b]\nOnly the ones the table was designed for: one table per query"
+box id=26 x=1434 y=241 w=340 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Consistency[/size][/b]\nTunable per request (ONE, QUORUM, ALL); usually eventual"
+box id=27 x=1434 y=323 w=340 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Scaling[/size][/b]\nLinear: add nodes and write throughput grows. No single leader"
+box id=28 x=1434 y=417 w=340 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nHuge write volume with known access patterns: events, time series, messaging"
+box id=29 x=1464 y=499 w=281 h=39 fill=#ffffff color=#7c3aed size=14 align=left text="Is it still worth it under 1 TB of data?"
+arrow from=1 fa=0.5,1 to=2 ta=0.5,0 color=#2563eb width=3 heads=none
+arrow from=1 fa=0.5,1 to=9 ta=0.5,0 color=#059669 width=3 heads=none
+arrow from=1 fa=0.5,1 to=16 ta=0.5,0 color=#ea580c width=3 heads=none
+arrow from=1 fa=0.5,1 to=23 ta=0.5,0 color=#7c3aed width=3 heads=none
+arrow from=2 fa=0.0591,1 to=3 ta=0,0.5 c0=15,113 c1=15,113 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0591,1 to=4 ta=0,0.5 c0=15,195 c1=15,195 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0591,1 to=5 ta=0,0.5 c0=15,270 c1=15,270 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0591,1 to=6 ta=0,0.5 c0=15,344 c1=15,344 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0591,1 to=7 ta=0,0.5 c0=15,438 c1=15,438 color=#2563eb width=1.6 heads=none
+arrow from=7 fa=0.0439,1 to=8 ta=0,0.5 c0=45,518 c1=45,518 color=#2563eb width=1.6 heads=none
+arrow from=9 fa=0.0591,1 to=10 ta=0,0.5 c0=500,113 c1=500,113 color=#059669 width=1.6 heads=none
+arrow from=9 fa=0.0591,1 to=11 ta=0,0.5 c0=500,195 c1=500,195 color=#059669 width=1.6 heads=none
+arrow from=9 fa=0.0591,1 to=12 ta=0,0.5 c0=500,277 c1=500,277 color=#059669 width=1.6 heads=none
+arrow from=9 fa=0.0591,1 to=13 ta=0,0.5 c0=500,364 c1=500,364 color=#059669 width=1.6 heads=none
+arrow from=9 fa=0.0591,1 to=15 ta=0,0.5 c0=500,499 c1=500,499 color=#059669 width=1.6 heads=none
+arrow from=13 fa=0.0434,1 to=14 ta=0,0.5 c0=530,422 c1=530,422 color=#059669 width=1.6 heads=none
+arrow from=16 fa=0.0591,1 to=17 ta=0,0.5 c0=978,106 c1=978,106 color=#ea580c width=1.6 heads=none
+arrow from=16 fa=0.0591,1 to=18 ta=0,0.5 c0=978,180 c1=978,180 color=#ea580c width=1.6 heads=none
+arrow from=16 fa=0.0591,1 to=19 ta=0,0.5 c0=978,262 c1=978,262 color=#ea580c width=1.6 heads=none
+arrow from=16 fa=0.0591,1 to=20 ta=0,0.5 c0=978,336 c1=978,336 color=#ea580c width=1.6 heads=none
+arrow from=16 fa=0.0591,1 to=21 ta=0,0.5 c0=978,423 c1=978,423 color=#ea580c width=1.6 heads=none
+arrow from=21 fa=0.0453,1 to=22 ta=0,0.5 c0=1008,496 c1=1008,496 color=#ea580c width=1.6 heads=none
+arrow from=23 fa=0.0591,1 to=24 ta=0,0.5 c0=1419,113 c1=1419,113 color=#7c3aed width=1.6 heads=none
+arrow from=23 fa=0.0591,1 to=25 ta=0,0.5 c0=1419,195 c1=1419,195 color=#7c3aed width=1.6 heads=none
+arrow from=23 fa=0.0591,1 to=26 ta=0,0.5 c0=1419,277 c1=1419,277 color=#7c3aed width=1.6 heads=none
+arrow from=23 fa=0.0591,1 to=27 ta=0,0.5 c0=1419,359 c1=1419,359 color=#7c3aed width=1.6 heads=none
+arrow from=23 fa=0.0591,1 to=28 ta=0,0.5 c0=1419,453 c1=1419,453 color=#7c3aed width=1.6 heads=none
+arrow from=28 fa=0.0441,1 to=29 ta=0,0.5 c0=1449,518 c1=1449,518 color=#7c3aed width=1.6 heads=none
+box x=0 y=643 w=150 h=32 fill=#facc15 color=#111827 size=13 text="key idea"
+box x=162 y=643 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=324 y=643 w=150 h=32 fill=#ffffff color=#7c3aed size=13 text="open question"
+box x=486 y=643 w=150 h=32 fill=#f3f4f6 color=#4b5563 size=13 text="example"

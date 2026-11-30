@@ -1,0 +1,914 @@
+fastchart 1
+# built by kit/fc.py from vijayanagara-graph.html. Edit the HTML and rebuild: hand edits here are lost.
+box id=1 x=0 y=0 w=5830 h=9891.02 fill=#fafaf7 bw=0 lock=1
+box id=2 x=90 y=79.5 w=5650 h=153 fill=#00000000 color=#1c1917 size=150 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.02 text="Vijayanagara: how we know, and what it means"
+box id=3 x=90 y=247 w=4300 h=100 fill=#00000000 color=#57534e size=40 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="NCERT Class 12 History, theme 7, \"An Imperial Capital\". The chapter is one long chain of reasoning: someone reports or a ruin survives, historians read it, and a picture of how the empire worked appears. Read\nevery row left to right and you have the answer the examiner wants."
+box id=4 x=90 y=381 w=1393 h=98.19 fill=#ede9fe radius=16 bw=0 group=1
+box id=5 x=110 y=433.4 w=1353 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=1 text="The 4-mark source question is set from these. Know who is speaking."
+box id=6 x=110 y=395 w=1353 h=39 fill=#00000000 color=#6d28d9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=1 text="Purple = an NCERT Source box, as in the book"
+box id=7 x=1509 y=381 w=1393 h=98.19 fill=#dbeafe radius=16 bw=0 group=2
+box id=8 x=1529 y=433.4 w=1353 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=2 text="Side boxes and definitions: favourite 1-mark facts."
+box id=9 x=1529 y=395 w=1353 h=39 fill=#00000000 color=#1d4ed8 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=2 text="Blue = another NCERT box, as in the book"
+box id=10 x=2928 y=381 w=1393 h=98.19 fill=#ccfbf1 radius=16 bw=0 group=3
+box id=11 x=2948 y=433.4 w=1353 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=3 text="Picture questions: the Fig. numbers, pages and captions to look up in the book."
+box id=12 x=2948 y=395 w=1353 h=39 fill=#00000000 color=#0f766e size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=3 text="Teal = NCERT figures"
+box id=13 x=4347 y=381 w=1393 h=98.19 fill=#fef3c7 radius=16 bw=0 group=4
+box id=14 x=4367 y=433.4 w=1353 h=31.2 fill=#00000000 color=#1c1917 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=4 text="The sentence that earns the mark after you state the fact."
+box id=15 x=4367 y=395 w=1353 h=39 fill=#00000000 color=#92400e size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=4 text="Yellow = what historians infer"
+box id=16 x=90 y=548.29 w=5650 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]THE DATES, TO SCALE[/b][/color][/size] · above the bar: Vijayanagara · below the bar: its neighbours (NCERT Timeline 1) · bar: the four dynasties"
+box id=17 x=2017.19 y=829.98 w=1961.8 h=70 fill=#57534e radius=10 bw=0 group=5
+box id=18 x=2031.19 y=848.35 w=1933.79 h=32.64 fill=#00000000 color=#ffffff size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=5 text="Sangama"
+box id=19 x=3984 y=829.98 w=232.59 h=70 fill=#78716c radius=10 bw=0 group=6
+box id=20 x=3998 y=848.35 w=204.59 h=32.64 fill=#00000000 color=#ffffff size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=6 text="Saluva"
+box id=21 x=4221.59 y=829.98 w=509.8 h=70 fill=#b45309 radius=10 bw=0 group=7
+box id=22 x=4235.59 y=848.35 w=481.8 h=32.64 fill=#00000000 color=#ffffff size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=7 text="Tuluva"
+box id=23 x=4736.39 y=829.98 w=892.59 h=70 fill=#57534e radius=10 bw=0 group=8
+box id=24 x=4750.39 y=848.35 w=864.59 h=32.64 fill=#00000000 color=#ffffff size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=8 text="Aravidu → to the end of the 17th century"
+box id=25 x=177 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1200"
+box id=26 x=837 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1250"
+box id=27 x=1497 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1300"
+box id=28 x=2157 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1350"
+box id=29 x=2817 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1400"
+box id=30 x=3477 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1450"
+box id=31 x=4137 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1500"
+box id=32 x=4797 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1550"
+box id=33 x=5457 y=905.38 w=90 h=27.2 fill=#00000000 color=#57534e size=20 valign=top bw=0 pad=0 wrap=0 lh=1.36 text="1600"
+box id=34 x=2017.19 y=719.98 w=3 h=110 fill=#1c1917 bw=0
+box id=35 x=2017.19 y=719.98 w=290 h=108.14 fill=#ffffff radius=10 bw=2 border=#1c1917 group=9
+box id=36 x=2030.19 y=753.75 w=264 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=9 text="Harihara and Bukka found the\nempire (NCERT marks the year\n\"1336?\")"
+box id=37 x=2030.19 y=727.78 w=264 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=9 text="1336"
+box id=38 x=3984 y=719.98 w=3 h=110 fill=#1c1917 bw=0
+box id=39 x=3984 y=719.98 w=290 h=108.14 fill=#ffffff radius=10 bw=2 border=#1c1917 group=10
+box id=40 x=3997 y=753.75 w=264 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=10 text="Sangama control ends;\nSaluvas, military commanders,\nrule till 1503, then the Tuluvas"
+box id=41 x=3997 y=727.78 w=264 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=10 text="1485"
+box id=42 x=4155.59 y=599.98 w=3 h=230 fill=#1c1917 bw=0
+box id=43 x=4155.59 y=599.98 w=290 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=11
+box id=44 x=4168.59 y=633.75 w=264 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=11 text="Portuguese arrive on the west\ncoast"
+box id=45 x=4168.59 y=607.78 w=264 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=11 text="1498"
+box id=46 x=4300.8 y=719.98 w=3 h=110 fill=#1c1917 bw=0
+box id=47 x=4300.8 y=719.98 w=290 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=12
+box id=48 x=4313.8 y=753.75 w=264 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=12 text="Krishnadeva Raya (Tuluva)\nrules to 1529"
+box id=49 x=4313.8 y=727.78 w=264 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=12 text="1509"
+box id=50 x=4446 y=599.98 w=3 h=230 fill=#1c1917 bw=0
+box id=51 x=4446 y=599.98 w=290 h=108.14 fill=#ffffff radius=10 bw=2 border=#1c1917 group=13
+box id=52 x=4459 y=633.75 w=264 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=13 text="1512 Raichur doab · 1514\nOrissa subdued · 1520 Bijapur\ndefeated"
+box id=53 x=4459 y=607.78 w=264 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=13 text="1520"
+box id=54 x=4736.39 y=719.98 w=3 h=110 fill=#1c1917 bw=0
+box id=55 x=4736.39 y=719.98 w=290 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=14
+box id=56 x=4749.39 y=753.75 w=264 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=14 text="By now control has passed to\nthe Aravidu lineage"
+box id=57 x=4749.39 y=727.78 w=264 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=14 text="1542"
+box id=58 x=5040 y=599.98 w=3 h=230 fill=#1c1917 bw=0
+box id=59 x=5040 y=599.98 w=290 h=86.89 fill=#ffffff radius=10 bw=2 border=#1c1917 group=15
+box id=60 x=5053 y=633.75 w=264 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=15 text="Rakshasi-Tangadi (Talikota):\nthe city is sacked"
+box id=61 x=5053 y=607.78 w=264 h=26.4 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=15 text="1565"
+box id=62 x=301.19 y=899.98 w=3 h=50 fill=#334155 bw=0
+box id=63 x=301.19 y=949.98 w=290 h=61.64 fill=#e2e8f0 radius=10 bw=0 group=16
+box id=64 x=312.19 y=981.75 w=268 h=21.25 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=16 text="Delhi Sultanate established"
+box id=65 x=312.19 y=955.78 w=268 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=16 text="1206"
+box id=66 x=2162.39 y=899.98 w=3 h=50 fill=#334155 bw=0
+box id=67 x=2162.39 y=949.98 w=290 h=104.14 fill=#e2e8f0 radius=10 bw=0 group=17
+box id=68 x=2173.39 y=981.75 w=268 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=17 text="Bahmani kingdom established.\nSame century: Sultanates in\nJaunpur, Kashmir and Madura"
+box id=69 x=2173.39 y=955.78 w=268 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=17 text="1347"
+box id=70 x=3324 y=899.98 w=3 h=50 fill=#334155 bw=0
+box id=71 x=3324 y=949.98 w=290 h=125.39 fill=#e2e8f0 radius=10 bw=0 group=18
+box id=72 x=3335 y=981.75 w=268 h=85 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=18 text="Gajapati kingdom of Orissa\nestablished. Same century:\nSultanates of Gujarat and\nMalwa"
+box id=73 x=3335 y=955.78 w=268 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=18 text="1435"
+box id=74 x=4050 y=899.98 w=3 h=140 fill=#334155 bw=0
+box id=75 x=4050 y=1039.98 w=290 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=19
+box id=76 x=4061 y=1071.76 w=268 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=19 text="Sultanates of Ahmadnagar,\nBijapur and Berar emerge"
+box id=77 x=4061 y=1045.78 w=268 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=19 text="1490"
+box id=78 x=4314 y=899.98 w=3 h=50 fill=#334155 bw=0
+box id=79 x=4314 y=949.98 w=290 h=61.64 fill=#e2e8f0 radius=10 bw=0 group=20
+box id=80 x=4325 y=981.75 w=268 h=21.25 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=20 text="Portuguese conquer Goa"
+box id=81 x=4325 y=955.78 w=268 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=20 text="1510"
+box id=82 x=4419.59 y=899.98 w=3 h=140 fill=#334155 bw=0
+box id=83 x=4419.59 y=1039.98 w=290 h=104.14 fill=#e2e8f0 radius=10 bw=0 group=21
+box id=84 x=4430.59 y=1071.76 w=268 h=63.75 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=21 text="Bahmani kingdom collapses;\nSultanate of Golconda\nemerges"
+box id=85 x=4430.59 y=1045.78 w=268 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=21 text="1518"
+box id=86 x=4525.19 y=899.98 w=3 h=256 fill=#334155 bw=0
+box id=87 x=4525.19 y=1155.98 w=290 h=82.89 fill=#e2e8f0 radius=10 bw=0 group=22
+box id=88 x=4536.19 y=1187.76 w=268 h=42.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=22 text="Babur establishes the Mughal\nempire"
+box id=89 x=4536.19 y=1161.78 w=268 h=26.4 fill=#00000000 color=#334155 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=22 text="1526"
+box id=90 x=90 y=1319.08 w=5650 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]HOW THE RUINS BECAME A SOURCE[/b][/color][/size] · NCERT Timeline 2 and section 6 · each step added a kind of evidence used in the rows below"
+box id=91 x=90 y=1382.78 w=769.42 h=102.5 fill=#ffffff radius=14 bw=2 border=#334155 group=23
+box id=92 x=106 y=1426.9 w=737.42 h=43.52 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.28 group=23 text="Sacked, then deserted, the city falls into ruin. People of the Krishna-Tungabhadra\ndoab remember it as Hampi, from the mother goddess Pampadevi."
+box id=93 x=106 y=1394.78 w=737.42 h=33 fill=#00000000 color=#334155 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=23 text="1565 to 1700s"
+box id=94 x=903.42 y=1382.78 w=769.44 h=102.5 fill=#ffffff radius=14 bw=2 border=#334155 group=24
+box id=95 x=919.42 y=1426.9 w=737.44 h=43.52 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.28 group=24 text="Colonel Colin Mackenzie, East India Company engineer, makes the first survey map.\nHis informants: priests of the Virupaksha temple and the Pampadevi shrine."
+box id=96 x=919.42 y=1394.78 w=737.44 h=33 fill=#00000000 color=#334155 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=24 text="1800"
+box id=97 x=1716.86 y=1382.78 w=769.42 h=102.5 fill=#ffffff radius=14 bw=2 border=#334155 group=25
+box id=98 x=1732.86 y=1426.9 w=737.42 h=21.76 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.28 group=25 text="Epigraphists begin collecting several dozen inscriptions from the temples of Hampi."
+box id=99 x=1732.86 y=1394.78 w=737.42 h=33 fill=#00000000 color=#334155 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=25 text="1836"
+box id=100 x=2530.28 y=1382.78 w=769.44 h=102.5 fill=#ffffff radius=14 bw=2 border=#334155 group=26
+box id=101 x=2546.28 y=1426.9 w=737.44 h=21.76 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.28 group=26 text="Alexander Greenlaw takes the first detailed photographs of the remains."
+box id=102 x=2546.28 y=1394.78 w=737.44 h=33 fill=#00000000 color=#334155 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=26 text="1856"
+box id=103 x=3343.72 y=1382.78 w=769.42 h=102.5 fill=#ffffff radius=14 bw=2 border=#334155 group=27
+box id=104 x=3359.72 y=1426.9 w=737.42 h=21.76 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.28 group=27 text="J.F. Fleet begins documenting the inscriptions on the temple walls."
+box id=105 x=3359.72 y=1394.78 w=737.42 h=33 fill=#00000000 color=#334155 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=27 text="1876"
+box id=106 x=4157.14 y=1382.78 w=769.44 h=102.5 fill=#ffffff radius=14 bw=2 border=#334155 group=28
+box id=107 x=4173.14 y=1426.9 w=737.44 h=43.52 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.28 group=28 text="Conservation begins under John Marshall. Later the ASI and the Karnataka\ndepartment preserve the site."
+box id=108 x=4173.14 y=1394.78 w=737.44 h=33 fill=#00000000 color=#334155 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=28 text="1902"
+box id=109 x=4970.58 y=1382.78 w=769.42 h=102.5 fill=#ffffff radius=14 bw=2 border=#334155 group=29
+box id=110 x=4986.58 y=1426.9 w=737.42 h=43.52 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.28 group=29 text="1976: site of national importance. Early 1980s: a survey lasting nearly twenty years\nmaps it in 25 lettered squares. 1986: UNESCO World Heritage site."
+box id=111 x=4986.58 y=1394.78 w=737.42 h=33 fill=#00000000 color=#334155 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 group=29 text="1976 to 1986"
+box id=112 x=90 y=1567.28 w=1500 h=169.97 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=30
+box id=113 x=110 y=1580.65 w=1460 h=21.25 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=30 text="SOURCE 1 · P. 171"
+box id=114 x=110 y=1603.45 w=1460 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=30 text="Colin Mackenzie"
+box id=115 x=110 y=1638.09 w=1460 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=30 text="Born 1754; engineer, surveyor and cartographer; first Surveyor General of India from 1815 till his death in 1821. He collected local histories and\nsurveyed historic sites \"in order to better understand India's past and make governance of the colony easier\". He wrote that the South\n\"struggled long under the miseries of bad management\" before it \"came under the benign influence of the British government\"."
+box id=116 x=1890 y=1567.28 w=1500 h=169.97 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=31
+box id=117 x=1910 y=1580.65 w=1460 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=31 text="PICTURE · FIG. 7.2"
+box id=118 x=1910 y=1603.45 w=1460 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=31 text="Mackenzie and his assistants"
+box id=119 x=1910 y=1638.09 w=1460 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=31 text="A copy by an unknown artist of an oil painting by the portrait painter Thomas Hickey, c. 1825, in the collection of the Royal Asiatic Society. On\nMackenzie's left his peon Kistnaji holds a telescope; on his right are his Brahmana assistants, a Jaina pandit and, behind him, the Telugu\nBrahmana Cauvellery Ventak Letchmiah. NCERT asks: how has the artist portrayed Mackenzie and his indigenous informers?"
+box id=120 x=3690 y=1567.28 w=1500 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=32
+box id=121 x=3710 y=1580.65 w=1460 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=32 text="SO"
+box id=122 x=3710 y=1603.45 w=1460 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=32 text="The first survey was made in order to rule"
+box id=123 x=3710 y=1638.09 w=1460 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=32 text="Mackenzie believed the Company could gain \"much useful information on many of these institutions, laws and customs whose influence still\nprevails\". Read his account, and the painting, as the view of a colonial official who depended on Indian informants."
+box id=124 x=90 y=1806.35 w=5650 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]READ THE ARROWS[/b][/color][/size] · grey: this source reports that fact · orange: that fact leads historians to this inference · black: the inference explains a step of the political story · thick black: one step of the story causes the next · red dashed: the weak point"
+box id=125 x=90 y=1947.19 w=1080 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="1 · Who tells us"
+box id=126 x=90 y=2022.64 w=1080 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="A traveller's words, an inscription, a ruin, a picture in the book"
+box id=127 x=1420 y=1947.19 w=1200 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="2 · What is there"
+box id=128 x=1420 y=2022.64 w=1200 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="The fact you can state. Codes like W2 are used in the answers at the bottom"
+box id=129 x=2870 y=1947.19 w=1050 h=69.3 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="3 · What it means"
+box id=130 x=2870 y=2022.64 w=1050 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="The historian's inference: why the fact matters"
+box id=131 x=4440 y=1877.9 w=1120 h=138.6 fill=#00000000 color=#1c1917 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.05 text="4 · How the empire worked,\nand fell"
+box id=132 x=4440 y=2022.64 w=1120 h=30 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 text="The political story, top to bottom. The rows feed into it"
+box id=133 x=90 y=2082.64 w=3830 h=810.73 fill=#1c1917 bw=0 lock=1
+box id=134 x=90 y=2088.64 w=3830 h=804.73 fill=#fafaf7 bw=0
+box id=135 x=90 y=2102.64 w=3830 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Water"
+box id=136 x=90 y=2215.74 w=3830 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="How did a capital in one of the driest parts of the peninsula get its water?"
+box id=137 x=90 y=2434.63 w=1080 h=169.97 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=33
+box id=138 x=110 y=2448.01 w=1040 h=21.25 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=33 text="SOURCE 4 · DOMINGO PAES, 16TH CENTURY"
+box id=139 x=110 y=2470.8 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=33 text="How tanks were built"
+box id=140 x=110 y=2505.43 w=1040 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=33 text="\"The king made a tank … at the mouth of two hills so that all the water which comes from either one\nside or the other collects there.\" Water also came by pipes \"from more than three leagues\" (about 15\nkm). \"There must have been fifteen or twenty thousand men, looking like ants.\""
+box id=141 x=90 y=2626.59 w=1080 h=115.59 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=34
+box id=142 x=110 y=2639.97 w=1040 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=34 text="THE RUINS · FIG. 7.5"
+box id=143 x=110 y=2662.76 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=34 text="Canal, tank and aqueduct still stand"
+box id=144 x=110 y=2697.4 w=1040 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=34 text="Fig. 7.5 shows an aqueduct leading into the royal centre."
+box id=145 x=1420 y=2283.44 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=35
+box id=146 x=1440 y=2296.82 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=35 text="W1"
+box id=147 x=1440 y=2319.61 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=35 text="A natural basin in an arid zone"
+box id=148 x=1440 y=2354.24 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=35 text="The Tungabhadra flows north-east. Granite hills form a girdle round the city and streams run down from them to\nthe river. This is one of the most arid zones of the peninsula."
+box id=149 x=1420 y=2448.22 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=36
+box id=150 x=1440 y=2461.59 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=36 text="W2"
+box id=151 x=1440 y=2484.39 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=36 text="Kamalapuram tank"
+box id=152 x=1440 y=2519.03 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=36 text="Embankments across the streams made reservoirs. The most important, built in the early 15th century, watered\nnearby fields and sent water by a channel to the royal centre."
+box id=153 x=1420 y=2613 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=37
+box id=154 x=1440 y=2626.38 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=37 text="W3"
+box id=155 x=1440 y=2649.17 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=37 text="Hiriya canal"
+box id=156 x=1440 y=2683.81 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=37 text="Drew water from a dam across the Tungabhadra and irrigated the valley between the sacred centre and the urban\ncore. Apparently built by the Sangama kings."
+box id=157 x=1420 y=2777.78 w=1200 h=115.59 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=38
+box id=158 x=1440 y=2791.16 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=38 text="W4"
+box id=159 x=1440 y=2813.95 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=38 text="Krishnadeva Raya's tank"
+box id=160 x=1440 y=2848.59 w=1160 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=38 text="To make it \"the said king broke down a hill\". Three carved pillars joined pipes that watered gardens and rice fields."
+box id=161 x=2870 y=2434.63 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=39
+box id=162 x=2890 y=2448.01 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=39 text="SO"
+box id=163 x=2890 y=2470.8 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=39 text="Rain had to be stored and led to the city"
+box id=164 x=2890 y=2505.43 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=39 text="Because this is so dry a zone, \"elaborate arrangements had to be made to store rainwater and\nconduct it to the city\"."
+box id=165 x=2870 y=2599.41 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=40
+box id=166 x=2890 y=2612.78 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=40 text="SO · OUR INFERENCE"
+box id=167 x=2890 y=2635.58 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=40 text="Waterworks measure the king's resources"
+box id=168 x=2890 y=2670.21 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=40 text="Breaking a hill with thousands of workers needs a state that commands labour and wealth on a\nhuge scale."
+box id=169 x=90 y=2949.38 w=3830 h=1013.34 fill=#1c1917 bw=0 lock=1
+box id=170 x=90 y=2955.38 w=3830 h=1007.34 fill=#fafaf7 bw=0
+box id=171 x=90 y=2969.38 w=3830 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Walls and roads"
+box id=172 x=90 y=3082.48 w=3830 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Why did seven lines of walls go round fields and forests, not just houses?"
+box id=173 x=90 y=3347.45 w=1080 h=115.59 fill=#e2e8f0 radius=14 bw=2 border=#334155 group=41
+box id=174 x=110 y=3360.82 w=1040 h=21.25 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=41 text="ABDUR RAZZAQ · AMBASSADOR SENT BY THE RULER OF PERSIA TO CALICUT, 15TH CENTURY"
+box id=175 x=110 y=3383.62 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=41 text="Seven lines of forts"
+box id=176 x=110 y=3418.26 w=1040 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=41 text="\"Between the first, second and the third walls there are cultivated fields, gardens and houses.\""
+box id=177 x=90 y=3485.05 w=1080 h=142.78 fill=#e2e8f0 radius=14 bw=2 border=#334155 group=42
+box id=178 x=110 y=3498.43 w=1040 h=21.25 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=42 text="DOMINGO PAES · PORTUGAL, 16TH CENTURY"
+box id=179 x=110 y=3521.22 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=42 text="A great distance inside the first circuit"
+box id=180 x=110 y=3555.85 w=1040 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=42 text="\"… in which are fields in which they sow rice and have many gardens and much water, in which water\ncomes from two lakes.\""
+box id=181 x=90 y=3649.83 w=1080 h=115.59 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=43
+box id=182 x=110 y=3663.2 w=1040 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=43 text="ARCHAEOLOGISTS · FIG. 7.1, 7.6, 7.8"
+box id=183 x=110 y=3686 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=43 text="The walls, a gateway, a pavement"
+box id=184 x=110 y=3720.63 w=1040 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=43 text="Surveys corroborate both travellers. Roads are traced through gateways and from finds of pavements."
+box id=185 x=1420 y=3150.17 w=1200 h=153.42 fill=#ffffff radius=14 bw=5 border=#1c1917 group=44
+box id=186 x=1443 y=3166.55 w=1154 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=44 text="F1 · THE LINE TO REMEMBER"
+box id=187 x=1443 y=3188.52 w=1154 h=34.8 fill=#00000000 color=#1c1917 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=44 text="Seven lines of fortification"
+box id=188 x=1443 y=3228.62 w=1154 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=44 text="Abdur Razzaq \"mentioned seven lines of forts\". They encircled not only the city but also its agricultural hinterland\nand forests. The outermost wall linked the hills surrounding the city."
+box id=189 x=1420 y=3325.59 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=45
+box id=190 x=1440 y=3338.97 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=45 text="F2"
+box id=191 x=1440 y=3361.76 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=45 text="Fields inside the walls"
+box id=192 x=1440 y=3396.4 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=45 text="Rice fields, gardens and water between the circuits. Archaeologists also found a farmed tract between the sacred\ncentre and the urban core, fed by canals from the Tungabhadra."
+box id=193 x=1420 y=3490.38 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=46
+box id=194 x=1440 y=3503.76 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=46 text="F3"
+box id=195 x=1440 y=3526.55 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=46 text="Built without mortar"
+box id=196 x=1440 y=3561.18 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=46 text="Wedge-shaped stone blocks hold each other in place. The inside of the wall is earth packed with rubble. The\nmasonry tapers slightly; square or rectangular bastions project outwards."
+box id=197 x=1420 y=3655.16 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=47
+box id=198 x=1440 y=3668.53 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=47 text="F4"
+box id=199 x=1440 y=3691.33 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=47 text="Walls within walls"
+box id=200 x=1440 y=3725.96 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=47 text="A second line went round the inner core of the urban complex, a third round the royal centre, and each set of\nmajor buildings there had its own high walls."
+box id=201 x=1420 y=3819.94 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=48
+box id=202 x=1440 y=3833.32 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=48 text="F5"
+box id=203 x=1440 y=3856.11 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=48 text="Gates and roads"
+box id=204 x=1440 y=3890.74 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=48 text="Well-guarded gates linked the city to the major roads. The gateway has an arch, and a dome over the gate. Roads\nwound through the valleys; the most important ran from temple gateways and were lined by bazaars."
+box id=205 x=2870 y=3320.27 w=1050 h=169.97 fill=#fef3c7 radius=14 bw=2 border=#92400e group=49
+box id=206 x=2890 y=3333.64 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=49 text="SO"
+box id=207 x=2890 y=3356.44 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=49 text="A city that could not be starved out"
+box id=208 x=2890 y=3391.07 w=1010 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=49 text="Medieval sieges aimed to starve the defenders and could last months or years. Most rulers built\nlarge granaries. Vijayanagara chose the more expensive and elaborate way: it protected the\nagricultural belt itself."
+box id=209 x=2870 y=3512.23 w=1050 h=115.59 fill=#fef3c7 radius=14 bw=2 border=#92400e group=50
+box id=210 x=2890 y=3525.61 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=50 text="SO · OUR INFERENCE"
+box id=211 x=2890 y=3548.4 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=50 text="Power was layered"
+box id=212 x=2890 y=3583.04 w=1010 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=50 text="Each wall marks a more guarded zone: the farmland, then the town, then the king."
+box id=213 x=2870 y=3649.83 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=51
+box id=214 x=2890 y=3663.2 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=51 text="SO"
+box id=215 x=2890 y=3686 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=51 text="Indo-Islamic features on the gate"
+box id=216 x=2890 y=3720.63 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=51 text="Arch and dome are typical of the architecture introduced by the Turkish Sultans. Art historians call\nthe style Indo-Islamic: it grew through interaction with local building practices."
+box id=217 x=90 y=4018.72 w=3830 h=948.33 fill=#1c1917 bw=0 lock=1
+box id=218 x=90 y=4024.72 w=3830 h=942.33 fill=#fafaf7 bw=0
+box id=219 x=90 y=4038.72 w=3830 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Town and markets"
+box id=220 x=90 y=4151.82 w=3830 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Who lived in the urban core, and what could you buy there?"
+box id=221 x=90 y=4261.13 w=1080 h=169.97 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=52
+box id=222 x=110 y=4274.51 w=1040 h=21.25 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=52 text="SOURCE 3 · DOMINGO PAES"
+box id=223 x=110 y=4297.3 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=52 text="A sprawling city"
+box id=224 x=110 y=4331.93 w=1040 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=52 text="It \"cannot all be seen from any one spot\": it lies between several ranges of hills. What he saw \"seemed\nto me as large as Rome\", with groves of trees, \"many conduits of water\" and lakes; the king had a\npalm-grove by his palace."
+box id=225 x=90 y=4453.09 w=1080 h=169.97 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=53
+box id=226 x=110 y=4466.47 w=1040 h=21.25 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=53 text="SOURCE 5 · DOMINGO PAES · WITH FERNAO NUNIZ"
+box id=227 x=110 y=4489.26 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=53 text="The bazaar"
+box id=228 x=110 y=4523.9 w=1040 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=53 text="\"A broad and beautiful street\": rubies, diamonds, emeralds, pearls, cloths. Every evening a fair: horses,\ncitrons, limes, oranges, grapes, wood. Paes: \"the best-provided city in the world\". Nuniz on \"Bisnaga\":\nfruit \"all very cheap\", and meat of every kind, even \"sparrows, rats and cats and lizards\"."
+box id=229 x=90 y=4645.06 w=1080 h=142.78 fill=#e2e8f0 radius=14 bw=2 border=#334155 group=54
+box id=230 x=110 y=4658.44 w=1040 h=21.25 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=54 text="DUARTE BARBOSA · PORTUGAL, 16TH CENTURY"
+box id=231 x=110 y=4681.23 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=54 text="The houses of the people"
+box id=232 x=110 y=4715.87 w=1040 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=54 text="\"… are thatched, but nonetheless well built and arranged according to occupations, in long streets with\nmany open places.\""
+box id=233 x=90 y=4809.84 w=1080 h=115.59 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=55
+box id=234 x=110 y=4823.22 w=1040 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=55 text="FIELD SURVEYS · FIG. 7.9, 7.10"
+box id=235 x=110 y=4846.01 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=55 text="Porcelain shards and a mosque"
+box id=236 x=110 y=4880.65 w=1040 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=55 text="Fig. 7.9: shards of Chinese porcelain. Fig. 7.10: a mosque in Vijayanagara."
+box id=237 x=1420 y=4219.52 w=1200 h=115.59 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=56
+box id=238 x=1440 y=4232.9 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=56 text="U1"
+box id=239 x=1440 y=4255.69 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=56 text="Gardens and water inside the city"
+box id=240 x=1440 y=4290.32 w=1160 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=56 text="Not a compact town: groves, conduits and lakes lay within it."
+box id=241 x=1420 y=4357.11 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=57
+box id=242 x=1440 y=4370.48 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=57 text="U2"
+box id=243 x=1440 y=4393.28 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=57 text="Luxuries and cheap food side by side"
+box id=244 x=1440 y=4427.92 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=57 text="Precious stones and cloth in the bazaar; rice, wheat, grains, pulses and horse-gram \"cheaply and abundantly\navailable\". Bazaars are located today from pillar bases and platforms."
+box id=245 x=1420 y=4521.89 w=1200 h=115.59 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=58
+box id=246 x=1440 y=4535.27 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=58 text="U3"
+box id=247 x=1440 y=4558.06 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=58 text="Ordinary houses have vanished"
+box id=248 x=1440 y=4592.7 w=1160 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=58 text="There is relatively little archaeological evidence of the houses of ordinary people."
+box id=249 x=1420 y=4659.48 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=59
+box id=250 x=1440 y=4672.85 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=59 text="U4"
+box id=251 x=1440 y=4695.65 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=59 text="Chinese porcelain in the north-east corner"
+box id=252 x=1440 y=4730.29 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=59 text="Found where rich traders may have lived. This was also the Muslim residential quarter; its tombs and mosques\nresemble the mandapas of Hampi's temples."
+box id=253 x=1420 y=4824.27 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=60
+box id=254 x=1440 y=4837.65 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=60 text="U5"
+box id=255 x=1440 y=4860.44 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=60 text="Shrines and wells everywhere"
+box id=256 x=1440 y=4895.07 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=60 text="The whole area was dotted with shrines and small temples. Wells, rainwater tanks and temple tanks served the\ntown dwellers."
+box id=257 x=2870 y=4370.7 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=61
+box id=258 x=2890 y=4384.07 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=61 text="SO"
+box id=259 x=2890 y=4406.87 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=61 text="Trade made the state rich"
+box id=260 x=2890 y=4441.51 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=61 text="Markets dealt in spices, textiles and precious stones. Trade was a status symbol for such cities, and\nthe revenue from it \"contributed significantly to the prosperity of the state\"."
+box id=261 x=2870 y=4535.48 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=62
+box id=262 x=2890 y=4548.85 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=62 text="SO"
+box id=263 x=2890 y=4571.65 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=62 text="A city of many communities"
+box id=264 x=2890 y=4606.29 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=62 text="The shrines point to a variety of cults, perhaps supported by different communities; Muslims had\ntheir own quarter inside the capital."
+box id=265 x=2870 y=4700.27 w=1050 h=115.59 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=63
+box id=266 x=2890 y=4713.65 w=1010 h=21.25 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=63 text="BUT · OUR INFERENCE"
+box id=267 x=2890 y=4736.44 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=63 text="Ordinary people left almost no trace"
+box id=268 x=2890 y=4771.07 w=1010 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=63 text="What we know of them comes from outsiders' words, not from anything they built."
+box id=269 x=90 y=5023.05 w=3830 h=1111.45 fill=#1c1917 bw=0 lock=1
+box id=270 x=90 y=5029.05 w=3830 h=1105.45 fill=#fafaf7 bw=0
+box id=271 x=90 y=5043.05 w=3830 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Royal centre"
+box id=272 x=90 y=5156.15 w=3830 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="What happened in the south-west of the city, and is \"royal\" the right word?"
+box id=273 x=90 y=5429.41 w=1080 h=169.97 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=64
+box id=274 x=110 y=5442.78 w=1040 h=21.25 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=64 text="NCERT BOX · PAES"
+box id=275 x=110 y=5465.58 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=64 text="A House of Victory?"
+box id=276 x=110 y=5500.21 w=1040 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=64 text="His name for the audience hall and the mahanavami dibba together: \"two platforms one above the\nother, beautifully sculpted\". On top the king has \"a room made of cloth\" with a shrine for the idol, and\na dais with \"a throne of state\"."
+box id=277 x=90 y=5621.38 w=1080 h=142.78 fill=#e2e8f0 radius=14 bw=2 border=#334155 group=65
+box id=278 x=110 y=5634.76 w=1040 h=21.25 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=65 text="MACKENZIE'S MAP · BRITISH TRAVELLERS, 19TH CENTURY"
+box id=279 x=110 y=5657.55 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=65 text="Where the names come from"
+box id=280 x=110 y=5692.18 w=1040 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=65 text="British travellers named the \"Lotus Mahal\". A map drawn by Mackenzie suggests it may have been a\ncouncil chamber."
+box id=281 x=90 y=5786.16 w=1080 h=142.78 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=66
+box id=282 x=110 y=5799.53 w=1040 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=66 text="PICTURES · FIG. 7.11 TO 7.18"
+box id=283 x=110 y=5822.33 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=66 text="The buildings you must recognise"
+box id=284 x=110 y=5856.96 w=1040 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=66 text="7.11-7.12 mahanavami dibba and its carvings · 7.13-7.15 Lotus Mahal: elevation, arch, photograph ·\n7.16-7.17 \"elephant stables\": elevation, plan, photograph · 7.18 Hazara Rama sculpture."
+box id=285 x=1420 y=5223.84 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=67
+box id=286 x=1440 y=5237.22 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=67 text="R1"
+box id=287 x=1440 y=5260.01 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=67 text="Over 60 temples, about 30 \"palaces\""
+box id=288 x=1440 y=5294.65 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=67 text="Palaces are large structures with no ritual function. Temples were built entirely of masonry; the superstructure of\nsecular buildings was of perishable materials."
+box id=289 x=1420 y=5388.63 w=1200 h=169.97 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=68
+box id=290 x=1440 y=5402.01 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=68 text="R2"
+box id=291 x=1440 y=5424.8 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=68 text="The \"king's palace\" and the audience hall"
+box id=292 x=1440 y=5459.43 w=1160 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=68 text="The largest enclosure, inside high double walls with a street between them, yet with no definitive evidence that\nthe king lived there. The audience hall is a high platform with slots for wooden pillars set so close that its use is not\nclear."
+box id=293 x=1420 y=5580.59 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=69
+box id=294 x=1440 y=5593.97 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=69 text="R3"
+box id=295 x=1440 y=5616.76 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=69 text="Mahanavami dibba"
+box id=296 x=1440 y=5651.4 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=69 text="A massive platform on one of the highest points of the city: base about 11,000 sq. ft, height 40 ft. It carried a\nwooden structure. Its base is covered with relief carvings."
+box id=297 x=1420 y=5745.38 w=1200 h=224.34 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=70
+box id=298 x=1440 y=5758.76 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=70 text="R4"
+box id=299 x=1440 y=5781.55 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=70 text="The Mahanavami festival, September-October"
+box id=300 x=1440 y=5816.18 w=1160 h=136 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=70 text="The great ninth day of the ten-day autumn festival: Dusehra in northern India, Durga Puja in Bengal, Navaratri or\nMahanavami in peninsular India. Worship of the image and of the state horse; sacrifice of buffaloes; dances,\nwrestling, processions of horses, elephants, chariots and soldiers. Chief nayakas and subordinate kings made ritual\npresentations. On the last day the king inspected his army and the nayakas' armies; the nayakas brought rich gifts\nand the stipulated tribute."
+box id=301 x=1420 y=5991.72 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=71
+box id=302 x=1440 y=6005.1 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=71 text="R5"
+box id=303 x=1440 y=6027.89 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=71 text="Lotus Mahal, \"elephant stables\", Hazara Rama temple"
+box id=304 x=1440 y=6062.53 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=71 text="Lotus Mahal: nine towers and arches probably inspired by Indo-Islamic techniques. Hazara Rama: probably only for\nthe king and his family; Ramayana scenes on its inner walls."
+box id=305 x=2870 y=5429.41 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=72
+box id=306 x=2890 y=5442.78 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=72 text="SO"
+box id=307 x=2890 y=5465.58 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=72 text="Gods stood at the centre of power"
+box id=308 x=2890 y=5500.21 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=72 text="Rulers tried to establish and legitimise their authority through association with the divinities housed\nin these shrines."
+box id=309 x=2870 y=5594.19 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=73
+box id=310 x=2890 y=5607.56 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=73 text="SO"
+box id=311 x=2890 y=5630.36 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=73 text="Ritual displayed who ruled whom"
+box id=312 x=2890 y=5664.99 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=73 text="The kings \"displayed their prestige, power and suzerainty\". Once a year every nayaka had to\nappear, pay and parade his troops."
+box id=313 x=2870 y=5758.97 w=1050 h=169.97 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=74
+box id=314 x=2890 y=5772.35 w=1010 h=21.25 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=74 text="BUT"
+box id=315 x=2890 y=5795.14 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=74 text="The labels are guesses"
+box id=316 x=2890 y=5829.78 w=1010 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=74 text="The space round the dibba looks too small for such processions: \"it remains an enigma\". The Lotus\nMahal was named by British travellers, and NCERT itself asks whether the \"elephant stables\" were\nstables. Write \"probably\"."
+box id=317 x=90 y=6190.5 w=3830 h=1138.64 fill=#1c1917 bw=0 lock=1
+box id=318 x=90 y=6196.5 w=3830 h=1132.64 fill=#fafaf7 bw=0
+box id=319 x=90 y=6210.5 w=3830 h=110 fill=#00000000 color=#1c1917 size=110 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1 text="Sacred centre"
+box id=320 x=90 y=6323.6 w=3830 h=40.8 fill=#00000000 color=#57534e size=30 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Why build the capital here, and why build so big?"
+box id=321 x=90 y=6583.27 w=1080 h=169.97 fill=#e2e8f0 radius=14 bw=2 border=#334155 group=75
+box id=322 x=110 y=6596.65 w=1040 h=21.25 fill=#00000000 color=#334155 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=75 text="LOCAL TRADITION"
+box id=323 x=110 y=6619.44 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=75 text="Hills of the Ramayana and of Pampadevi"
+box id=324 x=110 y=6654.07 w=1040 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=75 text="These hills sheltered the monkey kingdom of Vali and Sugriva. Pampadevi, the local mother goddess,\ndid penance here to marry Virupaksha, guardian deity of the kingdom and a form of Shiva. The\nmarriage is celebrated every year to this day."
+box id=325 x=90 y=6775.23 w=1080 h=197.16 fill=#dbeafe radius=14 bw=2 border=#1d4ed8 group=76
+box id=326 x=110 y=6788.6 w=1040 h=21.25 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=76 text="NCERT BOX · FINDING OUT ABOUT THE CITY"
+box id=327 x=110 y=6811.4 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=76 text="Inscriptions of kings and nayakas"
+box id=328 x=110 y=6846.04 w=1040 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=76 text="A large number record donations to temples and describe important events. The same box names the\nsix travellers. 15th century: Nicolo de Conti, an Italian trader; Abdur Razzaq, ambassador of the ruler of\nPersia; Afanasii Nikitin, a merchant from Russia. 16th century, from Portugal: Duarte Barbosa, Domingo\nPaes, Fernao Nuniz."
+box id=329 x=90 y=6994.39 w=1080 h=142.78 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=77
+box id=330 x=110 y=7007.77 w=1040 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=77 text="PICTURES · FIG. 7.7, 7.20 TO 7.26"
+box id=331 x=110 y=7030.56 w=1040 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=77 text="Temples you must recognise"
+box id=332 x=110 y=7065.2 w=1040 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=77 text="7.7 a gopuram · 7.20-7.21 Virupaksha temple: aerial view and plan · 7.22 kalyana mandapa · 7.24\nchariot of the Vitthala temple · 7.26 gopuram built by the nayakas of Madurai."
+box id=333 x=1420 y=6391.3 w=1200 h=197.16 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=78
+box id=334 x=1440 y=6404.68 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=78 text="S1"
+box id=335 x=1440 y=6427.47 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=78 text="Sacred long before the empire"
+box id=336 x=1440 y=6462.1 w=1160 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=78 text="Jaina temples older than Vijayanagara stand among these hills. Temple building in the region goes back to the\nPallavas, Chalukyas, Hoysalas and Cholas: the Cholas of Tamil Nadu had patronised the Brihadishvara temple at\nThanjavur (Fig. 7.3), the Hoysalas of Karnataka the Chennakeshava temple at Belur. The rayas \"built on these\ntraditions\"."
+box id=337 x=1420 y=6610.45 w=1200 h=197.16 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=79
+box id=338 x=1440 y=6623.82 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=79 text="S2"
+box id=339 x=1440 y=6646.62 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=79 text="Kings ruled in the god's name"
+box id=340 x=1440 y=6681.26 w=1160 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=79 text="They claimed to rule on behalf of Virupaksha. All royal orders were signed \"Shri Virupaksha\", usually in the\nKannada script. Their title \"Hindu Suratrana\" is a Sanskritisation of the Arabic term Sultan: literally, Hindu Sultan.\nRoyal portrait sculpture now stood in temples, and the king's temple visits were state occasions with the chief\nnayakas."
+box id=341 x=1420 y=6829.61 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=80
+box id=342 x=1440 y=6842.98 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=80 text="S3"
+box id=343 x=1440 y=6865.78 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=80 text="Raya gopurams, mandapas, corridors"
+box id=344 x=1440 y=6900.42 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=80 text="Royal gateways that often dwarfed the towers of the central shrines and showed the temple from a great distance;\npavilions; long pillared corridors round the shrines."
+box id=345 x=1420 y=6994.39 w=1200 h=169.97 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=81
+box id=346 x=1440 y=7007.77 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=81 text="S4"
+box id=347 x=1440 y=7030.56 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=81 text="Virupaksha temple"
+box id=348 x=1440 y=7065.2 w=1160 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=81 text="Earliest shrine: 9th-10th century. Krishnadeva Raya built the hall in front of the main shrine to mark his accession,\nand the eastern gopuram. Halls served music, dance and drama before the gods, the marriages of deities, and\ntheir swings."
+box id=349 x=1420 y=7186.36 w=1200 h=142.78 fill=#ffffff radius=14 bw=2 border=#d6d3d1 group=82
+box id=350 x=1440 y=7199.73 w=1160 h=21.25 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=82 text="S5"
+box id=351 x=1440 y=7222.53 w=1160 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=82 text="Vitthala temple"
+box id=352 x=1440 y=7257.17 w=1160 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=82 text="Vitthala is a form of Vishnu generally worshipped in Maharashtra. A unique shrine designed as a chariot. Chariot\nstreets ran straight from the gopuram, paved with stone and lined with pavilions where merchants kept shops."
+box id=353 x=2870 y=6555.25 w=1050 h=115.59 fill=#fef3c7 radius=14 bw=2 border=#92400e group=83
+box id=354 x=2890 y=6568.62 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=83 text="SO"
+box id=355 x=2890 y=6591.42 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=83 text="The site was chosen for its gods"
+box id=356 x=2890 y=6626.06 w=1010 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=83 text="It is likely that the very choice of the site was inspired by the shrines of Virupaksha and Pampadevi."
+box id=357 x=2870 y=6692.84 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=84
+box id=358 x=2890 y=6706.22 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=84 text="SO"
+box id=359 x=2890 y=6729.01 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=84 text="Temples won support for the king"
+box id=360 x=2890 y=6763.65 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=84 text="Building, repairing and maintaining temples won \"support and recognition for their power, wealth\nand piety\". Temples were religious, social, cultural and economic centres, and centres of learning."
+box id=361 x=2870 y=6857.63 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=85
+box id=362 x=2890 y=6871.01 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=85 text="SO"
+box id=363 x=2890 y=6893.8 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=85 text="Size was the message"
+box id=364 x=2890 y=6928.43 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=85 text="The gopurams were \"a mark of imperial authority\": reminders that the king could command the\nresources, techniques and skills to raise them."
+box id=365 x=2870 y=7022.41 w=1050 h=142.78 fill=#fef3c7 radius=14 bw=2 border=#92400e group=86
+box id=366 x=2890 y=7035.78 w=1010 h=21.25 fill=#00000000 color=#92400e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=86 text="SO"
+box id=367 x=2890 y=7058.58 w=1010 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=86 text="An imperial culture from many traditions"
+box id=368 x=2890 y=7093.21 w=1010 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=86 text="Bringing a god worshipped in Maharashtra to Karnataka shows how the rulers \"drew on different\ntraditions to create an imperial culture\"."
+box id=369 x=4440 y=2082.64 w=1120 h=5246.5 fill=#1c1917 bw=0 lock=1
+box id=370 x=4440 y=2088.64 w=1120 h=5240.5 fill=#fafaf7 bw=0
+box id=371 x=4440 y=2114.64 w=1120 h=147.42 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=87
+box id=372 x=4460 y=2128.01 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=87 text="1336 · P1"
+box id=373 x=4460 y=2149.99 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=87 text="Harihara and Bukka found the empire"
+box id=374 x=4460 y=2190.09 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=87 text="By tradition and epigraphic evidence. Its fluctuating frontiers held peoples of different languages and\nreligious traditions. Contemporaries called it karnataka samrajyamu."
+box id=375 x=4440 y=2578.5 w=1120 h=207.8 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=88
+box id=376 x=4460 y=2591.88 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=88 text="P2"
+box id=377 x=4460 y=2613.85 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=88 text="Rivals who also shared ideas"
+box id=378 x=4460 y=2653.95 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=88 text="On the northern frontier: the Sultans of the Deccan and the Gajapati rulers of Orissa. They competed for\nfertile river valleys and the wealth of overseas trade, yet borrowed building ideas from each other."
+box id=379 x=4460 y=2714.32 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=88 text="NCERT box: Gajapati = lord of elephants; the Sultans = ashvapati, lord of horses; the rayas = narapati, lord\nof men."
+box id=380 x=4440 y=3102.72 w=1120 h=169.97 fill=#ede9fe radius=14 bw=2 border=#6d28d9 group=89
+box id=381 x=4460 y=3116.09 w=1080 h=21.25 fill=#00000000 color=#6d28d9 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=89 text="SOURCE 2 · KRISHNADEVA RAYA, AMUKTAMALYADA (TELUGU)"
+box id=382 x=4460 y=3138.89 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=89 text="Kings and traders"
+box id=383 x=4460 y=3173.53 w=1080 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=89 text="\"A king should improve the harbours of his country and so encourage its commerce that horses, elephants,\nprecious gems, sandalwood, pearls … are freely imported.\" Keep foreign merchants attached with\naudience, presents and decent profits: \"Then those articles will never go to your enemies.\""
+box id=384 x=4440 y=3589.13 w=1120 h=147.42 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=90
+box id=385 x=4460 y=3602.51 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=90 text="P3"
+box id=386 x=4460 y=3624.48 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=90 text="War needs cavalry; cavalry needs imported horses"
+box id=387 x=4460 y=3664.57 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=90 text="Horses came from Arabia and Central Asia: first through Arab traders, then also local kudirai chettis. From\n1498 the Portuguese, with muskets, became players too."
+box id=388 x=4440 y=4052.98 w=1120 h=262.17 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=91
+box id=389 x=4460 y=4066.36 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=91 text="P4"
+box id=390 x=4460 y=4088.33 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=91 text="The amara-nayaka system"
+box id=391 x=4460 y=4128.43 w=1080 h=108.8 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=91 text="Military commanders were given territories to govern by the raya. They collected taxes and dues from\npeasants, craftspersons and traders, kept part for themselves and for a stipulated contingent of horses and\nelephants, and spent some on temples and irrigation. They sent tribute every year and came to court with\ngifts; kings transferred them from place to place."
+box id=392 x=4460 y=4243.18 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=91 text="Probably derived from the iqta system of the Delhi Sultanate. NCERT box: amara, from Sanskrit samara,\nbattle; like Persian amir."
+box id=393 x=4440 y=4631.59 w=1120 h=174.61 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=92
+box id=394 x=4460 y=4644.97 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=92 text="1509-29 · P5"
+box id=395 x=4460 y=4666.94 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=92 text="Krishnadeva Raya: expansion and consolidation"
+box id=396 x=4460 y=4707.04 w=1080 h=81.6 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=92 text="Tuluva dynasty. Raichur doab acquired 1512; rulers of Orissa subdued 1514; Sultan of Bijapur severely\ndefeated 1520. \"Unparalleled peace and prosperity\". Temples, gopurams, and the suburb Nagalapuram,\nnamed after his mother."
+box id=397 x=4440 y=5122.63 w=1120 h=147.42 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=93
+box id=398 x=4460 y=5136.01 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=93 text="AFTER 1529 · P6"
+box id=399 x=4460 y=5157.98 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=93 text="Strain: rebellious nayakas"
+box id=400 x=4460 y=5198.07 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=93 text="His successors were troubled by rebellious nayakas. By 1542 control at the centre had shifted to the\nAravidu lineage."
+box id=401 x=4440 y=5586.48 w=1120 h=234.98 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=94
+box id=402 x=4460 y=5599.85 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=94 text="P7"
+box id=403 x=4460 y=5621.83 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=94 text="Rama Raya plays one Sultan against another"
+box id=404 x=4460 y=5661.93 w=1080 h=81.6 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=94 text="Until then rayas and Sultans had kept each other stable: Krishnadeva Raya was \"establisher of the Yavana\nkingdom\", and the Sultan of Bijapur settled succession disputes at Vijayanagara. Rama Raya's adventurous\npolicy made the Sultans combine."
+box id=405 x=4460 y=5749.49 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=94 text="NCERT box: Yavana is a Sanskrit word for the Greeks and other peoples who entered the subcontinent from\nthe north west."
+box id=406 x=4440 y=6137.91 w=1120 h=174.61 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=95
+box id=407 x=4460 y=6151.28 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=95 text="1565 · P8"
+box id=408 x=4460 y=6173.26 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=95 text="Rakshasi-Tangadi (Talikota)"
+box id=409 x=4460 y=6213.35 w=1080 h=81.6 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=95 text="Rama Raya, the chief minister, was routed by the combined armies of Bijapur, Ahmadnagar and Golconda.\nThe city was sacked and totally abandoned within a few years. The Aravidus ruled on from Penukonda,\nlater Chandragiri (near Tirupati)."
+box id=410 x=4440 y=6628.94 w=1120 h=180.61 fill=#1c1917 radius=14 bw=2 border=#1c1917 group=96
+box id=411 x=4460 y=6642.31 w=1080 h=21.25 fill=#00000000 color=#fdba74 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=96 text="17TH CENTURY · P9"
+box id=412 x=4460 y=6664.29 w=1080 h=34.8 fill=#00000000 color=#fafaf9 size=30 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=96 text="The nayakas become kings"
+box id=413 x=4460 y=6704.38 w=1080 h=54.4 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=96 text="Many established independent kingdoms, which hastened the collapse of the central imperial structure.\nThey kept building palaces and gopurams in the Vijayanagara manner, as at Madurai."
+box id=414 x=4460 y=6764.76 w=1080 h=27.2 fill=#00000000 color=#fafaf9 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=96 text="Centres of nayaka power named by NCERT: Chandragiri, Madurai, Ikkeri, Thanjavur and Mysore."
+box id=415 x=4440 y=7125.98 w=1120 h=203.16 fill=#fee2e2 radius=14 bw=2 border=#b91c1c group=97
+box id=416 x=4460 y=7139.35 w=1080 h=21.25 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=97 text="SECTION 7 · FIG. 7.31"
+box id=417 x=4460 y=7162.15 w=1080 h=30.16 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=97 text="What buildings cannot tell"
+box id=418 x=4460 y=7196.79 w=1080 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=97 text="What ordinary men, women and children thought of them; who drew the plans; where the masons,\nstonecutters and sculptors came from; their wages; who supervised; how material was moved."
+box id=419 x=4460 y=7257.17 w=1080 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=97 text="NCERT box: the statue of Krishnadeva Raya at Chidambaram is \"the way in which the ruler wanted to\nproject himself\". Paes saw a man \"of medium height … rather fat than thin\", with \"signs of smallpox\"."
+box id=420 x=90 y=7398.24 w=5650 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]NAME THE PICTURE[/b][/color][/size] · one MCQ in each paper prints a picture from the book and asks what it is · set on this chapter in 2023 (two series of sets) and in the 2026-27 sample paper · each figure by its number, page and NCERT's own caption, to look up in the book · grouped like the rows above"
+box id=421 x=90 y=7463.94 w=400 h=44 fill=#00000000 color=#1c1917 size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Water"
+box id=422 x=90 y=7519.94 w=400 h=174.19 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=98
+box id=423 x=104 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=98 text="FIG. 7.5 · p. 177"
+box id=424 x=104 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=98 text="An aqueduct leading into\nthe royal centre"
+box id=425 x=104 y=7613.79 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=98 text="[color=#92400e][b]W2[/b][/color]: water from the Kamalapuram tank\nwas led through a channel to the royal\ncentre."
+box id=426 x=550 y=7463.94 w=1240 h=44 fill=#00000000 color=#1c1917 size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Walls and roads"
+box id=427 x=550 y=7519.94 w=400 h=179.92 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=99
+box id=428 x=564 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=99 text="FIG. 7.1 · p. 170"
+box id=429 x=564 y=7553.27 w=372 h=83.52 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=99 text="A part of the stone wall\nthat was built around the\ncity of Vijayanagara"
+box id=430 x=564 y=7641.62 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=99 text="[color=#92400e][b]F3[/b][/color]: wedge-shaped stone blocks, no mortar\nor cementing agent."
+box id=431 x=970 y=7519.94 w=400 h=222.38 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=100
+box id=432 x=984 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=100 text="FIG. 7.6 · p. 178"
+box id=433 x=984 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=100 text="A gateway in the\nfortification wall"
+box id=434 x=984 y=7613.79 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=100 text="[color=#92400e][b]F5[/b][/color]: the arch and the dome over the gate\nare typical of the architecture introduced\nby the Turkish Sultans, called Indo-Islamic."
+box id=435 x=984 y=7684.08 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=100 text="NCERT asks: compare this arch with the\narch of the Lotus Mahal."
+box id=436 x=1390 y=7519.94 w=400 h=152.09 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=101
+box id=437 x=1404 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=101 text="FIG. 7.8 · p. 179"
+box id=438 x=1404 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=101 text="Part of an excavated\npavement"
+box id=439 x=1404 y=7613.79 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=101 text="[color=#92400e][b]F5[/b][/color]: roads are traced through gateways and\nby finds of pavements."
+box id=440 x=1850 y=7463.94 w=820 h=44 fill=#00000000 color=#1c1917 size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Town and markets"
+box id=441 x=1850 y=7519.94 w=400 h=222.38 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=102
+box id=442 x=1864 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=102 text="FIG. 7.9 · p. 179"
+box id=443 x=1864 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=102 text="Shards of Chinese\nporcelain"
+box id=444 x=1864 y=7613.79 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=102 text="[color=#92400e][b]U4[/b][/color]: found in the north-eastern corner of\nthe urban core; rich traders may have lived\nthere."
+box id=445 x=1864 y=7684.08 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=102 text="NCERT asks: what kinds of vessels were\nthese shards parts of?"
+box id=446 x=2270 y=7519.94 w=400 h=168.45 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=103
+box id=447 x=2284 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=103 text="FIG. 7.10 · p. 179"
+box id=448 x=2284 y=7553.27 w=372 h=27.84 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=103 text="A mosque in Vijayanagara"
+box id=449 x=2284 y=7585.97 w=372 h=88.4 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=103 text="[color=#92400e][b]U4[/b][/color]: the same corner was the Muslim\nresidential quarter. Its tombs and mosques\nresemble the mandapas of the Hampi\ntemples."
+box id=450 x=2730 y=7463.94 w=2080 h=44 fill=#00000000 color=#1c1917 size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Royal centre"
+box id=451 x=2730 y=7519.94 w=400 h=146.36 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=104
+box id=452 x=2744 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=104 text="FIG. 7.11 · p. 180"
+box id=453 x=2744 y=7553.27 w=372 h=27.84 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=104 text="The mahanavami dibba"
+box id=454 x=2744 y=7585.97 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=104 text="[color=#92400e][b]R3[/b][/color]: a massive platform, from a base of\nabout 11,000 sq. ft to a height of 40 ft. It\nsupported a wooden structure."
+box id=455 x=3150 y=7519.94 w=400 h=152.09 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=105
+box id=456 x=3164 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=105 text="FIG. 7.12 · p. 180"
+box id=457 x=3164 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=105 text="Carvings on the\nmahanavami dibba"
+box id=458 x=3164 y=7613.79 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=105 text="[color=#92400e][b]R3[/b][/color]: the base of the platform is covered\nwith relief carvings."
+box id=459 x=3570 y=7519.94 w=400 h=174.19 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=106
+box id=460 x=3584 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=106 text="FIG. 7.15 · p. 182"
+box id=461 x=3584 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=106 text="A photograph of the Lotus\nMahal"
+box id=462 x=3584 y=7613.79 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=106 text="[color=#92400e][b]R5[/b][/color]: nine towers, a high central one and\neight along the sides. A map drawn by\nMackenzie suggests a council chamber."
+box id=463 x=3990 y=7519.94 w=400 h=152.09 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=107
+box id=464 x=4004 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=107 text="FIG. 7.17 · p. 182"
+box id=465 x=4004 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=107 text="\"Elephant stables\" located\nclose to the Lotus Mahal"
+box id=466 x=4004 y=7613.79 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=107 text="[color=#92400e][b]R5[/b][/color]. NCERT asks: do you think these were\nactually elephant stables?"
+box id=467 x=4410 y=7519.94 w=400 h=196.28 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=108
+box id=468 x=4424 y=7531.31 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=108 text="FIG. 7.18 · p. 183"
+box id=469 x=4424 y=7553.27 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=108 text="Sculpture from the Hazara\nRama temple"
+box id=470 x=4424 y=7613.79 w=372 h=88.4 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=108 text="[color=#92400e][b]R5[/b][/color]: probably used only by the king and his\nfamily. NCERT asks: can you identify\nscenes of dancing? Why were elephants\nand horses depicted on the panels?"
+box id=471 x=90 y=7788.31 w=1660 h=44 fill=#00000000 color=#1c1917 size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="Sacred centre"
+box id=472 x=90 y=7844.31 w=400 h=224.38 fill=#ccfbf1 radius=14 bw=5 border=#1c1917 group=109
+box id=473 x=107 y=7858.69 w=366 h=21.25 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=109 text="FIG. 7.20 · p. 185 · ASKED 2023"
+box id=474 x=107 y=7880.64 w=366 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=109 text="An aerial view of the\nVirupaksha temple"
+box id=475 x=107 y=7941.17 w=366 h=110.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=109 text="[color=#92400e][b]S4[/b][/color]. In 2023 the answer to the picture\nquestion in one series of sets was the\nVirupaksha Temple. The other choices\nwere Vitthala, Brihadeshwara and\nKailasha."
+box id=476 x=510 y=7844.31 w=400 h=146.36 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=110
+box id=477 x=524 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=110 text="FIG. 7.7 · p. 178"
+box id=478 x=524 y=7877.64 w=372 h=27.84 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=110 text="A gopuram"
+box id=479 x=524 y=7910.34 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=110 text="[color=#92400e][b]S3[/b][/color]: raya gopurams, royal gateways that\noften dwarfed the towers on the central\nshrines."
+box id=480 x=930 y=7844.31 w=400 h=179.92 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=111
+box id=481 x=944 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=111 text="FIG. 7.22 · p. 186"
+box id=482 x=944 y=7877.64 w=372 h=83.52 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=111 text="A kalyana mandapa, meant\nto celebrate divine\nweddings"
+box id=483 x=944 y=7966 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=111 text="[color=#92400e][b]S3[/b][/color]: some halls were used to celebrate the\nmarriages of deities."
+box id=484 x=1350 y=7844.31 w=400 h=174.19 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=112
+box id=485 x=1364 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=112 text="FIG. 7.24 · p. 187"
+box id=486 x=1364 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=112 text="The chariot of the Vitthala\ntemple"
+box id=487 x=1364 y=7938.17 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=112 text="[color=#92400e][b]S5[/b][/color]: a unique shrine designed as a chariot.\nNCERT asks: would chariots have actually\nbeen built like this?"
+box id=488 x=1810 y=7787.31 w=449.36 h=46 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 text="[size=40][color=#1c1917][b]Not at Vijayanagara[/b][/color][/size]"
+box id=489 x=2272.3 y=7802.31 w=694.95 h=28 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 text="· do not mix them up with the Vijayanagara figures above"
+box id=490 x=1810 y=7844.31 w=400 h=343.73 fill=#ccfbf1 radius=14 bw=5 border=#1c1917 group=113
+box id=491 x=1827 y=7858.69 w=366 h=42.5 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=113 text="FIG. 7.3 · p. 172 · ASKED 2023 ·\nSAMPLE PAPER 2026-27"
+box id=492 x=1827 y=7901.89 w=366 h=83.52 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=113 text="The gopuram or gateway\nof the Brihadishvara\ntemple at Thanjavur"
+box id=493 x=1827 y=7990.25 w=366 h=110.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=113 text="The answer in 2023 (other choices: Hazara\nRama, Kailashnatha, Chidambaram) and in\nthe sample paper (other choices: a\nfortified gateway, the Lotus Mahal, a hall\nat Madurai)."
+box id=494 x=1827 y=8104.72 w=366 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=113 text="Older than the empire: a temple that the\nruling elites of the Chola country had\npatronised."
+box id=495 x=2230 y=7844.31 w=400 h=152.09 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=114
+box id=496 x=2244 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=114 text="FIG. 7.26 · p. 188"
+box id=497 x=2244 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=114 text="A gopuram built by the\nnayakas of Madurai"
+box id=498 x=2244 y=7938.17 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=114 text="[color=#92400e][b]P9[/b][/color]: some of the most spectacular\ngopurams were built by the local nayakas."
+box id=499 x=2650 y=7844.31 w=400 h=174.19 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=115
+box id=500 x=2664 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=115 text="FIG. 7.19 · p. 183"
+box id=501 x=2664 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=115 text="Interior of the audience\nhall at Madurai"
+box id=502 x=2664 y=7938.17 w=372 h=66.3 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=115 text="Note the arches in the book's picture. The\nnayakas continued the traditions of\nbuilding palatial structures."
+box id=503 x=3070 y=7844.31 w=400 h=152.09 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=116
+box id=504 x=3084 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=116 text="FIG. 7.25 · p. 187"
+box id=505 x=3084 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=116 text="Swing pavilion from\nGingee"
+box id=506 x=3084 y=7938.17 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=116 text="[color=#92400e][b]S3[/b][/color]: some halls were meant for the deities\nto swing in."
+box id=507 x=3530 y=7787.31 w=468.89 h=46 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 text="[size=40][color=#1c1917][b]Plans and elevations[/b][/color][/size]"
+box id=508 x=4011.83 y=7802.31 w=465.53 h=28 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 text="· how to read the drawings in the book"
+box id=509 x=3530 y=7844.31 w=400 h=218.38 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=117
+box id=510 x=3544 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=117 text="FIG. 7.13 · p. 181"
+box id=511 x=3544 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=117 text="An elevation drawing of\nthe Lotus Mahal"
+box id=512 x=3544 y=7938.17 w=372 h=110.5 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=117 text="An elevation is a vertical view: it shows\nfeatures that cannot be seen in a\nphotograph. Notice the arches in the\ndrawing, probably inspired by Indo-Islamic\ntechniques."
+box id=513 x=3950 y=7844.31 w=400 h=152.09 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=118
+box id=514 x=3964 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=118 text="FIG. 7.16b · p. 182"
+box id=515 x=3964 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=118 text="Plan of the \"elephant\nstables\""
+box id=516 x=3964 y=7938.17 w=372 h=44.2 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=118 text="A plan gives a horizontal view of a\nstructure."
+box id=517 x=4370 y=7844.31 w=400 h=196.28 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=119
+box id=518 x=4384 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=119 text="FIG. 7.21 · p. 185"
+box id=519 x=4384 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=119 text="A plan of the Virupaksha\ntemple"
+box id=520 x=4384 y=7938.17 w=372 h=88.4 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=119 text="On the plan in the book, most of the\nsquare structures are shrines, the two\nmajor gateways are shaded in black, and\neach tiny dot is a pillar."
+box id=521 x=4830 y=7788.31 w=400 h=44 fill=#00000000 color=#1c1917 size=40 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.1 text="The finder"
+box id=522 x=4830 y=7844.31 w=400 h=196.28 fill=#ccfbf1 radius=14 bw=2 border=#0f766e group=120
+box id=523 x=4844 y=7855.69 w=372 h=21.25 fill=#00000000 color=#0f766e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.25 group=120 text="FIG. 7.2 · p. 171"
+box id=524 x=4844 y=7877.64 w=372 h=55.68 fill=#00000000 color=#1c1917 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.16 group=120 text="Mackenzie and his\nassistants"
+box id=525 x=4844 y=7938.17 w=372 h=88.4 fill=#00000000 color=#1c1917 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.3 group=120 text="A copy of an oil painting by Thomas\nHickey, c.1825. On his left his peon Kistnaji\nholds a telescope; on his right are\nBrahmana assistants."
+box id=526 x=90 y=8257.15 w=5650 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]ASKED IN THE BOARD PAPERS, 2023 TO 2026[/b][/color][/size] · every 8-mark and 3-mark theme set on this chapter in those papers and the 2026-27 sample paper, with the years · follow the codes through the chart"
+box id=527 x=90 y=8322.84 w=1393 h=179.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=121
+box id=528 x=112 y=8338.28 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=121 text="8 MARKS · 2023, 2024, 2026 (THREE SETS)"
+box id=529 x=112 y=8363.35 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=121 text="Reasons for the rise (apogee) and the decline of the empire"
+box id=530 x=112 y=8402.54 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=121 text="Rise: [color=#92400e][b]P1 → P2 → P3 → P4 → P5[/b][/color], with trade ([color=#92400e][b]U2[/b][/color], Source 2) and temples that won support ([color=#92400e][b]S2[/b][/color]). Decline: [color=#92400e][b]P6 → P7 → P8 → P9[/b][/color]. Write\nfour points for each half."
+box id=531 x=1509 y=8322.84 w=1393 h=179.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=122
+box id=532 x=1531 y=8338.28 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=122 text="8 MARKS · 2026 (TWO SETS) · 3 MARKS · 2024, 2025"
+box id=533 x=1531 y=8363.35 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=122 text="Krishnadeva Raya: expansion, consolidation, architecture"
+box id=534 x=1531 y=8402.54 w=1349 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=122 text="[color=#92400e][b]P5[/b][/color]: Tuluva dynasty; Raichur doab 1512; rulers of Orissa subdued 1514; Sultan of Bijapur defeated 1520; peace and prosperity;\nNagalapuram. Building: [color=#92400e][b]W4[/b][/color] his tank, [color=#92400e][b]S4[/b][/color] the hall and eastern gopuram at the Virupaksha temple. Writing: Source 2, the\nAmuktamalyada."
+box id=535 x=2928 y=8322.84 w=1393 h=179.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=123
+box id=536 x=2950 y=8338.28 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=123 text="3 MARKS · 2023, 2025 (TWO SETS)"
+box id=537 x=2950 y=8363.35 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=123 text="Role of Rama Raya; causes of the ruin of Vijayanagara"
+box id=538 x=2950 y=8402.54 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=123 text="[color=#92400e][b]P6 → P7 → P8[/b][/color]: rebellious nayakas after 1529; Rama Raya plays one Sultan against another; the Sultans combine; Rakshasi-Tangadi\n1565; the city is sacked and abandoned. Then [color=#92400e][b]P9[/b][/color]."
+box id=539 x=4347 y=8322.84 w=1393 h=179.86 fill=#ffffff radius=14 bw=2 border=#1c1917 group=124
+box id=540 x=4369 y=8338.28 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=124 text="3 MARKS · 2023"
+box id=541 x=4369 y=8363.35 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=124 text="Relationship between the Sultans and the Vijayanagara kings"
+box id=542 x=4369 y=8402.54 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=124 text="[color=#92400e][b]P2[/b][/color] rivals for river valleys and trade → [color=#92400e][b]P7[/b][/color]: not always hostile; each helped keep the other stable → the yellow card on the gate\n(shared building ideas) → [color=#92400e][b]P8[/b][/color] why it ended in war."
+box id=543 x=90 y=8528.7 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=125
+box id=544 x=112 y=8544.14 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=125 text="3 MARKS · 2024, 2025 (TWO SETS), 2026 (TWO SETS)"
+box id=545 x=112 y=8569.21 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=125 text="The amara-nayaka system: why a major political innovation?"
+box id=546 x=112 y=8608.4 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=125 text="[color=#92400e][b]P4[/b][/color] (territory, taxes, contingent of horses and elephants, tribute, transfers, the iqta model) → [color=#92400e][b]R4[/b][/color] the yearly display at Mahanavami →\n[color=#92400e][b]P9[/b][/color] how it ended."
+box id=547 x=1509 y=8528.7 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=126
+box id=548 x=1531 y=8544.14 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=126 text="8 MARKS · 2024, 2026, SAMPLE PAPER 2026-27 · 3 MARKS · 2024, 2026"
+box id=549 x=1531 y=8569.21 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=126 text="Distinctive features of the fortification"
+box id=550 x=1531 y=8608.4 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=126 text="Start with [color=#92400e][b]F1[/b][/color], the seven lines of forts (Abdur Razzaq). Then [color=#92400e][b]F2 → F3 → F4 → F5[/b][/color], and close with the two yellow cards: a city that\ncould not be starved out; Indo-Islamic features on the gate."
+box id=551 x=2928 y=8528.7 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=127
+box id=552 x=2950 y=8544.14 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=127 text="8 MARKS · 2024, 2026 (THREE SETS) · 3 MARKS · 2025, 2026"
+box id=553 x=2950 y=8569.21 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=127 text="Mahanavami dibba: structure and ceremonies"
+box id=554 x=2950 y=8608.4 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=127 text="[color=#92400e][b]R3[/b][/color] structure → [color=#92400e][b]R4[/b][/color] ceremonies → the yellow card on ritual → the red card (it remains an enigma). Quote the blue box, \"House of\nVictory\"."
+box id=555 x=4347 y=8528.7 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=128
+box id=556 x=4369 y=8544.14 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=128 text="8 MARKS · 2023, 2026 · 3 MARKS · 2024"
+box id=557 x=4369 y=8569.21 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=128 text="Distinctive features of the royal centre"
+box id=558 x=4369 y=8608.4 w=1349 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=128 text="[color=#92400e][b]R1 → R2 → R3 → R5[/b][/color], the third wall ([color=#92400e][b]F4[/b][/color]), water from the Kamalapuram tank ([color=#92400e][b]W2[/b][/color])."
+box id=559 x=90 y=8707.38 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=129
+box id=560 x=112 y=8722.82 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=129 text="8 MARKS · 2025, 2026 (THREE SETS) · 3 MARKS · 2025, 2026"
+box id=561 x=112 y=8747.88 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=129 text="Temple architecture: Virupaksha and Vitthala"
+box id=562 x=112 y=8787.07 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=129 text="[color=#92400e][b]S3[/b][/color] gopurams, mandapas, corridors → [color=#92400e][b]S4[/b][/color] Virupaksha → [color=#92400e][b]S5[/b][/color] Vitthala → the yellow cards: size was the message; an imperial culture\nfrom many traditions."
+box id=563 x=1509 y=8707.38 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=130
+box id=564 x=1531 y=8722.82 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=130 text="3 MARKS · 2024, 2025, 2026 · SOURCE-BASED 4 MARKS · 2024 (SOURCE 4)"
+box id=565 x=1531 y=8747.88 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=130 text="Water resources and their management"
+box id=566 x=1531 y=8787.07 w=1349 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=130 text="[color=#92400e][b]W1 → W2 → W3 → W4[/b][/color]. The 2024 source question printed Source 4, \"How tanks were built\"."
+box id=567 x=2928 y=8707.38 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=131
+box id=568 x=2950 y=8722.82 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=131 text="8 MARKS · 2024 · 3 MARKS · 2023, 2025, 2026 COMPARTMENT"
+box id=569 x=2950 y=8747.88 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=131 text="Why was this site chosen for the capital?"
+box id=570 x=2950 y=8787.07 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=131 text="[color=#92400e][b]S1[/b][/color] → the yellow card: chosen for its gods (shrines of Virupaksha and Pampadevi). Add the natural basin and the girdle of hills ([color=#92400e][b]W1[/b][/color],\n[color=#92400e][b]F1[/b][/color])."
+box id=571 x=4347 y=8707.38 w=1393 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=132
+box id=572 x=4369 y=8722.82 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=132 text="8 MARKS · 2026 · 3 MARKS · 2026"
+box id=573 x=4369 y=8747.88 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=132 text="Sources for Vijayanagara; foreign travellers; trade"
+box id=574 x=4369 y=8787.07 w=1349 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=132 text="Sources: the whole of column 1 and the strip on how the ruins became a source. Trade: Source 2 → [color=#92400e][b]P3[/b][/color] horses, [color=#92400e][b]U2[/b][/color] markets → the\nyellow card: trade made the state rich."
+box id=575 x=90 y=8886.05 w=1393 h=213.05 fill=#ffffff radius=14 bw=2 border=#1c1917 group=133
+box id=576 x=112 y=8901.49 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=133 text="3 MARKS · 2024"
+box id=577 x=112 y=8926.56 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=133 text="How were the ruins of Hampi brought to light by Colin Mackenzie?"
+box id=578 x=112 y=8965.74 w=1349 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=133 text="The 1800 step of the strip → Source 1 → the yellow card beside it."
+box id=579 x=1509 y=8886.05 w=1393 h=213.05 fill=#ffffff radius=14 bw=5 border=#1c1917 group=134
+box id=580 x=1534 y=8904.49 w=1343 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=134 text="EVERY WAR AND BATTLE IN THE CHAPTER · ONE-MARK FACTS"
+box id=581 x=1534 y=8929.56 w=1343 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=134 text="Fights and battles, in order"
+box id=582 x=1534 y=8968.74 w=1343 h=108.8 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=134 text="Rayas against the Sultans of the Deccan and the Gajapatis of Orissa, for river valleys and trade ([color=#92400e][b]P2[/b][/color]) · nayakas who rebelled \"had to\nbe subdued by military action\" · 1512 Raichur doab acquired (the land between the Tungabhadra and the Krishna) · 1514 rulers of\nOrissa subdued · 1520 Sultan of Bijapur severely defeated (all [color=#92400e][b]P5[/b][/color]) · 1565 Rakshasi-Tangadi, also called Talikota: Rama Raya against\nBijapur, Ahmadnagar and Golconda ([color=#92400e][b]P8[/b][/color])."
+box id=583 x=2928 y=8886.05 w=1393 h=213.05 fill=#ffffff radius=14 bw=2 border=#1c1917 group=135
+box id=584 x=2950 y=8901.49 w=1349 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=135 text="1 MARK · ASKED AS MCQ"
+box id=585 x=2950 y=8926.56 w=1349 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=135 text="Facts the MCQs have used"
+box id=586 x=2950 y=8965.74 w=1349 h=81.6 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=135 text="Raichur doab = between the Krishna and the Tungabhadra (2026) · who fought at Talikota (2026) · Amuktamalyada is by Krishnadeva\nRaya (2025) · the Brihadishvara temple is at Thanjavur (2023) · the Kamalapuram tank sent water by a channel to the royal centre\n(2023) · put events in order of time (2023, 2025): use the dates strip."
+box id=587 x=90 y=9168.19 w=5650 h=40.8 fill=#00000000 color=#57534e size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[size=30][color=#1c1917][b]THE NCERT EXERCISE QUESTIONS, ANSWERED AS PATHS[/b][/color][/size] · from p. 194 · follow the codes through the chart, then write the yellow inference as your last line"
+box id=588 x=90 y=9233.89 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=136
+box id=589 x=112 y=9249.33 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=136 text="100-150 WORDS · Q1"
+box id=590 x=112 y=9274.4 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=136 text="What methods have been used to study the ruins of Hampi over the last two centuries?"
+box id=591 x=112 y=9313.59 w=1822 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=136 text="Walk the strip at the top, how the ruins became a source: Mackenzie's survey map and the priests' memories (1800) → inscriptions (1836, Fleet 1876) → photographs (1856) →\nconservation (1902) → detailed mapping (1980s). Our reading: the priests gave living tradition; the later methods checked and dated it."
+box id=592 x=1982 y=9233.89 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=137
+box id=593 x=2004 y=9249.33 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=137 text="100-150 WORDS · Q2"
+box id=594 x=2004 y=9274.4 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=137 text="How were the water requirements of Vijayanagara met?"
+box id=595 x=2004 y=9313.59 w=1822 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=137 text="[color=#92400e][b]W1 → W2 → W3 → W4[/b][/color], with Source 4 as the quotation. Close with: storing rain was the condition for a capital in an arid zone."
+box id=596 x=3874 y=9233.89 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=138
+box id=597 x=3896 y=9249.33 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=138 text="100-150 WORDS · Q3"
+box id=598 x=3896 y=9274.4 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=138 text="Advantages and disadvantages of enclosing agricultural land within the fortified area?"
+box id=599 x=3896 y=9313.59 w=1822 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=138 text="[color=#92400e][b]F1 → F2[/b][/color] → the yellow card: a city that could not be starved out. Disadvantage, from the same card: it was the more expensive and elaborate strategy (our addition: far longer walls\nto build and defend)."
+box id=600 x=90 y=9412.56 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=139
+box id=601 x=112 y=9428 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=139 text="100-150 WORDS · Q4"
+box id=602 x=112 y=9453.07 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=139 text="What was the significance of the rituals associated with the mahanavami dibba?"
+box id=603 x=112 y=9492.26 w=1822 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=139 text="[color=#92400e][b]R3 → R4[/b][/color] → the yellow card on ritual → P4. Add the doubt from the red card: the labels are guesses."
+box id=604 x=1982 y=9412.56 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=140
+box id=605 x=2004 y=9428 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=140 text="250-300 WORDS · Q6"
+box id=606 x=2004 y=9453.07 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=140 text="Is \"royal centre\" an appropriate description for that part of the city?"
+box id=607 x=2004 y=9492.26 w=1822 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=140 text="For: [color=#92400e][b]R2, R3, R4, R5[/b][/color] and the third wall ([color=#92400e][b]F4[/b][/color]). Against: [color=#92400e][b]R1[/b][/color], over 60 temples; no proof the \"king's palace\" was a residence. Conclude with the yellow card: gods stood at the centre of\npower, so royal and sacred were not separate."
+box id=608 x=3874 y=9412.56 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=141
+box id=609 x=3896 y=9428 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=141 text="250-300 WORDS · Q7"
+box id=610 x=3896 y=9453.07 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=141 text="What does the architecture of the Lotus Mahal and elephant stables tell us about the rulers?"
+box id=611 x=3896 y=9492.26 w=1822 h=27.2 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=141 text="[color=#92400e][b]R5[/b][/color] with Fig. 7.13-7.17 → arches from Indo-Islamic techniques → the yellow card on the gate → P2: rulers who borrowed freely from rivals. Then the limit: the uses are uncertain."
+box id=612 x=90 y=9591.23 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=142
+box id=613 x=112 y=9606.67 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=142 text="250-300 WORDS · Q8"
+box id=614 x=112 y=9631.74 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=142 text="Which architectural traditions inspired the architects of Vijayanagara, and how did they transform them?"
+box id=615 x=112 y=9670.93 w=1822 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=142 text="Inherited: [color=#92400e][b]S1[/b][/color] (Pallava, Chalukya, Hoysala, Chola temples). Transformed: [color=#92400e][b]S3, S4, S5[/b][/color] → the two yellow cards: size was the message; an imperial culture from many traditions.\nBorrowed: [color=#92400e][b]F5[/b][/color], [color=#92400e][b]R5[/b][/color] (arch and dome)."
+box id=616 x=1982 y=9591.23 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=143
+box id=617 x=2004 y=9606.67 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=143 text="250-300 WORDS · Q9"
+box id=618 x=2004 y=9631.74 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=143 text="What impression of the lives of ordinary people can you cull from the chapter?"
+box id=619 x=2004 y=9670.93 w=1822 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=143 text="[color=#92400e][b]U3[/b][/color] (Barbosa's thatched houses), [color=#92400e][b]U2[/b][/color] (cheap food), [color=#92400e][b]U5[/b][/color] (wells and shrines), the fifteen or twenty thousand workers of Source 4 → the red cards: ordinary people left almost no trace;\nwhat buildings cannot tell."
+box id=620 x=3874 y=9591.23 w=1866 h=152.67 fill=#ffffff radius=14 bw=2 border=#1c1917 group=144
+box id=621 x=3896 y=9606.67 w=1822 h=23.12 fill=#00000000 color=#57534e size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=144 text="SOURCE-BASED · 4 MARKS"
+box id=622 x=3896 y=9631.74 w=1822 h=31.2 fill=#00000000 color=#1c1917 size=26 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 group=144 text="For any purple box, answer in three steps"
+box id=623 x=3896 y=9670.93 w=1822 h=54.4 fill=#00000000 color=#1c1917 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=144 text="1. Who is speaking, from where, and when (column 1). 2. What exactly do they report (column 2). 3. What does a historian infer, and what can the source not show (column 3). One\nstep per sub-question."
+box id=624 x=90 y=9767.35 w=5650 h=23.12 fill=#00000000 color=#57534e size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="Every fact and quotation is from NCERT, Themes in Indian History Part II, theme 7, reprint 2026-27, pp. 170-195. Source and Fig. numbers are as printed there. Board questions and their years are from the CBSE question papers of 2023 to 2026 and the 2026-27 sample paper. Cards marked SO and BUT give the textbook's own reasoning, shortened; the three marked OUR INFERENCE, and the words on the black and red arrows, are conclusions drawn from those facts and are not sentences of the textbook."
+box id=625 x=983.43 y=1499.45 w=161.28 h=19.55 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="in his own words"
+box id=626 x=1925.45 y=5723.83 w=86.8 h=19.55 fill=#00000000 color=#b45309 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="stage for"
+box id=627 x=3938 y=2644.73 w=76.99 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="his tank"
+box id=628 x=4160.15 y=3181.48 w=230 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="borrowed from the\nrivals"
+box id=629 x=4178.55 y=4041.92 w=225.91 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="trade brings the horses"
+box id=630 x=3938 y=5619.95 w=230 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="binds the nayakas each\nyear"
+box id=631 x=3938 y=6738.16 w=209.52 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="makes rule legitimate"
+box id=632 x=4863.08 y=2409.73 w=127.42 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="at once faces"
+box id=633 x=4760.5 y=2924.19 w=230 h=39.1 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="so the king courts\ntraders"
+box id=634 x=4911.5 y=3420.36 w=79 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="because"
+box id=635 x=4811.5 y=3884.22 w=179 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="horses are kept by"
+box id=636 x=4814.14 y=4462.83 w=176.36 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="gives the army for"
+box id=637 x=4817.09 y=4953.87 w=173.41 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="his death exposes"
+box id=638 x=4806.3 y=5417.72 w=184.2 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="under the Aravidus"
+box id=639 x=4815.09 y=5969.14 w=175.41 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="unites the Sultans"
+box id=640 x=4806.92 y=6460.18 w=183.58 h=19.55 fill=#00000000 color=#1c1917 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="in the next century"
+box id=641 x=5350.11 y=5441.11 w=217.39 h=19.55 fill=#00000000 color=#b91c1c size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.15 text="the same commanders"
+arrow p0=1288.14,1485.28 c0=1288.14,1493.95 c1=1288.14,1502.61 p1=1288.14,1511.28 color=#334155 width=5 heads=none group=145
+arrow p0=1288.14,1511.28 c0=1288.14,1519.56 c1=1281.42,1526.28 p1=1273.14,1526.28 color=#334155 width=5 heads=none group=145
+arrow p0=1273.14,1526.28 c0=1133.76,1526.28 c1=994.38,1526.28 p1=855,1526.28 color=#334155 width=5 heads=none group=145
+arrow p0=855,1526.28 c0=846.72,1526.28 c1=840,1533 p1=840,1541.28 color=#334155 width=5 heads=none group=145
+arrow p0=840,1541.28 c0=840,1549.95 c1=840,1558.61 p1=840,1567.28 color=#334155 width=5 heads=end group=145
+arrow p0=1890,1652.27 c0=1790,1652.27 c1=1690,1652.27 p1=1590,1652.27 color=#64748b width=3.5 heads=end
+arrow p0=840,1737.25 c0=840,1739.92 c1=840,1742.58 p1=840,1745.25 color=#b45309 width=3.5 heads=none group=147
+arrow p0=840,1745.25 c0=840,1749.67 c1=843.58,1753.25 p1=848,1753.25 color=#b45309 width=3.5 heads=none group=147
+arrow p0=848,1753.25 c0=2041.83,1753.25 c1=3235.67,1753.25 p1=4429.5,1753.25 color=#b45309 width=3.5 heads=none group=147
+arrow p0=4429.5,1753.25 c0=4435.3,1753.25 c1=4440,1748.55 p1=4440,1742.75 color=#b45309 width=3.5 heads=none group=147
+arrow p0=4440,1742.75 c0=4440,1731.85 c1=4440,1720.96 p1=4440,1710.06 color=#b45309 width=3.5 heads=end group=147
+arrow p0=859.42,1434.03 c0=874.09,1434.03 c1=888.75,1434.03 p1=903.42,1434.03 color=#334155 width=5 heads=end
+arrow p0=1672.86,1434.03 c0=1687.53,1434.03 c1=1702.19,1434.03 p1=1716.86,1434.03 color=#334155 width=5 heads=end
+arrow p0=2486.28,1434.03 c0=2500.95,1434.03 c1=2515.61,1434.03 p1=2530.28,1434.03 color=#334155 width=5 heads=end
+arrow p0=3299.72,1434.03 c0=3314.39,1434.03 c1=3329.05,1434.03 p1=3343.72,1434.03 color=#334155 width=5 heads=end
+arrow p0=4113.14,1434.03 c0=4127.81,1434.03 c1=4142.47,1434.03 p1=4157.14,1434.03 color=#334155 width=5 heads=end
+arrow p0=4926.58,1434.03 c0=4941.25,1434.03 c1=4955.91,1434.03 p1=4970.58,1434.03 color=#334155 width=5 heads=end
+arrow p0=1170,2519.61 c0=1204.08,2519.61 c1=1238.15,2519.61 p1=1272.23,2519.61 color=#64748b width=3.5 heads=none group=154
+arrow p0=1272.23,2519.61 c0=1278.03,2519.61 c1=1282.73,2524.31 p1=1282.73,2530.11 color=#64748b width=3.5 heads=none group=154
+arrow p0=1282.73,2530.11 c0=1282.73,2628.43 c1=1282.73,2726.76 p1=1282.73,2825.08 color=#64748b width=3.5 heads=none group=154
+arrow p0=1282.73,2825.08 c0=1282.73,2830.88 c1=1287.43,2835.58 p1=1293.23,2835.58 color=#64748b width=3.5 heads=none group=154
+arrow p0=1293.23,2835.58 c0=1335.49,2835.58 c1=1377.74,2835.58 p1=1420,2835.58 color=#64748b width=3.5 heads=end group=154
+arrow p0=1170,2675.19 c0=1210.21,2675.19 c1=1250.42,2675.19 p1=1290.63,2675.19 color=#64748b width=3.5 heads=none group=155
+arrow p0=1290.63,2675.19 c0=1296.43,2675.19 c1=1301.13,2670.49 p1=1301.13,2664.69 color=#64748b width=3.5 heads=none group=155
+arrow p0=1301.13,2664.69 c0=1301.13,2619.83 c1=1301.13,2574.97 p1=1301.13,2530.11 color=#64748b width=3.5 heads=none group=155
+arrow p0=1301.13,2530.11 c0=1301.13,2524.31 c1=1305.83,2519.61 p1=1311.63,2519.61 color=#64748b width=3.5 heads=none group=155
+arrow p0=1311.63,2519.61 c0=1347.75,2519.61 c1=1383.88,2519.61 p1=1420,2519.61 color=#64748b width=3.5 heads=end group=155
+arrow p0=1170,2693.59 c0=1212.18,2693.59 c1=1254.35,2693.59 p1=1296.53,2693.59 color=#64748b width=3.5 heads=none group=156
+arrow p0=1296.53,2693.59 c0=1299.07,2693.59 c1=1301.13,2691.53 p1=1301.13,2688.99 color=#64748b width=3.5 heads=none group=156
+arrow p0=1301.13,2688.99 c0=1301.13,2686.45 c1=1303.19,2684.39 p1=1305.73,2684.39 color=#64748b width=3.5 heads=none group=156
+arrow p0=1305.73,2684.39 c0=1343.82,2684.39 c1=1381.91,2684.39 p1=1420,2684.39 color=#64748b width=3.5 heads=end group=156
+arrow p0=630,3347.45 c0=630,3310.76 c1=630,3274.07 p1=630,3237.38 color=#64748b width=3.5 heads=none group=157
+arrow p0=630,3237.38 c0=630,3231.58 c1=634.7,3226.88 p1=640.5,3226.88 color=#64748b width=3.5 heads=none group=157
+arrow p0=640.5,3226.88 c0=900.33,3226.88 c1=1160.17,3226.88 p1=1420,3226.88 color=#64748b width=3.5 heads=end group=157
+arrow p0=1170,3405.25 c0=1205.69,3405.25 c1=1241.38,3405.25 p1=1277.07,3405.25 color=#64748b width=3.5 heads=none group=158
+arrow p0=1277.07,3405.25 c0=1281.89,3405.25 c1=1285.8,3401.34 p1=1285.8,3396.52 color=#64748b width=3.5 heads=none group=158
+arrow p0=1285.8,3396.52 c0=1285.8,3391.69 c1=1289.71,3387.78 p1=1294.53,3387.78 color=#64748b width=3.5 heads=none group=158
+arrow p0=1294.53,3387.78 c0=1336.36,3387.78 c1=1378.18,3387.78 p1=1420,3387.78 color=#64748b width=3.5 heads=end group=158
+arrow p0=1170,3549.91 c0=1211.23,3549.91 c1=1252.47,3549.91 p1=1293.7,3549.91 color=#64748b width=3.5 heads=none group=159
+arrow p0=1293.7,3549.91 c0=1299.5,3549.91 c1=1304.2,3545.21 p1=1304.2,3539.41 color=#64748b width=3.5 heads=none group=159
+arrow p0=1304.2,3539.41 c0=1304.2,3498.5 c1=1304.2,3457.59 p1=1304.2,3416.68 color=#64748b width=3.5 heads=none group=159
+arrow p0=1304.2,3416.68 c0=1304.2,3410.88 c1=1308.9,3406.18 p1=1314.7,3406.18 color=#64748b width=3.5 heads=none group=159
+arrow p0=1314.7,3406.18 c0=1349.8,3406.18 c1=1384.9,3406.18 p1=1420,3406.18 color=#64748b width=3.5 heads=end group=159
+arrow p0=1170,3707.63 c0=1208.17,3707.63 c1=1246.33,3707.63 p1=1284.5,3707.63 color=#64748b width=3.5 heads=none group=160
+arrow p0=1284.5,3707.63 c0=1290.3,3707.63 c1=1295,3702.93 p1=1295,3697.13 color=#64748b width=3.5 heads=none group=160
+arrow p0=1295,3697.13 c0=1295,3657.69 c1=1295,3618.25 p1=1295,3578.81 color=#64748b width=3.5 heads=none group=160
+arrow p0=1295,3578.81 c0=1295,3573.01 c1=1299.7,3568.31 p1=1305.5,3568.31 color=#64748b width=3.5 heads=none group=160
+arrow p0=1305.5,3568.31 c0=1343.67,3568.31 c1=1381.83,3568.31 p1=1420,3568.31 color=#64748b width=3.5 heads=end group=160
+arrow p0=630,3765.42 c0=630,3803.89 c1=630,3842.36 p1=630,3880.83 color=#64748b width=3.5 heads=none group=161
+arrow p0=630,3880.83 c0=630,3886.63 c1=634.7,3891.33 p1=640.5,3891.33 color=#64748b width=3.5 heads=none group=161
+arrow p0=640.5,3891.33 c0=900.33,3891.33 c1=1160.17,3891.33 p1=1420,3891.33 color=#64748b width=3.5 heads=end group=161
+arrow p0=1170,4346.12 c0=1208.17,4346.12 c1=1246.33,4346.12 p1=1284.5,4346.12 color=#64748b width=3.5 heads=none group=162
+arrow p0=1284.5,4346.12 c0=1290.3,4346.12 c1=1295,4341.42 p1=1295,4335.62 color=#64748b width=3.5 heads=none group=162
+arrow p0=1295,4335.62 c0=1295,4319.69 c1=1295,4303.75 p1=1295,4287.82 color=#64748b width=3.5 heads=none group=162
+arrow p0=1295,4287.82 c0=1295,4282.02 c1=1299.7,4277.32 p1=1305.5,4277.32 color=#64748b width=3.5 heads=none group=162
+arrow p0=1305.5,4277.32 c0=1343.67,4277.32 c1=1381.83,4277.32 p1=1420,4277.32 color=#64748b width=3.5 heads=end group=162
+arrow p0=1170,4538.08 c0=1208.17,4538.08 c1=1246.33,4538.08 p1=1284.5,4538.08 color=#64748b width=3.5 heads=none group=163
+arrow p0=1284.5,4538.08 c0=1290.3,4538.08 c1=1295,4533.38 p1=1295,4527.58 color=#64748b width=3.5 heads=none group=163
+arrow p0=1295,4527.58 c0=1295,4498.05 c1=1295,4468.53 p1=1295,4439 color=#64748b width=3.5 heads=none group=163
+arrow p0=1295,4439 c0=1295,4433.2 c1=1299.7,4428.5 p1=1305.5,4428.5 color=#64748b width=3.5 heads=none group=163
+arrow p0=1305.5,4428.5 c0=1343.67,4428.5 c1=1381.83,4428.5 p1=1420,4428.5 color=#64748b width=3.5 heads=end group=163
+arrow p0=1170,4716.45 c0=1208.17,4716.45 c1=1246.33,4716.45 p1=1284.5,4716.45 color=#64748b width=3.5 heads=none group=164
+arrow p0=1284.5,4716.45 c0=1290.3,4716.45 c1=1295,4711.75 p1=1295,4705.95 color=#64748b width=3.5 heads=none group=164
+arrow p0=1295,4705.95 c0=1295,4667.36 c1=1295,4628.78 p1=1295,4590.19 color=#64748b width=3.5 heads=none group=164
+arrow p0=1295,4590.19 c0=1295,4584.39 c1=1299.7,4579.69 p1=1305.5,4579.69 color=#64748b width=3.5 heads=none group=164
+arrow p0=1305.5,4579.69 c0=1343.67,4579.69 c1=1381.83,4579.69 p1=1420,4579.69 color=#64748b width=3.5 heads=end group=164
+arrow p0=1170,4867.64 c0=1208.17,4867.64 c1=1246.33,4867.64 p1=1284.5,4867.64 color=#64748b width=3.5 heads=none group=165
+arrow p0=1284.5,4867.64 c0=1290.3,4867.64 c1=1295,4862.94 p1=1295,4857.14 color=#64748b width=3.5 heads=none group=165
+arrow p0=1295,4857.14 c0=1295,4818.55 c1=1295,4779.96 p1=1295,4741.37 color=#64748b width=3.5 heads=none group=165
+arrow p0=1295,4741.37 c0=1295,4735.57 c1=1299.7,4730.87 p1=1305.5,4730.87 color=#64748b width=3.5 heads=none group=165
+arrow p0=1305.5,4730.87 c0=1343.67,4730.87 c1=1381.83,4730.87 p1=1420,4730.87 color=#64748b width=3.5 heads=end group=165
+arrow p0=1170,5514.4 c0=1208.17,5514.4 c1=1246.33,5514.4 p1=1284.5,5514.4 color=#64748b width=3.5 heads=none group=166
+arrow p0=1284.5,5514.4 c0=1290.3,5514.4 c1=1295,5519.1 p1=1295,5524.9 color=#64748b width=3.5 heads=none group=166
+arrow p0=1295,5524.9 c0=1295,5560.69 c1=1295,5596.49 p1=1295,5632.28 color=#64748b width=3.5 heads=none group=166
+arrow p0=1295,5632.28 c0=1295,5638.08 c1=1299.7,5642.78 p1=1305.5,5642.78 color=#64748b width=3.5 heads=none group=166
+arrow p0=1305.5,5642.78 c0=1343.67,5642.78 c1=1381.83,5642.78 p1=1420,5642.78 color=#64748b width=3.5 heads=end group=166
+arrow p0=1170,5692.77 c0=1205.1,5692.77 c1=1240.2,5692.77 p1=1275.3,5692.77 color=#64748b width=3.5 heads=none group=167
+arrow p0=1275.3,5692.77 c0=1281.1,5692.77 c1=1285.8,5697.47 p1=1285.8,5703.27 color=#64748b width=3.5 heads=none group=167
+arrow p0=1285.8,5703.27 c0=1285.8,5816.65 c1=1285.8,5930.03 p1=1285.8,6043.41 color=#64748b width=3.5 heads=none group=167
+arrow p0=1285.8,6043.41 c0=1285.8,6049.21 c1=1290.5,6053.91 p1=1296.3,6053.91 color=#64748b width=3.5 heads=none group=167
+arrow p0=1296.3,6053.91 c0=1337.53,6053.91 c1=1378.77,6053.91 p1=1420,6053.91 color=#64748b width=3.5 heads=end group=167
+arrow p0=1170,5857.55 c0=1211.23,5857.55 c1=1252.47,5857.55 p1=1293.7,5857.55 color=#64748b width=3.5 heads=none group=168
+arrow p0=1293.7,5857.55 c0=1299.5,5857.55 c1=1304.2,5852.85 p1=1304.2,5847.05 color=#64748b width=3.5 heads=none group=168
+arrow p0=1304.2,5847.05 c0=1304.2,5788.59 c1=1304.2,5730.14 p1=1304.2,5671.68 color=#64748b width=3.5 heads=none group=168
+arrow p0=1304.2,5671.68 c0=1304.2,5665.88 c1=1308.9,5661.18 p1=1314.7,5661.18 color=#64748b width=3.5 heads=none group=168
+arrow p0=1314.7,5661.18 c0=1349.8,5661.18 c1=1384.9,5661.18 p1=1420,5661.18 color=#64748b width=3.5 heads=end group=168
+arrow p0=630,5928.94 c0=630,5973.23 c1=630,6017.52 p1=630,6061.81 color=#64748b width=3.5 heads=none group=169
+arrow p0=630,6061.81 c0=630,6067.61 c1=634.7,6072.31 p1=640.5,6072.31 color=#64748b width=3.5 heads=none group=169
+arrow p0=640.5,6072.31 c0=900.33,6072.31 c1=1160.17,6072.31 p1=1420,6072.31 color=#64748b width=3.5 heads=end group=169
+arrow p0=630,6583.27 c0=630,6555.64 c1=630,6528.01 p1=630,6500.38 color=#64748b width=3.5 heads=none group=170
+arrow p0=630,6500.38 c0=630,6494.58 c1=634.7,6489.88 p1=640.5,6489.88 color=#64748b width=3.5 heads=none group=170
+arrow p0=640.5,6489.88 c0=900.33,6489.88 c1=1160.17,6489.88 p1=1420,6489.88 color=#64748b width=3.5 heads=end group=170
+arrow p0=1170,6864.61 c0=1208.17,6864.61 c1=1246.33,6864.61 p1=1284.5,6864.61 color=#64748b width=3.5 heads=none group=171
+arrow p0=1284.5,6864.61 c0=1290.3,6864.61 c1=1295,6859.91 p1=1295,6854.11 color=#64748b width=3.5 heads=none group=171
+arrow p0=1295,6854.11 c0=1295,6809.25 c1=1295,6764.39 p1=1295,6719.53 color=#64748b width=3.5 heads=none group=171
+arrow p0=1295,6719.53 c0=1295,6713.73 c1=1299.7,6709.03 p1=1305.5,6709.03 color=#64748b width=3.5 heads=none group=171
+arrow p0=1305.5,6709.03 c0=1343.67,6709.03 c1=1381.83,6709.03 p1=1420,6709.03 color=#64748b width=3.5 heads=end group=171
+arrow p0=1170,6883.01 c0=1205.1,6883.01 c1=1240.2,6883.01 p1=1275.3,6883.01 color=#64748b width=3.5 heads=none group=172
+arrow p0=1275.3,6883.01 c0=1281.1,6883.01 c1=1285.8,6887.71 p1=1285.8,6893.51 color=#64748b width=3.5 heads=none group=172
+arrow p0=1285.8,6893.51 c0=1285.8,6952.77 c1=1285.8,7012.02 p1=1285.8,7071.28 color=#64748b width=3.5 heads=none group=172
+arrow p0=1285.8,7071.28 c0=1285.8,7077.08 c1=1290.5,7081.78 p1=1296.3,7081.78 color=#64748b width=3.5 heads=none group=172
+arrow p0=1296.3,7081.78 c0=1337.53,7081.78 c1=1378.77,7081.78 p1=1420,7081.78 color=#64748b width=3.5 heads=end group=172
+arrow p0=1170,7063.38 c0=1211.23,7063.38 c1=1252.47,7063.38 p1=1293.7,7063.38 color=#64748b width=3.5 heads=none group=173
+arrow p0=1293.7,7063.38 c0=1299.5,7063.38 c1=1304.2,7058.68 p1=1304.2,7052.88 color=#64748b width=3.5 heads=none group=173
+arrow p0=1304.2,7052.88 c0=1304.2,7005.75 c1=1304.2,6958.63 p1=1304.2,6911.5 color=#64748b width=3.5 heads=none group=173
+arrow p0=1304.2,6911.5 c0=1304.2,6905.7 c1=1308.9,6901 p1=1314.7,6901 color=#64748b width=3.5 heads=none group=173
+arrow p0=1314.7,6901 c0=1349.8,6901 c1=1384.9,6901 p1=1420,6901 color=#64748b width=3.5 heads=end group=173
+arrow p0=630,7137.17 c0=630,7173.86 c1=630,7210.56 p1=630,7247.25 color=#64748b width=3.5 heads=none group=174
+arrow p0=630,7247.25 c0=630,7253.05 c1=634.7,7257.75 p1=640.5,7257.75 color=#64748b width=3.5 heads=none group=174
+arrow p0=640.5,7257.75 c0=900.33,7257.75 c1=1160.17,7257.75 p1=1420,7257.75 color=#64748b width=3.5 heads=end group=174
+arrow p0=2620,2354.83 c0=2658.17,2354.83 c1=2696.33,2354.83 p1=2734.5,2354.83 color=#b45309 width=3.5 heads=none group=175
+arrow p0=2734.5,2354.83 c0=2740.3,2354.83 c1=2745,2359.53 p1=2745,2365.33 color=#b45309 width=3.5 heads=none group=175
+arrow p0=2745,2365.33 c0=2745,2402.59 c1=2745,2439.86 p1=2745,2477.12 color=#b45309 width=3.5 heads=none group=175
+arrow p0=2745,2477.12 c0=2745,2482.92 c1=2749.7,2487.62 p1=2755.5,2487.62 color=#b45309 width=3.5 heads=none group=175
+arrow p0=2755.5,2487.62 c0=2793.67,2487.62 c1=2831.83,2487.62 p1=2870,2487.62 color=#b45309 width=3.5 heads=end group=175
+arrow p0=2620,2519.61 c0=2653.27,2519.61 c1=2686.54,2519.61 p1=2719.8,2519.61 color=#b45309 width=3.5 heads=none group=176
+arrow p0=2719.8,2519.61 c0=2723.56,2519.61 c1=2726.6,2516.57 p1=2726.6,2512.82 color=#b45309 width=3.5 heads=none group=176
+arrow p0=2726.6,2512.82 c0=2726.6,2509.06 c1=2729.64,2506.02 p1=2733.39,2506.02 color=#b45309 width=3.5 heads=none group=176
+arrow p0=2733.39,2506.02 c0=2778.93,2506.02 c1=2824.47,2506.02 p1=2870,2506.02 color=#b45309 width=3.5 heads=end group=176
+arrow p0=2620,2684.39 c0=2658.17,2684.39 c1=2696.33,2684.39 p1=2734.5,2684.39 color=#b45309 width=3.5 heads=none group=177
+arrow p0=2734.5,2684.39 c0=2740.3,2684.39 c1=2745,2679.69 p1=2745,2673.89 color=#b45309 width=3.5 heads=none group=177
+arrow p0=2745,2673.89 c0=2745,2627.57 c1=2745,2581.24 p1=2745,2534.92 color=#b45309 width=3.5 heads=none group=177
+arrow p0=2745,2534.92 c0=2745,2529.12 c1=2749.7,2524.42 p1=2755.5,2524.42 color=#b45309 width=3.5 heads=none group=177
+arrow p0=2755.5,2524.42 c0=2793.67,2524.42 c1=2831.83,2524.42 p1=2870,2524.42 color=#b45309 width=3.5 heads=end group=177
+arrow p0=2620,2835.58 c0=2664.3,2835.58 c1=2708.6,2835.58 p1=2752.9,2835.58 color=#b45309 width=3.5 heads=none group=178
+arrow p0=2752.9,2835.58 c0=2758.7,2835.58 c1=2763.4,2830.88 p1=2763.4,2825.08 color=#b45309 width=3.5 heads=none group=178
+arrow p0=2763.4,2825.08 c0=2763.4,2777.15 c1=2763.4,2729.23 p1=2763.4,2681.3 color=#b45309 width=3.5 heads=none group=178
+arrow p0=2763.4,2681.3 c0=2763.4,2675.5 c1=2768.1,2670.8 p1=2773.9,2670.8 color=#b45309 width=3.5 heads=none group=178
+arrow p0=2773.9,2670.8 c0=2805.93,2670.8 c1=2837.97,2670.8 p1=2870,2670.8 color=#b45309 width=3.5 heads=end group=178
+arrow p0=2620,3226.88 c0=2661.23,3226.88 c1=2702.47,3226.88 p1=2743.7,3226.88 color=#b45309 width=3.5 heads=none group=179
+arrow p0=2743.7,3226.88 c0=2749.5,3226.88 c1=2754.2,3231.58 p1=2754.2,3237.38 color=#b45309 width=3.5 heads=none group=179
+arrow p0=2754.2,3237.38 c0=2754.2,3286.77 c1=2754.2,3336.17 p1=2754.2,3385.56 color=#b45309 width=3.5 heads=none group=179
+arrow p0=2754.2,3385.56 c0=2754.2,3391.36 c1=2758.9,3396.06 p1=2764.7,3396.06 color=#b45309 width=3.5 heads=none group=179
+arrow p0=2764.7,3396.06 c0=2799.8,3396.06 c1=2834.9,3396.06 p1=2870,3396.06 color=#b45309 width=3.5 heads=end group=179
+arrow p0=2620,3396.98 c0=2655.69,3396.98 c1=2691.37,3396.98 p1=2727.06,3396.98 color=#b45309 width=3.5 heads=none group=180
+arrow p0=2727.06,3396.98 c0=2731.89,3396.98 c1=2735.8,3400.89 p1=2735.8,3405.72 color=#b45309 width=3.5 heads=none group=180
+arrow p0=2735.8,3405.72 c0=2735.8,3410.55 c1=2739.71,3414.46 p1=2744.54,3414.46 color=#b45309 width=3.5 heads=none group=180
+arrow p0=2744.54,3414.46 c0=2786.36,3414.46 c1=2828.18,3414.46 p1=2870,3414.46 color=#b45309 width=3.5 heads=end group=180
+arrow p0=2620,3726.55 c0=2655.1,3726.55 c1=2690.2,3726.55 p1=2725.3,3726.55 color=#b45309 width=3.5 heads=none group=181
+arrow p0=2725.3,3726.55 c0=2731.1,3726.55 c1=2735.8,3721.85 p1=2735.8,3716.05 color=#b45309 width=3.5 heads=none group=181
+arrow p0=2735.8,3716.05 c0=2735.8,3670.88 c1=2735.8,3625.7 p1=2735.8,3580.53 color=#b45309 width=3.5 heads=none group=181
+arrow p0=2735.8,3580.53 c0=2735.8,3574.73 c1=2740.5,3570.03 p1=2746.3,3570.03 color=#b45309 width=3.5 heads=none group=181
+arrow p0=2746.3,3570.03 c0=2787.53,3570.03 c1=2828.77,3570.03 p1=2870,3570.03 color=#b45309 width=3.5 heads=end group=181
+arrow p0=2620,3891.33 c0=2661.23,3891.33 c1=2702.47,3891.33 p1=2743.7,3891.33 color=#b45309 width=3.5 heads=none group=182
+arrow p0=2743.7,3891.33 c0=2749.5,3891.33 c1=2754.2,3886.63 p1=2754.2,3880.83 color=#b45309 width=3.5 heads=none group=182
+arrow p0=2754.2,3880.83 c0=2754.2,3831.13 c1=2754.2,3781.42 p1=2754.2,3731.72 color=#b45309 width=3.5 heads=none group=182
+arrow p0=2754.2,3731.72 c0=2754.2,3725.92 c1=2758.9,3721.22 p1=2764.7,3721.22 color=#b45309 width=3.5 heads=none group=182
+arrow p0=2764.7,3721.22 c0=2799.8,3721.22 c1=2834.9,3721.22 p1=2870,3721.22 color=#b45309 width=3.5 heads=end group=182
+arrow p0=2620,4428.5 c0=2660.93,4428.5 c1=2701.87,4428.5 p1=2742.8,4428.5 color=#b45309 width=3.5 heads=none group=183
+arrow p0=2742.8,4428.5 c0=2744.02,4428.5 c1=2745,4429.48 p1=2745,4430.69 color=#b45309 width=3.5 heads=none group=183
+arrow p0=2745,4430.69 c0=2745,4431.91 c1=2745.98,4432.89 p1=2747.2,4432.89 color=#b45309 width=3.5 heads=none group=183
+arrow p0=2747.2,4432.89 c0=2788.13,4432.89 c1=2829.07,4432.89 p1=2870,4432.89 color=#b45309 width=3.5 heads=end group=183
+arrow p0=2620,4721.67 c0=2648.97,4721.67 c1=2677.93,4721.67 p1=2706.9,4721.67 color=#b45309 width=3.5 heads=none group=184
+arrow p0=2706.9,4721.67 c0=2712.7,4721.67 c1=2717.4,4716.97 p1=2717.4,4711.17 color=#b45309 width=3.5 heads=none group=184
+arrow p0=2717.4,4711.17 c0=2717.4,4628.04 c1=2717.4,4544.92 p1=2717.4,4461.79 color=#b45309 width=3.5 heads=none group=184
+arrow p0=2717.4,4461.79 c0=2717.4,4455.99 c1=2722.1,4451.29 p1=2727.9,4451.29 color=#b45309 width=3.5 heads=none group=184
+arrow p0=2727.9,4451.29 c0=2775.27,4451.29 c1=2822.63,4451.29 p1=2870,4451.29 color=#b45309 width=3.5 heads=end group=184
+arrow p0=2620,4740.07 c0=2655.1,4740.07 c1=2690.2,4740.07 p1=2725.3,4740.07 color=#b45309 width=3.5 heads=none group=185
+arrow p0=2725.3,4740.07 c0=2731.1,4740.07 c1=2735.8,4735.37 p1=2735.8,4729.57 color=#b45309 width=3.5 heads=none group=185
+arrow p0=2735.8,4729.57 c0=2735.8,4689.15 c1=2735.8,4648.73 p1=2735.8,4608.31 color=#b45309 width=3.5 heads=none group=185
+arrow p0=2735.8,4608.31 c0=2735.8,4602.51 c1=2740.5,4597.81 p1=2746.3,4597.81 color=#b45309 width=3.5 heads=none group=185
+arrow p0=2746.3,4597.81 c0=2787.53,4597.81 c1=2828.77,4597.81 p1=2870,4597.81 color=#b45309 width=3.5 heads=end group=185
+arrow p0=2620,4895.66 c0=2661.23,4895.66 c1=2702.47,4895.66 p1=2743.7,4895.66 color=#b45309 width=3.5 heads=none group=186
+arrow p0=2743.7,4895.66 c0=2749.5,4895.66 c1=2754.2,4890.96 p1=2754.2,4885.16 color=#b45309 width=3.5 heads=none group=186
+arrow p0=2754.2,4885.16 c0=2754.2,4799.01 c1=2754.2,4712.86 p1=2754.2,4626.71 color=#b45309 width=3.5 heads=none group=186
+arrow p0=2754.2,4626.71 c0=2754.2,4620.91 c1=2758.9,4616.21 p1=2764.7,4616.21 color=#b45309 width=3.5 heads=none group=186
+arrow p0=2764.7,4616.21 c0=2799.8,4616.21 c1=2834.9,4616.21 p1=2870,4616.21 color=#b45309 width=3.5 heads=end group=186
+arrow p0=2620,4579.41 c0=2667.37,4579.41 c1=2714.73,4579.41 p1=2762.1,4579.41 color=#b45309 width=3.5 heads=none group=187
+arrow p0=2762.1,4579.41 c0=2767.9,4579.41 c1=2772.6,4584.11 p1=2772.6,4589.91 color=#b45309 width=3.5 heads=none group=187
+arrow p0=2772.6,4589.91 c0=2772.6,4642.46 c1=2772.6,4695.02 p1=2772.6,4747.57 color=#b45309 width=3.5 heads=none group=187
+arrow p0=2772.6,4747.57 c0=2772.6,4753.37 c1=2777.3,4758.07 p1=2783.1,4758.07 color=#b45309 width=3.5 heads=none group=187
+arrow p0=2783.1,4758.07 c0=2812.07,4758.07 c1=2841.03,4758.07 p1=2870,4758.07 color=#b45309 width=3.5 heads=end group=187
+arrow p0=2620,5295.23 c0=2664.3,5295.23 c1=2708.6,5295.23 p1=2752.9,5295.23 color=#b45309 width=3.5 heads=none group=188
+arrow p0=2752.9,5295.23 c0=2758.7,5295.23 c1=2763.4,5299.93 p1=2763.4,5305.73 color=#b45309 width=3.5 heads=none group=188
+arrow p0=2763.4,5305.73 c0=2763.4,5367.25 c1=2763.4,5428.78 p1=2763.4,5490.3 color=#b45309 width=3.5 heads=none group=188
+arrow p0=2763.4,5490.3 c0=2763.4,5496.1 c1=2768.1,5500.8 p1=2773.9,5500.8 color=#b45309 width=3.5 heads=none group=188
+arrow p0=2773.9,5500.8 c0=2805.93,5500.8 c1=2837.97,5500.8 p1=2870,5500.8 color=#b45309 width=3.5 heads=end group=188
+arrow p0=2620,5857.55 c0=2652.03,5857.55 c1=2684.07,5857.55 p1=2716.1,5857.55 color=#b45309 width=3.5 heads=none group=189
+arrow p0=2716.1,5857.55 c0=2721.9,5857.55 c1=2726.6,5852.85 p1=2726.6,5847.05 color=#b45309 width=3.5 heads=none group=189
+arrow p0=2726.6,5847.05 c0=2726.6,5790.06 c1=2726.6,5733.07 p1=2726.6,5676.08 color=#b45309 width=3.5 heads=none group=189
+arrow p0=2726.6,5676.08 c0=2726.6,5670.28 c1=2731.3,5665.58 p1=2737.1,5665.58 color=#b45309 width=3.5 heads=none group=189
+arrow p0=2737.1,5665.58 c0=2781.4,5665.58 c1=2825.7,5665.58 p1=2870,5665.58 color=#b45309 width=3.5 heads=end group=189
+arrow p0=2620,5473.62 c0=2658.17,5473.62 c1=2696.33,5473.62 p1=2734.5,5473.62 color=#b45309 width=3.5 heads=none group=190
+arrow p0=2734.5,5473.62 c0=2740.3,5473.62 c1=2745,5478.32 p1=2745,5484.12 color=#b45309 width=3.5 heads=none group=190
+arrow p0=2745,5484.12 c0=2745,5597.5 c1=2745,5710.88 p1=2745,5824.26 color=#b45309 width=3.5 heads=none group=190
+arrow p0=2745,5824.26 c0=2745,5830.06 c1=2749.7,5834.76 p1=2755.5,5834.76 color=#b45309 width=3.5 heads=none group=190
+arrow p0=2755.5,5834.76 c0=2793.67,5834.76 c1=2831.83,5834.76 p1=2870,5834.76 color=#b45309 width=3.5 heads=end group=190
+arrow p0=2620,6063.11 c0=2658.17,6063.11 c1=2696.33,6063.11 p1=2734.5,6063.11 color=#b45309 width=3.5 heads=none group=191
+arrow p0=2734.5,6063.11 c0=2740.3,6063.11 c1=2745,6058.41 p1=2745,6052.61 color=#b45309 width=3.5 heads=none group=191
+arrow p0=2745,6052.61 c0=2745,5989.63 c1=2745,5926.64 p1=2745,5863.66 color=#b45309 width=3.5 heads=none group=191
+arrow p0=2745,5863.66 c0=2745,5857.86 c1=2749.7,5853.16 p1=2755.5,5853.16 color=#b45309 width=3.5 heads=none group=191
+arrow p0=2755.5,5853.16 c0=2793.67,5853.16 c1=2831.83,5853.16 p1=2870,5853.16 color=#b45309 width=3.5 heads=end group=191
+arrow p0=2620,6489.88 c0=2658.17,6489.88 c1=2696.33,6489.88 p1=2734.5,6489.88 color=#b45309 width=3.5 heads=none group=192
+arrow p0=2734.5,6489.88 c0=2740.3,6489.88 c1=2745,6494.58 p1=2745,6500.38 color=#b45309 width=3.5 heads=none group=192
+arrow p0=2745,6500.38 c0=2745,6534.44 c1=2745,6568.49 p1=2745,6602.55 color=#b45309 width=3.5 heads=none group=192
+arrow p0=2745,6602.55 c0=2745,6608.35 c1=2749.7,6613.05 p1=2755.5,6613.05 color=#b45309 width=3.5 heads=none group=192
+arrow p0=2755.5,6613.05 c0=2793.67,6613.05 c1=2831.83,6613.05 p1=2870,6613.05 color=#b45309 width=3.5 heads=end group=192
+arrow p0=2620,6709.03 c0=2658.17,6709.03 c1=2696.33,6709.03 p1=2734.5,6709.03 color=#b45309 width=3.5 heads=none group=193
+arrow p0=2734.5,6709.03 c0=2740.3,6709.03 c1=2745,6713.73 p1=2745,6719.53 color=#b45309 width=3.5 heads=none group=193
+arrow p0=2745,6719.53 c0=2745,6727.86 c1=2745,6736.2 p1=2745,6744.53 color=#b45309 width=3.5 heads=none group=193
+arrow p0=2745,6744.53 c0=2745,6750.33 c1=2749.7,6755.03 p1=2755.5,6755.03 color=#b45309 width=3.5 heads=none group=193
+arrow p0=2755.5,6755.03 c0=2793.67,6755.03 c1=2831.83,6755.03 p1=2870,6755.03 color=#b45309 width=3.5 heads=end group=193
+arrow p0=2620,7079.38 c0=2655.1,7079.38 c1=2690.2,7079.38 p1=2725.3,7079.38 color=#b45309 width=3.5 heads=none group=194
+arrow p0=2725.3,7079.38 c0=2731.1,7079.38 c1=2735.8,7074.68 p1=2735.8,7068.88 color=#b45309 width=3.5 heads=none group=194
+arrow p0=2735.8,7068.88 c0=2735.8,6973.9 c1=2735.8,6878.91 p1=2735.8,6783.93 color=#b45309 width=3.5 heads=none group=194
+arrow p0=2735.8,6783.93 c0=2735.8,6778.13 c1=2740.5,6773.43 p1=2746.3,6773.43 color=#b45309 width=3.5 heads=none group=194
+arrow p0=2746.3,6773.43 c0=2787.53,6773.43 c1=2828.77,6773.43 p1=2870,6773.43 color=#b45309 width=3.5 heads=end group=194
+arrow p0=2620,6901 c0=2661.23,6901 c1=2702.47,6901 p1=2743.7,6901 color=#b45309 width=3.5 heads=none group=195
+arrow p0=2743.7,6901 c0=2749.5,6901 c1=2754.2,6905.7 p1=2754.2,6911.5 color=#b45309 width=3.5 heads=none group=195
+arrow p0=2754.2,6911.5 c0=2754.2,6913.84 c1=2754.2,6916.18 p1=2754.2,6918.52 color=#b45309 width=3.5 heads=none group=195
+arrow p0=2754.2,6918.52 c0=2754.2,6924.32 c1=2758.9,6929.02 p1=2764.7,6929.02 color=#b45309 width=3.5 heads=none group=195
+arrow p0=2764.7,6929.02 c0=2799.8,6929.02 c1=2834.9,6929.02 p1=2870,6929.02 color=#b45309 width=3.5 heads=end group=195
+arrow p0=2620,7257.75 c0=2658.17,7257.75 c1=2696.33,7257.75 p1=2734.5,7257.75 color=#b45309 width=3.5 heads=none group=196
+arrow p0=2734.5,7257.75 c0=2740.3,7257.75 c1=2745,7253.05 p1=2745,7247.25 color=#b45309 width=3.5 heads=none group=196
+arrow p0=2745,7247.25 c0=2745,7199.6 c1=2745,7151.95 p1=2745,7104.3 color=#b45309 width=3.5 heads=none group=196
+arrow p0=2745,7104.3 c0=2745,7098.5 c1=2749.7,7093.8 p1=2755.5,7093.8 color=#b45309 width=3.5 heads=none group=196
+arrow p0=2755.5,7093.8 c0=2793.67,7093.8 c1=2831.83,7093.8 p1=2870,7093.8 color=#b45309 width=3.5 heads=end group=196
+arrow p0=2020,5723.37 c0=2020,5730.71 c1=2020,5738.04 p1=2020,5745.38 color=#b45309 width=3.5 heads=end
+arrow p0=3920,2670.8 c0=3987.83,2670.8 c1=4055.67,2670.8 p1=4123.5,2670.8 color=#1c1917 width=3.5 heads=none group=198
+arrow p0=4123.5,2670.8 c0=4129.3,2670.8 c1=4134,2675.5 p1=4134,2681.3 color=#1c1917 width=3.5 heads=none group=198
+arrow p0=4134,2681.3 c0=4134,3357 c1=4134,4032.7 p1=4134,4708.4 color=#1c1917 width=3.5 heads=none group=198
+arrow p0=4134,4708.4 c0=4134,4714.2 c1=4138.7,4718.9 p1=4144.5,4718.9 color=#1c1917 width=3.5 heads=none group=198
+arrow p0=4144.5,4718.9 c0=4243,4718.9 c1=4341.5,4718.9 p1=4440,4718.9 color=#1c1917 width=3.5 heads=end group=198
+arrow p0=3920,3721.22 c0=3993.97,3721.22 c1=4067.93,3721.22 p1=4141.9,3721.22 color=#1c1917 width=3.5 heads=none group=199
+arrow p0=4141.9,3721.22 c0=4147.7,3721.22 c1=4152.4,3716.52 p1=4152.4,3710.72 color=#1c1917 width=3.5 heads=none group=199
+arrow p0=4152.4,3710.72 c0=4152.4,3371.45 c1=4152.4,3032.17 p1=4152.4,2692.9 color=#1c1917 width=3.5 heads=none group=199
+arrow p0=4152.4,2692.9 c0=4152.4,2687.1 c1=4157.1,2682.4 p1=4162.9,2682.4 color=#1c1917 width=3.5 heads=none group=199
+arrow p0=4162.9,2682.4 c0=4255.27,2682.4 c1=4347.63,2682.4 p1=4440,2682.4 color=#1c1917 width=3.5 heads=end group=199
+arrow p0=3920,4442.09 c0=4000.1,4442.09 c1=4080.2,4442.09 p1=4160.3,4442.09 color=#1c1917 width=3.5 heads=none group=200
+arrow p0=4160.3,4442.09 c0=4166.1,4442.09 c1=4170.8,4437.39 p1=4170.8,4431.59 color=#1c1917 width=3.5 heads=none group=200
+arrow p0=4170.8,4431.59 c0=4170.8,4178.84 c1=4170.8,3926.09 p1=4170.8,3673.34 color=#1c1917 width=3.5 heads=none group=200
+arrow p0=4170.8,3673.34 c0=4170.8,3667.54 c1=4175.5,3662.84 p1=4181.3,3662.84 color=#1c1917 width=3.5 heads=none group=200
+arrow p0=4181.3,3662.84 c0=4267.53,3662.84 c1=4353.77,3662.84 p1=4440,3662.84 color=#1c1917 width=3.5 heads=end group=200
+arrow p0=3920,5665.58 c0=4006.23,5665.58 c1=4092.47,5665.58 p1=4178.7,5665.58 color=#1c1917 width=3.5 heads=none group=201
+arrow p0=4178.7,5665.58 c0=4184.5,5665.58 c1=4189.2,5660.88 p1=4189.2,5655.08 color=#1c1917 width=3.5 heads=none group=201
+arrow p0=4189.2,5655.08 c0=4189.2,5168.24 c1=4189.2,4681.4 p1=4189.2,4194.56 color=#1c1917 width=3.5 heads=none group=201
+arrow p0=4189.2,4194.56 c0=4189.2,4188.76 c1=4193.9,4184.06 p1=4199.7,4184.06 color=#1c1917 width=3.5 heads=none group=201
+arrow p0=4199.7,4184.06 c0=4279.8,4184.06 c1=4359.9,4184.06 p1=4440,4184.06 color=#1c1917 width=3.5 heads=end group=201
+arrow p0=3920,6764.23 c0=4018.5,6764.23 c1=4117,6764.23 p1=4215.5,6764.23 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=4215.5,6764.23 c0=4221.3,6764.23 c1=4226,6768.93 p1=4226,6774.73 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=4226,6774.73 c0=4226,6788.17 c1=4226,6801.61 p1=4226,6815.05 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=4226,6815.05 c0=4226,6820.85 c1=4230.7,6825.55 p1=4236.5,6825.55 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=4236.5,6825.55 c0=4685.63,6825.55 c1=5134.77,6825.55 p1=5583.9,6825.55 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=5583.9,6825.55 c0=5589.7,6825.55 c1=5594.4,6820.85 p1=5594.4,6815.05 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=5594.4,6815.05 c0=5594.4,5276.32 c1=5594.4,3737.58 p1=5594.4,2198.85 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=5594.4,2198.85 c0=5594.4,2193.05 c1=5589.7,2188.35 p1=5583.9,2188.35 color=#1c1917 width=3.5 heads=none group=202
+arrow p0=5583.9,2188.35 c0=5575.93,2188.35 c1=5567.97,2188.35 p1=5560,2188.35 color=#1c1917 width=3.5 heads=end group=202
+arrow p0=3920,4758.07 c0=4012.37,4758.07 c1=4104.73,4758.07 p1=4197.1,4758.07 color=#1c1917 width=3.5 heads=none group=203
+arrow p0=4197.1,4758.07 c0=4202.9,4758.07 c1=4207.6,4762.77 p1=4207.6,4768.57 color=#1c1917 width=3.5 heads=none group=203
+arrow p0=4207.6,4768.57 c0=4207.6,5581.67 c1=4207.6,6394.76 p1=4207.6,7207.86 color=#1c1917 width=3.5 heads=none group=203
+arrow p0=4207.6,7207.86 c0=4207.6,7213.66 c1=4212.3,7218.36 p1=4218.1,7218.36 color=#1c1917 width=3.5 heads=none group=203
+arrow p0=4218.1,7218.36 c0=4292.07,7218.36 c1=4366.03,7218.36 p1=4440,7218.36 color=#1c1917 width=3.5 heads=end group=203
+arrow p0=3920,5843.96 c0=4003.17,5843.96 c1=4086.33,5843.96 p1=4169.5,5843.96 color=#1c1917 width=3.5 heads=none group=204
+arrow p0=4169.5,5843.96 c0=4175.3,5843.96 c1=4180,5848.66 p1=4180,5854.46 color=#1c1917 width=3.5 heads=none group=204
+arrow p0=4180,5854.46 c0=4180,6311.73 c1=4180,6768.99 p1=4180,7226.26 color=#1c1917 width=3.5 heads=none group=204
+arrow p0=4180,7226.26 c0=4180,7232.06 c1=4184.7,7236.76 p1=4190.5,7236.76 color=#1c1917 width=3.5 heads=none group=204
+arrow p0=4190.5,7236.76 c0=4273.67,7236.76 c1=4356.83,7236.76 p1=4440,7236.76 color=#1c1917 width=3.5 heads=end group=204
+arrow p0=5000,2262.06 c0=5000,2367.54 c1=5000,2473.02 p1=5000,2578.5 color=#1c1917 width=7 heads=end
+arrow p0=5000,2786.3 c0=5000,2891.77 c1=5000,2997.25 p1=5000,3102.72 color=#1c1917 width=7 heads=end
+arrow p0=5000,3272.69 c0=5000,3378.17 c1=5000,3483.65 p1=5000,3589.13 color=#1c1917 width=7 heads=end
+arrow p0=5000,3736.55 c0=5000,3842.03 c1=5000,3947.5 p1=5000,4052.98 color=#1c1917 width=7 heads=end
+arrow p0=5000,4315.15 c0=5000,4420.63 c1=5000,4526.11 p1=5000,4631.59 color=#1c1917 width=7 heads=end
+arrow p0=5000,4806.2 c0=5000,4911.68 c1=5000,5017.15 p1=5000,5122.63 color=#1c1917 width=7 heads=end
+arrow p0=5000,5270.05 c0=5000,5375.53 c1=5000,5481 p1=5000,5586.48 color=#1c1917 width=7 heads=end
+arrow p0=5000,5821.46 c0=5000,5926.94 c1=5000,6032.43 p1=5000,6137.91 color=#1c1917 width=7 heads=end
+arrow p0=5000,6312.52 c0=5000,6417.99 c1=5000,6523.47 p1=5000,6628.94 color=#1c1917 width=7 heads=end
+arrow p0=5560,4184.06 c0=5562.67,4184.06 c1=5565.33,4184.06 p1=5568,4184.06 color=#b91c1c width=5 heads=none dash=1 group=214
+arrow p0=5568,4184.06 c0=5572.42,4184.06 c1=5576,4187.64 p1=5576,4192.06 color=#b91c1c width=5 heads=none dash=1 group=214
+arrow p0=5576,4192.06 c0=5576,5031.79 c1=5576,5871.52 p1=5576,6711.25 color=#b91c1c width=5 heads=none dash=1 group=214
+arrow p0=5576,6711.25 c0=5576,6715.67 c1=5572.42,6719.25 p1=5568,6719.25 color=#b91c1c width=5 heads=none dash=1 group=214
+arrow p0=5568,6719.25 c0=5565.33,6719.25 c1=5562.67,6719.25 p1=5560,6719.25 color=#b91c1c width=5 heads=end dash=1 group=214

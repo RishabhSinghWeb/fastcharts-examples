@@ -1,0 +1,971 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4840" height="4671" viewBox="-220 -212.3 4840 4671">
+<rect x="-220" y="-212.3" width="4840" height="4671" fill="#ffffff"/>
+<rect x="0.5" y="354.5" width="4399" height="457" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="391.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#92400e" font-size="34" font-weight="bold">KEY DATES</tspan></text>
+<text x="6" y="414.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">in time order, not to scale · bold = year · grey = why it matters</tspan></text>
+<rect x="0.5" y="884.5" width="4399" height="641" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="921.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#92400e" font-size="34" font-weight="bold">THE STORY IN 8 BLOCKS</tspan></text>
+<text x="6" y="944.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">NCERT section order · bold = keywords · arrow = what leads to what</tspan></text>
+<rect x="0.5" y="1598.5" width="1412" height="1269" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#1d4ed8" font-size="34" font-weight="bold">SOURCE BOXES</tspan></text>
+<text x="6" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">BLUE · primary-source extracts: 4-mark question material</tspan></text>
+<rect x="1493.5" y="1598.5" width="1412" height="1269" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1499" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#6d28d9" font-size="34" font-weight="bold">OTHER NCERT BOXES</tspan></text>
+<text x="1499" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">PURPLE · Box items and Discuss... prompts</tspan></text>
+<rect x="2987.5" y="1598.5" width="1412" height="1269" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2993" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#0f766e" font-size="34" font-weight="bold">PICTURE QUESTIONS</tspan></text>
+<text x="2993" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">TEAL · NCERT figures: identify it, give 3 facts</tspan></text>
+<rect x="0.5" y="2940.5" width="969" height="1231" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="2977.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#334155" font-size="34" font-weight="bold">3-MARK ANSWERS</tspan></text>
+<text x="6" y="3000.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">three points, one line each: about 60-80 words</tspan></text>
+<rect x="1030.5" y="2940.5" width="1260" height="1231" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1036" y="2977.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9d174d" font-size="34" font-weight="bold">8-MARK ANSWERS</tspan></text>
+<text x="1036" y="3000.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">intro line, 5-6 evidence points, conclusion: about 250 words</tspan></text>
+<rect x="2351.5" y="2940.5" width="969" height="1231" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2357" y="2977.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#a16207" font-size="34" font-weight="bold">RAPID-FIRE MCQ</tspan></text>
+<text x="2357" y="3000.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">one-mark facts: read these last</tspan></text>
+<rect x="3381.5" y="2940.5" width="1018" height="479" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3387" y="2977.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="34" font-weight="bold">TERMS AND PEOPLE</tspan></text>
+<text x="3387" y="3000.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">use these words in answers: examiners look for them</tspan></text>
+<rect x="3381.5" y="3444.5" width="1018" height="727" fill="#fff1f2" stroke="#8c8585" stroke-width="1"/>
+<text x="3387" y="3481.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#b91c1c" font-size="34" font-weight="bold">TRAPS</tspan></text>
+<text x="3387" y="3504.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">where marks are lost</tspan></text>
+<rect x="0.5" y="0.5" width="1759" height="201" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<text x="6" y="32.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">CHAPTER 3   ·   PART I   ·   ANCIENT</tspan></text>
+<text x="6" y="43.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="6"> </tspan></text>
+<text x="6" y="102.675" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="62" font-weight="bold">Kinship, Caste and Class</tspan></text>
+<text x="6" y="145.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="30">Early Societies: social history through the Mahabharata</tspan></text>
+<text x="6" y="161.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="10"> </tspan></text>
+<text x="6" y="186.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">c. 600 BCE-600 CE</tspan></text>
+<rect x="1840.5" y="0.5" width="1479" height="201" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="1846" y="73.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#a16207" font-size="18" font-weight="bold">THE BIG IDEA</tspan></text>
+<text x="1846" y="81.432" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1846" y="107.437" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">Sanskrit norm-texts (Dharmasutras, Manusmriti) give a Brahmanical ideal; Pali, Tamil texts, inscriptions and </tspan></text>
+<text x="1846" y="138.867" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">the epic's own stories show practice was varied. Ask who wrote, for whom, in what language.</tspan></text>
+<rect x="3400.5" y="0.5" width="999" height="201" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3406" y="22.708" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">HOW IT IS ASKED</tspan></text>
+<text x="3406" y="30.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3406" y="47.389" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">Likely 8-markers: patriliny, non-Kshatriya kings, Drona/Hidimba/Matanga, Buddhist contract vs Purusha sukta. </tspan></text>
+<text x="3406" y="67.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">Source favourites: 7, 9, 10, 11, 13, 16. Map 1 (Kuru-Panchala) is in the chapter, not a board-map item.</tspan></text>
+<text x="3406" y="78.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="8"> </tspan></text>
+<text x="3406" y="97.208" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">LINKS TO OTHER CHAPTERS</tspan></text>
+<text x="3406" y="116.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-size="16" font-weight="bold">→ Ch 2  </tspan><tspan fill="#0f172a" font-size="16">Ch 2 supplies Kuru-Panchala janapadas, new towns, Prabhavati Gupta and Sudarshana lake, the economic base of </tspan></text>
+<text x="3406" y="134.93" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="16">social divides.</tspan></text>
+<text x="3406" y="153.555" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-size="16" font-weight="bold">→ Ch 4  </tspan><tspan fill="#0f172a" font-size="16">Buddhist rejection of birth-based status and the Upanishads link to Ch 4's thinkers and texts.</tspan></text>
+<text x="3406" y="172.18" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#92400e" font-size="16" font-weight="bold">→ Ch 5  </tspan><tspan fill="#0f172a" font-size="16">Ch 5: Al-Biruni's account of caste and 'untouchables' continues Fa Xian and Xuan Zang's outsider view.</tspan></text>
+<rect x="0.5" y="226.5" width="4399" height="55" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="260.578" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#1d4ed8" font-size="19" font-weight="bold">■ BLUE</tspan><tspan fill="#0f172a" font-size="19"> = NCERT Source box        </tspan><tspan fill="#6d28d9" font-size="19" font-weight="bold">■ PURPLE</tspan><tspan fill="#0f172a" font-size="19"> = other NCERT box / Discuss...        </tspan><tspan fill="#0f766e" font-size="19" font-weight="bold">■ TEAL</tspan><tspan fill="#0f172a" font-size="19"> = picture        </tspan><tspan fill="#15803d" font-size="19" font-weight="bold">✓</tspan><tspan fill="#0f172a" font-size="19"> = matched with NCERT-derived text        </tspan><tspan fill="#b45309" font-size="19" font-weight="bold">?</tspan><tspan fill="#0f172a" font-size="19"> = recalled: confirm in your book        </tspan><tspan fill="#0f172a" font-size="19" font-weight="bold">→ BLOCK n</tspan><tspan fill="#0f172a" font-size="19"> = which story card it belongs to</tspan></text>
+<rect x="56.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="62" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 1000 BCE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="62" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rigveda wedding mantra for 'fine sons'; gotra </tspan></text>
+<text x="62" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">classification evident from now</tspan></text>
+<text x="62" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Earliest hints of patriliny and gotra (Source 1)</tspan></text>
+<rect x="256.5" y="661.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="262" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 6th C BCE onwards</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="262" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Early Buddhism critiques birth-based varna</tspan></text>
+<text x="262" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Source 13; Sutta Pitaka social contract</tspan></text>
+<rect x="524.5" y="482.5" width="395" height="78" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="530" y="508.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 500-200 BCE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="530" y="527.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Major Dharmasutras composed in Sanskrit</tspan></text>
+<text x="530" y="543.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Norm-texts of varna, marriage, property (Timeline 1)</tspan></text>
+<rect x="794.5" y="661.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="800" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">From c. 5th C BCE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="800" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Brahmanas begin writing down the Mahabharata</tspan></text>
+<text x="800" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Earlier oral, by sutas; Kurus and Panchalas becoming </tspan></text>
+<text x="800" y="737.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">kingdoms</tspan></text>
+<rect x="1062.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1068" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 200 BCE-200 CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1068" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Manusmriti compiled</tspan></text>
+<text x="1068" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Eight marriages, stridhana, inheritance, chandala duties</tspan></text>
+<rect x="1332.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1338" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 200 BCE-200 CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1338" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Second phase of the epic: Krishna identified with </tspan></text>
+<text x="1338" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Vishnu</tspan></text>
+<text x="1338" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Vishnu worship growing in importance</tspan></text>
+<rect x="1600.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1606" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 2nd C BCE-2nd C CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1606" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Satavahanas rule western India and the Deccan</tspan></text>
+<text x="1606" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Metronymics, gotra names, endogamy; Gotami-puta </tspan></text>
+<text x="1606" y="543.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">Siri-Satakani</tspan></text>
+<rect x="1870.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1876" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 1st century CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1876" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Tamil Puranaruru poem on the poor generous chief</tspan></text>
+<text x="1876" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Chiefs expected to share wealth (Source 14)</tspan></text>
+<rect x="2138.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2144" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 2nd century CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2144" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Shaka ruler Rudradaman rebuilds Sudarshana lake</tspan></text>
+<text x="2144" y="511.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Mlechchha ruler, Sanskrit inscription; Satavahana king </tspan></text>
+<text x="2144" y="526.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">married his kin</tspan></text>
+<rect x="2408.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2414" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 200-400 CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2414" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Large didactic sections added to the Mahabharata</tspan></text>
+<text x="2414" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Epic grows from under 10,000 to about 100,000 verses</tspan></text>
+<rect x="2676.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2682" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 5th century CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2682" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Fa Xian: 'untouchables' sound a clapper in the </tspan></text>
+<text x="2682" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">streets</tspan></text>
+<text x="2682" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Chandalas seen as polluting, to be avoided</tspan></text>
+<rect x="2946.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2952" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 5th century CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2952" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mandasor inscription: silk weavers' guild builds a </tspan></text>
+<text x="2952" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sun temple</tspan></text>
+<text x="2952" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ A shreni; members not bound to one craft (Source 8)</tspan></text>
+<rect x="3214.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3220" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">c. 7th century CE</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3220" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Xuan Zang: executioners and scavengers live </tspan></text>
+<text x="3220" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">outside the city</tspan></text>
+<text x="3220" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Segregation of outcaste groups</tspan></text>
+<rect x="3484.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3490" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">1919-66</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3490" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Critical Edition of the Mahabharata prepared under </tspan></text>
+<text x="3490" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">V.S. Sukthankar</tspan></text>
+<text x="3490" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ 47 years; over 13,000 pages, over half of them variants</tspan></text>
+<rect x="3752.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3758" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">1951-52</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3758" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">B.B. Lal excavates Hastinapura (Meerut, UP)</tspan></text>
+<text x="3758" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Five levels; match with the epic's city is debated </tspan></text>
+<text x="3758" y="543.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">(Source 15)</tspan></text>
+<rect x="3956.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3962" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="22" font-weight="bold">1973</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3962" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">J.A.B. van Buitenen begins English translation of </tspan></text>
+<text x="3962" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Critical Edition</tspan></text>
+<text x="3962" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Left incomplete at his death in 1978</tspan></text>
+<rect x="56.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="62" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 1</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1. The Critical Edition of the Mahabharata</tspan></text>
+<text x="62" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">The Critical Edition of the </tspan></text>
+<text x="62" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Mahabharata</tspan></text>
+<text x="62" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="62" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Begun 1919 under Indian Sanskritist V.S. Sukthankar </tspan></text>
+<text x="62" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Bhandarkar Oriental Research Institute, Pune); dozens </tspan></text>
+<text x="62" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of scholars collected Sanskrit manuscripts in many </tspan></text>
+<text x="62" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">scripts.</tspan></text>
+<text x="62" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Verses common to most manuscripts were chosen and </tspan></text>
+<text x="62" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">published in volumes of over 13,000 pages; the project </tspan></text>
+<text x="62" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">took 47 years (1919-66).</tspan></text>
+<text x="62" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ A common core appears from Kashmir and Nepal to </tspan></text>
+<text x="62" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kerala and Tamil Nadu, but with huge regional </tspan></text>
+<text x="62" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">variations, kept in footnotes and appendices; over half </tspan></text>
+<text x="62" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the pages are variants.</tspan></text>
+<text x="62" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Variations reflect a dialogue between dominant </tspan></text>
+<text x="62" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sanskrit traditions and resilient local ideas, with </tspan></text>
+<text x="62" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">moments of conflict and consensus.</tspan></text>
+<text x="62" y="1322.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Early historians took Sanskrit norm-texts at face value; </tspan></text>
+<text x="62" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">later study of Pali, Prakrit and Tamil texts showed the </tspan></text>
+<text x="62" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">norms were recognised but also questioned, even </tspan></text>
+<text x="62" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rejected.</tspan></text>
+<text x="62" y="1397.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1412.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Critical Edition</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">V.S. Sukthankar</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="62" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Variants</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Normative texts</tspan></text>
+<rect x="606.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="612" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 2</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2. Kinship and Marriage (2.1-2.3)</tspan></text>
+<text x="612" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Patriliny and marriage rules</tspan></text>
+<text x="612" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="612" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Kula = family, jnati = wider kin, vamsha = lineage; </tspan></text>
+<text x="612" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">elite families are far easier to trace than those of </tspan></text>
+<text x="612" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ordinary people.</tspan></text>
+<text x="612" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Patriliny = descent father to son. The </tspan></text>
+<text x="612" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kaurava-Pandava feud ends with Pandava victory and </tspan></text>
+<text x="612" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">patrilineal succession proclaimed; sons claim fathers' </tspan></text>
+<text x="612" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">resources, even the throne.</tspan></text>
+<text x="612" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Most dynasties from c. 6th C BCE claimed patriliny, </tspan></text>
+<text x="612" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">with variations: brothers or other kinsmen succeeded; </tspan></text>
+<text x="612" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rarely women, e.g. Vakataka queen Prabhavati Gupta.</tspan></text>
+<text x="612" y="1222.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Exogamy (marry outside the unit) made daughters </tspan></text>
+<text x="612" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">outgoing: no claim on household resources, closely </tspan></text>
+<text x="612" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">regulated; kanyadana was the father's religious duty.</tspan></text>
+<text x="612" y="1279.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ From c. 500 BCE Dharmasutras and Dharmashastras </tspan></text>
+<text x="612" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">recognised eight marriage forms: first four 'good', rest </tspan></text>
+<text x="612" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">condemned, perhaps practised by those outside </tspan></text>
+<text x="612" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Brahmanical norms.</tspan></text>
+<text x="612" y="1354.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Patriliny</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Exogamy</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Kanyadana</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="612" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Eight forms</tspan></text>
+<rect x="1157.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="1163" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 3</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2.4 The gotra of women; 2.5 Were mothers </tspan></text>
+<text x="1163" y="1014.6" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="12">important?</tspan></text>
+<text x="1163" y="1037.851" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Gotra rules, Satavahanas and </tspan></text>
+<text x="1163" y="1063.46" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">mothers</tspan></text>
+<text x="1163" y="1073.29" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1163" y="1088.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Gotra (evident from c. 1000 BCE): people named after </tspan></text>
+<text x="1163" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">a Vedic seer as his descendants. Women give up the </tspan></text>
+<text x="1163" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">father's gotra for the husband's; same-gotra members </tspan></text>
+<text x="1163" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cannot marry.</tspan></text>
+<text x="1163" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Satavahana kings (c. 2nd C BCE-2nd C CE) bore </tspan></text>
+<text x="1163" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">metronymics: Gotami-puta, Vasithi-puta (puta = son); </tspan></text>
+<text x="1163" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Brihadaranyaka Upanishad also has metronymics.</tspan></text>
+<text x="1163" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Yet succession was generally patrilineal and kings </tspan></text>
+<text x="1163" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">were polygynous, so metronymics do not prove that </tspan></text>
+<text x="1163" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mothers were powerful.</tspan></text>
+<text x="1163" y="1262.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1276.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Queens kept father's gotra names (Gotama, Vasistha) </tspan></text>
+<text x="1163" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and some shared one gotra: against exogamy; shows </tspan></text>
+<text x="1163" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">endogamy (marriage among kin), still common in south </tspan></text>
+<text x="1163" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">India.</tspan></text>
+<text x="1163" y="1336.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1351.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Source 5: Gandhari urges Duryodhana to avoid war; he </tspan></text>
+<text x="1163" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">refuses and loses, showing a mother's advice sought but </tspan></text>
+<text x="1163" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">not obeyed.</tspan></text>
+<text x="1163" y="1393.643" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1408.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Gotra</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Metronymic</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Endogamy</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="1163" y="1425.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Polygyny</tspan></text>
+<rect x="1708.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="1714" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 4</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3.1 Right occupation; 3.2 Non-Kshatriya kings; 3.3 </tspan></text>
+<text x="1714" y="1014.6" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="12">Jatis</tspan></text>
+<text x="1714" y="1037.851" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Varna, occupations, kings and </tspan></text>
+<text x="1714" y="1063.46" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">jatis</tspan></text>
+<text x="1714" y="1073.29" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1714" y="1088.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shastras: Brahmanas study, teach, sacrifice, take gifts; </tspan></text>
+<text x="1714" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kshatriyas fight, protect, judge; Vaishyas add farming, </tspan></text>
+<text x="1714" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">herding, trade; Shudras only serve the three higher </tspan></text>
+<text x="1714" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">varnas.</tspan></text>
+<text x="1714" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Brahmana strategies: divine origin of varna (Purusha </tspan></text>
+<text x="1714" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sukta), kings to enforce it, status by birth; reinforced by </tspan></text>
+<text x="1714" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">stories like Drona and Ekalavya.</tspan></text>
+<text x="1714" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shastras said only Kshatriyas could rule; yet Mauryas </tspan></text>
+<text x="1714" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(low origin per Brahmanical texts), Shungas and Kanvas </tspan></text>
+<text x="1714" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Brahmanas) and Shakas (mlechchhas) ruled.</tspan></text>
+<text x="1714" y="1262.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1276.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rudradaman (Shaka) rebuilt Sudarshana lake, early </tspan></text>
+<text x="1714" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sanskrit inscription; Gotami-puta Siri-Satakani claimed </tspan></text>
+<text x="1714" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">to be 'eka bamhana', yet married into Rudradaman's kin.</tspan></text>
+<text x="1714" y="1319.143" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1334.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Jati: birth-based but unlimited in number; new groups </tspan></text>
+<text x="1714" y="1351.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(nishadas) and crafts (suvarnakara) became jatis; </tspan></text>
+<text x="1714" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">same-craft jatis formed shrenis (guilds).</tspan></text>
+<text x="1714" y="1376.182" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1391.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Varna</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Jati</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Shreni</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Mlechchha</tspan></text>
+<rect x="2258.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="2264" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 5</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3.4 Integration; 3.5 Subordination and conflict</tspan></text>
+<text x="2264" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Beyond the four varnas: forest </tspan></text>
+<text x="2264" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">peoples and chandalas</tspan></text>
+<text x="2264" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2264" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Forest hunter-gatherers (nishadas), nomadic </tspan></text>
+<text x="2264" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pastoralists and non-Sanskrit speakers (mlechchhas) </tspan></text>
+<text x="2264" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">appear in Sanskrit texts as odd or uncivilised, yet ideas </tspan></text>
+<text x="2264" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">were shared.</tspan></text>
+<text x="2264" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Source 9: Hidimba, a rakshasa's sister, chooses Bhima; </tspan></text>
+<text x="2264" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Yudhisthira allows marriage if Bhima returns nightly; son </tspan></text>
+<text x="2264" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ghatotkacha. Rakshasa may mean non-Brahmanical </tspan></text>
+<text x="2264" y="1201.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">peoples.</tspan></text>
+<text x="2264" y="1208.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Brahmanas sharpened the divide by labelling some </tspan></text>
+<text x="2264" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">'untouchable': pure ritual activity versus 'polluting' tasks </tspan></text>
+<text x="2264" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">like handling corpses; such people were chandalas, at </tspan></text>
+<text x="2264" y="1275.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the bottom.</tspan></text>
+<text x="2264" y="1283.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Manusmriti 'duties' of chandalas: live outside the </tspan></text>
+<text x="2264" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">village, use discarded utensils, wear the dead's clothes </tspan></text>
+<text x="2264" y="1332.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and iron ornaments, no walking in towns at night, serve </tspan></text>
+<text x="2264" y="1350.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">as executioners.</tspan></text>
+<text x="2264" y="1357.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Fa Xian (c. 5th C CE) and Xuan Zang (c. 7th C) record </tspan></text>
+<text x="2264" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">segregation; the Pali Matanga Jataka (Source 10) shows </tspan></text>
+<text x="2264" y="1407.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">a chandala Bodhisatta defying Brahmana pride.</tspan></text>
+<text x="2264" y="1414.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Chandala</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Nishada</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Rakshasa</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="2264" y="1446.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Untouchable</tspan></text>
+<rect x="2808.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="2814" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 6</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 4. Beyond Birth: Resources and Status</tspan></text>
+<text x="2814" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Beyond birth: gender, property </tspan></text>
+<text x="2814" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">and wealth</tspan></text>
+<text x="2814" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2814" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Dice game: Yudhisthira staked wealth, army, brothers, </tspan></text>
+<text x="2814" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">himself, then Draupadi; she asked if he had lost himself </tspan></text>
+<text x="2814" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">first (Source 11); the matter stayed unresolved.</tspan></text>
+<text x="2814" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Manusmriti: paternal estate divided equally among </tspan></text>
+<text x="2814" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sons, with a special share for the eldest; women no </tspan></text>
+<text x="2814" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">share. Stridhana (marriage gifts) passed to her children, </tspan></text>
+<text x="2814" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">not the husband.</tspan></text>
+<text x="2814" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Manu also warned women against hoarding family </tspan></text>
+<text x="2814" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">property or even own valuables without the husband's </tspan></text>
+<text x="2814" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">leave; land, cattle and money stayed mostly with men.</tspan></text>
+<text x="2814" y="1248.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Varna also limited wealth (Shudras only serve). </tspan></text>
+<text x="2814" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Buddhists rejected birth-based status; Source 13: a </tspan></text>
+<text x="2814" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">wealthy Shudra could command all varnas, so varnas </tspan></text>
+<text x="2814" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">are alike.</tspan></text>
+<text x="2814" y="1322.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ In Tamilakam, Sangam poems (Source 14, c. 1st C CE) </tspan></text>
+<text x="2814" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">expect chiefs and rich to share wealth with bards; </tspan></text>
+<text x="2814" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">generosity was honoured, hoarding despised.</tspan></text>
+<text x="2814" y="1379.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1394.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Stridhana</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Paternal estate</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Majjhima </tspan></text>
+<text x="2814" y="1412.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Nikaya</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Sangam poems</tspan></text>
+<rect x="3359.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="3365" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 7</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 5. Explaining Social Differences: A Social Contract</tspan></text>
+<text x="3365" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">The Buddhist social contract</tspan></text>
+<text x="3365" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3365" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sutta Pitaka myth: beings first lived in peace taking </tspan></text>
+<text x="3365" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">only what each meal needed; then they became greedy, </tspan></text>
+<text x="3365" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">vindictive and deceitful.</tspan></text>
+<text x="3365" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ They chose one being to punish and banish </tspan></text>
+<text x="3365" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">wrongdoers, in return for a share of the rice: the </tspan></text>
+<text x="3365" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mahasammata, 'the great elect', chosen by all.</tspan></text>
+<text x="3365" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ So kingship rests on human choice, taxes pay for </tspan></text>
+<text x="3365" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">services; humans made the system, so they could </tspan></text>
+<text x="3365" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">change it.</tspan></text>
+<text x="3365" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Contrast Purusha sukta (Source 6): the four varnas </tspan></text>
+<text x="3365" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">come from the body of Purusha, a divine, fixed order by </tspan></text>
+<text x="3365" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">birth.</tspan></text>
+<text x="3365" y="1262.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1276.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Mahasammata</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Sutta Pitaka</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3365" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Purusha sukta</tspan></text>
+<rect x="3910.5" y="980.5" width="441" height="501" fill="#fef3c7" stroke="#8c866d" stroke-width="1"/>
+<text x="3916" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-size="15" font-weight="bold">BLOCK 8</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 6. Handling Texts; 7. A Dynamic Text</tspan></text>
+<text x="3916" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Handling texts: historians and the </tspan></text>
+<text x="3916" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Mahabharata</tspan></text>
+<text x="3916" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3916" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Historians check language (Pali, Prakrit, Tamil for </tspan></text>
+<text x="3916" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ordinary people; Sanskrit for priests, elites), kind of text, </tspan></text>
+<text x="3916" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">author, audience, date and place before using content.</tspan></text>
+<text x="3916" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Epic's Sanskrit is simpler than the Vedas; narrative </tspan></text>
+<text x="3916" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">versus didactic parts (Bhagavad Gita), didactic likely </tspan></text>
+<text x="3916" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">later; called itihasa ('thus it was'), but no other evidence </tspan></text>
+<text x="3916" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of the war.</tspan></text>
+<text x="3916" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Authors: sutas (charioteer-bards), orally; Brahmanas </tspan></text>
+<text x="3916" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">from 5th C BCE; c. 200 BCE-200 CE Vishnu phase; c. </tspan></text>
+<text x="3916" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">200-400 CE didactic parts; under 10,000 to about </tspan></text>
+<text x="3916" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">100,000 verses; credited to Vyasa.</tspan></text>
+<text x="3916" y="1265.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ B.B. Lal dug Hastinapura 1951-52 (phase 2 c. 12th-7th </tspan></text>
+<text x="3916" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">C BCE mud walls; phase 3 c. 6th-3rd C BCE burnt bricks, </tspan></text>
+<text x="3916" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">drains, ring-wells); the epic's grand city may be later or </tspan></text>
+<text x="3916" y="1332.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">poetic (Source 15).</tspan></text>
+<text x="3916" y="1340.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Draupadi's polyandrous marriage (Source 16) has </tspan></text>
+<text x="3916" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">three explanations: polyandry once among elites, later </tspan></text>
+<text x="3916" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">disfavoured. Epic retold in many languages and arts, </tspan></text>
+<text x="3916" y="1407.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">e.g. Mahashweta Devi.</tspan></text>
+<text x="3916" y="1414.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1429.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#92400e" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Itihasa</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Suta</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Narrative and didactic</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3916" y="1446.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Hastinapura</tspan></text>
+<rect x="48.5" y="1694.5" width="639" height="272" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 3   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Eight forms of marriage (Manusmriti)</tspan></text>
+<text x="54" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Manu's forms 1, 4, 5, 6: (1) father gives a dressed, bejewelled daughter to a </tspan></text>
+<text x="54" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Veda-learned man he invites (Brahma); (4) father blesses the couple (Prajapatya); </tspan></text>
+<text x="54" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(5) groom gives wealth to kin and bride (Asura); (6) lovers' voluntary union </tspan></text>
+<text x="54" y="1810.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Gandharva).</tspan></text>
+<text x="54" y="1818.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Who decided differs: father in 1 and 4, groom and bride's kin in 5, the </tspan></text>
+<text x="54" y="1851.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">couple in 6. First four 'good', rest condemned, perhaps practised outside </tspan></text>
+<text x="54" y="1868.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Brahmanical norms.</tspan></text>
+<text x="54" y="1875.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1890.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">For each form, was the decision taken by the bride, groom, bride's </tspan></text>
+<text x="54" y="1908.322" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">father, groom's father or any other person?</tspan></text>
+<text x="54" y="1916.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1931.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Study Source 3. How do the four forms differ in who took the </tspan></text>
+<text x="54" y="1949.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">decision, and why did the Brahmanas condemn some forms?</tspan></text>
+<rect x="726.5" y="1694.5" width="639" height="220" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 6   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">A divine order? (Purusha sukta)</tspan></text>
+<text x="732" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rigveda hymn on the sacrifice of Purusha, the primeval man: the Brahmana was </tspan></text>
+<text x="732" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">his mouth, the Kshatriya was made of his arms, the Vaishya came from his thighs, </tspan></text>
+<text x="732" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Shudra was born of his feet.</tspan></text>
+<text x="732" y="1801.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1816.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Brahmanas cited it to claim a divinely ordained, birth-based varna order </tspan></text>
+<text x="732" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">with themselves first and Shudras last, hence not changeable.</tspan></text>
+<text x="732" y="1841.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1855.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Why do you think the Brahmanas quoted this verse frequently?</tspan></text>
+<text x="732" y="1864.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1879.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 6. How did Brahmanas use this verse to justify </tspan></text>
+<text x="732" y="1896.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">varna, and how did the Buddhist social contract differ?</tspan></text>
+<rect x="726.5" y="1945.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1964.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 7   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1986.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">'Proper' social roles (Drona and Ekalavya)</tspan></text>
+<text x="732" y="1994.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2009.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Adi Parvan: Drona, archery teacher of Kuru princes, refuses nishada Ekalavya; </tspan></text>
+<text x="732" y="2026.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ekalavya learns before a clay image of Drona, and shoots seven arrows into a </tspan></text>
+<text x="732" y="2044.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dog's mouth. Drona asks his right thumb as fee; Arjuna stays unrivalled.</tspan></text>
+<text x="732" y="2052.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2067.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Warns nishadas to keep to their place and tells Kshatriyas their privilege is </tspan></text>
+<text x="732" y="2084.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">protected; Drona, a Brahmana teaching archery, also departs from the </tspan></text>
+<text x="732" y="2102.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dharmasutras.</tspan></text>
+<text x="732" y="2109.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2124.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What message for nishadas, and for Kshatriyas? Was Drona, a </tspan></text>
+<text x="732" y="2141.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">Brahmana, acting by the Dharmasutras in teaching archery?</tspan></text>
+<text x="732" y="2150.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2165.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">How does Source 7 reflect Brahmanical norms of varna and the </tspan></text>
+<text x="732" y="2182.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">position of forest-dwelling communities?</tspan></text>
+<rect x="48.5" y="1997.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2016.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 9   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2038.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">A tiger-like husband (Hidimba)</tspan></text>
+<text x="54" y="2046.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2061.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Adi Parvan: rakshasa sends his sister Hidimba to seize the sleeping Pandavas; she </tspan></text>
+<text x="54" y="2078.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">loves Bhima, who kills the rakshasa. She says she forsook friends, dharma and kin. </tspan></text>
+<text x="54" y="2096.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Yudhisthira agrees if Bhima returns each night; son Ghatotkacha.</tspan></text>
+<text x="54" y="2104.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2119.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Marriage of a Pandava to a forest woman who chooses her husband, with </tspan></text>
+<text x="54" y="2136.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">day-time cohabitation: non-Brahmanical practices; rakshasa may mean peoples </tspan></text>
+<text x="54" y="2154.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">outside Brahmanical norms.</tspan></text>
+<text x="54" y="2161.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2176.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Identify the practices in this passage which seem non-Brahmanical.</tspan></text>
+<text x="54" y="2184.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2199.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Identify two non-Brahmanical practices in Source 9 and say </tspan></text>
+<text x="54" y="2217.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">what it shows about relations of the Pandavas with forest peoples.</tspan></text>
+<rect x="726.5" y="2231.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2250.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 10   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2272.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The Bodhisatta as a chandala (Matanga Jataka)</tspan></text>
+<text x="732" y="2280.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2295.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Pali Matanga Jataka: the Bodhisatta, a chandala's son near Banaras, is called </tspan></text>
+<text x="732" y="2312.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">inauspicious by a merchant's daughter; he lies at her door till she is given to him, </tspan></text>
+<text x="732" y="2330.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">turns ascetic, later rebukes his son Mandavya, who feeds 16,000 Brahmanas.</tspan></text>
+<text x="732" y="2338.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2353.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Told from Matanga's side: he protests, gains spiritual power and says those </tspan></text>
+<text x="732" y="2370.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">proud of birth but ignorant deserve no gifts; chandalas may have resisted the </tspan></text>
+<text x="732" y="2388.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">degradation in the Shastras.</tspan></text>
+<text x="732" y="2395.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2410.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Identify elements suggesting the story was written from Matanga's </tspan></text>
+<text x="732" y="2427.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">perspective.</tspan></text>
+<text x="732" y="2436.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2451.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 10. Which elements show Matanga's viewpoint, </tspan></text>
+<text x="732" y="2468.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and what does it reveal about attitudes towards chandalas?</tspan></text>
+<rect x="48.5" y="2265.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2284.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 11   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2306.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Draupadi's question</tspan></text>
+<text x="54" y="2314.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2329.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Draupadi asks Yudhisthira if he lost himself before staking her. Two views: he could </tspan></text>
+<text x="54" y="2346.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">stake her as a wife stays under his control; an unfree man cannot stake another. </tspan></text>
+<text x="54" y="2364.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Unresolved; Dhritarashtra restored the Pandavas' and Draupadi's freedom.</tspan></text>
+<text x="54" y="2372.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2387.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Wives could be treated as a husband's property, yet the dispute shows the </tspan></text>
+<text x="54" y="2404.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">idea was contested; ownership and freedom were central issues in the epic.</tspan></text>
+<text x="54" y="2412.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2426.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Does this episode suggest wives could be treated as the property of </tspan></text>
+<text x="54" y="2444.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">their husbands?</tspan></text>
+<text x="54" y="2452.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2467.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">What does Source 11 reveal about the position of women and </tspan></text>
+<text x="54" y="2485.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">about issues of ownership in the Mahabharata?</tspan></text>
+<rect x="726.5" y="2517.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2536.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 13   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2558.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The wealthy Shudra (Majjhima Nikaya)</tspan></text>
+<text x="732" y="2566.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2581.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">King Avantiputta repeats Brahmanical claims (Brahmanas best, fair, pure, born of </tspan></text>
+<text x="732" y="2598.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Brahma's mouth). Kachchana asks if a wealthy Shudra could not have a Brahmana </tspan></text>
+<text x="732" y="2616.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">or Kshatriya as obedient servant. The king agrees: the varnas are alike.</tspan></text>
+<text x="732" y="2624.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2639.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Buddhists treated social difference as the result of wealth, not birth, and </tspan></text>
+<text x="732" y="2656.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">quoted Brahmanical claims only to refute them.</tspan></text>
+<text x="732" y="2664.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2678.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Which ideas in Avantiputta's first statement come from Brahmanical </tspan></text>
+<text x="732" y="2696.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">texts? What, per this text, explains social difference?</tspan></text>
+<text x="732" y="2704.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2719.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 13. How does this Buddhist dialogue challenge </tspan></text>
+<text x="732" y="2737.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Brahmanical view of varna?</tspan></text>
+<rect x="48.5" y="2551.5" width="639" height="272" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2570.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 16   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2592.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Draupadi's marriage</tspan></text>
+<text x="54" y="2600.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2615.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Drupada's contest (string a bow, hit a target): Arjuna wins. Kunti, unseeing, says </tspan></text>
+<text x="54" y="2632.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">share what you got; Yudhisthira makes Draupadi common wife. Drupada protests; </tspan></text>
+<text x="54" y="2650.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Vyasa says the Pandavas are Indra's incarnations and a woman once prayed five </tspan></text>
+<text x="54" y="2667.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">times to Shiva.</tspan></text>
+<text x="54" y="2675.719" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2690.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Polyandry was perhaps once among elites but later disliked by Brahmanas, </tspan></text>
+<text x="54" y="2708.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hence three explanations; creative literature does not always reflect social reality.</tspan></text>
+<text x="54" y="2715.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2730.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Why do you think the author(s) offered three explanations for a single </tspan></text>
+<text x="54" y="2747.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">episode?</tspan></text>
+<text x="54" y="2756.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2771.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 16. Why are three explanations given for </tspan></text>
+<text x="54" y="2788.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Draupadi's polyandrous marriage, and what do they suggest?</tspan></text>
+<rect x="1541.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MARGIN BOXES   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Terms: kula, jnati, vamsha; marriage types</tspan></text>
+<text x="1547" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kula = family, jnati = wider kin, vamsha = lineage. Patriliny: descent via father; </tspan></text>
+<text x="1547" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">matriliny: via mother. Endogamy: marry within a unit; exogamy: outside; polygyny: </tspan></text>
+<text x="1547" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">many wives; polyandry: many husbands.</tspan></text>
+<rect x="2219.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">SOURCE 1   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Producing 'fine sons'</tspan></text>
+<text x="2225" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rigveda wedding mantra (c. 1000 BCE): the bride is freed from 'here' (father's </tspan></text>
+<text x="2225" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">house) but bound 'there' (husband's), so that by Indra's grace she has fine sons </tspan></text>
+<text x="2225" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and her husband's love.</tspan></text>
+<rect x="1541.5" y="1841.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">SOURCE 2   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Why kinfolk quarrelled</tspan></text>
+<text x="1547" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Adi Parvan: after Pandu's early death blind Dhritarashtra ruled; citizens preferred </tspan></text>
+<text x="1547" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the capable, virtuous Pandavas; Duryodhana feared his line would lose the </tspan></text>
+<text x="1547" y="1940.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">patrimony. Criteria for kingship: birth, ability, virtue.</tspan></text>
+<rect x="2219.5" y="1841.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">SOURCE 4   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Names of Satavahana kings</tspan></text>
+<text x="2225" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Inscriptions list 'raja Gotami-puta Siri-Satakani', 'Vasithi-puta Siri-Pulumayi', </tspan></text>
+<text x="2225" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">'Madhari-puta Sakasena' etc.; puta = son. Discuss answer: 3 Gotami-putas, 2 </tspan></text>
+<text x="2225" y="1940.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Vasithi/Vasathi-putas.</tspan></text>
+<rect x="1541.5" y="1988.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="2007.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">SOURCE 8   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="2029.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">What the silk weavers did</tspan></text>
+<text x="1547" y="2037.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="2052.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mandasor (Dashapura) inscription, Sanskrit, c. 5th C CE: weavers from Lata </tspan></text>
+<text x="1547" y="2069.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Gujarat) took to music, storytelling, religion, astronomy, even fighting, and built a </tspan></text>
+<text x="1547" y="2087.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sun-god temple. Not only weaving, unlike the Shastras.</tspan></text>
+<rect x="2219.5" y="1988.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="2007.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">SOURCE 12   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="2029.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">How men and women acquired wealth</tspan></text>
+<text x="2225" y="2037.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="2052.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Manusmriti: men have 7 means (inheritance, finding, purchase, conquest, </tspan></text>
+<text x="2225" y="2069.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">investment, work, gifts from good people); women 6 (marriage-fire and </tspan></text>
+<text x="2225" y="2087.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bridal-procession gifts, token of affection, gifts from brother, mother, father).</tspan></text>
+<rect x="3035.5" y="1694.5" width="639" height="199" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.2   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A section of a page from the Critical Edition of the </tspan></text>
+<text x="3041" y="1755.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Mahabharata</tspan></text>
+<text x="3041" y="1763.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1777.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Devanagari verses in large bold type at the top; smaller print below lists </tspan></text>
+<text x="3041" y="1795.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">manuscript variants</tspan></text>
+<text x="3041" y="1802.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1817.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Large bold lines are the main text, verses common to most manuscripts</tspan></text>
+<text x="3041" y="1834.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Smaller print lists variants from different manuscripts, carefully catalogued</tspan></text>
+<text x="3041" y="1852.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Over half of 13,000 pages are variants; Sukthankar's team took 1919-66</tspan></text>
+<text x="3041" y="1860.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="1875.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the picture and explain how the Critical Edition was prepared.</tspan></text>
+<rect x="3712.5" y="1694.5" width="639" height="234" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.3   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A Satavahana ruler and his wife, relief on a cave wall, c. 2nd </tspan></text>
+<text x="3718" y="1755.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">C BCE</tspan></text>
+<text x="3718" y="1763.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1777.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Weathered, broken stone relief of a royal couple, cut on the wall of a cave </tspan></text>
+<text x="3718" y="1795.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">donated to Buddhist monks</tspan></text>
+<text x="3718" y="1802.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1817.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rare sculptural depiction of a ruler; c. 2nd century BCE</tspan></text>
+<text x="3718" y="1834.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Satavahanas ruled western India and the Deccan; kings named after mothers </tspan></text>
+<text x="3718" y="1852.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Gotami-puta)</tspan></text>
+<text x="3718" y="1869.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Queens kept father's gotra names, yet succession was patrilineal</tspan></text>
+<text x="3718" y="1878.086" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="1893.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the sculpture. What do Satavahana names reveal about </tspan></text>
+<text x="3718" y="1910.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">kinship?</tspan></text>
+<rect x="3035.5" y="1924.5" width="639" height="216" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1943.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.4   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1964.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A battle scene, terracotta from a temple wall, Ahichchhatra </tspan></text>
+<text x="3041" y="1985.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">(UP), c. 5th C CE</tspan></text>
+<text x="3041" y="1993.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2007.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Brown terracotta panel crowded with fighting figures; caption calls it a </tspan></text>
+<text x="3041" y="2025.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">battle scene</tspan></text>
+<text x="3041" y="2032.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2047.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Among the earliest sculptural depictions of a Mahabharata scene</tspan></text>
+<text x="3041" y="2064.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ From temple walls at Ahichchhatra, Uttar Pradesh</tspan></text>
+<text x="3041" y="2082.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ c. fifth century CE: the epic had entered temple art</tspan></text>
+<text x="3041" y="2090.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2105.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify this picture and say what it shows about the spread of the </tspan></text>
+<text x="3041" y="2123.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mahabharata.</tspan></text>
+<rect x="3712.5" y="1959.5" width="639" height="195" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1978.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.5   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1999.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Silver coin depicting a Shaka ruler, c. 4th C CE</tspan></text>
+<text x="3718" y="2007.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2021.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Two faces of a small silver coin: a portrait head on one, symbols and </tspan></text>
+<text x="3718" y="2039.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">letters on the other</tspan></text>
+<text x="3718" y="2046.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2061.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shakas came from Central Asia; Brahmanas called them mlechchhas</tspan></text>
+<text x="3718" y="2079.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rudradaman (c. 2nd C CE) rebuilt Sudarshana lake; early Sanskrit inscription</tspan></text>
+<text x="3718" y="2096.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Kings need not be Kshatriyas; outsiders took on Sanskritic traditions</tspan></text>
+<text x="3718" y="2104.672" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2119.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the coin. How does it help show kings were not always </tspan></text>
+<text x="3718" y="2137.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kshatriyas?</tspan></text>
+<rect x="3035.5" y="2171.5" width="639" height="234" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2190.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.7   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2211.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A chief and his follower, stone sculpture, Amaravati (Andhra </tspan></text>
+<text x="3041" y="2232.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Pradesh), c. 2nd C CE</tspan></text>
+<text x="3041" y="2240.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2254.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Tall, richly adorned standing chief in headdress with a much smaller </tspan></text>
+<text x="3041" y="2272.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">follower beside him</tspan></text>
+<text x="3041" y="2279.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2294.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Difference shown by size: chief tall, follower small</tspan></text>
+<text x="3041" y="2311.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Chief's headdress and ornaments are richer</tspan></text>
+<text x="3041" y="2329.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Fits Sangam picture (c. 1st C CE): chiefs patronise bards and should share wealth</tspan></text>
+<text x="3041" y="2337.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2352.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How has the sculptor shown the difference between the chief and his </tspan></text>
+<text x="3041" y="2370.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">follower?</tspan></text>
+<rect x="3712.5" y="2185.5" width="639" height="195" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2204.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.8   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2225.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Krishna advises Arjuna on the battlefield, painting, 18th C</tspan></text>
+<text x="3718" y="2233.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2247.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Oval painting: blue-skinned Krishna and Arjuna in a chariot drawn by </tspan></text>
+<text x="3718" y="2265.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">white horses</tspan></text>
+<text x="3718" y="2272.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2287.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shows the Bhagavad Gita, the most important didactic section of the epic</tspan></text>
+<text x="3718" y="2305.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Krishna's advice to Arjuna on the battlefield; scene often painted and sculpted</tspan></text>
+<text x="3718" y="2322.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Eighteenth-century painting: the epic stayed alive in art (dynamic text)</tspan></text>
+<text x="3718" y="2330.672" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2345.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify this painting. Which part of the Mahabharata does it show, and </tspan></text>
+<text x="3718" y="2363.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">why is it called didactic?</tspan></text>
+<rect x="3712.5" y="2411.5" width="639" height="234" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2430.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.9   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2451.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Lord Ganesha the scribe, from a Persian translation of the </tspan></text>
+<text x="3718" y="2472.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Mahabharata, c. 1740-50</tspan></text>
+<text x="3718" y="2480.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2494.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Elephant-headed Ganesha seated on a lotus with two attendants; Persian </tspan></text>
+<text x="3718" y="2512.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">calligraphy in a panel below</tspan></text>
+<text x="3718" y="2519.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2534.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ By tradition Vyasa dictated the text and Ganesha wrote it</tspan></text>
+<text x="3718" y="2551.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Illustration is from a Persian translation, c. 1740-50</tspan></text>
+<text x="3718" y="2569.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Tradition credits one author, Vyasa; the text grew over centuries by many hands</tspan></text>
+<text x="3718" y="2577.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2592.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the picture. Does it prove the Mahabharata had a single </tspan></text>
+<text x="3718" y="2610.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">author?</tspan></text>
+<rect x="3035.5" y="2436.5" width="639" height="213" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2455.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 3.10   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2476.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A wall excavated at Hastinapura (B.B. Lal, 1951-52)</tspan></text>
+<text x="3041" y="2484.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2498.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Black-and-white photo of an excavated brick wall in a trench with a </tspan></text>
+<text x="3041" y="2516.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">person crouching at the lower left</tspan></text>
+<text x="3041" y="2523.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2538.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Lal dug Hastinapura in Meerut, UP: five occupational levels</tspan></text>
+<text x="3041" y="2556.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Phase 2 (c. 12th-7th C BCE) mud walls; phase 3 (c. 6th-3rd C BCE) burnt bricks, </tspan></text>
+<text x="3041" y="2573.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">drains, ring-wells</tspan></text>
+<text x="3041" y="2590.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Site in Upper Ganga doab, Kuru land; epic's grand city may be later or poetry</tspan></text>
+<text x="3041" y="2599.133" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2614.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the picture. How do archaeologists test the Mahabharata's </tspan></text>
+<text x="3041" y="2631.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">description of Hastinapura?</tspan></text>
+<rect x="48.5" y="3036.5" width="873" height="148" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3054.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3074.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Explain why patriliny may have been particularly important among elite families.</tspan></text>
+<text x="54" y="3081.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3096.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Under patriliny sons claimed fathers' resources at death, including the throne for kings, so land, power and </tspan></text>
+<text x="54" y="3114.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">wealth stayed in the lineage</tspan></text>
+<text x="54" y="3131.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">The Mahabharata feud ended with patrilineal succession proclaimed, strengthening the ideal; Rigveda mantra </tspan></text>
+<text x="54" y="3149.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Source 1) prays for 'fine sons'</tspan></text>
+<text x="54" y="3166.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Daughters had no claim on resources and were married out (exogamy), so only sons continued the family line</tspan></text>
+<rect x="48.5" y="3207.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3225.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3245.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Describe how the Critical Edition of the Mahabharata was prepared.</tspan></text>
+<text x="54" y="3252.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3267.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Begun 1919 under V.S. Sukthankar; dozens of scholars collected Sanskrit manuscripts in different scripts from </tspan></text>
+<text x="54" y="3285.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">all over the subcontinent</tspan></text>
+<text x="54" y="3302.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">They compared verses and published those common to most versions in volumes of over 13,000 pages; it took </tspan></text>
+<text x="54" y="3320.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">47 years (1919-66)</tspan></text>
+<text x="54" y="3337.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Common core found from Kashmir to Kerala, with large regional variations recorded in footnotes and </tspan></text>
+<text x="54" y="3354.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">appendices, over half the pages</tspan></text>
+<rect x="48.5" y="3395.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3413.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3433.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Who were chandalas? Describe their condition as laid down in the Manusmriti.</tspan></text>
+<text x="54" y="3440.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3455.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Those who did 'polluting' work such as handling corpses and dead animals were chandalas, placed at the </tspan></text>
+<text x="54" y="3473.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bottom; their touch, even sight, was polluting</tspan></text>
+<text x="54" y="3490.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Manusmriti duties: live outside the village, use discarded utensils, wear the dead's clothes and iron ornaments, </tspan></text>
+<text x="54" y="3508.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">not walk in towns at night</tspan></text>
+<text x="54" y="3525.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">They disposed of unclaimed bodies and served as executioners; Fa Xian saw them sound a clapper in the </tspan></text>
+<text x="54" y="3542.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">streets</tspan></text>
+<rect x="48.5" y="3583.5" width="873" height="148" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3601.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3621.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Explain the Buddhist theory of kingship and how it differed from the Purusha sukta.</tspan></text>
+<text x="54" y="3628.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3643.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Sutta Pitaka myth: greed and deceit ended an idyllic state; people chose a mahasammata (great elect) and </tspan></text>
+<text x="54" y="3661.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">paid a share of rice for keeping order</tspan></text>
+<text x="54" y="3678.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Kingship rested on human choice, taxes were payment for service; humans made the system and could change </tspan></text>
+<text x="54" y="3696.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">it</tspan></text>
+<text x="54" y="3713.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Purusha sukta made the four varnas emerge from the body of Purusha, a divine, birth-based, fixed order</tspan></text>
+<rect x="48.5" y="3754.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3772.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3792.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Examine the rules of the Manusmriti on women's property.</tspan></text>
+<text x="54" y="3799.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3814.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Paternal estate was divided equally among sons after parents' death, with a special share for the eldest; </tspan></text>
+<text x="54" y="3832.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">women could not claim a share</tspan></text>
+<text x="54" y="3849.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Women kept stridhana, gifts received at marriage, which their children inherited and the husband could not </tspan></text>
+<text x="54" y="3867.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">claim</tspan></text>
+<text x="54" y="3884.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Manu warned women against hoarding family property or their own valuables without the husband's </tspan></text>
+<text x="54" y="3901.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">permission</tspan></text>
+<rect x="48.5" y="3942.5" width="873" height="185" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3960.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3980.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why is Draupadi's marriage with the Pandavas a challenging episode? How have </tspan></text>
+<text x="54" y="3999.866" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">historians explained it?</tspan></text>
+<text x="54" y="4007.588" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="4022.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Source 16 gives three explanations: Kunti's order to share, the Pandavas as Indra's incarnations, and a woman </tspan></text>
+<text x="54" y="4039.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">who prayed five times to Shiva</tspan></text>
+<text x="54" y="4057.376" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Historians: polyandry may have prevailed among ruling elites, later disliked by Brahmanas who reworked the </tspan></text>
+<text x="54" y="4074.837" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">text over centuries</tspan></text>
+<text x="54" y="4092.298" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Others: polyandry in the Himalayan region, or a shortage of women in warfare; literature has its own narrative </tspan></text>
+<text x="54" y="4109.759" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">needs</tspan></text>
+<rect x="1078.5" y="3036.5" width="1164" height="205" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3054.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3075.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Analyse how far kings in early states were invariably Kshatriyas.</tspan></text>
+<text x="1084" y="3082.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3097.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Norm: the Shastras said only Kshatriyas could be kings and Brahmanas advised kings to enforce the varna order</tspan></text>
+<text x="1084" y="3104.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3118.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Mauryas: origin hotly debated; later Buddhist texts call them Kshatriyas, Brahmanical texts of 'low' origin</tspan></text>
+<text x="1084" y="3125.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3139.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Shungas and Kanvas, the Mauryas' successors, were Brahmanas</tspan></text>
+<text x="1084" y="3146.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3160.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Shakas from Central Asia were mlechchhas, yet Rudradaman rebuilt Sudarshana lake with an early Sanskrit inscription (c. 2nd C CE)</tspan></text>
+<text x="1084" y="3167.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3181.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Satavahana Gotami-puta Siri-Satakani claimed to be 'eka bamhana' and crusher of Kshatriya pride, yet allied by marriage with Rudradaman's kin</tspan></text>
+<text x="1084" y="3187.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3202.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">NCERT: political power was open to anyone who could muster support and resources, rarely depending on birth as a Kshatriya</tspan></text>
+<text x="1084" y="3208.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3223.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">In practice kingship rested on resources and support; the Kshatriya rule was an ideal that rulers claimed or ignored.</tspan></text>
+<rect x="1078.5" y="3264.5" width="1164" height="205" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3282.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3303.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Compare and contrast the dharma or norms in the stories of Drona, Hidimba and Matanga.</tspan></text>
+<text x="1084" y="3310.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3325.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Drona (Source 7): a Brahmana refuses nishada Ekalavya, then takes his right thumb so Arjuna stays unrivalled; upholds birth-based hierarchy</tspan></text>
+<text x="1084" y="3332.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3346.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Hidimba (Source 9): a rakshasa woman chooses Bhima, says she left her dharma and kin; Yudhisthira agrees on conditions; non-Brahmanical norms</tspan></text>
+<text x="1084" y="3353.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3367.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Matanga (Source 10): chandala Bodhisatta protests, gains spiritual power, says birth-pride without virtue deserves no gifts; worth lies in conduct</tspan></text>
+<text x="1084" y="3374.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3388.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Contrast: Drona excludes and punishes, Hidimba is absorbed through marriage, Matanga turns the hierarchy upside down</tspan></text>
+<text x="1084" y="3395.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3409.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Perspective: first two are in the Sanskrit epic, Matanga is a Pali Buddhist text told from the chandala's side</tspan></text>
+<text x="1084" y="3415.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3430.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Link: all three concern people outside the varna order (nishada, rakshasa, chandala)</tspan></text>
+<text x="1084" y="3436.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3451.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Brahmanical dharma stressed birth and hierarchy; other traditions stressed choice, accommodation or virtue.</tspan></text>
+<rect x="1078.5" y="3492.5" width="1164" height="226" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3510.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3531.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Examine the evidence that Brahmanical prescriptions on kinship and marriage were not universally followed.</tspan></text>
+<text x="1084" y="3538.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3553.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Four 'good' versus four condemned marriage forms: the condemned were perhaps practised by those outside Brahmanical norms</tspan></text>
+<text x="1084" y="3560.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3574.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Satavahana queens kept father's gotra names and some shared one gotra, against gotra exogamy; endogamy is common in south India</tspan></text>
+<text x="1084" y="3581.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3595.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Satavahana metronymics, polygyny and patrilineal succession show mixed practice</tspan></text>
+<text x="1084" y="3602.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3616.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Polyandry: Draupadi married the five Pandavas; may have prevailed among elites, and in the Himalayan region</tspan></text>
+<text x="1084" y="3623.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3637.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Hidimba's marriage to Bhima follows non-Brahmanical practice</tspan></text>
+<text x="1084" y="3643.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3658.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Pali, Prakrit and Tamil texts question norms (Matanga Jataka, Majjhima Nikaya)</tspan></text>
+<text x="1084" y="3664.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3679.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Women such as Prabhavati Gupta exercised power despite patriliny</tspan></text>
+<text x="1084" y="3685.871" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3700.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Sanskrit norm-texts were authoritative but contested; real practice varied by region, community and time.</tspan></text>
+<rect x="1078.5" y="3741.5" width="1164" height="205" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3759.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3780.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Discuss whether the Mahabharata could have been the work of a single author.</tspan></text>
+<text x="1084" y="3787.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3802.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Original story likely by sutas (charioteer-bards), composing praise poems that circulated orally</tspan></text>
+<text x="1084" y="3809.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3823.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">From the 5th C BCE Brahmanas wrote it down, as Kurus and Panchalas became kingdoms</tspan></text>
+<text x="1084" y="3830.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3844.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">c. 200 BCE-200 CE: Krishna identified with Vishnu; c. 200-400 CE large didactic sections like the Manusmriti added</tspan></text>
+<text x="1084" y="3851.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3865.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">The text grew from under 10,000 to about 100,000 verses; tradition credits Vyasa (Fig. 3.9)</tspan></text>
+<text x="1084" y="3872.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3886.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Critical Edition (1919-66): common core with huge regional variants shows centuries of transmission</tspan></text>
+<text x="1084" y="3892.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3907.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Narrative and didactic parts differ in kind; versions and retellings in many languages, art and performance</tspan></text>
+<text x="1084" y="3913.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3928.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">The epic is a layered, multi-authored work that kept growing, so Vyasa is a tradition, not an author.</tspan></text>
+<rect x="2399.5" y="3036.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3055.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who led the team that prepared the Critical Edition of the Mahabharata, begun in 1919?</tspan></text>
+<text x="2405" y="3073.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">V.S. Sukthankar (project took 47 years, 1919-66)</tspan></text>
+<rect x="2399.5" y="3113.5" width="873" height="72" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3132.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">How many forms of marriage did the Dharmasutras and Dharmashastras recognise, and how many </tspan></text>
+<text x="2405" y="3150.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">were 'good'?</tspan></text>
+<text x="2405" y="3167.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Eight; the first four 'good', the rest condemned</tspan></text>
+<rect x="2399.5" y="3208.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3227.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">In the Satavahana name 'Gotami-puta', what does 'puta' mean?</tspan></text>
+<text x="2405" y="3245.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Son (Gotami-puta = son of Gotami)</tspan></text>
+<rect x="2399.5" y="3285.5" width="873" height="72" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3304.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which Chinese Buddhist monk (c. 5th C CE) wrote that 'untouchables' sounded a clapper in the </tspan></text>
+<text x="2405" y="3322.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">streets?</tspan></text>
+<text x="2405" y="3339.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Fa Xian</tspan></text>
+<rect x="2399.5" y="3380.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3399.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who excavated Hastinapura (Meerut, UP) in 1951-52?</tspan></text>
+<text x="2405" y="3417.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">B.B. Lal</tspan></text>
+<rect x="2399.5" y="3457.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3476.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">In the Sutta Pitaka myth, what was the chosen ruler called?</tspan></text>
+<text x="2405" y="3494.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Mahasammata, the great elect</tspan></text>
+<rect x="2399.5" y="3534.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3553.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which Satavahana ruler claimed to be 'eka bamhana', a unique Brahmana?</tspan></text>
+<text x="2405" y="3571.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Gotami-puta Siri-Satakani</tspan></text>
+<rect x="2399.5" y="3611.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3630.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">In whose honour did the Mandasor silk-weavers' guild build a temple?</tspan></text>
+<text x="2405" y="3648.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">The sun god (inscription c. 5th C CE)</tspan></text>
+<rect x="3429.5" y="3036.5" width="922" height="347" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3435" y="3055.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Patriliny / matriliny</tspan><tspan fill="#0f172a">  —  Descent traced through the father (patriliny) or through the mother (matriliny)</tspan></text>
+<text x="3435" y="3063.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3078.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Endogamy / exogamy</tspan><tspan fill="#0f172a">  —  Marriage within / outside a unit such as kin group, caste or locality</tspan></text>
+<text x="3435" y="3085.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3100.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Gotra</tspan><tspan fill="#0f172a">  —  Lineage named after a Vedic seer; wife takes husband's gotra; same-gotra marriage barred</tspan></text>
+<text x="3435" y="3107.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3122.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Kanyadana</tspan><tspan fill="#0f172a">  —  Gift of a daughter in marriage; held a father's religious duty</tspan></text>
+<text x="3435" y="3129.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3144.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Stridhana</tspan><tspan fill="#0f172a">  —  Woman's wealth: gifts at marriage; her children inherit it, husband has no claim</tspan></text>
+<text x="3435" y="3151.643" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3166.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Jati</tspan><tspan fill="#0f172a">  —  Birth-based group; number not fixed (varnas fixed at four); same-craft jatis form shrenis</tspan></text>
+<text x="3435" y="3173.76" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3188.626" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Dharmasutras</tspan><tspan fill="#0f172a">  —  Sanskrit norm-texts from c. 500 BCE; Manusmriti (c. 200 BCE-200 CE) the most important </tspan></text>
+<text x="3435" y="3206.087" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dharmashastra</tspan></text>
+<text x="3435" y="3213.338" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3228.205" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Chandala</tspan><tspan fill="#0f172a">  —  Lowest 'untouchable' group handling corpses and dead animals; Manusmriti lists their duties</tspan></text>
+<text x="3435" y="3235.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3250.322" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Nishada</tspan><tspan fill="#0f172a">  —  Forest-dwelling hunting community; Ekalavya is said to belong to it</tspan></text>
+<text x="3435" y="3257.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3272.439" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mlechchha</tspan><tspan fill="#0f172a">  —  Outsider or 'barbarian' in Brahmanical eyes: non-Sanskrit speakers, foreigners like Shakas</tspan></text>
+<text x="3435" y="3279.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3294.556" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Itihasa</tspan><tspan fill="#0f172a">  —  'Thus it was': early Sanskrit name for the Mahabharata, translated 'history'</tspan></text>
+<text x="3435" y="3301.807" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3316.673" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Suta</tspan><tspan fill="#0f172a">  —  Charioteer-bard who composed oral praise poems; original composers of the epic's story</tspan></text>
+<text x="3435" y="3323.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3338.791" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mahasammata</tspan><tspan fill="#0f172a">  —  'Great elect': ruler chosen by the people in the Buddhist myth, paid with a share of rice</tspan></text>
+<text x="3435" y="3346.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3360.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">V.S. Sukthankar</tspan><tspan fill="#0f172a">  —  Indian Sanskritist who led the 1919 Critical Edition team (BORI, Pune)</tspan></text>
+<text x="3435" y="3368.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<rect x="3429.5" y="3540.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3559.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Source 3 prints only forms 1, 4, 5, 6 of the eight; the first four are 'good', the other four are condemned. Do not say </tspan></text>
+<text x="3435" y="3577.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the box lists all eight.</tspan></text>
+<rect x="3429.5" y="3617.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3636.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Metronymics (Gotami-puta) do not prove matriliny: Satavahana succession was generally patrilineal and kings were </tspan></text>
+<text x="3435" y="3654.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">polygynous.</tspan></text>
+<rect x="3429.5" y="3694.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Dates: Fig. 3.3 relief c. 2nd C BCE; Fig. 3.5 Shaka coin c. 4th C CE but Rudradaman c. 2nd C CE; Fa Xian c. 5th C CE, </tspan></text>
+<text x="3435" y="3731.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Xuan Zang c. 7th C.</tspan></text>
+<rect x="3429.5" y="3771.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3790.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Critical Edition ran 1919-66 (47 years); it is not a 1966 work. Epic: written from c. 5th C BCE, didactic parts c. </tspan></text>
+<text x="3435" y="3808.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">200-400 CE; Manusmriti c. 200 BCE-200 CE.</tspan></text>
+<rect x="3429.5" y="3848.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3867.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Ekalavya was a nishada (forest hunter), not a Shudra; Drona took his right thumb. Matanga is the Bodhisatta in a Pali </tspan></text>
+<text x="3435" y="3885.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Jataka, not a Sanskrit hero.</tspan></text>
+<rect x="3429.5" y="3925.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3944.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Keep the two views of origin of order apart: Purusha sukta (divine, birth-based varna) versus Sutta Pitaka </tspan></text>
+<text x="3435" y="3962.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mahasammata (human choice, taxes).</tspan></text>
+<rect x="0.5" y="4202.5" width="4399" height="43" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="4229.193" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="15">Study aid built from the NCERT chapter structure. ? items were recalled, not matched with the book: confirm them in your NCERT. Sources/figures: NCERT Themes in Indian History.</tspan></text>
+<rect x="48.5" y="465.5" width="7" height="95" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="248.5" y="661.5" width="7" height="78" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="516.5" y="482.5" width="7" height="78" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="786.5" y="661.5" width="7" height="93" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1054.5" y="467.5" width="7" height="93" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1324.5" y="661.5" width="7" height="95" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1592.5" y="467.5" width="7" height="93" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1862.5" y="661.5" width="7" height="95" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2130.5" y="450.5" width="7" height="110" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2400.5" y="661.5" width="7" height="110" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2668.5" y="465.5" width="7" height="95" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2938.5" y="661.5" width="7" height="95" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3206.5" y="465.5" width="7" height="95" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3476.5" y="661.5" width="7" height="110" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3744.5" y="467.5" width="7" height="93" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3948.5" y="661.5" width="7" height="95" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="48.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="598.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1149.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1700.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2250.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2800.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3351.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3902.5" y="980.5" width="7" height="501" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="40.5" y="1694.5" width="7" height="272" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1694.5" width="7" height="220" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1945.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="1997.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2231.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2265.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2517.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2551.5" width="7" height="272" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="1533.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1841.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1841.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1988.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1988.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="3027.5" y="1694.5" width="7" height="199" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1694.5" width="7" height="234" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="1924.5" width="7" height="216" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1959.5" width="7" height="195" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2171.5" width="7" height="234" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2185.5" width="7" height="195" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2411.5" width="7" height="234" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2436.5" width="7" height="213" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="40.5" y="3036.5" width="7" height="148" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3207.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3395.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3583.5" width="7" height="148" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3754.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3942.5" width="7" height="185" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="1070.5" y="3036.5" width="7" height="205" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3264.5" width="7" height="205" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3492.5" width="7" height="226" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3741.5" width="7" height="205" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="2391.5" y="3036.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3113.5" width="7" height="72" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3208.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3285.5" width="7" height="72" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3380.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3457.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3534.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3611.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="3421.5" y="3036.5" width="7" height="347" fill="#475569" stroke="#272f3a" stroke-width="1"/>
+<rect x="3421.5" y="3540.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3617.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3694.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3771.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3848.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3925.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="172.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="442.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="710.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="980.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1248.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1518.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="1786.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2056.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2324.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2594.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="2862.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3132.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3400.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3670.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="3938.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<rect x="4208.5" y="601.5" width="19" height="19" fill="#92400e" stroke="#502308" stroke-width="1"/>
+<path d="M48 611 C2193.695 611 2199.982 611 4333.141 611" fill="none" stroke="#92400e" stroke-width="7"/>
+<polygon points="4352,611 4325,623.15 4325,598.85" fill="#92400e"/>
+<path d="M182 611 C182 586 182 586 182 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M452 611 C452 636 452 636 452 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M720 611 C720 586 720 586 720 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M990 611 C990 636 990 636 990 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M1258 611 C1258 586 1258 586 1258 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M1528 611 C1528 636 1528 636 1528 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M1796 611 C1796 586 1796 586 1796 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M2066 611 C2066 636 2066 636 2066 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M2334 611 C2334 586 2334 586 2334 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M2604 611 C2604 636 2604 636 2604 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M2872 611 C2872 586 2872 586 2872 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M3142 611 C3142 636 3142 636 3142 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M3410 611 C3410 586 3410 586 3410 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M3680 611 C3680 636 3680 636 3680 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M3948 611 C3948 586 3948 586 3948 561" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M4218 611 C4218 636 4218 636 4218 661" fill="none" stroke="#92400e" stroke-width="2"/>
+<path d="M498 1020.163 C547.436 1020.163 551.614 1020.163 593.4 1020.163" fill="none" stroke="#92400e" stroke-width="4"/>
+<polygon points="606,1020.163 588,1028.263 588,1012.063" fill="#92400e"/>
+<path d="M1048 1020.163 C1097.939 1020.163 1102.118 1020.163 1144.399 1020.163" fill="none" stroke="#92400e" stroke-width="4"/>
+<polygon points="1157,1020.163 1139,1028.263 1139,1012.063" fill="#92400e"/>
+<path d="M1599 1020.163 C1648.939 1020.163 1653.118 1020.163 1695.399 1020.163" fill="none" stroke="#92400e" stroke-width="4"/>
+<polygon points="1708,1020.163 1690,1028.263 1690,1012.063" fill="#92400e"/>
+<path d="M2150 1020.163 C2199.436 1020.163 2203.614 1020.163 2245.4 1020.163" fill="none" stroke="#92400e" stroke-width="4"/>
+<polygon points="2258,1020.163 2240,1028.263 2240,1012.063" fill="#92400e"/>
+<path d="M2700 1020.163 C2749.436 1020.163 2753.614 1020.163 2795.4 1020.163" fill="none" stroke="#92400e" stroke-width="4"/>
+<polygon points="2808,1020.163 2790,1028.263 2790,1012.063" fill="#92400e"/>
+<path d="M3250 1020.163 C3299.939 1020.163 3304.118 1020.163 3346.399 1020.163" fill="none" stroke="#92400e" stroke-width="4"/>
+<polygon points="3359,1020.163 3341,1028.263 3341,1012.063" fill="#92400e"/>
+<path d="M3801 1020.163 C3850.939 1020.163 3855.118 1020.163 3897.399 1020.163" fill="none" stroke="#92400e" stroke-width="4"/>
+<polygon points="3910,1020.163 3892,1028.263 3892,1012.063" fill="#92400e"/>
+</svg>

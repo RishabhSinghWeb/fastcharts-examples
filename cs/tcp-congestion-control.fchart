@@ -1,0 +1,251 @@
+fastchart 1
+box id=1 x=-272 y=-53 w=545 h=106 fill=#1f2937 color=#ffffff size=16 text="[b][size=34]TCP congestion control[/size][/b]\nHow a sender finds spare capacity on a shared network without being told: it grows until it sees loss or delay, then backs off"
+box id=2 x=532 y=-4215 w=409 h=100 fill=#2563eb color=#ffffff size=14 text="[b][size=22]Why it exists[/size][/b]\nRouters have finite buffers and drop packets when they fill. The network never tells a sender how much it can carry"
+box id=3 x=998 y=-4446 w=346 h=87 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]The loop in one line[/size][/b]\nGrow the window while the path looks clear, cut it when it does not, repeat for the life of the connection"
+box id=4 x=998 y=-4331 w=346 h=87 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Congestion collapse, 1986[/size][/b]\nSenders kept resending packets that were queued, not lost. On one link throughput fell from 32 kbit/s to 40 bit/s"
+box id=5 x=998 y=-4216 w=346 h=87 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Flow control is a different limit[/size][/b]\nFlow control protects the receiver's buffer (rwnd). Congestion control protects the network (cwnd)"
+box id=6 x=998 y=-4101 w=346 h=87 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]The sender decides alone[/size][/b]\nThe receiver only returns ACKs. All the logic runs in the sender, so the algorithm can be changed per host"
+box id=7 x=998 y=-3986 w=346 h=102 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Origin[/size][/b]\nVan Jacobson's 1988 SIGCOMM paper, Congestion Avoidance and Control, came after the 1986 collapse and introduced slow start and congestion avoidance"
+box id=8 x=532 y=-3309 w=409 h=83 fill=#059669 color=#ffffff size=14 text="[b][size=22]The window and the ACK clock[/size][/b]\nOne number decides most of it: how many bytes may be unacknowledged at once"
+box id=9 x=1052 y=-3820 w=340 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]cwnd[/size][/b]\nCongestion window: bytes the sender may keep in the network. The variable this chart is about"
+box id=10 x=1052 y=-3720 w=340 h=87 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]rwnd[/size][/b]\nReceive window: free buffer the receiver advertises in each ACK. The sender keeps bytes in flight at or below min(cwnd, rwnd)"
+box id=11 x=1052 y=-3605 w=340 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]ssthresh[/size][/b]\nSlow-start threshold. Below it the window grows fast, above it slowly. Set again on every loss"
+box id=12 x=1052 y=-3505 w=340 h=87 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]MSS[/size][/b]\nMaximum segment size: payload per packet. 1460 bytes on Ethernet (1500 minus 20 IP and 20 TCP header bytes)"
+box id=13 x=1052 y=-3390 w=340 h=87 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]RTT[/size][/b]\nRound-trip time, sampled from ACKs. Its minimum is the propagation delay; anything above it is queueing"
+box id=14 x=1052 y=-3269 w=340 h=57 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Bandwidth-delay product (BDP)[/size][/b]\nBandwidth x RTT: the bytes that fit in the pipe"
+box id=15 x=1448 y=-3275 w=306 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]BDP in numbers[/size][/b]\n100 Mbit/s x 100 ms = 1.25 MB, about 856 segments of 1460 bytes"
+box id=16 x=1052 y=-3178 w=340 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Pipe plus queue[/size][/b]\ncwnd = BDP + queue. A window above the BDP only waits in a buffer, adding delay, until a loss"
+box id=17 x=1448 y=-3176 w=365 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Queue delay[/size][/b]\nBuffer bytes divided by link rate. A 1 MB buffer on a 10 Mbit/s link adds 0.8 s when full"
+box id=18 x=1052 y=-2932 w=340 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]ACK clock[/size][/b]\nEach ACK says one packet left the network, so the sender may send one more"
+box id=19 x=1448 y=-3078 w=362 h=69 fill=#d1fae5 color=#111827 size=13 align=left text="[b][size=14]Self-clocking[/size][/b]\nSending follows the arrival rate of ACKs, so a whole window never leaves at once"
+box id=20 x=1448 y=-2995 w=362 h=84 fill=#d1fae5 color=#111827 size=13 align=left text="[b][size=14]Cumulative ACK[/size][/b]\nAn ACK names the next byte expected. One ACK can cover many segments; a repeated ACK means a hole"
+box id=21 x=1448 y=-2897 w=362 h=84 fill=#d1fae5 color=#111827 size=13 align=left text="[b][size=14]Bottleneck spacing[/size][/b]\nPackets leave the slowest link spaced by its speed. ACKs keep that spacing, so the sender copies the bottleneck's rhythm"
+box id=22 x=1448 y=-2799 w=362 h=84 fill=#d1fae5 color=#111827 size=13 align=left text="[b][size=14]Delayed ACK[/size][/b]\nAt least one ACK per two full segments, and within 500 ms of the first unacknowledged one (RFC 5681 section 4.2)"
+box id=23 x=532 y=-2322 w=409 h=83 fill=#ea580c color=#ffffff size=14 text="[b][size=22]Growing the window[/size][/b]\nTwo phases, one rule: keep adding until a loss signal arrives"
+box id=24 x=1016 y=-2651 w=340 h=72 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Initial window[/size][/b]\nIW10 (RFC 6928): 10 segments, which is 14600 bytes at MSS 1460, before the first ACK"
+box id=25 x=1016 y=-2504 w=340 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Slow start[/size][/b]\nOne MSS added per ACK. That doubles cwnd each RTT: exponential growth"
+box id=26 x=1412 y=-2551 w=365 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Doubling in numbers[/size][/b]\nFrom 10 segments it takes 7 RTTs to pass 856 (10 x 2^7 = 1280)"
+box id=27 x=1412 y=-2468 w=365 h=84 fill=#ffedd5 color=#111827 size=13 align=left text="[b][size=14]Exit[/size][/b]\nSlow start ends at ssthresh or at the first loss. Linux CUBIC's HyStart can leave early when delay starts rising"
+box id=28 x=1016 y=-2316 w=340 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Congestion avoidance[/size][/b]\nAbove ssthresh, cwnd grows about one MSS per RTT"
+box id=29 x=1412 y=-2356 w=366 h=69 fill=#facc15 color=#111827 size=13 align=left text="[b][size=14]Why linear[/size][/b]\nDoubling again would overshoot the pipe within one RTT. One MSS per RTT probes gently"
+box id=30 x=1412 y=-2273 w=366 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Per-ACK form[/size][/b]\ncwnd += MSS x MSS / cwnd for each ACK. Over one RTT that adds about one MSS"
+box id=31 x=1016 y=-2136 w=340 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]AIMD[/size][/b]\nAdditive increase, multiplicative decrease: +1 MSS per RTT, then cut the window on loss"
+box id=32 x=1412 y=-2176 w=359 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Sawtooth[/size][/b]\nThe window climbs, a loss cuts it, and it climbs again. For Reno the average is 3/4 of the peak"
+box id=33 x=1412 y=-2093 w=359 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Refill is slow on fast long links[/size][/b]\nReno halves 856 segments to 428, then needs 428 RTTs to recover: about 43 s at 100 ms RTT"
+box id=34 x=1016 y=-1996 w=340 h=87 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Idle restart[/size][/b]\nAfter idle longer than the RTO, cwnd is capped at min(IW, cwnd) (RFC 5681 section 4.1). A new burst starts small"
+box id=35 x=532 y=-1220 w=409 h=83 fill=#7c3aed color=#ffffff size=14 text="[b][size=22]Loss: detect it and recover[/size][/b]\nThe sender infers loss from ACKs. ECN is the only explicit signal, and it is not used everywhere"
+box id=36 x=1075 y=-1514 w=320 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Detecting loss[/size][/b]\nHow the sender notices that something went wrong"
+box id=37 x=1468 y=-1804 w=364 h=84 fill=#facc15 color=#111827 size=13 align=left text="[b][size=14]Duplicate ACKs[/size][/b]\nA later segment arrives, so the receiver repeats the last in-order ACK. Three duplicates signal a probable loss"
+box id=38 x=1888 y=-1845 w=353 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Why three[/size][/b]\nOne duplicate can be reordering. Three is the RFC 5681 threshold"
+box id=39 x=1888 y=-1762 w=353 h=84 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]Spurious retransmit[/size][/b]\nA retransmit that was not needed, e.g. after reordering. DSACK (RFC 2883) reports it, so the sender can learn the cut was not needed"
+box id=40 x=1468 y=-1564 w=364 h=69 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]Retransmission timeout[/size][/b]\nNo ACK within the RTO. RTO = SRTT + 4 x RTTVAR (RFC 6298): at least 1 s in the RFC, 200 ms in Linux"
+box id=41 x=1888 y=-1654 w=345 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Backoff[/size][/b]\nEach further timeout doubles the RTO. A timeout costs far more than dup ACKs"
+box id=42 x=1888 y=-1571 w=345 h=84 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Timeout path[/size][/b]\nssthresh = max(FlightSize/2, 2 MSS), cwnd = 1 MSS, then slow start up to ssthresh (RFC 5681 section 3.1)"
+box id=43 x=1888 y=-1473 w=345 h=69 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]Karn's rule[/size][/b]\nNo RTT sample from a retransmitted segment, since the ACK could match either copy"
+box id=44 x=1468 y=-1380 w=364 h=69 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]SACK[/size][/b]\nThe receiver reports the blocks it did get, so the sender knows exactly which holes exist (RFC 2018)"
+box id=45 x=1468 y=-1287 w=364 h=69 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]ECN[/size][/b]\nRouters set the CE bit instead of dropping (RFC 3168). A congestion signal with no loss"
+box id=46 x=1468 y=-1194 w=364 h=84 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]Tail loss probe[/size][/b]\nIf the end of the window stalls, a probe goes out after about 2 RTTs instead of waiting for the full RTO (RFC 8985)"
+box id=47 x=1075 y=-826 w=320 h=57 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Recovering after loss[/size][/b]\nWhat the window does once a loss is known"
+box id=48 x=1452 y=-1082 w=366 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Tahoe, 1988[/size][/b]\nAny loss sets cwnd to 1 MSS and restarts slow start. Simple, but it throws away the window's progress"
+box id=49 x=1452 y=-940 w=366 h=69 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]Reno, 1990[/size][/b]\nThree dup ACKs halve the window and enter fast recovery. A timeout still restarts from 1 MSS"
+box id=50 x=1874 y=-989 w=357 h=69 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]Fast retransmit[/size][/b]\nResend the missing segment at once, without waiting for the RTO"
+box id=51 x=1874 y=-906 w=357 h=84 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Fast recovery[/size][/b]\ncwnd = ssthresh + 3 MSS, plus 1 MSS per extra dup ACK (each is a segment that left the network). On the new ACK, cwnd = ssthresh"
+box id=52 x=1452 y=-798 w=366 h=84 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]NewReno, RFC 6582[/size][/b]\nA partial ACK reveals the next hole in the same window. Resend it and stay in recovery. Reno often needed a timeout for two losses in one window"
+box id=53 x=1452 y=-690 w=366 h=69 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]SACK recovery, RFC 6675[/size][/b]\nA scoreboard of holes lets the sender repair many losses in one window without a timeout"
+box id=54 x=1874 y=-690 w=332 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Pipe count[/size][/b]\nSegments believed to be in the network. The sender transmits whenever pipe is below cwnd"
+box id=55 x=1452 y=-597 w=366 h=84 fill=#facc15 color=#111827 size=13 align=left text="[b][size=14]RACK-TLP, RFC 8985[/size][/b]\nDecides loss by elapsed time, not by dup count. Its reordering window adapts, so reordering causes fewer false retransmits"
+box id=56 x=532 y=-107 w=409 h=109 fill=#0d9488 color=#ffffff size=14 text="[b][size=22]Fairness and the throughput math[/size][/b]\nIndependent senders share a link without talking to each other. The math shows why it works"
+box id=57 x=1021 y=-326 w=344 h=102 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Chiu and Jain, 1989[/size][/b]\nAdditive increase keeps the gap between two flows constant, and multiplicative decrease shrinks it. Two AIMD flows converge toward equal rates"
+box id=58 x=1421 y=-449 w=357 h=69 fill=#ccfbf1 color=#111827 size=13 align=left text="[b][size=14]Why not multiplicative increase[/size][/b]\nMultiplying both flows by the same factor keeps their ratio, so the unfair split never closes"
+box id=59 x=1421 y=-366 w=357 h=69 fill=#ccfbf1 color=#111827 size=13 align=left text="[b][size=14]Why not additive decrease[/size][/b]\nSubtracting the same amount from both keeps the gap too, so the split never closes either"
+box id=60 x=1421 y=-283 w=357 h=84 fill=#ccfbf1 color=#111827 size=13 align=left text="[b][size=14]Efficiency and fairness[/size][/b]\nEfficiency means the pipe stays full. Fairness means equal shares. AIMD aims at both with no central control"
+box id=61 x=1421 y=-185 w=357 h=84 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Convergence picture[/size][/b]\nTwo flows zig-zag in a plane of their rates toward the equal-rate line. Each cut multiplies the gap by the cut factor (0.5 for Reno)"
+box id=62 x=1021 y=-73 w=344 h=72 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Jain's index[/size][/b]\n(sum x)^2 / (n x sum x^2). 1 means equal shares; 1/n means one flow has all of it"
+box id=63 x=1021 y=27 w=344 h=87 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Mathis formula, 1997[/size][/b]\nRate is about (MSS / RTT) x 1.22 / sqrt(p), where p is the loss rate. Quarter the loss rate and the rate doubles"
+box id=64 x=1021 y=142 w=344 h=87 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]RTT unfairness[/size][/b]\nRate is roughly inversely proportional to RTT. At equal loss, a 10 ms flow gets about 20 times the rate of a 200 ms flow"
+box id=65 x=1021 y=257 w=344 h=87 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]Buffer rule of thumb[/size][/b]\nOne BDP of buffer keeps a Reno link busy through its sawtooth (Villamizar and Song, 1994)"
+box id=66 x=1421 y=266 w=342 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Many flows need less[/size][/b]\nWith N long flows, about BDP / sqrt(N) is enough (Appenzeller et al., 2004)"
+box id=67 x=532 y=1391 w=409 h=83 fill=#e11d48 color=#ffffff size=14 text="[b][size=22]Algorithm families[/size][/b]\nEach answers one question: what does a signal mean, and how far should the window move?"
+box id=68 x=1146 y=538 w=346 h=72 fill=#fecdd3 color=#111827 size=13 align=left text="[b][size=16]Trade-offs at a glance[/size][/b]\nThe same questions for four algorithms: what they read, and what they do to queues"
+box id=69 x=1548 y=408 w=361 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]Reno at a glance[/size][/b]\nReads loss and halves the window. Simple and well understood, but slow to fill fast long links"
+box id=70 x=1548 y=491 w=361 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]CUBIC at a glance[/size][/b]\nReads loss and cuts to 0.7. Fills fast long links quickly, but also fills buffers"
+box id=71 x=1548 y=574 w=361 h=84 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]BBR at a glance[/size][/b]\nReads a bandwidth and RTT model and paces. Keeps queues short, but can take a large share from loss-based flows"
+box id=72 x=1548 y=672 w=361 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]DCTCP at a glance[/size][/b]\nReads ECN marks and cuts by the fraction marked. Short queues, but needs ECN in the network"
+box id=73 x=1146 y=980 w=346 h=72 fill=#fecdd3 color=#111827 size=13 align=left text="[b][size=16]Loss-based: Reno and CUBIC[/size][/b]\nLoss is the only signal. The sender fills the buffer until something drops"
+box id=74 x=1548 y=769 w=363 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]Reno[/size][/b]\nAIMD with fast recovery: the reference point for the others"
+box id=75 x=1548 y=1028 w=363 h=69 fill=#facc15 color=#111827 size=13 align=left text="[b][size=14]CUBIC[/size][/b]\nWindow follows W = C x (t - K)^3 + W_max, with C = 0.4 and beta = 0.7 (RFC 9438)"
+box id=76 x=1967 y=862 w=361 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]Concave, then convex[/size][/b]\nSlow near the last maximum, faster far from it. It probes new capacity gently"
+box id=77 x=1967 y=945 w=361 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]K[/size][/b]\nTime to climb back to W_max: K = cube root of (W_max x (1 - beta) / C)"
+box id=78 x=1967 y=1028 w=361 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]Fast convergence[/size][/b]\nIf the peak is lower than last time, W_max is reduced further, so a newcomer gets room sooner"
+box id=79 x=1967 y=1111 w=361 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]TCP-friendly region[/size][/b]\nGrows at least as fast as a Reno flow would, so it does not starve Reno"
+box id=80 x=1967 y=1194 w=361 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Default since Linux 2.6.19[/size][/b]\nReplaced BIC in 2006. RFC 9438 (2023) says Linux, Windows and Apple stacks use it"
+box id=81 x=1146 y=1291 w=346 h=72 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Delay-based: Vegas, 1994[/size][/b]\nWatches RTT rise as the queue builds, and keeps only a few packets queued"
+box id=82 x=1548 y=1292 w=360 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Why it lost ground[/size][/b]\nIt backs off early while loss-based flows keep filling the buffer, so it gets a smaller share"
+box id=83 x=1146 y=1756 w=346 h=87 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Model-based: BBR, 2016[/size][/b]\nEstimates bottleneck bandwidth and min RTT, then paces at that rate. Loss is not the main signal"
+box id=84 x=1574 y=1432 w=364 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]Two estimates[/size][/b]\nBoth come from ACK samples: delivery rate and RTT"
+box id=85 x=1994 y=1391 w=351 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]BtlBw[/size][/b]\nBottleneck bandwidth: the max delivery rate over about 10 round trips"
+box id=86 x=1994 y=1474 w=351 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]RTprop[/size][/b]\nPropagation RTT: the min RTT over about 10 seconds"
+box id=87 x=1574 y=1567 w=364 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Startup and drain[/size][/b]\nGain 2.885 (about 2/ln 2) ramps the rate up fast. Drain then empties the queue that built up"
+box id=88 x=1574 y=1660 w=364 h=69 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]PROBE_BW[/size][/b]\nPacing gain cycles 1.25, 0.75, then 1 for six rounds: probe up, drain, cruise"
+box id=89 x=1574 y=1753 w=364 h=84 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]PROBE_RTT[/size][/b]\nEvery 10 s with no new min RTT, cwnd drops to 4 packets for about 200 ms to re-measure the propagation delay"
+box id=90 x=1574 y=1861 w=364 h=84 fill=#ffe4e6 color=#111827 size=13 align=left text="[b][size=14]Pacing[/size][/b]\nSpreads packets over the RTT instead of bursting. Linux pairs BBR with the fq qdisc or internal TCP pacing"
+box id=91 x=1574 y=1969 w=364 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Does not back off on loss[/size][/b]\nBBRv1 keeps its rate through loss, so it can take a large share from CUBIC flows"
+box id=92 x=1574 y=2062 w=364 h=69 fill=#ffffff color=#7c3aed size=13 align=left text="[b][size=14]Later BBR versions[/size][/b]\nv2 and v3 respond to loss more than v1 does. Which one your kernel runs varies, so check it"
+box id=93 x=1574 y=2155 w=364 h=54 fill=#ffffff color=#7c3aed size=13 align=left text="[b][size=14]Which default suits your path?[/size][/b]\nOpen question. Measure both on your own link"
+box id=94 x=1146 y=2311 w=346 h=72 fill=#fecdd3 color=#111827 size=13 align=left text="[b][size=16]Mark, do not drop[/size][/b]\nECN-based control cuts before the queue overflows"
+box id=95 x=1548 y=2237 w=357 h=69 fill=#facc15 color=#111827 size=13 align=left text="[b][size=14]DCTCP, RFC 8257[/size][/b]\nCuts by the fraction of marked packets, so queues stay short"
+box id=96 x=1548 y=2320 w=357 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Needs ECN everywhere[/size][/b]\nRouters on the path must mark, so it fits datacenters better than the open Internet"
+box id=97 x=1548 y=2403 w=357 h=54 fill=#ffffff color=#7c3aed size=13 align=left text="[b][size=14]How widely is ECN deployed?[/size][/b]\nOpen question. Check the path before relying on it"
+box id=98 x=532 y=2943 w=409 h=67 fill=#4f46e5 color=#ffffff size=14 text="[b][size=22]Pitfalls[/size][/b]\nWhere people get hurt, and what it looks like"
+box id=99 x=1033 y=2689 w=344 h=57 fill=#c7d2fe color=#111827 size=13 align=left text="[b][size=16]Queues and buffers[/size][/b]\nWhere the queue itself does the damage"
+box id=100 x=1433 y=2521 w=364 h=84 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Bufferbloat[/size][/b]\nLoss-based senders fill every buffer before backing off, so queueing delay reaches hundreds of ms. AQM such as CoDel (RFC 8289) keeps queues short"
+box id=101 x=1433 y=2629 w=364 h=84 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Synchronized backoff[/size][/b]\nTail drop hits many flows at once, so all of them halve together and the link idles. RED or other AQM spreads the drops (Floyd and Jacobson, 1993)"
+box id=102 x=1433 y=2737 w=364 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Slow start overshoot[/size][/b]\nDoubling can pass the BDP and the buffer within one RTT, so many segments drop at once"
+box id=103 x=1853 y=2737 w=346 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Several drops in one window[/size][/b]\nNewReno, SACK or RACK repair them; plain Reno often falls back to a timeout"
+box id=104 x=1433 y=2830 w=364 h=84 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Bursty senders[/size][/b]\nSending a whole window at once, instead of spreading it over the RTT, can overflow a shallow buffer in one burst"
+box id=105 x=1033 y=3046 w=344 h=72 fill=#c7d2fe color=#111827 size=13 align=left text="[b][size=16]Wrong signal[/size][/b]\nLoss that is not congestion, or congestion that is not loss"
+box id=106 x=1433 y=2942 w=365 h=84 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Wireless loss read as congestion[/size][/b]\nRadio losses are not queue overflow. A loss-based sender halves for nothing, so throughput drops well below the link rate on lossy Wi-Fi or cellular"
+box id=107 x=1433 y=3040 w=365 h=84 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Reordering read as loss[/size][/b]\nOut-of-order packets make three dup ACKs, so the sender retransmits what already arrived. RACK and DSACK (RFC 2883) reduce this"
+box id=108 x=1433 y=3138 w=365 h=84 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Policing looks like congestion[/size][/b]\nA policer drops traffic above a fixed rate and has no queue. TCP reads the drops as congestion and settles near the policer's rate"
+box id=109 x=1033 y=3312 w=344 h=57 fill=#c7d2fe color=#111827 size=13 align=left text="[b][size=16]Sharing and workload[/size][/b]\nWho gets the link, and how much data there is"
+box id=110 x=1433 y=3250 w=354 h=84 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Parallel connections[/size][/b]\nFairness is per flow, so eight connections take about eight shares of a shared bottleneck, if their RTTs match"
+box id=111 x=1433 y=3348 w=354 h=84 fill=#facc15 color=#111827 size=13 align=left text="[b][size=14]Short transfers stay in slow start[/size][/b]\nA 100 KB object is about 70 segments. From IW10 it takes 3 round trips, so latency, not bandwidth, sets its time"
+box id=112 x=532 y=3938 w=409 h=67 fill=#65a30d color=#ffffff size=14 text="[b][size=22]Watch it on a real machine[/size][/b]\nMeasure a live connection before trusting any theory"
+box id=113 x=1036 y=3570 w=341 h=87 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]ss -ti[/size][/b]\nLists each TCP socket with cwnd, ssthresh, rtt and the algorithm name. cwnd is in segments, not bytes"
+box id=114 x=1434 y=3496 w=348 h=69 fill=#ecfccb color=#111827 size=13 align=left text="[b][size=14]Read it over time[/size][/b]\ncwnd up by about 1 per RTT means congestion avoidance; doubling each RTT means slow start"
+box id=115 x=1434 y=3579 w=348 h=69 fill=#ecfccb color=#111827 size=13 align=left text="[b][size=14]Fields to watch[/size][/b]\nunacked and retrans show what is in flight and what was resent"
+box id=116 x=1434 y=3662 w=348 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Sawtooth test[/size][/b]\nSample ss -ti every second for a minute. Loss-based flows show teeth, BBR a steadier rate"
+box id=117 x=1036 y=3759 w=341 h=72 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Current default[/size][/b]\ncat /proc/sys/net/ipv4/tcp_congestion_control shows the algorithm used by new sockets"
+box id=118 x=1036 y=3859 w=341 h=72 fill=#d9f99d color=#111827 size=13 align=left text="[b][size=16]Available algorithms[/size][/b]\nsysctl net.ipv4.tcp_available_congestion_control lists the modules this kernel can use"
+box id=119 x=1036 y=3959 w=341 h=72 fill=#d9f99d color=#111827 size=13 align=left text="[b][size=16]Change the default[/size][/b]\nsysctl -w net.ipv4.tcp_congestion_control=bbr. Only sockets opened afterwards use it"
+box id=120 x=1036 y=4059 w=341 h=72 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]iperf3 with a chosen algorithm[/size][/b]\niperf3 -c HOST -C bbr runs a test with that algorithm on the sender"
+box id=121 x=1036 y=4159 w=341 h=87 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Compare two algorithms[/size][/b]\nRun iperf3 with -C cubic, then -C bbr, on the same path. Compare throughput and the rtt column in ss -ti"
+box id=122 x=1036 y=4274 w=341 h=72 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Wireshark time-sequence graph[/size][/b]\nStatistics, TCP Stream Graphs, Time-Sequence (Stevens). The slope of the sent data is the rate"
+box id=123 x=1036 y=4374 w=341 h=72 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Induce loss on a test link[/size][/b]\ntc qdisc add dev DEV root netem loss 1% on a test host only. It hits all traffic on that device"
+arrow from=1 fa=1,0.5 to=2 ta=0,0.5 color=#2563eb width=4 heads=none
+arrow from=1 fa=1,0.5 to=8 ta=0,0.5 color=#059669 width=4 heads=none
+arrow from=1 fa=1,0.5 to=23 ta=0,0.5 color=#ea580c width=4 heads=none
+arrow from=1 fa=1,0.5 to=35 ta=0,0.5 color=#7c3aed width=4 heads=none
+arrow from=1 fa=1,0.5 to=56 ta=0,0.5 color=#0d9488 width=4 heads=none
+arrow from=1 fa=1,0.5 to=67 ta=0,0.5 color=#e11d48 width=4 heads=none
+arrow from=1 fa=1,0.5 to=98 ta=0,0.5 color=#4f46e5 width=4 heads=none
+arrow from=1 fa=1,0.5 to=112 ta=0,0.5 color=#65a30d width=4 heads=none
+arrow from=2 fa=1,0.5 to=3 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=4 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=5 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=6 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=7 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=9 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=10 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=11 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=12 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=13 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=14 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=16 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=8 fa=1,0.5 to=18 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=14 fa=1,0.5 to=15 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=16 fa=1,0.5 to=17 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=18 fa=1,0.5 to=19 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=18 fa=1,0.5 to=20 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=18 fa=1,0.5 to=21 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=18 fa=1,0.5 to=22 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=23 fa=1,0.5 to=24 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=23 fa=1,0.5 to=25 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=23 fa=1,0.5 to=28 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=23 fa=1,0.5 to=31 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=23 fa=1,0.5 to=34 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=25 fa=1,0.5 to=26 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=25 fa=1,0.5 to=27 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=28 fa=1,0.5 to=29 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=28 fa=1,0.5 to=30 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=31 fa=1,0.5 to=32 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=31 fa=1,0.5 to=33 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=35 fa=1,0.5 to=36 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=35 fa=1,0.5 to=47 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=36 fa=1,0.5 to=37 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=36 fa=1,0.5 to=40 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=36 fa=1,0.5 to=44 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=36 fa=1,0.5 to=45 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=36 fa=1,0.5 to=46 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=1,0.5 to=38 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=1,0.5 to=39 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=40 fa=1,0.5 to=41 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=40 fa=1,0.5 to=42 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=40 fa=1,0.5 to=43 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=47 fa=1,0.5 to=48 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=47 fa=1,0.5 to=49 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=47 fa=1,0.5 to=52 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=47 fa=1,0.5 to=53 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=47 fa=1,0.5 to=55 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=49 fa=1,0.5 to=50 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=49 fa=1,0.5 to=51 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=53 fa=1,0.5 to=54 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=56 fa=1,0.5 to=57 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=56 fa=1,0.5 to=62 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=56 fa=1,0.5 to=63 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=56 fa=1,0.5 to=64 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=56 fa=1,0.5 to=65 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=57 fa=1,0.5 to=58 ta=0,0.5 color=#0d9488 width=1.6 heads=none
+arrow from=57 fa=1,0.5 to=59 ta=0,0.5 color=#0d9488 width=1.6 heads=none
+arrow from=57 fa=1,0.5 to=60 ta=0,0.5 color=#0d9488 width=1.6 heads=none
+arrow from=57 fa=1,0.5 to=61 ta=0,0.5 color=#0d9488 width=1.6 heads=none
+arrow from=65 fa=1,0.5 to=66 ta=0,0.5 color=#0d9488 width=1.6 heads=none
+arrow from=67 fa=1,0.5 to=68 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=67 fa=1,0.5 to=73 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=67 fa=1,0.5 to=81 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=67 fa=1,0.5 to=83 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=67 fa=1,0.5 to=94 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=68 fa=1,0.5 to=69 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=68 fa=1,0.5 to=70 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=68 fa=1,0.5 to=71 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=68 fa=1,0.5 to=72 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=73 fa=1,0.5 to=74 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=73 fa=1,0.5 to=75 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=75 fa=1,0.5 to=76 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=75 fa=1,0.5 to=77 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=75 fa=1,0.5 to=78 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=75 fa=1,0.5 to=79 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=75 fa=1,0.5 to=80 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=81 fa=1,0.5 to=82 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=84 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=87 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=88 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=89 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=90 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=91 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=92 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=83 fa=1,0.5 to=93 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=84 fa=1,0.5 to=85 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=84 fa=1,0.5 to=86 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=94 fa=1,0.5 to=95 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=94 fa=1,0.5 to=96 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=94 fa=1,0.5 to=97 ta=0,0.5 color=#e11d48 width=1.6 heads=none
+arrow from=98 fa=1,0.5 to=99 ta=0,0.5 color=#4f46e5 width=2.5 heads=none
+arrow from=98 fa=1,0.5 to=105 ta=0,0.5 color=#4f46e5 width=2.5 heads=none
+arrow from=98 fa=1,0.5 to=109 ta=0,0.5 color=#4f46e5 width=2.5 heads=none
+arrow from=99 fa=1,0.5 to=100 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=99 fa=1,0.5 to=101 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=99 fa=1,0.5 to=102 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=99 fa=1,0.5 to=104 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=102 fa=1,0.5 to=103 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=105 fa=1,0.5 to=106 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=105 fa=1,0.5 to=107 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=105 fa=1,0.5 to=108 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=109 fa=1,0.5 to=110 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=109 fa=1,0.5 to=111 ta=0,0.5 color=#4f46e5 width=1.6 heads=none
+arrow from=112 fa=1,0.5 to=113 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=112 fa=1,0.5 to=117 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=112 fa=1,0.5 to=118 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=112 fa=1,0.5 to=119 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=112 fa=1,0.5 to=120 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=112 fa=1,0.5 to=121 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=112 fa=1,0.5 to=122 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=112 fa=1,0.5 to=123 ta=0,0.5 color=#65a30d width=2.5 heads=none
+arrow from=113 fa=1,0.5 to=114 ta=0,0.5 color=#65a30d width=1.6 heads=none
+arrow from=113 fa=1,0.5 to=115 ta=0,0.5 color=#65a30d width=1.6 heads=none
+arrow from=113 fa=1,0.5 to=116 ta=0,0.5 color=#65a30d width=1.6 heads=none
+arrow from=37 fa=0,0.5 to=31 ta=1,0.5 c0=1326,-1762 c1=1498,-2100 color=#6b7280 width=1.5
+box x=-272 y=4536 w=150 h=32 fill=#facc15 color=#111827 size=13 text="key idea"
+box x=-110 y=4536 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=52 y=4536 w=150 h=32 fill=#ffffff color=#7c3aed size=13 text="open question"
+box x=214 y=4536 w=150 h=32 fill=#f3f4f6 color=#4b5563 size=13 text="example"

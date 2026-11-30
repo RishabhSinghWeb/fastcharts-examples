@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4840" height="4407" viewBox="-220 -200.3 4840 4407">
+<rect x="-220" y="-200.3" width="4840" height="4407" fill="#ffffff"/>
+<rect x="0.5" y="354.5" width="4399" height="457" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="391.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9f1239" font-size="34" font-weight="bold">KEY DATES</tspan></text>
+<text x="6" y="414.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">in time order, not to scale · bold = year · grey = why it matters</tspan></text>
+<rect x="0.5" y="884.5" width="4399" height="641" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="921.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9f1239" font-size="34" font-weight="bold">THE STORY IN 8 BLOCKS</tspan></text>
+<text x="6" y="944.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">NCERT section order · bold = keywords · arrow = what leads to what</tspan></text>
+<rect x="0.5" y="1598.5" width="1412" height="1147" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#1d4ed8" font-size="34" font-weight="bold">SOURCE BOXES</tspan></text>
+<text x="6" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">BLUE · primary-source extracts: 4-mark question material</tspan></text>
+<rect x="1493.5" y="1598.5" width="1412" height="1147" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1499" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#6d28d9" font-size="34" font-weight="bold">OTHER NCERT BOXES</tspan></text>
+<text x="1499" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">PURPLE · Box items and Discuss... prompts</tspan></text>
+<rect x="2987.5" y="1598.5" width="1412" height="1147" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2993" y="1635.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#0f766e" font-size="34" font-weight="bold">PICTURE QUESTIONS</tspan></text>
+<text x="2993" y="1658.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">TEAL · NCERT figures: identify it, give 3 facts</tspan></text>
+<rect x="0.5" y="2818.5" width="969" height="1113" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="2855.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#334155" font-size="34" font-weight="bold">3-MARK ANSWERS</tspan></text>
+<text x="6" y="2878.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">three points, one line each: about 60-80 words</tspan></text>
+<rect x="1030.5" y="2818.5" width="1260" height="1113" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1036" y="2855.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9d174d" font-size="34" font-weight="bold">8-MARK ANSWERS</tspan></text>
+<text x="1036" y="2878.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">intro line, 5-6 evidence points, conclusion: about 250 words</tspan></text>
+<rect x="2351.5" y="2818.5" width="969" height="1113" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2357" y="2855.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#a16207" font-size="34" font-weight="bold">RAPID-FIRE MCQ</tspan></text>
+<text x="2357" y="2878.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">one-mark facts: read these last</tspan></text>
+<rect x="3381.5" y="2818.5" width="1018" height="514" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3387" y="2855.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="34" font-weight="bold">TERMS AND PEOPLE</tspan></text>
+<text x="3387" y="2878.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">use these words in answers: examiners look for them</tspan></text>
+<rect x="3381.5" y="3357.5" width="1018" height="574" fill="#fff1f2" stroke="#8c8585" stroke-width="1"/>
+<text x="3387" y="3394.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#b91c1c" font-size="34" font-weight="bold">TRAPS</tspan></text>
+<text x="3387" y="3417.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">where marks are lost</tspan></text>
+<rect x="0.5" y="0.5" width="1759" height="201" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<text x="6" y="32.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">CHAPTER 11   ·   PART III   ·   MODERN</tspan></text>
+<text x="6" y="43.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="6"> </tspan></text>
+<text x="6" y="102.675" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="62" font-weight="bold">Mahatma Gandhi and the Nationalist Movement</tspan></text>
+<text x="6" y="145.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="30">Civil Disobedience and Beyond</tspan></text>
+<text x="6" y="161.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="10"> </tspan></text>
+<text x="6" y="186.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">1915-1948</tspan></text>
+<rect x="1840.5" y="0.5" width="1479" height="201" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="1846" y="73.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#a16207" font-size="18" font-weight="bold">THE BIG IDEA</tspan></text>
+<text x="1846" y="81.432" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1846" y="107.437" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">Gandhi turned an elite, lawyer-led nationalism into a mass movement by identifying with peasants and </tspan></text>
+<text x="1846" y="138.867" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">workers and by symbols (charkha, salt), yet he was shaped by his society: Partition showed its limits.</tspan></text>
+<rect x="3400.5" y="0.5" width="999" height="201" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3406" y="22.708" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">HOW IT IS ASKED</tspan></text>
+<text x="3406" y="30.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3406" y="47.389" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">8-marker: Non-cooperation as protest, RTC failure, how Gandhi transformed the movement. 4-mark source: Sources </tspan></text>
+<text x="3406" y="67.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">2,3,4,5+6,7,8; Figs 11.5-11.7, 11.12. Map: 5 marks, Champaran..Karachi. Newspapers as sources.</tspan></text>
+<text x="3406" y="78.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="8"> </tspan></text>
+<text x="3406" y="97.208" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">LINKS TO OTHER CHAPTERS</tspan></text>
+<text x="3406" y="116.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 10  </tspan><tspan fill="#0f172a" font-size="16">Non-cooperation shook the Raj first since 1857; rumours as evidence (Source 2) link to Ch 10</tspan></text>
+<text x="3406" y="134.93" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 9  </tspan><tspan fill="#0f172a" font-size="16">Champaran, Kheda and Bardoli peasant grievances against colonial revenue and indigo rule</tspan></text>
+<text x="3406" y="153.555" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 12  </tspan><tspan fill="#0f172a" font-size="16">Independence, Partition and the minority-rights resolution lead into the Constituent Assembly</tspan></text>
+<rect x="0.5" y="226.5" width="4399" height="55" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="260.578" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#1d4ed8" font-size="19" font-weight="bold">■ BLUE</tspan><tspan fill="#0f172a" font-size="19"> = NCERT Source box        </tspan><tspan fill="#6d28d9" font-size="19" font-weight="bold">■ PURPLE</tspan><tspan fill="#0f172a" font-size="19"> = other NCERT box / Discuss...        </tspan><tspan fill="#0f766e" font-size="19" font-weight="bold">■ TEAL</tspan><tspan fill="#0f172a" font-size="19"> = picture        </tspan><tspan fill="#15803d" font-size="19" font-weight="bold">✓</tspan><tspan fill="#0f172a" font-size="19"> = matched with NCERT-derived text        </tspan><tspan fill="#b45309" font-size="19" font-weight="bold">?</tspan><tspan fill="#0f172a" font-size="19"> = recalled: confirm in your book        </tspan><tspan fill="#0f172a" font-size="19" font-weight="bold">→ BLOCK n</tspan><tspan fill="#0f172a" font-size="19"> = which story card it belongs to</tspan></text>
+<rect x="56.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="62" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Jan 1915</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="62" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi returns to India after two decades abroad, </tspan></text>
+<text x="62" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mostly in South Africa</tspan></text>
+<text x="62" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ On Gokhale's advice he spent a year travelling British </tspan></text>
+<text x="62" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">India</tspan></text>
+<rect x="256.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="262" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Feb 1916</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="262" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">BHU opening speech: elite must hold jewellery in </tspan></text>
+<text x="262" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">trust for the poor</tspan></text>
+<text x="262" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ First public statement of intent to make nationalism </tspan></text>
+<text x="262" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">representative</tspan></text>
+<rect x="524.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="530" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1917-18</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="530" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Champaran (1917); Ahmedabad mill workers and </tspan></text>
+<text x="530" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kheda peasants (1918)</tspan></text>
+<text x="530" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Localised struggles marking him a nationalist </tspan></text>
+<text x="530" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">sympathetic to the poor</tspan></text>
+<rect x="794.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="800" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">13 Apr 1919</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="800" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Jallianwala Bagh, Amritsar: Brigadier orders firing </tspan></text>
+<text x="800" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">on meeting; 400+ killed</tspan></text>
+<text x="800" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Climax of Rowlatt protests; Rowlatt satyagraha made </tspan></text>
+<text x="800" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">Gandhi a national leader</tspan></text>
+<rect x="1062.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1068" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1920-22</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1068" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Non-cooperation joined with Khilafat Movement</tspan></text>
+<text x="1068" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Gandhi promised swaraj in a year; Raj shaken for first </tspan></text>
+<text x="1068" y="543.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">time since 1857</tspan></text>
+<rect x="1332.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1338" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">5 Feb 1922</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="1338" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Chauri Chaura (UP): peasants burn police station; </tspan></text>
+<text x="1338" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi calls off the movement</tspan></text>
+<text x="1338" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Arrested Mar 1922 for sedition, sentenced to 6 years; </tspan></text>
+<text x="1338" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">freed Feb 1924</tspan></text>
+<rect x="1600.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1606" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1928</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1606" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">All-India boycott of all-White Simon Commission; </tspan></text>
+<text x="1606" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Bardoli peasant satyagraha</tspan></text>
+<text x="1606" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Gandhi blessed both but did not join; he began to think </tspan></text>
+<text x="1606" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">of re-entering politics</tspan></text>
+<rect x="1870.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1876" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Dec 1929</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1876" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Lahore Congress, President Nehru, accepts Purna </tspan></text>
+<text x="1876" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Swaraj; Independence Day 26 Jan 1930</tspan></text>
+<text x="1876" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Baton passes to younger generation; pace of politics </tspan></text>
+<text x="1876" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">picks up</tspan></text>
+<rect x="2138.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2144" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">12 Mar-6 Apr 1930</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2144" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dandi March from Sabarmati; salt made 6 Apr; </tspan></text>
+<text x="2144" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">civil disobedience begins</tspan></text>
+<text x="2144" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ World attention, women in large numbers; nearly </tspan></text>
+<text x="2144" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">60,000 arrested</tspan></text>
+<rect x="2408.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2414" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Mar and Dec 1931</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2414" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi-Irwin Pact (Mar); Second Round Table </tspan></text>
+<text x="2414" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Conference, London (late 1931)</tspan></text>
+<text x="2414" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Pact: no independence promise; Conference </tspan></text>
+<text x="2414" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">inconclusive, civil disobedience resumed</tspan></text>
+<rect x="2676.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2682" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">24 Sep 1932</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="2682" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Poona Pact: Gandhi and Ambedkar settle </tspan></text>
+<text x="2682" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Depressed Classes' representation</tspan></text>
+<text x="2682" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Reserved seats in joint electorate replaced separate </tspan></text>
+<text x="2682" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">electorates</tspan></text>
+<rect x="2946.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2952" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1935 and 1937</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2952" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Government of India Act (1935); 1937 elections: </tspan></text>
+<text x="2952" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Congress rules 8 of 11 provinces</tspan></text>
+<text x="2952" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Restricted franchise; ministries resigned Oct 1939 over </tspan></text>
+<text x="2952" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">the War</tspan></text>
+<rect x="3214.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3220" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">8 Aug 1942</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="3220" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Quit India launched, Gandhi 'Do or Die'; jailed at </tspan></text>
+<text x="3220" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">once</tspan></text>
+<text x="3220" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ After Cripps Mission failed (Mar 1942) over Indian </tspan></text>
+<text x="3220" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">Defence Member</tspan></text>
+<rect x="3484.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3490" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">16 Aug 1946</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3490" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">League's Direct Action Day: Calcutta riots spread </tspan></text>
+<text x="3490" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">to Bengal, Bihar, UP, Punjab</tspan></text>
+<text x="3490" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Followed Cabinet Mission failure; Gandhi went to </tspan></text>
+<text x="3490" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">Noakhali in 1946</tspan></text>
+<rect x="3752.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3758" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">15 Aug 1947</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3758" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Independence with Partition; Gandhi in Calcutta, </tspan></text>
+<text x="3758" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">marks day with 24-hour fast</tspan></text>
+<text x="3758" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Freedom came at an unacceptable price; no </tspan></text>
+<text x="3758" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">flag-hoisting by him</tspan></text>
+<rect x="3956.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3962" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">30 Jan 1948</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3962" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi shot dead at prayer meeting, Delhi, by </tspan></text>
+<text x="3962" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Nathuram Godse</tspan></text>
+<text x="3962" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Earlier attempt 20 Jan 1948; his last months called his </tspan></text>
+<text x="3962" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">'finest hour'</tspan></text>
+<rect x="56.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="62" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 1</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1. A Leader Announces Himself</tspan></text>
+<text x="62" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">A Leader Announces Himself </tspan></text>
+<text x="62" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">(1915-16)</tspan></text>
+<text x="62" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="62" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Jan 1915: Gandhi returns after two decades abroad, </tspan></text>
+<text x="62" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mostly in South Africa, where he forged satyagraha and </tspan></text>
+<text x="62" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">first challenged caste and gender discrimination.</tspan></text>
+<text x="62" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ India of 1915: Congress branches in most cities; </tspan></text>
+<text x="62" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Swadeshi (1905-07) widened middle-class support; </tspan></text>
+<text x="62" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Lal-Bal-Pal were militants; Gokhale and Jinnah were </tspan></text>
+<text x="62" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Moderates.</tspan></text>
+<text x="62" y="1191.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ On Gokhale's advice he spent a year travelling British </tspan></text>
+<text x="62" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">India to know the land and its people.</tspan></text>
+<text x="62" y="1230.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1245.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ BHU opening, Feb 1916: before princes and Annie </tspan></text>
+<text x="62" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Besant he said no salvation for India unless the rich hold </tspan></text>
+<text x="62" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">their jewellery in trust for the poor.</tspan></text>
+<text x="62" y="1287.713" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1302.58" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ The speech was a fact (nationalism was elite: lawyers, </tspan></text>
+<text x="62" y="1320.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">doctors, landlords) and an intent (make it represent all </tspan></text>
+<text x="62" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Indians); Lucknow Congress, Dec 1916, brought </tspan></text>
+<text x="62" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Champaran.</tspan></text>
+<text x="62" y="1362.213" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1377.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Satyagraha</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">BHU speech</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Gokhale</tspan></text>
+<rect x="606.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="612" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 2</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2. The Making and Unmaking of Non-cooperation</tspan></text>
+<text x="612" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Making and Unmaking of </tspan></text>
+<text x="612" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Non-cooperation</tspan></text>
+<text x="612" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="612" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1917 Champaran: security of tenure, freedom to grow </tspan></text>
+<text x="612" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">crops of choice. 1918: Ahmedabad mill workers' </tspan></text>
+<text x="612" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">conditions; Kheda tax remission after crop failure.</tspan></text>
+<text x="612" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rowlatt Act (Sidney Rowlatt's committee) kept </tspan></text>
+<text x="612" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">wartime censorship and detention without trial; Gandhi </tspan></text>
+<text x="612" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">called a countrywide bandh; Punjab most intense.</tspan></text>
+<text x="612" y="1173.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1188.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ April 1919, Amritsar: a Brigadier ordered firing on a </tspan></text>
+<text x="612" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">nationalist meeting; over 400 killed at Jallianwala Bagh. </tspan></text>
+<text x="612" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rowlatt satyagraha made Gandhi a national leader.</tspan></text>
+<text x="612" y="1230.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1245.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Non-cooperation: quit schools, colleges, courts, taxes; </tspan></text>
+<text x="612" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">swaraj in a year. Joined Khilafat (Muhammad Ali, Shaukat </tspan></text>
+<text x="612" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ali) against the Caliphate's abolition by Kemal Ataturk.</tspan></text>
+<text x="612" y="1287.713" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1302.58" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1921: 396 strikes, 600,000 workers. Chauri Chaura, </tspan></text>
+<text x="612" y="1320.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Feb 1922, ended the movement; Gandhi arrested Mar </tspan></text>
+<text x="612" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1922 for sedition, 6 years (Judge Broomfield).</tspan></text>
+<text x="612" y="1344.752" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1359.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Rowlatt Act</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Khilafat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Chauri Chaura</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="612" y="1377.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Non-cooperation</tspan></text>
+<rect x="1157.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1163" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 3</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2.2 A people's leader</tspan></text>
+<text x="1163" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">A People's Leader</tspan></text>
+<text x="1163" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1163" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Peasants, workers, artisans joined: Gandhi wore a </tspan></text>
+<text x="1163" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dhoti, spun on the charkha daily and spoke their </tspan></text>
+<text x="1163" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">language; spinning broke the line between mental and </tspan></text>
+<text x="1163" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">manual labour.</tspan></text>
+<text x="1163" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shahid Amin: in eastern UP he was 'Gandhi baba', sent </tspan></text>
+<text x="1163" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">by the King, above officials; rumours of critics' houses </tspan></text>
+<text x="1163" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">collapsing (Source 2).</tspan></text>
+<text x="1163" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Organisation: new Congress branches, Praja Mandals </tspan></text>
+<text x="1163" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">in princely states, vernacular messages, linguistic </tspan></text>
+<text x="1163" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">committees. Followers 1917-22: Patel, Nehru, Bose, </tspan></text>
+<text x="1163" y="1232.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Azad, Naidu.</tspan></text>
+<text x="1163" y="1239.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Businessmen like G.D. Birla backed him; their reasons </tspan></text>
+<text x="1163" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">differed from the peasants'. After release (Feb 1924): </tspan></text>
+<text x="1163" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">khadi, ending untouchability, Hindu-Muslim harmony.</tspan></text>
+<text x="1163" y="1297.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Beyond text: ahimsa and satyagraha; machine critique </tspan></text>
+<text x="1163" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Hind Swaraj, 1909; Source 1); constructive programme; </tspan></text>
+<text x="1163" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Harijan journal; titles Mahatma, Bapu.</tspan></text>
+<text x="1163" y="1354.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Charkha / khadi</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Praja Mandals</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="1163" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mahatma</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Constructive programme</tspan></text>
+<rect x="1708.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1714" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 4</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3. The Salt Satyagraha: A Case Study</tspan></text>
+<text x="1714" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">The Salt Satyagraha: A Case </tspan></text>
+<text x="1714" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Study</tspan></text>
+<text x="1714" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1714" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ After 1922 social reform. 1928: he blessed the Simon </tspan></text>
+<text x="1714" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">boycott and Bardoli satyagraha but did not join. (Swaraj </tspan></text>
+<text x="1714" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Party 1923: Das, Motilal Nehru, enter councils.)</tspan></text>
+<text x="1714" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Lahore Congress, Dec 1929: Nehru President, Purna </tspan></text>
+<text x="1714" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Swaraj. 26 Jan 1930 'Independence Day': flag, drums, </tspan></text>
+<text x="1714" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pledge, constructive work, per Gandhi's instructions.</tspan></text>
+<text x="1714" y="1173.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1188.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Why salt: needed in every home, yet making it was </tspan></text>
+<text x="1714" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">banned and state monopoly forced high prices; Source 3 </tspan></text>
+<text x="1714" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">calls the tax over 1,000 per cent.</tspan></text>
+<text x="1714" y="1230.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1245.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 12 Mar 1930 he left Sabarmati ashram after notice to </tspan></text>
+<text x="1714" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Viceroy Irwin; he reached Dandi 5 Apr, made salt 6 Apr; </tspan></text>
+<text x="1714" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">parallel marches elsewhere; nearly 60,000 arrested.</tspan></text>
+<text x="1714" y="1287.713" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1302.58" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Significance: world attention (Time changed tone); </tspan></text>
+<text x="1714" y="1320.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">first mass women's participation (Kamaladevi </tspan></text>
+<text x="1714" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Chattopadhyay); Raj realised it would not last for ever.</tspan></text>
+<text x="1714" y="1344.752" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1359.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Purna Swaraj</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Salt monopoly</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Dandi</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="1714" y="1377.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Independence Day 1930</tspan></text>
+<rect x="2258.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2264" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 5</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3.2 Dialogues</tspan></text>
+<text x="2264" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Dialogues: Round Tables to the </tspan></text>
+<text x="2264" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">War</tspan></text>
+<text x="2264" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2264" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ First RTC, Nov 1930, lacked the Congress: futile. </tspan></text>
+<text x="2264" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi-Irwin Pact (1931): civil disobedience off, </tspan></text>
+<text x="2264" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">prisoners freed, coastal salt-making allowed; no </tspan></text>
+<text x="2264" y="1126.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">independence promise.</tspan></text>
+<text x="2264" y="1134.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Second RTC, late 1931: Gandhi for Congress, </tspan></text>
+<text x="2264" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">challenged by the League, Princes and Ambedkar; </tspan></text>
+<text x="2264" y="1183.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">inconclusive. He resumed civil disobedience; Willingdon </tspan></text>
+<text x="2264" y="1201.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">unsympathetic.</tspan></text>
+<text x="2264" y="1208.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Separate electorates for Depressed Classes: Gandhi </tspan></text>
+<text x="2264" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">opposed (Source 5), Ambedkar wanted (Source 6). </tspan></text>
+<text x="2264" y="1258.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Poona Pact, 24 Sep 1932 (not in NCERT text): reserved </tspan></text>
+<text x="2264" y="1275.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">seats.</tspan></text>
+<text x="2264" y="1283.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1935 Act promised some representative government; </tspan></text>
+<text x="2264" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1937 restricted-franchise poll: Congress won 8 of 11 </tspan></text>
+<text x="2264" y="1332.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">provinces. WWII: terms refused, ministries resigned Oct </tspan></text>
+<text x="2264" y="1350.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1939.</tspan></text>
+<text x="2264" y="1357.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1940-41 individual satyagrahas; Mar 1940 League </tspan></text>
+<text x="2264" y="1389.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">autonomy resolution made it a three-way struggle; </tspan></text>
+<text x="2264" y="1407.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Cripps (Mar 1942) failed over an Indian Defence </tspan></text>
+<text x="2264" y="1424.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Member.</tspan></text>
+<text x="2264" y="1432.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1446.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Gandhi-Irwin Pact</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Separate </tspan></text>
+<text x="2264" y="1464.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">electorates</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">GoI Act 1935</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Cripps Mission</tspan></text>
+<rect x="2808.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2814" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 6</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 4. Quit India</tspan></text>
+<text x="2814" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Quit India to Independence</tspan></text>
+<text x="2814" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2814" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Quit India, Aug 1942: Gandhi jailed at once; youth </tspan></text>
+<text x="2814" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">struck and sabotaged; socialists like Jayaprakash </tspan></text>
+<text x="2814" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Narayan underground; own governments in Satara, </tspan></text>
+<text x="2814" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Medinipur.</tspan></text>
+<text x="2814" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ A mass movement: hundreds of thousands, students </tspan></text>
+<text x="2814" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">left colleges for jail; suppression took over a year. </tspan></text>
+<text x="2814" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Meanwhile the League grew in Punjab and Sind.</tspan></text>
+<text x="2814" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ June 1944 Gandhi released, talked with Jinnah. 1945 </tspan></text>
+<text x="2814" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Labour government; Wavell's talks. Early 1946: Congress </tspan></text>
+<text x="2814" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">swept General seats, League nearly all Muslim seats.</tspan></text>
+<text x="2814" y="1222.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Cabinet Mission (summer 1946) failed on a federal </tspan></text>
+<text x="2814" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">scheme; Jinnah's Direct Action Day, 16 Aug 1946, </tspan></text>
+<text x="2814" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">caused Calcutta riots that spread to Bengal, Bihar, UP, </tspan></text>
+<text x="2814" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Punjab.</tspan></text>
+<text x="2814" y="1297.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Feb 1947 Mountbatten replaced Wavell, announced </tspan></text>
+<text x="2814" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">freedom with division; transfer 15 Aug. Assembly </tspan></text>
+<text x="2814" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">President invoked the Father of the Nation; crowds </tspan></text>
+<text x="2814" y="1364.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hailed Gandhi.</tspan></text>
+<text x="2814" y="1371.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Quit India</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Prati sarkar</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Direct Action </tspan></text>
+<text x="2814" y="1403.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Day</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Cabinet Mission</tspan></text>
+<rect x="3359.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="3365" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 7</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 5. The Last Heroic Days</tspan></text>
+<text x="3365" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">The Last Heroic Days (1947-48)</tspan></text>
+<text x="3365" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3365" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 15 Aug 1947: in Calcutta, no function, no flag; 24-hour </tspan></text>
+<text x="3365" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">fast. Sept-Oct he visited hospitals and refugee camps </tspan></text>
+<text x="3365" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(D.G. Tendulkar); timeline: Noakhali 1946.</tspan></text>
+<text x="3365" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ At Gandhi's and Nehru's initiative Congress passed a </tspan></text>
+<text x="3365" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">resolution on minority rights: India a 'democratic secular </tspan></text>
+<text x="3365" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">State'; it never accepted the two-nation theory.</tspan></text>
+<text x="3365" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Scholars call these months his 'finest hour': peace in </tspan></text>
+<text x="3365" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Bengal, then Delhi, where refugees disrupted his </tspan></text>
+<text x="3365" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">meetings; he cared for minorities in Pakistan too.</tspan></text>
+<text x="3365" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 20 Jan 1948 attempt on his life; 26 Jan prayer speech </tspan></text>
+<text x="3365" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hoped India and Pakistan would be friends and brothers; </tspan></text>
+<text x="3365" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">30 Jan he was shot by Nathuram Godse, a Pune Brahmin </tspan></text>
+<text x="3365" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">editor.</tspan></text>
+<text x="3365" y="1279.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Tributes from Orwell, Einstein; Time compared him to </tspan></text>
+<text x="3365" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Lincoln: a bigot killed each for believing in equality or </tspan></text>
+<text x="3365" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">friendship across faiths.</tspan></text>
+<text x="3365" y="1336.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1351.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Finest hour</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Nathuram Godse</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3365" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Minority rights</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Tendulkar</tspan></text>
+<rect x="3910.5" y="980.5" width="441" height="501" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="3916" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 8</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 6. Knowing Gandhi</tspan></text>
+<text x="3916" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Knowing Gandhi: Sources</tspan></text>
+<text x="3916" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3916" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Public voice vs private scripts: speeches vs letters, but </tspan></text>
+<text x="3916" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the line blurs; Gandhi published letters in Harijan; Nehru </tspan></text>
+<text x="3916" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">edited A Bunch of Old Letters.</tspan></text>
+<text x="3916" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Autobiographies are retrospective, from memory, a </tspan></text>
+<text x="3916" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">way of 'framing a picture' of oneself: read the silences. </tspan></text>
+<text x="3916" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Police sources: secret Home Department Fortnightly </tspan></text>
+<text x="3916" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Reports.</tspan></text>
+<text x="3916" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Fortnightly Reports voiced what officials wanted to </tspan></text>
+<text x="3916" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">believe: the Salt March a drama; yet they also admit his </tspan></text>
+<text x="3916" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">reverence among Hindus and fear over his arrest.</tspan></text>
+<text x="3916" y="1222.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Newspapers, English and Indian-language, tracked </tspan></text>
+<text x="3916" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi and what Indians thought of him, but have their </tspan></text>
+<text x="3916" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">own politics: a London paper differs from a nationalist </tspan></text>
+<text x="3916" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">one.</tspan></text>
+<text x="3916" y="1297.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Popular prints (Figs 11.15, 11.17) show how people </tspan></text>
+<text x="3916" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">saw him: deified, the central tree of nationalism. Time </tspan></text>
+<text x="3916" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">magazine moved from scorn to calling him 'Saint'.</tspan></text>
+<text x="3916" y="1354.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Fortnightly Reports</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Public vs private</tspan><tspan fill="#0f172a"> </tspan></text>
+<text x="3916" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">· </tspan><tspan fill="#0f172a" font-weight="bold">Newspapers</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Popular prints</tspan></text>
+<rect x="48.5" y="1694.5" width="639" height="198" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 1   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Charkha: Young India, 1924 and 1927</tspan></text>
+<text x="54" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi objects to the craze for labour-saving machinery that leaves thousands </tspan></text>
+<text x="54" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">jobless; he wants wealth in the hands of all. Khaddar regulates machinery; the </tspan></text>
+<text x="54" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">wheel is itself an exquisite machine.</tspan></text>
+<text x="54" y="1801.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1816.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Gandhi was critical of modern machine civilisation, not of all machines; the </tspan></text>
+<text x="54" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">charkha gave the poor income and self-reliance.</tspan></text>
+<text x="54" y="1842" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1857.103" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Why did Gandhi choose the charkha as a symbol? Does he </tspan></text>
+<text x="54" y="1874.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">reject all machinery? Use Young India extracts.</tspan></text>
+<rect x="726.5" y="1694.5" width="639" height="220" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 2   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The miraculous and the unbelievable</tspan></text>
+<text x="732" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">UP newspapers in 1921 report rumours: a boiling karah split in two, wheat turned </tspan></text>
+<text x="732" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">to sesamum when Gandhi's power was doubted. Critics suffered: a house burnt, a </tspan></text>
+<text x="732" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">goat bitten, bricks thrown.</tspan></text>
+<text x="732" y="1801.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1816.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Peasants saw him as a miracle-worker; rumours show the beliefs and </tspan></text>
+<text x="732" y="1833.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">circumstances of those who spread them (Shahid Amin).</tspan></text>
+<text x="732" y="1841.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1855.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What do you think these rumours about Gandhiji reflect?</tspan></text>
+<text x="732" y="1864.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1879.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">What do the rumours about Gandhi reported in UP papers tell </tspan></text>
+<text x="732" y="1896.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">us about how peasants saw him?</tspan></text>
+<rect x="48.5" y="1923.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1942.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 3   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1964.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Why the Salt Satyagraha? (CWMG vol. 49)</tspan></text>
+<text x="54" y="1972.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1987.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi: salt tax is wicked, at times fourteen times its value; the state destroys salt </tspan></text>
+<text x="54" y="2004.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">it cannot sell and posts officers to stop natural salt. A fourfold curse with a tax </tspan></text>
+<text x="54" y="2022.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">above 1,000 per cent.</tspan></text>
+<text x="54" y="2030.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2045.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Salt tax hit the poorest hardest and killed a village industry; salt linked </tspan></text>
+<text x="54" y="2062.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">every Indian to the movement.</tspan></text>
+<text x="54" y="2070.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2084.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Why was salt destroyed by the colonial government? Why was the salt </tspan></text>
+<text x="54" y="2102.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">tax more oppressive than other taxes?</tspan></text>
+<text x="54" y="2110.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2125.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Why did Gandhi call the salt monopoly a 'fourfold curse'? Why </tspan></text>
+<text x="54" y="2143.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">did it unite Indians?</tspan></text>
+<rect x="726.5" y="1945.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1964.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 4   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1986.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">'Tomorrow we shall break the salt tax law'</tspan></text>
+<text x="732" y="1994.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2009.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dandi, 5 Apr 1930: Gandhi doubted he would reach Dandi unarrested; credits </tspan></text>
+<text x="732" y="2026.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">non-violence; says the state felt ashamed to arrest an army of peace; the </tspan></text>
+<text x="732" y="2044.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">movement needs no leader once a nation is roused.</tspan></text>
+<text x="732" y="2052.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2067.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Gandhi saw the state as sensitive to world opinion and moral pressure, and </tspan></text>
+<text x="732" y="2084.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the movement as mass-based, not leader-dependent.</tspan></text>
+<text x="732" y="2092.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2106.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What does the speech tell us about how Gandhiji saw the colonial </tspan></text>
+<text x="732" y="2124.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">state?</tspan></text>
+<text x="732" y="2132.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2147.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">What does Gandhi's Dandi speech reveal about his strategy </tspan></text>
+<text x="732" y="2165.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and view of the British government?</tspan></text>
+<rect x="48.5" y="2191.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2210.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 5   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2232.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The problem with separate electorates</tspan></text>
+<text x="54" y="2240.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2255.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gandhi at the RTC: separate electorates would ensure the 'Untouchables' bondage </tspan></text>
+<text x="54" y="2272.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">in perpetuity and perpetuate the stigma. The need is to destroy untouchability </tspan></text>
+<text x="54" y="2290.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">itself, the bar-sinister.</tspan></text>
+<text x="54" y="2298.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2313.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Gandhi saw untouchability as a social evil for caste Hindus to remove, and </tspan></text>
+<text x="54" y="2330.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">feared a permanent split of the Depressed Classes.</tspan></text>
+<text x="54" y="2338.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2352.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Read Sources 5 and 6. Write an imaginary dialogue between Ambedkar </tspan></text>
+<text x="54" y="2370.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">and Gandhi on separate electorates.</tspan></text>
+<text x="54" y="2378.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2393.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Why did Gandhi oppose separate electorates for the Depressed </tspan></text>
+<text x="54" y="2411.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Classes (Source 5)?</tspan></text>
+<rect x="726.5" y="2213.5" width="639" height="220" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2232.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 6   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2254.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Ambedkar on separate electorates</tspan></text>
+<text x="732" y="2262.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2277.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ambedkar: the Depressed Classes cannot survive alone; religion brands them as </tspan></text>
+<text x="732" y="2294.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">lepers, they depend economically on high-caste Hindus, and society bolts every </tspan></text>
+<text x="732" y="2312.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">door. Political power is a paramount necessity.</tspan></text>
+<text x="732" y="2320.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2335.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">For Ambedkar, social and economic dependence made safeguards </tspan></text>
+<text x="732" y="2352.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">necessary; Gandhi and the Congress could not speak for the lowest castes.</tspan></text>
+<text x="732" y="2360.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2374.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Same Discuss prompt as Source 5 (imaginary dialogue).</tspan></text>
+<text x="732" y="2383.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2398.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">On what grounds did Ambedkar demand separate electorates? </tspan></text>
+<text x="732" y="2415.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Contrast with Gandhi.</tspan></text>
+<rect x="48.5" y="2459.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2478.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 7   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2500.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">One event through letters (1936)</tspan></text>
+<text x="54" y="2508.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2523.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">A Bunch of Old Letters: Rajendra Prasad (1 Jul 1936) says conservatives felt </tspan></text>
+<text x="54" y="2540.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">unprotected; Nehru (5 Jul) feels called a nuisance for socialism; Gandhi (15 Jul, </tspan></text>
+<text x="54" y="2558.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">'Bapu') mediates, calling it a tragi-comedy.</tspan></text>
+<text x="54" y="2566.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2581.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Congress had socialist-conservative divides; Gandhi acted as mediator; </tspan></text>
+<text x="54" y="2598.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">letters reveal private feelings public speeches hide.</tspan></text>
+<text x="54" y="2606.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2620.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">(a) How did Congress ideals develop? (b) Gandhi's role? (c) Special </tspan></text>
+<text x="54" y="2638.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">insight from such letters?</tspan></text>
+<text x="54" y="2646.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2661.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">What do the 1936 letters reveal about Gandhi's role in </tspan></text>
+<text x="54" y="2679.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Congress and about private letters as a source?</tspan></text>
+<rect x="726.5" y="2464.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2483.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 8   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2505.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Fortnightly Reports of the Home Department</tspan></text>
+<text x="732" y="2513.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2528.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">March-April 1930 confidential reports by province: Madras calls the march </tspan></text>
+<text x="732" y="2545.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">theatrical but notes reverence for Gandhi; Bengal sees little interest; UP says the </tspan></text>
+<text x="732" y="2563.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Salt Act was openly defied at Agra, Benaras, Lucknow.</tspan></text>
+<text x="732" y="2571.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2586.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Officials played down popular response yet worried about his arrest; reports </tspan></text>
+<text x="732" y="2603.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mix police data with what the rulers wished to believe.</tspan></text>
+<text x="732" y="2611.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2625.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">How does the nature of the source affect these reports? Why was </tspan></text>
+<text x="732" y="2643.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">Gandhi not arrested? Why say the march evoked no response?</tspan></text>
+<text x="732" y="2651.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2666.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Why did the Home Department keep reporting on Gandhi's </tspan></text>
+<text x="732" y="2684.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">possible arrest? How reliable are these reports?</tspan></text>
+<rect x="1541.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: KHILAFAT   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">What was the Khilafat Movement?</tspan></text>
+<text x="1547" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1919-20 Indian Muslim movement led by Muhammad Ali and Shaukat Ali: Sultan </tspan></text>
+<text x="1547" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Khalifa) to keep Muslim holy places; Arab lands under Muslim sovereignty. </tspan></text>
+<text x="1547" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Congress supported; Gandhi joined it to non-cooperation.</tspan></text>
+<rect x="2219.5" y="1694.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: SATARA 1943   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1735.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Satara parallel government</tspan></text>
+<text x="2225" y="1743.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1758.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Non-Brahman movement links with nationalism. 1943: young Satara leaders set up </tspan></text>
+<text x="2225" y="1775.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">prati sarkar with seba dals and tufan dals, ran people's courts; kunbi peasants led, </tspan></text>
+<text x="2225" y="1793.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dalits supported; lasted till 1946 despite repression.</tspan></text>
+<rect x="1541.5" y="1841.5" width="639" height="99" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">DISCUSS: BHU   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Was Gandhi's BHU remark justified?</tspan></text>
+<text x="1547" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Discuss prompt: find out more about the national movement before 1915 and see </tspan></text>
+<text x="1547" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">whether Gandhi's comments on elite nationalism are justified.</tspan></text>
+<rect x="2219.5" y="1841.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1860.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">DISCUSS: NON-COOP   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1882.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">What was Non-cooperation?</tspan></text>
+<text x="2225" y="1890.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1905.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Discuss prompt: find out about the variety of ways in which different social groups </tspan></text>
+<text x="2225" y="1922.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">participated in the movement (students, lawyers, workers, hill tribes, Awadh </tspan></text>
+<text x="2225" y="1940.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">farmers, Kumaun peasants).</tspan></text>
+<rect x="1541.5" y="1971.5" width="639" height="99" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1990.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">FIG 11.16 PROMPT   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="1547" y="2012.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Image versus Fortnightly Reports</tspan></text>
+<text x="1547" y="2020.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="2035.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Under the picture of police clashing with Congress volunteers in Bombay: can you </tspan></text>
+<text x="1547" y="2052.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">see any conflict between this image and what the police Fortnightly Reports said?</tspan></text>
+<rect x="2219.5" y="1988.5" width="639" height="99" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="2007.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">MAP WORK (Q10)   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="2029.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Route of the Dandi March</tspan></text>
+<text x="2225" y="2037.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="2052.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">End-of-chapter question 10: find out the route and plot it on a map of Gujarat, </tspan></text>
+<text x="2225" y="2069.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">marking the major towns and villages passed along the way.</tspan></text>
+<rect x="3035.5" y="1694.5" width="639" height="199" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.4   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Non-cooperation, July 1922: foreign cloth collected for </tspan></text>
+<text x="3041" y="1755.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">burning in bonfires</tspan></text>
+<text x="3041" y="1763.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1777.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Caption dated July 1922; heaps of foreign cloth and a crowd; boycott in </tspan></text>
+<text x="3041" y="1795.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">action.</tspan></text>
+<text x="3041" y="1802.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1817.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Boycott of foreign cloth was part of non-cooperation and swadeshi</tspan></text>
+<text x="3041" y="1834.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Gandhi stressed khadi over mill cloth, esp. after release in Feb 1924</tspan></text>
+<text x="3041" y="1852.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ NCM itself was called off after Chauri Chaura, Feb 1922</tspan></text>
+<text x="3041" y="1860.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="1875.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What does this picture show about Gandhi's methods of protest?</tspan></text>
+<rect x="3712.5" y="1694.5" width="639" height="199" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1713.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.5   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1734.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Gandhi with the charkha, the most abiding image of Indian </tspan></text>
+<text x="3718" y="1755.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">nationalism</tspan></text>
+<text x="3718" y="1763.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1777.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Gandhi in loincloth at the spinning wheel; caption says 'most abiding </tspan></text>
+<text x="3718" y="1795.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">image'.</tspan></text>
+<text x="3718" y="1802.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1817.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1921, South India tour: shaved head, took to loincloth to identify with the poor</tspan></text>
+<text x="3718" y="1834.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Asceticism opposed consumerist modern culture</tspan></text>
+<text x="3718" y="1852.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Spinning broke the divide between mental and manual labour; see Source 1</tspan></text>
+<text x="3718" y="1860.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="1875.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Why did the charkha become the symbol of nationalism? (Fig. 11.5)</tspan></text>
+<rect x="3035.5" y="1924.5" width="639" height="160" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1943.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.6   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1964.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">On the Dandi March, March 1930</tspan></text>
+<text x="3041" y="1972.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1986.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Gandhi leading marchers on the road; caption 'March 1930'.</tspan></text>
+<text x="3041" y="1994.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2009.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Left Sabarmati ashram 12 March 1930 after notice to Viceroy Irwin</tspan></text>
+<text x="3041" y="2026.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Salt monopoly: salt indispensable yet could not be made at home</tspan></text>
+<text x="3041" y="2044.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Police spies noted large attendance of all castes and women</tspan></text>
+<text x="3041" y="2052.211" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2067.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Describe the Dandi March (Fig. 11.6) and why salt was chosen.</tspan></text>
+<rect x="3712.5" y="1924.5" width="639" height="181" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1943.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.7   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1964.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Satyagrahis picking up natural salt at the end of the Dandi </tspan></text>
+<text x="3718" y="1985.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">March, 6 April 1930</tspan></text>
+<text x="3718" y="1993.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2007.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Group on the shore lifting natural salt; caption gives 6 April 1930.</tspan></text>
+<text x="3718" y="2015.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2030.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Gandhi's fistful of salt made him a criminal in the eyes of the law</tspan></text>
+<text x="3718" y="2047.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Parallel salt marches ran in other parts of India</tspan></text>
+<text x="3718" y="2064.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ About 60,000 Indians arrested, Gandhi included</tspan></text>
+<text x="3718" y="2073.165" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2088.267" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What was the significance of the event in Fig. 11.7?</tspan></text>
+<rect x="3035.5" y="2115.5" width="639" height="216" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2134.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.9   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2155.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Gandhi at the Second Round Table Conference, London, </tspan></text>
+<text x="3041" y="2176.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">November 1931</tspan></text>
+<text x="3041" y="2184.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2198.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Gandhi among delegates in London; caption stresses his opposition to </tspan></text>
+<text x="3041" y="2216.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">separate electorates.</tspan></text>
+<text x="3041" y="2223.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2238.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ He claimed Congress spoke for all India; League, Princes and Ambedkar </tspan></text>
+<text x="3041" y="2255.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">challenged him</tspan></text>
+<text x="3041" y="2273.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Opposed separate electorates for lower castes: feared segregation</tspan></text>
+<text x="3041" y="2290.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Conference inconclusive; he returned and resumed civil disobedience</tspan></text>
+<text x="3041" y="2299.086" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2314.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Why was the Second RTC inconclusive? Refer to Fig. 11.9.</tspan></text>
+<rect x="3712.5" y="2136.5" width="639" height="199" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2155.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.12   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2176.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Women's procession in Bombay during the Quit India </tspan></text>
+<text x="3718" y="2197.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Movement</tspan></text>
+<text x="3718" y="2205.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2219.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Large procession of women, Bombay; Quit India caption.</tspan></text>
+<text x="3718" y="2227.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2242.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Quit India began Aug 1942; Gandhi jailed at once, youth carried it on</tspan></text>
+<text x="3718" y="2259.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Mass movement; students left colleges for jail</tspan></text>
+<text x="3718" y="2276.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Suppression took more than a year; Satara and Medinipur set up own </tspan></text>
+<text x="3718" y="2294.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">governments</tspan></text>
+<text x="3718" y="2302.625" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2317.728" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What does Fig. 11.12 show about participation in Quit India?</tspan></text>
+<rect x="3035.5" y="2362.5" width="639" height="195" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2381.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.15   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="3041" y="2402.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">The death of the Mahatma, a popular print</tspan></text>
+<text x="3041" y="2410.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2424.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Gandhi's pyre with Nehru and Patel on both sides; Gandhi blessing from </tspan></text>
+<text x="3041" y="2442.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">heaven.</tspan></text>
+<text x="3041" y="2449.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2464.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Gandhi deified as the unifying force of the national movement</tspan></text>
+<text x="3041" y="2482.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nehru and Patel stand for the two strands in Congress</tspan></text>
+<text x="3041" y="2499.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Killed 30 Jan 1948 by Nathuram Godse; grief across the world</tspan></text>
+<text x="3041" y="2507.672" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2522.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How does this print portray Gandhi's role in the nationalist movement?</tspan></text>
+<rect x="3712.5" y="2366.5" width="639" height="178" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2385.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 11.17   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="3718" y="2406.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Popular print: Gandhi central in the tree of nationalism</tspan></text>
+<text x="3718" y="2414.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2428.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Gandhi a looming figure in the tree, small leaders and sages around him.</tspan></text>
+<text x="3718" y="2436.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2451.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shows how people perceived Gandhi in popular prints</tspan></text>
+<text x="3718" y="2468.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Other leaders and sages shown small beside him</tspan></text>
+<text x="3718" y="2486.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Contrast with Fortnightly Reports' official view</tspan></text>
+<text x="3718" y="2494.211" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2509.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What can we learn about Gandhi's image from popular prints?</tspan></text>
+<rect x="48.5" y="2914.5" width="873" height="113" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="2932.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="2952.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">How did Mahatma Gandhi seek to identify with the common people?</tspan></text>
+<text x="54" y="2959.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2974.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Dress: a simple dhoti or loincloth, not suit or bandgala; in 1921 he shaved his head</tspan></text>
+<text x="54" y="2992.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">He spun daily on the charkha, treating manual labour as dignified and breaking caste lines</tspan></text>
+<text x="54" y="3009.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">He spoke the people's language and set up Congress committees on linguistic regions</tspan></text>
+<rect x="48.5" y="3050.5" width="873" height="113" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3068.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3088.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">How was Mahatma Gandhi perceived by the peasants?</tspan></text>
+<text x="54" y="3095.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3110.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">As a saviour from high taxes and oppressive officials: 'Gandhi baba', 'Gandhi Maharaj'</tspan></text>
+<text x="54" y="3128.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Rumours: sent by the King, above local officials, power greater than the English monarch</tspan></text>
+<text x="54" y="3145.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Rumours of calamity for his critics; ascetic life, dhoti and charkha deepened his appeal</tspan></text>
+<rect x="48.5" y="3186.5" width="873" height="113" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3204.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3224.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why did the salt laws become an important issue of struggle?</tspan></text>
+<text x="54" y="3231.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3246.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Salt was indispensable in every household, yet state monopoly banned making it</tspan></text>
+<text x="54" y="3264.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">People had to buy it dear; tax at times 14 times its value; natural salt destroyed</tspan></text>
+<text x="54" y="3281.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">It killed a village industry and let Gandhi mobilise wide discontent against British rule</tspan></text>
+<rect x="48.5" y="3322.5" width="873" height="113" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3340.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3360.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why are newspapers an important source for the study of the national movement?</tspan></text>
+<text x="54" y="3367.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3382.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">They tracked Gandhi's movements and reported his speeches and activities</tspan></text>
+<text x="54" y="3400.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">They show what ordinary Indians thought of him, in English and in Indian languages</tspan></text>
+<text x="54" y="3417.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">But they are not unprejudiced: they reflect owners' politics and officials' fears, so read with care</tspan></text>
+<rect x="48.5" y="3458.5" width="873" height="130" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3476.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3496.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Describe the Quit India Movement of 1942.</tspan></text>
+<text x="54" y="3503.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3518.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Launched Aug 1942 after Cripps Mission failed; Gandhi jailed at once</tspan></text>
+<text x="54" y="3536.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Youth, socialists like Jayaprakash Narayan: strikes, sabotage, underground work; parallel governments in </tspan></text>
+<text x="54" y="3553.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Satara and Medinipur</tspan></text>
+<text x="54" y="3571.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">A mass movement put down only after more than a year; the League grew meanwhile</tspan></text>
+<rect x="48.5" y="3611.5" width="873" height="113" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3629.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3649.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why are the months after Independence called Gandhi's 'finest hour'?</tspan></text>
+<text x="54" y="3656.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3671.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">On 15 Aug 1947 he fasted in Calcutta, and worked for peace in Bengal and Delhi among refugees</tspan></text>
+<text x="54" y="3689.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">He urged Hindus, Sikhs, Muslims to forget the past; Congress backed rights of minorities</tspan></text>
+<text x="54" y="3706.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">He risked his life for friendship between faiths and was shot on 30 Jan 1948</tspan></text>
+<rect x="1078.5" y="2914.5" width="1164" height="226" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="2932.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="2953.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">How was non-cooperation a form of protest?</tspan></text>
+<text x="1084" y="2960.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="2975.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Withdrew cooperation: boycott of schools, colleges, law courts, taxes: 'renunciation of voluntary association'</tspan></text>
+<text x="1084" y="2982.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="2996.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Backed by Khilafat: Hindus and Muslims together; swaraj promised within a year</tspan></text>
+<text x="1084" y="3003.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3017.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Mass participation: students, lawyers, 396 strikes in 1921 with 600,000 workers</tspan></text>
+<text x="1084" y="3024.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3038.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Rural defiance: hill tribes broke forest laws, Awadh farmers withheld tax, Kumaun peasants refused porterage</tspan></text>
+<text x="1084" y="3045.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3059.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Groups acted on their own interests, sometimes against local leaders' orders</tspan></text>
+<text x="1084" y="3065.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3080.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Raj shaken for first time since 1857; thousands jailed; Gandhi tried for sedition (1922)</tspan></text>
+<text x="1084" y="3086.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3101.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Louis Fischer: negative enough to be peaceful, positive enough to be effective, training for self-rule</tspan></text>
+<text x="1084" y="3107.871" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3122.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Non-cooperation was peaceful refusal that made rule impossible without violence, but Chauri Chaura showed its limits.</tspan></text>
+<rect x="1078.5" y="3163.5" width="1164" height="226" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3181.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3202.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Examine the Salt Satyagraha as a case study of Gandhi's mass politics.</tspan></text>
+<text x="1084" y="3209.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3224.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Context: Simon boycott, Lahore Purna Swaraj, 26 Jan 1930 Independence Day pledge</tspan></text>
+<text x="1084" y="3231.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3245.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Salt: a daily necessity, taxed over 1,000 per cent, home manufacture banned (Source 3)</tspan></text>
+<text x="1084" y="3252.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3266.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Dandi march 12 Mar to 6 Apr 1930; parallel marches; Source 4: no leader is needed once the nation is roused</tspan></text>
+<text x="1084" y="3273.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3287.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Participation: all castes, women (Kamaladevi), officials resigned; about 60,000 arrested</tspan></text>
+<text x="1084" y="3294.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3308.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Police reports (Source 8) saw a drama, yet feared his arrest; Time moved from scorn to praise</tspan></text>
+<text x="1084" y="3314.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3329.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Three gains: world attention, women's mass entry, Raj accepts need to devolve power</tspan></text>
+<text x="1084" y="3335.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3350.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Followed by Gandhi-Irwin Pact and RTCs, which did not give independence</tspan></text>
+<text x="1084" y="3356.871" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3371.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Salt was a tactical masterstroke that turned a local grievance into an all-India challenge to the Raj.</tspan></text>
+<rect x="1078.5" y="3412.5" width="1164" height="226" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3430.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3451.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Why were the dialogues at the Round Table Conferences inconclusive?</tspan></text>
+<text x="1084" y="3458.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3473.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">First RTC (Nov 1930) held without the Congress, the pre-eminent party: futile</tspan></text>
+<text x="1084" y="3480.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3494.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Gandhi-Irwin Pact gave only an assurance of talks, no commitment to independence; radicals criticised it</tspan></text>
+<text x="1084" y="3501.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3515.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">At the second RTC Gandhi claimed Congress spoke for all India</tspan></text>
+<text x="1084" y="3522.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3536.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Muslim League claimed to represent Muslims; Princes said Congress had no stake in their states</tspan></text>
+<text x="1084" y="3543.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3557.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Ambedkar argued Congress did not represent the lowest castes; Gandhi rejected separate electorates (Sources 5, 6)</tspan></text>
+<text x="1084" y="3563.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3578.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Viceroy Willingdon was unsympathetic; Gandhi returned and resumed civil disobedience</tspan></text>
+<text x="1084" y="3584.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3599.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Britain's aim was to devolve little power; each party feared losing out</tspan></text>
+<text x="1084" y="3605.871" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3620.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">The conferences failed because no group accepted Congress as sole voice and Britain would not concede independence.</tspan></text>
+<rect x="1078.5" y="3661.5" width="1164" height="226" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3679.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3700.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">In what way did Mahatma Gandhi transform the nature of the national movement?</tspan></text>
+<text x="1084" y="3707.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3722.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">BHU speech 1916: nationalism was elite; he vowed to make it representative</tspan></text>
+<text x="1084" y="3729.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3743.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Brought in peasants, workers, artisans: Champaran, Kheda, Ahmedabad, then non-cooperation</tspan></text>
+<text x="1084" y="3750.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3764.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Identification: dress, charkha, vernacular; seen as Mahatma and saviour</tspan></text>
+<text x="1084" y="3771.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3785.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Organisation: Congress branches, Praja Mandals, linguistic provincial committees; talented followers and business support</tspan></text>
+<text x="1084" y="3792.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3806.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Methods: satyagraha, non-cooperation, salt march, Quit India; women in large numbers</tspan></text>
+<text x="1084" y="3812.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3827.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Social agenda: khadi, ending untouchability, Hindu-Muslim unity</tspan></text>
+<text x="1084" y="3833.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3848.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Limits: movements outran his control; Partition and caste divides remained</tspan></text>
+<text x="1084" y="3854.871" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3869.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">He made nationalism a mass movement, though its mass character also exposed limits he could not remove.</tspan></text>
+<rect x="2399.5" y="2914.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="2933.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which committee, chaired by whom, led to the Rowlatt Act?</tspan></text>
+<text x="2405" y="2951.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Sir Sidney Rowlatt's committee</tspan></text>
+<rect x="2399.5" y="2991.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3010.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who was the judge at Gandhi's 1922 sedition trial?</tspan></text>
+<text x="2405" y="3028.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Justice C.N. Broomfield; six years</tspan></text>
+<rect x="2399.5" y="3068.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3087.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who presided over the Lahore Congress of December 1929?</tspan></text>
+<text x="2405" y="3105.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Jawaharlal Nehru (Purna Swaraj)</tspan></text>
+<rect x="2399.5" y="3145.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3164.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which socialist persuaded Gandhi to include women in the Salt March?</tspan></text>
+<text x="2405" y="3182.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Kamaladevi Chattopadhyay</tspan></text>
+<rect x="2399.5" y="3222.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3241.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">At the Second RTC, who challenged Gandhi's claim to speak for all India?</tspan></text>
+<text x="2405" y="3259.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Muslim League, Princes, Ambedkar</tspan></text>
+<rect x="2399.5" y="3299.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3318.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">In 1937 elections, how many provinces had a Congress ministry?</tspan></text>
+<text x="2405" y="3336.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Eight out of eleven</tspan></text>
+<rect x="2399.5" y="3376.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3395.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">On which day did the League's Direct Action Day take place?</tspan></text>
+<text x="2405" y="3413.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">16 August 1946 (Calcutta riots)</tspan></text>
+<rect x="2399.5" y="3453.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3472.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Where was Gandhi on 15 August 1947?</tspan></text>
+<text x="2405" y="3490.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Calcutta, on a 24-hour fast</tspan></text>
+<rect x="3429.5" y="2914.5" width="922" height="382" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3435" y="2933.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Satyagraha</tspan><tspan fill="#0f172a">  —  Gandhi's non-violent resistance to injustice, first forged in South Africa</tspan></text>
+<text x="3435" y="2941.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="2956.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Swaraj / Purna Swaraj</tspan><tspan fill="#0f172a">  —  Self-rule; 'complete independence' adopted at Lahore, Dec 1929</tspan></text>
+<text x="3435" y="2963.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="2978.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Rowlatt Act (1919)</tspan><tspan fill="#0f172a">  —  Continued wartime press censorship and detention without trial</tspan></text>
+<text x="3435" y="2985.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3000.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Khilafat Movement</tspan><tspan fill="#0f172a">  —  Muslims led by Muhammad Ali, Shaukat Ali to save the Caliph's position; joined </tspan></text>
+<text x="3435" y="3017.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">non-cooperation</tspan></text>
+<text x="3435" y="3024.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3039.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Non-cooperation</tspan><tspan fill="#0f172a">  —  Boycott of schools, courts, taxes and cloth; renunciation of voluntary association with </tspan></text>
+<text x="3435" y="3057.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Government</tspan></text>
+<text x="3435" y="3064.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3079.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Charkha / khadi</tspan><tspan fill="#0f172a">  —  Spinning wheel and homespun cloth: self-reliance and critique of machines</tspan></text>
+<text x="3435" y="3086.682" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3101.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Harijan</tspan><tspan fill="#0f172a">  —  Gandhi's name for Untouchables, also his journal where he printed readers' letters</tspan></text>
+<text x="3435" y="3108.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3123.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Praja Mandals</tspan><tspan fill="#0f172a">  —  Bodies set up to spread the nationalist creed in princely states</tspan></text>
+<text x="3435" y="3130.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3145.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Fortnightly Reports</tspan><tspan fill="#0f172a">  —  Confidential Home Department reports from police data, showing the rulers' view</tspan></text>
+<text x="3435" y="3153.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3167.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Separate electorates</tspan><tspan fill="#0f172a">  —  Seats voted by one community only; Ambedkar wanted them for Depressed Classes, Gandhi </tspan></text>
+<text x="3435" y="3185.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">opposed</tspan></text>
+<text x="3435" y="3192.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3207.478" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Prati sarkar</tspan><tspan fill="#0f172a">  —  Parallel government of Satara, 1943, with seba dals and tufan dals</tspan></text>
+<text x="3435" y="3214.729" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3229.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Kamaladevi Chattopadhyay</tspan><tspan fill="#0f172a">  —  Socialist who persuaded Gandhi to let women join the Salt March</tspan></text>
+<text x="3435" y="3236.846" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3251.712" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Hind Swaraj</tspan><tspan fill="#0f172a">  —  Gandhi's 1909 book on modern civilisation and swaraj (recalled; not in chapter text)</tspan></text>
+<text x="3435" y="3258.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3273.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mahatma / Bapu</tspan><tspan fill="#0f172a">  —  Titles: peasants said Gandhi baba, Maharaj, Mahatma; Bapu is the affectionate 'father'</tspan></text>
+<text x="3435" y="3281.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<rect x="3429.5" y="3453.5" width="922" height="37" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3472.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Dandi March is 1930 (12 Mar-6 Apr), the Gandhi-Irwin Pact is Mar 1931: not 1919 or 1931 for Dandi.</tspan></text>
+<rect x="3429.5" y="3513.5" width="922" height="37" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3532.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Chauri Chaura is in Gorakhpur (UP), Feb 1922; Gandhi called the movement off, and was arrested only in Mar 1922.</tspan></text>
+<rect x="3429.5" y="3573.5" width="922" height="37" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3592.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Gandhi attended only the Second RTC (1931); the First (Nov 1930) had no Congress.</tspan></text>
+<rect x="3429.5" y="3633.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3652.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Direct Action Day (16 Aug 1946) was the Muslim League's call, not Congress's; Gandhi was in Calcutta on 15 Aug </tspan></text>
+<text x="3435" y="3670.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1947, not Delhi.</tspan></text>
+<rect x="3429.5" y="3710.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3729.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">BHU speech (Feb 1916) came before Champaran (1917); Rowlatt, not Jallianwala, satyagraha made him a national </tspan></text>
+<text x="3435" y="3747.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">leader.</tspan></text>
+<rect x="3429.5" y="3787.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3806.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Poona Pact (1932) is not in NCERT's chapter text; Sources 5 and 6 are Gandhi vs Ambedkar on separate electorates.</tspan></text>
+<rect x="0.5" y="3962.5" width="4399" height="43" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="3989.193" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="15">Study aid built from the NCERT chapter structure. ? items were recalled, not matched with the book: confirm them in your NCERT. Sources/figures: NCERT Themes in Indian History.</tspan></text>
+<rect x="48.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="248.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="516.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="786.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1054.5" y="467.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1324.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1592.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1862.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2130.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2400.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2668.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2938.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3206.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3476.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3744.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3948.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="48.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="598.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1149.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1700.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2250.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2800.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3351.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3902.5" y="980.5" width="7" height="501" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="40.5" y="1694.5" width="7" height="198" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1694.5" width="7" height="220" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="1923.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1945.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2191.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2213.5" width="7" height="220" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2459.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2464.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="1533.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1694.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1841.5" width="7" height="99" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1841.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1971.5" width="7" height="99" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1988.5" width="7" height="99" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="3027.5" y="1694.5" width="7" height="199" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1694.5" width="7" height="199" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="1924.5" width="7" height="160" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1924.5" width="7" height="181" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2115.5" width="7" height="216" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2136.5" width="7" height="199" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2362.5" width="7" height="195" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2366.5" width="7" height="178" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="40.5" y="2914.5" width="7" height="113" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3050.5" width="7" height="113" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3186.5" width="7" height="113" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3322.5" width="7" height="113" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3458.5" width="7" height="130" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3611.5" width="7" height="113" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="1070.5" y="2914.5" width="7" height="226" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3163.5" width="7" height="226" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3412.5" width="7" height="226" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3661.5" width="7" height="226" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="2391.5" y="2914.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="2991.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3068.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3145.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3222.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3299.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3376.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3453.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="3421.5" y="2914.5" width="7" height="382" fill="#475569" stroke="#272f3a" stroke-width="1"/>
+<rect x="3421.5" y="3453.5" width="7" height="37" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3513.5" width="7" height="37" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3573.5" width="7" height="37" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3633.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3710.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3787.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="172.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="442.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="710.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="980.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1248.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1518.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1786.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2056.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2324.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2594.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2862.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3132.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3400.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3670.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3938.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="4208.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<path d="M48 611 C2193.695 611 2199.982 611 4333.141 611" fill="none" stroke="#9f1239" stroke-width="7"/>
+<polygon points="4352,611 4325,623.15 4325,598.85" fill="#9f1239"/>
+<path d="M182 611 C182 586 182 586 182 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M452 611 C452 636 452 636 452 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M720 611 C720 586 720 586 720 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M990 611 C990 636 990 636 990 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1258 611 C1258 586 1258 586 1258 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1528 611 C1528 636 1528 636 1528 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1796 611 C1796 586 1796 586 1796 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2066 611 C2066 636 2066 636 2066 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2334 611 C2334 586 2334 586 2334 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2604 611 C2604 636 2604 636 2604 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2872 611 C2872 586 2872 586 2872 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3142 611 C3142 636 3142 636 3142 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3410 611 C3410 586 3410 586 3410 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3680 611 C3680 636 3680 636 3680 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3948 611 C3948 586 3948 586 3948 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M4218 611 C4218 636 4218 636 4218 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M498 1020.163 C547.436 1020.163 551.614 1020.163 593.4 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="606,1020.163 588,1028.263 588,1012.063" fill="#9f1239"/>
+<path d="M1048 1020.163 C1097.939 1020.163 1102.118 1020.163 1144.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="1157,1020.163 1139,1028.263 1139,1012.063" fill="#9f1239"/>
+<path d="M1599 1020.163 C1648.939 1020.163 1653.118 1020.163 1695.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="1708,1020.163 1690,1028.263 1690,1012.063" fill="#9f1239"/>
+<path d="M2150 1020.163 C2199.436 1020.163 2203.614 1020.163 2245.4 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="2258,1020.163 2240,1028.263 2240,1012.063" fill="#9f1239"/>
+<path d="M2700 1020.163 C2749.436 1020.163 2753.614 1020.163 2795.4 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="2808,1020.163 2790,1028.263 2790,1012.063" fill="#9f1239"/>
+<path d="M3250 1020.163 C3299.939 1020.163 3304.118 1020.163 3346.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="3359,1020.163 3341,1028.263 3341,1012.063" fill="#9f1239"/>
+<path d="M3801 1020.163 C3850.939 1020.163 3855.118 1020.163 3897.399 1020.163" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="3910,1020.163 3892,1028.263 3892,1012.063" fill="#9f1239"/>
+</svg>

@@ -1,0 +1,971 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4840" height="4612" viewBox="-220 -209.65 4840 4612">
+<rect x="-220" y="-209.65" width="4840" height="4612" fill="#ffffff"/>
+<rect x="0.5" y="354.5" width="4399" height="457" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="391.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9f1239" font-size="34" font-weight="bold">KEY DATES</tspan></text>
+<text x="6" y="414.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">in time order, not to scale · bold = year · grey = why it matters</tspan></text>
+<rect x="0.5" y="884.5" width="4399" height="624" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="921.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9f1239" font-size="34" font-weight="bold">THE STORY IN 8 BLOCKS</tspan></text>
+<text x="6" y="944.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">NCERT section order · bold = keywords · arrow = what leads to what</tspan></text>
+<rect x="0.5" y="1581.5" width="1412" height="1214" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="1618.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#1d4ed8" font-size="34" font-weight="bold">SOURCE BOXES</tspan></text>
+<text x="6" y="1641.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">BLUE · primary-source extracts: 4-mark question material</tspan></text>
+<rect x="1493.5" y="1581.5" width="1412" height="1214" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1499" y="1618.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#6d28d9" font-size="34" font-weight="bold">OTHER NCERT BOXES</tspan></text>
+<text x="1499" y="1641.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">PURPLE · Box items and Discuss... prompts</tspan></text>
+<rect x="2987.5" y="1581.5" width="1412" height="1214" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2993" y="1618.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#0f766e" font-size="34" font-weight="bold">PICTURE QUESTIONS</tspan></text>
+<text x="2993" y="1641.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">TEAL · NCERT figures: identify it, give 3 facts</tspan></text>
+<rect x="0.5" y="2868.5" width="969" height="1250" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="2905.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#334155" font-size="34" font-weight="bold">3-MARK ANSWERS</tspan></text>
+<text x="6" y="2928.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">three points, one line each: about 60-80 words</tspan></text>
+<rect x="1030.5" y="2868.5" width="1260" height="1250" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1036" y="2905.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9d174d" font-size="34" font-weight="bold">8-MARK ANSWERS</tspan></text>
+<text x="1036" y="2928.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">intro line, 5-6 evidence points, conclusion: about 250 words</tspan></text>
+<rect x="2351.5" y="2868.5" width="969" height="1250" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2357" y="2905.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#a16207" font-size="34" font-weight="bold">RAPID-FIRE MCQ</tspan></text>
+<text x="2357" y="2928.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">one-mark facts: read these last</tspan></text>
+<rect x="3381.5" y="2868.5" width="1018" height="548" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3387" y="2905.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="34" font-weight="bold">TERMS AND PEOPLE</tspan></text>
+<text x="3387" y="2928.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">use these words in answers: examiners look for them</tspan></text>
+<rect x="3381.5" y="3441.5" width="1018" height="677" fill="#fff1f2" stroke="#8c8585" stroke-width="1"/>
+<text x="3387" y="3478.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#b91c1c" font-size="34" font-weight="bold">TRAPS</tspan></text>
+<text x="3387" y="3501.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">where marks are lost</tspan></text>
+<rect x="0.5" y="0.5" width="1759" height="201" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<text x="6" y="32.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">CHAPTER 10   ·   PART III   ·   MODERN</tspan></text>
+<text x="6" y="43.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="6"> </tspan></text>
+<text x="6" y="102.675" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="62" font-weight="bold">Rebels and the Raj</tspan></text>
+<text x="6" y="145.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="30">The Revolt of 1857 and Its Representations</tspan></text>
+<text x="6" y="161.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="10"> </tspan></text>
+<text x="6" y="186.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">1856-1859 (revolt: May 1857 to 1858)</tspan></text>
+<rect x="1840.5" y="0.5" width="1479" height="201" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="1846" y="73.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#a16207" font-size="18" font-weight="bold">THE BIG IDEA</tspan></text>
+<text x="1846" y="81.432" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1846" y="107.437" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">A sepoy mutiny became a mass revolt against firangi raj, strongest in Awadh. Rebels left few records, so we </tspan></text>
+<text x="1846" y="138.867" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">read it through British papers and pictures, which shaped British opinion and later nationalist memory.</tspan></text>
+<rect x="3400.5" y="0.5" width="999" height="201" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3406" y="22.708" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">HOW IT IS ASKED</tspan></text>
+<text x="3406" y="30.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3406" y="47.389" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">8-mark: why Awadh revolted; what the rebels wanted; pictures and opinion. Source box: Azamgarh Proclamation </tspan></text>
+<text x="3406" y="67.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">(5), taluqdar (4), sepoys' arzi (6). Picture favourites: Relief of Lucknow, In Memoriam, Justice. Map: yes.</tspan></text>
+<text x="3406" y="78.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="8"> </tspan></text>
+<text x="3406" y="97.208" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">LINKS TO OTHER CHAPTERS</tspan></text>
+<text x="3406" y="116.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 9  </tspan><tspan fill="#0f172a" font-size="16">Summary Settlement, taluqdars and revenue burden: colonial land policy fed the revolt</tspan></text>
+<text x="3406" y="134.93" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 11  </tspan><tspan fill="#0f172a" font-size="16">1857 remembered as the First War of Independence feeds the nationalist movement</tspan></text>
+<text x="3406" y="153.555" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#9f1239" font-size="16" font-weight="bold">→ Ch 8  </tspan><tspan fill="#0f172a" font-size="16">Rebels looked back to the Mughal world and court culture; compare Mughal agrarian order</tspan></text>
+<rect x="0.5" y="226.5" width="4399" height="55" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="260.578" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#1d4ed8" font-size="19" font-weight="bold">■ BLUE</tspan><tspan fill="#0f172a" font-size="19"> = NCERT Source box        </tspan><tspan fill="#6d28d9" font-size="19" font-weight="bold">■ PURPLE</tspan><tspan fill="#0f172a" font-size="19"> = other NCERT box / Discuss...        </tspan><tspan fill="#0f766e" font-size="19" font-weight="bold">■ TEAL</tspan><tspan fill="#0f172a" font-size="19"> = picture        </tspan><tspan fill="#15803d" font-size="19" font-weight="bold">✓</tspan><tspan fill="#0f172a" font-size="19"> = matched with NCERT-derived text        </tspan><tspan fill="#b45309" font-size="19" font-weight="bold">?</tspan><tspan fill="#0f172a" font-size="19"> = recalled: confirm in your book        </tspan><tspan fill="#0f172a" font-size="19" font-weight="bold">→ BLOCK n</tspan><tspan fill="#0f172a" font-size="19"> = which story card it belongs to</tspan></text>
+<rect x="56.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="62" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1798 / 1801</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="62" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Wellesley devises Subsidiary Alliance; imposed on </tspan></text>
+<text x="62" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Awadh in 1801</tspan></text>
+<text x="62" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Nawab loses his army, depends on the British Resident</tspan></text>
+<rect x="256.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="262" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1848-1853</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="262" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Doctrine of lapse: Satara (1848), Jhansi (1853) </tspan></text>
+<text x="262" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">annexed, adoption not recognised</tspan></text>
+<text x="262" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Annexations bred disaffection; Rani of Jhansi's </tspan></text>
+<text x="262" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">grievance</tspan></text>
+<rect x="524.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="530" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">1856</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="530" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Awadh annexed; Wajid Ali Shah exiled to Calcutta; </tspan></text>
+<text x="530" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Summary Settlement</tspan></text>
+<text x="530" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Plea of misgovernment; Dalhousie had called Awadh a </tspan></text>
+<text x="530" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">ripe cherry (1851)</tspan></text>
+<rect x="794.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="800" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Jan 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="800" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dum Dum khalasi tells a Brahmin sepoy he must </tspan></text>
+<text x="800" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bite cartridges greased with cow and pig fat</tspan></text>
+<text x="800" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Traceable origin of the cartridge rumour (Capt. Wright)</tspan></text>
+<rect x="1062.5" y="450.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1068" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">29 Mar 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="1068" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mangal Pandey, 34th Native Infantry, attacks </tspan></text>
+<text x="1068" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">officers at Barrackpore; hanged in April</tspan></text>
+<text x="1068" y="528.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ First open defiance over the cartridges; not in NCERT </tspan></text>
+<text x="1068" y="543.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">text</tspan></text>
+<rect x="1332.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1338" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">10 May 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1338" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sepoys mutiny at Meerut; cut telegraph to Delhi; </tspan></text>
+<text x="1338" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ride to Delhi at night</tspan></text>
+<text x="1338" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Start of the revolt</tspan></text>
+<rect x="1600.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1606" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">11-12 May 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1606" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sepoys reach Red Fort; Delhi falls; Bahadur Shah </tspan></text>
+<text x="1606" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">accepts nominal leadership</tspan></text>
+<text x="1606" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Revolt gains legitimacy in the Mughal emperor's name</tspan></text>
+<rect x="1870.5" y="661.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1876" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">30 May 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1876" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rising in Lucknow</tspan></text>
+<text x="1876" y="722.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Awadh capital goes out of British hands; Birjis Qadr </tspan></text>
+<text x="1876" y="737.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">hailed leader</tspan></text>
+<rect x="2138.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2144" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">23 June 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2144" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Centenary of Plassey: prophecy that British rule </tspan></text>
+<text x="2144" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">would end</tspan></text>
+<text x="2144" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Prophecy reinforced the call to rise</tspan></text>
+<rect x="2408.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2414" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">30 June 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2414" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Battle of Chinhat: British under Henry Lawrence </tspan></text>
+<text x="2414" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">defeated near Lucknow</tspan></text>
+<text x="2414" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Maulvi Ahmadullah Shah fought; Lawrence then held </tspan></text>
+<text x="2414" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">the Residency</tspan></text>
+<rect x="2676.5" y="467.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2682" y="493.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">25 Aug 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2682" y="512.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Azamgarh Proclamation issued</tspan></text>
+<text x="2682" y="528.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Main source on what rebels wanted: five groups </tspan></text>
+<text x="2682" y="543.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">addressed</tspan></text>
+<rect x="2946.5" y="661.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2952" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">25 Sept 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2952" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Outram and Havelock enter the Lucknow </tspan></text>
+<text x="2952" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Residency and reinforce the garrison</tspan></text>
+<text x="2952" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Campbell relieved it later; Barker painted it in 1859</tspan></text>
+<rect x="3214.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3220" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Late Sept 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3220" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">British recapture Delhi after fighting since early </tspan></text>
+<text x="3220" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">June</tspan></text>
+<text x="3220" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Delhi was the rebels' and British symbol of power</tspan></text>
+<rect x="3484.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3490" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Mid-Nov 1857</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="3490" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Colin Campbell relieves the besieged Lucknow </tspan></text>
+<text x="3490" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">garrison</tspan></text>
+<text x="3490" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ NCERT says 'twenty days later' than 25 Sept; usual date </tspan></text>
+<text x="3490" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">is mid-Nov</tspan></text>
+<rect x="3752.5" y="465.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3758" y="491.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Mar-Jun 1858</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3758" y="510.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Awadh brought under control (Mar); Rani of Jhansi </tspan></text>
+<text x="3758" y="527.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">killed in battle (June)</tspan></text>
+<text x="3758" y="543.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ End of organised resistance in the main centres</tspan></text>
+<rect x="3956.5" y="661.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3962" y="687.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="22" font-weight="bold">Aug-Nov 1858</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="3962" y="706.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Act for Better Government of India; Queen </tspan></text>
+<text x="3962" y="723.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Victoria's Proclamation (1 Nov)</tspan></text>
+<text x="3962" y="739.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Company rule ends, Crown takes over; promise of no </tspan></text>
+<text x="3962" y="754.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">more annexations</tspan></text>
+<rect x="56.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="62" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 1</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: Intro; 1. Pattern of the Rebellion</tspan></text>
+<text x="62" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Meerut, Delhi and the pattern of </tspan></text>
+<text x="62" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">rebellion</tspan></text>
+<text x="62" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="62" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 10 May 1857: sepoys at Meerut seized the bell of </tspan></text>
+<text x="62" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">arms, burned bungalows, wrecked jail, treasury, record </tspan></text>
+<text x="62" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">office, and cut the telegraph line to Delhi.</tspan></text>
+<text x="62" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 11 May 1857 (Ramzan): sepoys reached the Red Fort </tspan></text>
+<text x="62" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and asked Bahadur Shah to bless them; the revolt could </tspan></text>
+<text x="62" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">now be carried on in the Mughal emperor's name.</tspan></text>
+<text x="62" y="1173.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1188.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Common pattern: a signal (evening gun or bugle), </tspan></text>
+<text x="62" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">seize the bell of arms and treasury, burn records, attack </tspan></text>
+<text x="62" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">all firangi property; proclamations in Hindi, Urdu, </tspan></text>
+<text x="62" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Persian.</tspan></text>
+<text x="62" y="1248.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Mutiny became rebellion when ordinary people joined: </tspan></text>
+<text x="62" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">moneylenders and the rich were attacked at Lucknow, </tspan></text>
+<text x="62" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kanpur, Bareilly; all authority and hierarchy defied.</tspan></text>
+<text x="62" y="1305.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1320.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Planning: 7th Awadh Irregular Cavalry wrote to 48th </tspan></text>
+<text x="62" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">NI; Sisten met a Bijnor tahsildar; sepoy panchayats met </tspan></text>
+<text x="62" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">nightly at Kanpur: sepoys made their own rebellion.</tspan></text>
+<text x="62" y="1362.213" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1377.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Bell of arms</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Firangi</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Mutiny vs </tspan></text>
+<text x="62" y="1394.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">revolt</tspan></text>
+<rect x="606.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="612" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 2</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.3 Leaders and followers</tspan></text>
+<text x="612" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Leaders and followers</tspan></text>
+<text x="612" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="612" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Bahadur Shah first reacted with horror; he agreed to </tspan></text>
+<text x="612" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">be nominal leader only when sepoys entered the Red </tspan></text>
+<text x="612" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Fort court in defiance of etiquette.</tspan></text>
+<text x="612" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nana Sahib (successor to Peshwa Baji Rao II) at </tspan></text>
+<text x="612" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kanpur, the Rani at Jhansi, Kunwar Singh (zamindar of </tspan></text>
+<text x="612" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Arrah) were forced into leadership by popular pressure.</tspan></text>
+<text x="612" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Lucknow hailed Birjis Qadr, young son of Wajid Ali </tspan></text>
+<text x="612" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Shah; taluqdars joined Begum Hazrat Mahal, the </tspan></text>
+<text x="612" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Nawab's wife, and some stayed with her in defeat.</tspan></text>
+<text x="612" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Not only courtly leaders: fakirs, maulvis and self-styled </tspan></text>
+<text x="612" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">prophets; locals like Shah Mal (Barout), Gonoo (Kol </tspan></text>
+<text x="612" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">tribals, Singhbhum), Maulvi Ahmadullah Shah.</tspan></text>
+<text x="612" y="1262.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1276.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Others outside the NCERT text: Tantia Tope (Nana </tspan></text>
+<text x="612" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sahib's general), Bakht Khan (led Bareilly troops to </tspan></text>
+<text x="612" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Delhi), Azimullah Khan (Nana Sahib's aide).</tspan></text>
+<text x="612" y="1319.143" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1334.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Nana Sahib</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Birjis Qadr</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Shah Mal</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="612" y="1351.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Danka Shah</tspan></text>
+<rect x="1157.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1163" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 3</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1.4 Rumours and prophecies; 1.5 Why believed</tspan></text>
+<text x="1163" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Rumours and prophecies</tspan></text>
+<text x="1163" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1163" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rumour: Enfield rifle cartridges were greased with cow </tspan></text>
+<text x="1163" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and pig fat, so biting them defiled Hindu and Muslim </tspan></text>
+<text x="1163" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sepoys; Dum Dum khalasi story, Jan 1857.</tspan></text>
+<text x="1163" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Second rumour: bone dust of cows and pigs mixed into </tspan></text>
+<text x="1163" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">atta in the market; people refused to touch it; fear the </tspan></text>
+<text x="1163" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">British would convert Indians to Christianity.</tspan></text>
+<text x="1163" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Prophecy: British rule would end on the centenary of </tspan></text>
+<text x="1163" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Plassey, 23 June 1857; chapattis passed village to </tspan></text>
+<text x="1163" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">village were read as an omen, purpose still unclear.</tspan></text>
+<text x="1163" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Outside NCERT text: Mangal Pandey, 34th Native </tspan></text>
+<text x="1163" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Infantry, attacked officers at Barrackpore on 29 March </tspan></text>
+<text x="1163" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1857 and was hanged; cartridge anger was already </tspan></text>
+<text x="1163" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">open.</tspan></text>
+<text x="1163" y="1279.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Why believed: Bentinck-era reforms (English schools, </tspan></text>
+<text x="1163" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sati abolished 1829, widow remarriage), missionaries, </tspan></text>
+<text x="1163" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">annexations of Awadh, Jhansi, Satara, new laws and </tspan></text>
+<text x="1163" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenue.</tspan></text>
+<text x="1163" y="1354.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Enfield rifle</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Greased cartridge</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="1163" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Plassey centenary</tspan></text>
+<rect x="1708.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="1714" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 4</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2. Awadh in Revolt</tspan></text>
+<text x="1714" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Awadh in revolt</tspan></text>
+<text x="1714" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1714" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Dalhousie called Awadh a cherry that would drop into </tspan></text>
+<text x="1714" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Company's mouth (1851); Subsidiary Alliance (1801) </tspan></text>
+<text x="1714" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">stripped the Nawab of his army; annexed 1856 as </tspan></text>
+<text x="1714" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">misgoverned.</tspan></text>
+<text x="1714" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Wajid Ali Shah was exiled to Calcutta; people followed </tspan></text>
+<text x="1714" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">him to Kanpur singing laments; musicians, poets, </tspan></text>
+<text x="1714" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">artisans and cooks of the court lost their livelihood.</tspan></text>
+<text x="1714" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Taluqdars were disarmed and forts razed; the </tspan></text>
+<text x="1714" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Summary Settlement of 1856 cut their share of villages </tspan></text>
+<text x="1714" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">from 67 to 38 per cent, treating them as interlopers.</tspan></text>
+<text x="1714" y="1222.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Revenue demand rose 30 to 70 per cent in places and </tspan></text>
+<text x="1714" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">peasants lost the taluqdar's patronage; peasants and </tspan></text>
+<text x="1714" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">taluqdars fought together, many under Begum Hazrat </tspan></text>
+<text x="1714" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mahal.</tspan></text>
+<text x="1714" y="1297.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Awadh, the 'nursery of the Bengal Army': sepoys had </tspan></text>
+<text x="1714" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">low pay, no leave, racial abuse from officers (1840s </tspan></text>
+<text x="1714" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">onward) and greased cartridges; village and lines were </tspan></text>
+<text x="1714" y="1364.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">linked.</tspan></text>
+<text x="1714" y="1371.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Taluqdars</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Summary Settlement</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="1714" y="1403.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Nursery of Bengal Army</tspan></text>
+<rect x="2258.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2264" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 5</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3. What the Rebels Wanted</tspan></text>
+<text x="2264" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">What the rebels wanted</tspan></text>
+<text x="2264" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2264" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Few rebel records survive (some ishtahars, arzis, </tspan></text>
+<text x="2264" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">letters; most sepoys were illiterate), so historians lean </tspan></text>
+<text x="2264" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">on British accounts that show officials' minds, not </tspan></text>
+<text x="2264" y="1101.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rebels'.</tspan></text>
+<text x="2264" y="1108.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Vision of unity: proclamations addressed Hindus and </tspan></text>
+<text x="2264" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Muslims alike, glorified Mughal-era coexistence, called </tspan></text>
+<text x="2264" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">them to fight under the standards of Muhammad and </tspan></text>
+<text x="2264" y="1175.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mahavir.</tspan></text>
+<text x="2264" y="1182.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ British tried to divide: at Bareilly in December 1857 </tspan></text>
+<text x="2264" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">they spent Rs 50,000 to incite Hindus against Muslims; </tspan></text>
+<text x="2264" y="1232.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the attempt failed.</tspan></text>
+<text x="2264" y="1239.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Against firangi raj: the Azamgarh Proclamation (25 </tspan></text>
+<text x="2264" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Aug 1857) attacks revenue, trade monopoly, exclusion </tspan></text>
+<text x="2264" y="1289.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">from jobs, ruin of artisans; the sepoys' arzi stresses </tspan></text>
+<text x="2264" y="1307.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">faith.</tspan></text>
+<text x="2264" y="1314.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Alternative power: rebels at Delhi, Lucknow, Kanpur </tspan></text>
+<text x="2264" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revived the 18th-century Mughal court, posts, revenue </tspan></text>
+<text x="2264" y="1364.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and pay; Lucknow's command chain lasted into early </tspan></text>
+<text x="2264" y="1381.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1858.</tspan></text>
+<text x="2264" y="1388.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1403.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Ishtahar</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Arzi</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Firangi raj</tspan></text>
+<rect x="2808.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="2814" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 6</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 4. Repression</tspan></text>
+<text x="2814" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Repression and aftermath</tspan></text>
+<text x="2814" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2814" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Acts of May-June 1857 put North India under martial </tspan></text>
+<text x="2814" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">law and let officers and ordinary Britons try and punish </tspan></text>
+<text x="2814" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">suspects; rebellion had one punishment, death.</tspan></text>
+<text x="2814" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Two-pronged attack on Delhi, one force from Calcutta, </tspan></text>
+<text x="2814" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">one from the Punjab; fighting began in early June and </tspan></text>
+<text x="2814" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Delhi fell only in late September 1857.</tspan></text>
+<text x="2814" y="1148.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1162.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Gangetic plain reconquered village by village; Forsyth </tspan></text>
+<text x="2814" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">reckoned three-fourths of Awadh's adult males in </tspan></text>
+<text x="2814" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rebellion; Awadh controlled only in March 1858.</tspan></text>
+<text x="2814" y="1205.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1219.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Carrot and stick: rebel landholders dispossessed, loyal </tspan></text>
+<text x="2814" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ones rewarded and big landholders promised their </tspan></text>
+<text x="2814" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">estates back to split the united resistance.</tspan></text>
+<text x="2814" y="1262.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1276.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Aftermath (outside NCERT text): Act for Better </tspan></text>
+<text x="2814" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Government of India, 1858 ended Company rule; </tspan></text>
+<text x="2814" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Queen's Proclamation, 1 Nov 1858, promised no </tspan></text>
+<text x="2814" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">annexations, tolerance.</tspan></text>
+<text x="2814" y="1336.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1351.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Martial law</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Act of 1858</tspan></text>
+<rect x="3359.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="3365" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 7</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 5.1 Celebrating the saviours; Awadh</tspan></text>
+<text x="3365" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Focus Lucknow: siege and </tspan></text>
+<text x="3365" y="1049.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Residency</tspan></text>
+<text x="3365" y="1059.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3365" y="1074.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Lucknow rose on 30 May 1857 and hailed Birjis Qadr; </tspan></text>
+<text x="3365" y="1091.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Maulvi Ahmadullah Shah, leader of the 22nd Native </tspan></text>
+<text x="3365" y="1109.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Infantry, helped defeat Lawrence at Chinhat on 30 June.</tspan></text>
+<text x="3365" y="1116.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1131.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Henry Lawrence, Commissioner, gathered the </tspan></text>
+<text x="3365" y="1148.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Christians into the fortified Residency; he was killed but </tspan></text>
+<text x="3365" y="1166.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the defence continued under Colonel Inglis.</tspan></text>
+<text x="3365" y="1173.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1188.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 25 Sept: Outram and Havelock cut through the rebels </tspan></text>
+<text x="3365" y="1205.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and reinforced the garrison; Colin Campbell, new </tspan></text>
+<text x="3365" y="1223.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Commander of British forces, rescued it later (usually </tspan></text>
+<text x="3365" y="1240.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mid-Nov 1857).</tspan></text>
+<text x="3365" y="1248.135" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1263.001" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Campbell's troops killed over 2000 sepoys at </tspan></text>
+<text x="3365" y="1280.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Secundrah Bagh, Wajid Ali Shah's pleasure garden; </tspan></text>
+<text x="3365" y="1297.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Beato's 1858 photograph of the skeletons was a </tspan></text>
+<text x="3365" y="1315.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">warning.</tspan></text>
+<text x="3365" y="1322.635" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1337.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ In British accounts the siege became a story of </tspan></text>
+<text x="3365" y="1354.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">survival, heroic resistance and triumph of British power; </tspan></text>
+<text x="3365" y="1372.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Barker's Relief of Lucknow (1859) fixed that image.</tspan></text>
+<text x="3365" y="1379.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1394.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Residency</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Chinhat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Secundrah Bagh</tspan></text>
+<rect x="3910.5" y="980.5" width="441" height="484" fill="#ffe4e6" stroke="#8c7d7f" stroke-width="1"/>
+<text x="3916" y="999.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-size="15" font-weight="bold">BLOCK 8</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 5. Images of the Revolt</tspan></text>
+<text x="3916" y="1023.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Images of the revolt</tspan></text>
+<text x="3916" y="1033.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3916" y="1048.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Records: officials' letters and diaries, mutiny records, </tspan></text>
+<text x="3916" y="1066.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">British papers whose gory stories inflamed feeling, and </tspan></text>
+<text x="3916" y="1083.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pictures: paintings, etchings, cartoons, bazaar prints.</tspan></text>
+<text x="3916" y="1090.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1105.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Women and honour: Paton's In Memoriam hints at </tspan></text>
+<text x="3916" y="1123.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">violence against huddled women and children; Miss </tspan></text>
+<text x="3916" y="1140.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Wheeler kills four attackers, a Bible on the floor: rebels </tspan></text>
+<text x="3916" y="1158.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">demonised.</tspan></text>
+<text x="3916" y="1165.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1180.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Vengeance: Punch's Justice (12 Sept 1857) tramples </tspan></text>
+<text x="3916" y="1197.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sepoys; blowing from guns shown in Illustrated London </tspan></text>
+<text x="3916" y="1215.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">News (3 Oct 1857) as a performance of terror.</tspan></text>
+<text x="3916" y="1222.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1237.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Canning's call for clemency was mocked in Punch (24 </tspan></text>
+<text x="3916" y="1254.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Oct 1857); public opinion sanctioned the most brutal </tspan></text>
+<text x="3916" y="1272.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">repression of the rebels.</tspan></text>
+<text x="3916" y="1279.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1294.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nationalist imagery: 1857 as the First War of </tspan></text>
+<text x="3916" y="1311.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Independence; Rani Lakshmi Bai a masculine warrior </tspan></text>
+<text x="3916" y="1329.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Subhadra Kumari Chauhan's poem); images shaped </tspan></text>
+<text x="3916" y="1346.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">nationalist imagination.</tspan></text>
+<text x="3916" y="1354.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1368.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9f1239" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Mutiny narrative</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">First War of </tspan></text>
+<text x="3916" y="1386.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Independence</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Performance of terror</tspan></text>
+<rect x="48.5" y="1677.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1696.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 1   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1718.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Ordinary life in extraordinary times</tspan></text>
+<text x="54" y="1726.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1741.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Delhi Urdu Akhbar, 14 June 1857: vegetables scarce, stale potatoes and yam, </tspan></text>
+<text x="54" y="1758.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">water-carriers stopped work so poor gentry carry water, halalkhors turned </tspan></text>
+<text x="54" y="1776.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">haramkhors; fear of decay, disease, epidemic.</tspan></text>
+<text x="54" y="1784.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1799.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Revolt broke routine services and supplies in the city; the paper's tone </tspan></text>
+<text x="54" y="1816.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">shows the reporter's own prejudice (gentry's view).</tspan></text>
+<text x="54" y="1824.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1838.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">How did the Delhi Urdu Akhbar view the actions of the people? </tspan></text>
+<text x="54" y="1856.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">Remember newspapers express the reporter's prejudice.</tspan></text>
+<text x="54" y="1864.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1879.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 1. What does it tell about life in Delhi in June </tspan></text>
+<text x="54" y="1897.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1857, and why should a newspaper report be read with caution?</tspan></text>
+<rect x="726.5" y="1677.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1696.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 2   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1718.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Sisten and the tahsildar</tspan></text>
+<text x="732" y="1726.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1741.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Francois Sisten, a native Christian police inspector of Sitapur, met a Muslim </tspan></text>
+<text x="732" y="1758.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">tahsildar of Bijnor in Saharanpur. He asked 'What news from Awadh?' and said 'we </tspan></text>
+<text x="732" y="1776.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">will succeed this time'. He was later named Bijnor's chief rebel.</tspan></text>
+<text x="732" y="1784.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1799.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Rebel plans passed by word of mouth across districts; the tahsildar </tspan></text>
+<text x="732" y="1816.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">assumed any Awadh man was a sympathiser: sign of organisation.</tspan></text>
+<text x="732" y="1824.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1838.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">How were plans communicated? Why did the tahsildar regard Sisten as </tspan></text>
+<text x="732" y="1856.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">a potential rebel?</tspan></text>
+<text x="732" y="1864.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1879.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 2. What does it show about communication </tspan></text>
+<text x="732" y="1897.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">among rebels, and why did the tahsildar speak freely to Sisten?</tspan></text>
+<rect x="48.5" y="1945.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1964.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 3   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1986.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The Nawab has left</tspan></text>
+<text x="54" y="1994.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2009.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Folk songs on Wajid Ali Shah's exile: the English came and took the country; noble </tspan></text>
+<text x="54" y="2026.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and peasant wept together; the chief bade adieu to his country and went abroad.</tspan></text>
+<text x="54" y="2034.797" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2049.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Awadh's people felt the annexation as a personal loss; the Nawab was </tspan></text>
+<text x="54" y="2067.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">loved, so the British claim that he was unpopular was wrong.</tspan></text>
+<text x="54" y="2074.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2089.478" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Read the entire section and discuss why people mourned the </tspan></text>
+<text x="54" y="2106.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">departure of Wajid Ali Shah.</tspan></text>
+<text x="54" y="2115.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2130.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 3 with the text. Why did the people of Awadh </tspan></text>
+<text x="54" y="2147.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mourn the exile of Wajid Ali Shah?</tspan></text>
+<rect x="726.5" y="1945.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1964.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 4   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1986.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">What taluqdars thought</tspan></text>
+<text x="732" y="1994.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2009.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Hanwant Singh, Raja of Kalakankar near Rae Bareli, saved a British officer but told </tspan></text>
+<text x="732" y="2026.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">him the British drove out the king and took family lands at one blow; now he </tspan></text>
+<text x="732" y="2044.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">marches to Lucknow to drive them out.</tspan></text>
+<text x="732" y="2052.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2067.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Taluqdars' anger was about lost king and land; he spared a guest as a </tspan></text>
+<text x="732" y="2084.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">person; 'people of the land' means the risen peasants.</tspan></text>
+<text x="732" y="2092.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2106.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What does this show about taluqdars' attitude? Who are 'the people of </tspan></text>
+<text x="732" y="2124.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">the land'? Why were they angry?</tspan></text>
+<text x="732" y="2132.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2147.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 4. Why did Hanwant Singh protect the officer yet </tspan></text>
+<text x="732" y="2165.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">join the rebels? State the taluqdars' grievances.</tspan></text>
+<rect x="48.5" y="2213.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2232.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 5   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2254.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The Azamgarh Proclamation, 25 August 1857</tspan></text>
+<text x="54" y="2262.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2277.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Addresses Hindus and Muslims; sections on zemindars (exorbitant jumas, </tspan></text>
+<text x="54" y="2294.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">auctions), merchants (trade monopolised), public servants (low pay, posts to </tspan></text>
+<text x="54" y="2312.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Englishmen), artisans (ruined by English goods), pundits and fakirs (holy war).</tspan></text>
+<text x="54" y="2320.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2335.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Rebels attacked British revenue, trade, jobs and religion; promised light </tspan></text>
+<text x="54" y="2352.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">jumas and open trade under a Badshahi government; appeal cut across class and </tspan></text>
+<text x="54" y="2370.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">creed.</tspan></text>
+<text x="54" y="2377.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2392.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What issues against British rule are highlighted? Notice the language </tspan></text>
+<text x="54" y="2409.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">and the variety of sentiments appealed to.</tspan></text>
+<text x="54" y="2418.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2433.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 5. State three grievances against British rule and </tspan></text>
+<text x="54" y="2450.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">show how the proclamation tried to unite different groups.</tspan></text>
+<rect x="726.5" y="2213.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2232.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 6   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2254.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">What the sepoys thought</tspan></text>
+<text x="732" y="2262.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2277.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">An arzi of rebel sepoys: loyal service for a century; 1857 cartridges with cow and </tspan></text>
+<text x="732" y="2294.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pig fat and atta with bone powder; 3rd Light Cavalry troopers refused, 84 jailed in </tspan></text>
+<text x="732" y="2312.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">irons; so they fought to save their faith.</tspan></text>
+<text x="732" y="2320.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2335.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Faith and fear of pollution were central to the sepoys' own account; they </tspan></text>
+<text x="732" y="2352.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">present themselves as loyal servants driven to revolt by punishment.</tspan></text>
+<text x="732" y="2360.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2374.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Compare the arzi's reasons with the taluqdar's (NCERT prompt says </tspan></text>
+<text x="732" y="2392.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">Source 3; it is Source 4).</tspan></text>
+<text x="732" y="2400.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2415.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 6. Why did the sepoys revolt in their own words, </tspan></text>
+<text x="732" y="2433.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and how does this differ from the taluqdar's reasons?</tspan></text>
+<rect x="726.5" y="2481.5" width="639" height="220" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2500.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 7   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2522.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Villagers as rebels</tspan></text>
+<text x="732" y="2530.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2545.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">A British officer in rural Awadh: the Oude villagers press on the northern line of </tspan></text>
+<text x="732" y="2562.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">communication, are nearly intangible, melt away and collect again, and are very </tspan></text>
+<text x="732" y="2580.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">numerous with a number of guns.</tspan></text>
+<text x="732" y="2588.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2603.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">The rising was popular and guerrilla in style; British realised it was no mere </tspan></text>
+<text x="732" y="2620.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">mutiny, and reconquest had to go village by village.</tspan></text>
+<text x="732" y="2628.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2642.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What problems did the British face in dealing with these villagers?</tspan></text>
+<text x="732" y="2651.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2666.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 7. What does it suggest about the nature of the </tspan></text>
+<text x="732" y="2683.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rebellion in Awadh and the problems of British forces?</tspan></text>
+<rect x="1541.5" y="1677.5" width="639" height="134" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1696.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: MUTINY, REVOLT   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1718.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Mutiny vs revolt (terms box)</tspan></text>
+<text x="1547" y="1726.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1741.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mutiny: collective disobedience of rules within the armed forces. Revolt: rebellion </tspan></text>
+<text x="1547" y="1758.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of people against established authority; revolt and rebellion are synonyms. In 1857 </tspan></text>
+<text x="1547" y="1776.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revolt means mainly civilians (peasants, zamindars, rajas, jagirdars); mutiny the </tspan></text>
+<text x="1547" y="1793.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sepoys.</tspan></text>
+<rect x="2219.5" y="1677.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1696.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: SHAH MAL   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1718.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Two rebels of 1857: Shah Mal</tspan></text>
+<text x="2225" y="1726.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1741.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Jat of Barout (UP); kinship over chaurasee des (84 villages); roused villagers at </tspan></text>
+<text x="2225" y="1758.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">night against high, rigid revenue; cut bridges and roads; made a bungalow his hall </tspan></text>
+<text x="2225" y="1776.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of justice, ran intelligence; killed in battle July 1857.</tspan></text>
+<rect x="2219.5" y="1824.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1843.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: AHMADULLAH SHAH   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1865.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Two rebels of 1857: Maulvi Ahmadullah Shah</tspan></text>
+<text x="2225" y="1873.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1888.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Educated in Hyderabad; Danka Shah (maulvi with the drum); preached jehad in </tspan></text>
+<text x="2225" y="1905.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">1856; stopped at Lucknow; jailed at Faizabad 1857; elected leader by 22nd Native </tspan></text>
+<text x="2225" y="1923.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Infantry; fought at Chinhat; believed invincible.</tspan></text>
+<rect x="1541.5" y="1842.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1861.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: SUBSIDIARY ALLIANCE   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1883.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Subsidiary Alliance (Wellesley, 1798)</tspan></text>
+<text x="1547" y="1891.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1906.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">British protect the ally from external and internal threats; a British force is </tspan></text>
+<text x="1547" y="1923.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">stationed in his land; he pays for it; he may sign treaties or fight only with British </tspan></text>
+<text x="1547" y="1941.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">permission. A Resident is attached to his court.</tspan></text>
+<rect x="2219.5" y="1971.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1990.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">DISCUSS (SEC 3.3)   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="2012.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Historians and the rebels' voice</tspan></text>
+<text x="2225" y="2020.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="2035.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">NCERT asks: what problems do historians face in reconstructing the rebels' point of </tspan></text>
+<text x="2225" y="2052.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">view? Points: few rebel records, illiterate sepoys, repression silenced them, British </tspan></text>
+<text x="2225" y="2070.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">accounts dominate.</tspan></text>
+<rect x="1541.5" y="1989.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="2008.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">DISCUSS (SEC 5.6)   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="2030.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Reading the visuals</tspan></text>
+<text x="1547" y="2038.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="2053.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">NCERT asks: examine the elements of each visual in section 5 and say how they </tspan></text>
+<text x="1547" y="2070.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">reveal the artist's perspective. Ask: who is hero, who is brutish, what is shown, </tspan></text>
+<text x="1547" y="2088.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">what is only hinted.</tspan></text>
+<rect x="3035.5" y="1677.5" width="639" height="251" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1696.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.9   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1717.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Secundrah Bagh, Lucknow, photograph by Felice Beato, 1858</tspan></text>
+<text x="3041" y="1725.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1739.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Four solitary figures in a ruined garden; skeletons strewn on the ground</tspan></text>
+<text x="3041" y="1747.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1762.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Pleasure garden built by Wajid Ali Shah; Campbell's forces killed over 2000 rebel </tspan></text>
+<text x="3041" y="1779.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sepoys there in 1857</tspan></text>
+<text x="3041" y="1797.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Skeletons on the ground were meant as a cold warning of the futility of rebellion</tspan></text>
+<text x="3041" y="1814.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ After 1857 British photographers recorded innumerable images of desolation and </tspan></text>
+<text x="3041" y="1831.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ruin</tspan></text>
+<text x="3041" y="1840.133" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="1855.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Look at Fig. 10.9. What does it show and what message did the British </tspan></text>
+<text x="3041" y="1872.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">photographer convey?</tspan></text>
+<rect x="3712.5" y="1677.5" width="639" height="248" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1696.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.10   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1717.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">'Relief of Lucknow' by Thomas Jones Barker, 1859</tspan></text>
+<text x="3718" y="1725.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1739.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Campbell, Outram, Havelock at centre in light; dead and wounded in </tspan></text>
+<text x="3718" y="1757.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">shadow; damaged Residency; horses</tspan></text>
+<text x="3718" y="1764.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1779.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Celebrates Campbell's entry; gestures of those around lead the eye to the three </tspan></text>
+<text x="3718" y="1797.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">heroes</tspan></text>
+<text x="3718" y="1814.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Dead and injured in the foreground show the siege's suffering; the Residency is </tspan></text>
+<text x="3718" y="1831.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">damaged behind</tspan></text>
+<text x="3718" y="1849.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Triumphant horses show British control restored; reassured the public the </tspan></text>
+<text x="3718" y="1866.876" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rebellion was over</tspan></text>
+<text x="3718" y="1875.055" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="1890.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Describe Fig. 10.10 and explain how it presented the British to the </tspan></text>
+<text x="3718" y="1907.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">British public.</tspan></text>
+<rect x="3712.5" y="1956.5" width="639" height="248" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1975.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.11   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1996.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">'In Memoriam' by Joseph Noel Paton, 1859</tspan></text>
+<text x="3718" y="2004.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2018.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">English women and children huddled in a circle, helpless; rebels unseen; </tspan></text>
+<text x="3718" y="2036.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rescue forces behind</tspan></text>
+<text x="3718" y="2043.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2058.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Painted two years after the mutiny; suggests dishonour, violence and death </tspan></text>
+<text x="3718" y="2076.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">instead of showing gore</tspan></text>
+<text x="3718" y="2093.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rebels are made violent and brutish though they remain invisible; stirs anger </tspan></text>
+<text x="3718" y="2110.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and fury</tspan></text>
+<text x="3718" y="2128.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ British rescue forces in the background arrive as saviours; fed demands for </tspan></text>
+<text x="3718" y="2145.876" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">revenge</tspan></text>
+<text x="3718" y="2154.055" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2169.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How does 'In Memoriam' represent the revolt and what feelings did it </tspan></text>
+<text x="3718" y="2186.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">seek to arouse?</tspan></text>
+<rect x="3035.5" y="1959.5" width="639" height="213" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1978.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.12   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1999.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Miss Wheeler defending herself against sepoys in Kanpur</tspan></text>
+<text x="3041" y="2007.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2021.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">A woman at the centre against four burly armed men; a Bible lies on the </tspan></text>
+<text x="3041" y="2039.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">floor</tspan></text>
+<text x="3041" y="2046.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2061.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ She stands firm and kills the attackers single-handedly to defend her honour</tspan></text>
+<text x="3041" y="2079.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rebels demonised: four males with swords and guns against one woman</tspan></text>
+<text x="3041" y="2096.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Her fight is a battle to save the honour of Christianity; the book on the floor is </tspan></text>
+<text x="3041" y="2113.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Bible</tspan></text>
+<text x="3041" y="2122.133" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2137.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What does Fig. 10.12 show and how does it portray the rebels and the </tspan></text>
+<text x="3041" y="2154.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">English woman?</tspan></text>
+<rect x="3035.5" y="2203.5" width="639" height="213" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2222.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.13   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2243.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">'Justice', cartoon in Punch, 12 September 1857</tspan></text>
+<text x="3041" y="2251.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2265.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Allegorical woman with sword and shield, enraged, trampling sepoys; </tspan></text>
+<text x="3041" y="2283.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Indian women and children cower</tspan></text>
+<text x="3041" y="2290.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2305.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Caption: news of the Cawnpore massacre caused fiery indignation and wild </tspan></text>
+<text x="3041" y="2323.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">desire for revenge in England</tspan></text>
+<text x="3041" y="2340.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Aggressive posture and angry face show justice as vengeance and retribution</tspan></text>
+<text x="3041" y="2357.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Helped make violent repression seem both necessary and just</tspan></text>
+<text x="3041" y="2366.133" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2381.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Study Fig. 10.13. What is the cartoonist's message and how did such </tspan></text>
+<text x="3041" y="2398.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">images affect British attitudes?</tspan></text>
+<rect x="3712.5" y="2235.5" width="639" height="251" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2254.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.15   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2275.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Blowing mutineers from guns at Peshawar, Illustrated </tspan></text>
+<text x="3718" y="2296.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">London News, 3 Oct 1857</tspan></text>
+<text x="3718" y="2304.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2318.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Mounted soldiers and uniformed sepoys watch a staged execution, like a </tspan></text>
+<text x="3718" y="2336.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">drama</tspan></text>
+<text x="3718" y="2343.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2358.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ The scene is a stage: an enactment of brutal power</tspan></text>
+<text x="3718" y="2375.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sepoys in uniform must watch fellow sepoys die and feel the chilling </tspan></text>
+<text x="3718" y="2393.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">consequences of rebellion</tspan></text>
+<text x="3718" y="2410.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Rebels were blown from guns or hanged; such images circulated widely in </tspan></text>
+<text x="3718" y="2428.369" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">popular journals</tspan></text>
+<text x="3718" y="2436.547" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2451.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Why were executions shown in the open and in journals? Explain </tspan></text>
+<text x="3718" y="2469.111" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">'performance of terror' with Fig. 10.15.</tspan></text>
+<rect x="3035.5" y="2447.5" width="639" height="248" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2466.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.17   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2487.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">'The Clemency of Canning', Punch, 24 October 1857</tspan></text>
+<text x="3041" y="2495.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2509.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Canning as a looming father figure, hand over a sepoy holding a bloody </tspan></text>
+<text x="3041" y="2527.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sword and dagger</tspan></text>
+<text x="3041" y="2534.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2549.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Canning's plea that mercy would win back the sepoys was mocked in the British </tspan></text>
+<text x="3041" y="2567.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">press</tspan></text>
+<text x="3041" y="2584.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Caption: he need not be blown from guns if he promises to be a 'good little </tspan></text>
+<text x="3041" y="2601.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sepoy'</tspan></text>
+<text x="3041" y="2619.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sepoy with dripping weapons is a recurring British image; public wanted </tspan></text>
+<text x="3041" y="2636.876" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">vengeance not clemency</tspan></text>
+<text x="3041" y="2645.055" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2660.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">What does Fig. 10.17 tell us about British attitudes to Canning's policy </tspan></text>
+<text x="3041" y="2677.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of clemency?</tspan></text>
+<rect x="3712.5" y="2517.5" width="639" height="234" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2536.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 10.18   →  BLOCK 8</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2557.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Rani Lakshmi Bai as masculine warrior (film and poster </tspan></text>
+<text x="3718" y="2578.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">image)</tspan></text>
+<text x="3718" y="2586.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2600.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Rani in battle armour, sword in hand, riding a horse</tspan></text>
+<text x="3718" y="2608.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2623.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nationalist imagery presented rebel leaders as heroes rousing people against </tspan></text>
+<text x="3718" y="2640.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">imperial rule</tspan></text>
+<text x="3718" y="2657.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Poem by Subhadra Kumari Chauhan: she fought like a man, the Rani of Jhansi</tspan></text>
+<text x="3718" y="2675.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 1857 celebrated as the First War of Independence; Rani a symbol of resistance to </tspan></text>
+<text x="3718" y="2692.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">alien rule</tspan></text>
+<text x="3718" y="2701.086" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2716.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How did nationalist imagery represent Rani Lakshmi Bai and the revolt </tspan></text>
+<text x="3718" y="2733.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of 1857?</tspan></text>
+<rect x="48.5" y="2964.5" width="873" height="185" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="2982.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3002.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why did mutinous sepoys in many places turn to erstwhile rulers for leadership of the </tspan></text>
+<text x="54" y="3021.866" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">revolt?</tspan></text>
+<text x="54" y="3029.588" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3044.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Fighting the British needed leadership and organisation, and old rulers were the leaders before British </tspan></text>
+<text x="54" y="3061.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">conquest.</tspan></text>
+<text x="54" y="3079.376" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Sepoys from Meerut appealed to Bahadur Shah; his nominal leadership gave the revolt legitimacy in the </tspan></text>
+<text x="54" y="3096.837" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mughal emperor's name.</tspan></text>
+<text x="54" y="3114.298" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Elsewhere too: Nana Sahib at Kanpur, the Rani at Jhansi, Kunwar Singh at Arrah, Birjis Qadr at Lucknow, forced </tspan></text>
+<text x="54" y="3131.759" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">in by popular pressure.</tspan></text>
+<rect x="48.5" y="3172.5" width="873" height="150" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3190.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3210.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Discuss the evidence that indicates planning and coordination on the part of the rebels </tspan></text>
+<text x="54" y="3229.866" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">in 1857.</tspan></text>
+<text x="54" y="3237.588" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3252.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">A similar pattern in every cantonment: a signal by evening gun or bugle, then the bell of arms and treasury </tspan></text>
+<text x="54" y="3269.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">seized.</tspan></text>
+<text x="54" y="3287.376" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Lines communicated: 7th Awadh Irregular Cavalry wrote to the 48th NI; Sisten's talk with the Bijnor tahsildar.</tspan></text>
+<text x="54" y="3304.837" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Collective decisions: panchayats of native officers (Hearsey case) and nightly in Kanpur lines (Charles Ball).</tspan></text>
+<rect x="48.5" y="3345.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3363.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3383.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Discuss the extent to which religious beliefs shaped the events of 1857.</tspan></text>
+<text x="54" y="3390.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3405.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Rumours of cow and pig fat on Enfield cartridges and bone dust in atta raised fear for caste, religion and </tspan></text>
+<text x="54" y="3423.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">conversion.</tspan></text>
+<text x="54" y="3440.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Prophecy of British rule ending on Plassey's centenary, 23 June 1857; maulvis like Ahmadullah Shah preached </tspan></text>
+<text x="54" y="3458.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">jehad.</tspan></text>
+<text x="54" y="3475.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">But not the only cause: annexations, revenue and taluqdar loss mattered; proclamations stressed </tspan></text>
+<text x="54" y="3492.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Hindu-Muslim unity.</tspan></text>
+<rect x="48.5" y="3533.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3551.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3571.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">What measures were taken to ensure unity among the rebels?</tspan></text>
+<text x="54" y="3578.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3593.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Proclamations addressed all sections irrespective of caste and creed; even Muslim princes' ones addressed </tspan></text>
+<text x="54" y="3611.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Hindu sentiments.</tspan></text>
+<text x="54" y="3628.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Ishtahars recalled Mughal-era coexistence; Bahadur Shah's proclamation called all to fight under standards of </tspan></text>
+<text x="54" y="3646.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Muhammad and Mahavir.</tspan></text>
+<text x="54" y="3663.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">British attempts to divide failed: Rs 50,000 spent at Bareilly in December 1857 to turn Hindus against Muslims.</tspan></text>
+<rect x="48.5" y="3721.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3739.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3759.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">What steps did the British take to quell the uprising of 1857?</tspan></text>
+<text x="54" y="3766.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3781.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Acts of May-June 1857: martial law in North India; officers and ordinary Britons could try and punish; death the </tspan></text>
+<text x="54" y="3799.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">only penalty.</tspan></text>
+<text x="54" y="3816.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Reinforcements from Britain; two-pronged attack on Delhi from Calcutta and Punjab; countryside reconquered </tspan></text>
+<text x="54" y="3834.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">village by village.</tspan></text>
+<text x="54" y="3851.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Divided the rebels by returning estates to loyal landholders; rebels blown from guns or hanged in public to </tspan></text>
+<text x="54" y="3868.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">terrify.</tspan></text>
+<rect x="48.5" y="3909.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3927.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3947.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">How did British pictures of English women shape public opinion on the revolt?</tspan></text>
+<text x="54" y="3954.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3969.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">In Memoriam showed helpless women and children awaiting dishonour and death; unseen rebels looked </tspan></text>
+<text x="54" y="3987.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">brutish.</tspan></text>
+<text x="54" y="4004.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Miss Wheeler showed a woman killing four burly attackers to save her honour and Christianity: rebels </tspan></text>
+<text x="54" y="4022.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">demonised.</tspan></text>
+<text x="54" y="4039.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">With newspaper tales of violence these pictures raised demands for revenge and made harsh repression seem </tspan></text>
+<text x="54" y="4056.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">just.</tspan></text>
+<rect x="1078.5" y="2964.5" width="1164" height="260" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="2982.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3003.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Why was the revolt particularly widespread in Awadh? What prompted peasants, taluqdars and zamindars to </tspan></text>
+<text x="1084" y="3023.958" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">join?</tspan></text>
+<text x="1084" y="3031.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3046.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Annexation of 1856 on a plea of misgovernment: Wajid Ali Shah exiled to Calcutta; public grief; court dissolved, so musicians, poets, artisans lost </tspan></text>
+<text x="1084" y="3064.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">livelihood.</tspan></text>
+<text x="1084" y="3070.566" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3085.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Long design: Subsidiary Alliance 1801, Dalhousie's 1851 cherry remark, interest in Awadh's indigo, cotton and market.</tspan></text>
+<text x="1084" y="3091.519" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3106.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Taluqdars disarmed, forts razed; Summary Settlement 1856 cut their villages from 67 to 38 per cent; many joined Begum Hazrat Mahal.</tspan></text>
+<text x="1084" y="3112.472" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3127.103" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Peasants: demand raised 30 to 70 per cent in places; lost the taluqdar's patronage; peasants and taluqdars fought together.</tspan></text>
+<text x="1084" y="3133.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3148.056" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Sepoys: Awadh was the nursery of the Bengal Army; low pay, no leave, racial abuse from the 1840s, greased cartridges; village and lines linked.</tspan></text>
+<text x="1084" y="3154.378" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3169.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Result: firangi raj meant the end of their world; Forsyth: three-fourths of adult males rebelled; Awadh controlled only March 1858.</tspan></text>
+<text x="1084" y="3175.332" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3189.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">In Awadh prince, taluqdar, peasant and sepoy shared one chain of grievances, so the mutiny became a popular resistance to an alien order.</tspan></text>
+<rect x="1078.5" y="3247.5" width="1164" height="243" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3265.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3286.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">What did the rebels want? To what extent did the visions of different social groups differ?</tspan></text>
+<text x="1084" y="3293.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3308.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Source problem: few rebel records (ishtahars, arzis); British accounts show officials' minds, not the rebels'.</tspan></text>
+<text x="1084" y="3315.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3329.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Unity: appeals across caste and creed; Muhammad and Mahavir standards; Mughal-era coexistence; Bareilly divide attempt failed.</tspan></text>
+<text x="1084" y="3336.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3350.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Azamgarh Proclamation: zemindars (heavy jumas, auctions), merchants (monopoly), public servants (pay, posts), artisans (ruin), pundits and fakirs </tspan></text>
+<text x="1084" y="3368.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(religion).</tspan></text>
+<text x="1084" y="3374.519" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3389.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Differences: sepoys stress cartridges and faith (arzi); taluqdars lost land and king (Hanwant Singh); peasants and artisans economic ruin.</tspan></text>
+<text x="1084" y="3395.472" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3410.103" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Common target: firangi raj, annexations, broken treaties, fear of conversion; the aim was to restore the pre-British Mughal world.</tspan></text>
+<text x="1084" y="3416.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3431.056" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Alternative vision: burning account books, looting moneylenders, humiliating elites hint at an egalitarian society, never voiced in proclamations.</tspan></text>
+<text x="1084" y="3437.378" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3452.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Rebel regimes at Delhi, Lucknow, Kanpur revived court culture, revenue and army ranks: they looked back, not forward.</tspan></text>
+<text x="1084" y="3458.332" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3472.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Rebels agreed on what to destroy, firangi raj, more than what to build; each group's vision reflected its own losses.</tspan></text>
+<rect x="1078.5" y="3513.5" width="1164" height="260" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3531.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3552.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">What do visual representations tell us about the revolt of 1857? How did pictures shape British opinion?</tspan></text>
+<text x="1084" y="3559.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3574.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Rebel records are few; British and Indian pictures (paintings, cartoons, posters, bazaar prints) are a major record, read for artist's perspective and </tspan></text>
+<text x="1084" y="3592.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">public.</tspan></text>
+<text x="1084" y="3598.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3613.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Saviours: Barker's Relief of Lucknow (1859) centres Campbell, Outram, Havelock against a damaged Residency; reassured the public.</tspan></text>
+<text x="1084" y="3619.566" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3634.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Women's honour: In Memoriam and Miss Wheeler demonise unseen or burly rebels; they stirred anger and demands for revenge.</tspan></text>
+<text x="1084" y="3640.519" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3655.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Vengeance: Punch's Justice (12 Sept 1857) and The British Lion's Vengeance on the Bengal Tiger made harsh reprisal seem necessary and just.</tspan></text>
+<text x="1084" y="3661.472" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3676.103" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Terror: Illustrated London News (3 Oct 1857) showed blowing from guns and hangings as a performance of terror; Beato's Secundrah Bagh warned </tspan></text>
+<text x="1084" y="3693.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rebels.</tspan></text>
+<text x="1084" y="3699.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3714.517" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Clemency of Canning (Punch, 24 Oct 1857) mocked mercy; public opinion sanctioned the most brutal repression.</tspan></text>
+<text x="1084" y="3720.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3735.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">7  </tspan><tspan fill="#0f172a">Nationalist images: Rani Lakshmi Bai as masculine warrior; First War of Independence; they shaped nationalist imagination.</tspan></text>
+<text x="1084" y="3741.792" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3756.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Images did not just reflect emotion but shaped it: British opinion backed vengeance, nationalist imagery later made the rebels heroes.</tspan></text>
+<rect x="1078.5" y="3796.5" width="1164" height="205" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3814.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3835.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Examine the siege of Lucknow and its place in the revolt of 1857.</tspan></text>
+<text x="1084" y="3842.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3857.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Background: annexation 1856, Wajid Ali Shah exiled, court dissolved, taluqdars disarmed; Lucknow rose on 30 May 1857 and hailed Birjis Qadr.</tspan></text>
+<text x="1084" y="3864.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3878.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Begum Hazrat Mahal led with taluqdars; Maulvi Ahmadullah Shah helped defeat Henry Lawrence at Chinhat on 30 June 1857.</tspan></text>
+<text x="1084" y="3885.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3899.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Lawrence gathered the Christians in the fortified Residency; he was killed but the defence went on under Colonel Inglis.</tspan></text>
+<text x="1084" y="3906.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3920.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">25 Sept: Outram and Havelock reinforced the garrison; Campbell rescued it later in 1857; over 2000 sepoys killed at Secundrah Bagh.</tspan></text>
+<text x="1084" y="3927.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3941.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Rebel Lucknow kept a court and chain of command into early 1858; Awadh was subdued only in March 1858: the longest resistance.</tspan></text>
+<text x="1084" y="3947.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3962.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">British accounts made the siege a story of survival and heroic triumph; Barker's Relief of Lucknow (1859) fixed the image.</tspan></text>
+<text x="1084" y="3968.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3983.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Lucknow shows both sides: Awadh's popular resistance and the British story of heroic survival that shaped opinion at home.</tspan></text>
+<rect x="2399.5" y="2964.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="2983.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">On what date did the sepoys of Meerut break out in mutiny?</tspan></text>
+<text x="2405" y="3001.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">10 May 1857; Delhi reached 11 May</tspan></text>
+<rect x="2399.5" y="3041.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3060.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">The cartridges of which rifle, greased with cow and pig fat, were rumoured?</tspan></text>
+<text x="2405" y="3078.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Enfield rifle</tspan></text>
+<rect x="2399.5" y="3118.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3137.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Prophecy said British rule would end on the centenary of which battle?</tspan></text>
+<text x="2405" y="3155.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Plassey, 23 June 1857</tspan></text>
+<rect x="2399.5" y="3195.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3214.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who called Awadh 'a cherry that will drop into our mouth one day'?</tspan></text>
+<text x="2405" y="3232.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Lord Dalhousie (1851)</tspan></text>
+<rect x="2399.5" y="3272.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3291.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which region was called the 'nursery of the Bengal Army'?</tspan></text>
+<text x="2405" y="3309.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Awadh (and east UP)</tspan></text>
+<rect x="2399.5" y="3349.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3368.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who painted 'Relief of Lucknow' (1859)?</tspan></text>
+<text x="2405" y="3386.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Thomas Jones Barker</tspan></text>
+<rect x="2399.5" y="3426.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3445.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who painted 'In Memoriam' showing English women and children?</tspan></text>
+<text x="2405" y="3463.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Joseph Noel Paton</tspan></text>
+<rect x="2399.5" y="3503.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3522.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which maulvi was popularly called Danka Shah?</tspan></text>
+<text x="2405" y="3540.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Maulvi Ahmadullah Shah</tspan></text>
+<rect x="3429.5" y="2964.5" width="922" height="416" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3435" y="2983.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mutiny vs revolt</tspan><tspan fill="#0f172a">  —  Mutiny: sepoys' disobedience in the army; revolt: rising of people against authority (NCERT box)</tspan></text>
+<text x="3435" y="2991.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3006.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Ishtahar / arzi</tspan><tspan fill="#0f172a">  —  Ishtahar: rebel notification or proclamation; arzi: petition, e.g. the sepoys' arzi (Source 6)</tspan></text>
+<text x="3435" y="3013.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3028.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Taluqdar</tspan><tspan fill="#0f172a">  —  Awadh landlord with forts and armed retainers under the Nawab; 67 to 38 per cent of villages lost in 1856</tspan></text>
+<text x="3435" y="3035.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3050.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Summary Settlement 1856</tspan><tspan fill="#0f172a">  —  First British revenue settlement in Awadh; treated taluqdars as interlopers and </tspan></text>
+<text x="3435" y="3067.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">removed them</tspan></text>
+<text x="3435" y="3074.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3089.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Subsidiary Alliance</tspan><tspan fill="#0f172a">  —  Wellesley's 1798 system: British force in ally's land, ally pays, Resident at court; Awadh 1801</tspan></text>
+<text x="3435" y="3097.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3111.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Doctrine of lapse</tspan><tspan fill="#0f172a">  —  Dalhousie's rule that a state without a natural heir passed to the Company (Satara, Jhansi); </tspan></text>
+<text x="3435" y="3129.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">recalled</tspan></text>
+<text x="3435" y="3136.682" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3151.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Enfield rifle</tspan><tspan fill="#0f172a">  —  Rifle with new greased cartridges that sepoys believed had cow and pig fat; triggered the revolt</tspan></text>
+<text x="3435" y="3158.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3173.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Rani Lakshmi Bai</tspan><tspan fill="#0f172a">  —  Rani of Jhansi; forced by popular pressure to lead; killed June 1858; nationalist icon (Figs. 10.3, </tspan></text>
+<text x="3435" y="3191.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">10.18)</tspan></text>
+<text x="3435" y="3198.377" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3213.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Nana Sahib</tspan><tspan fill="#0f172a">  —  Successor to Peshwa Baji Rao II; leader at Kanpur; escaped to Nepal at end of 1858</tspan></text>
+<text x="3435" y="3220.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3235.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Begum Hazrat Mahal</tspan><tspan fill="#0f172a">  —  Wajid Ali Shah's wife; taluqdars joined her at Lucknow; her son Birjis Qadr was hailed leader</tspan></text>
+<text x="3435" y="3242.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3257.478" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Maulvi Ahmadullah Shah</tspan><tspan fill="#0f172a">  —  Danka Shah; preached jehad; leader of 22nd Native Infantry; fought at Chinhat</tspan></text>
+<text x="3435" y="3264.729" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3279.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Tantia Tope</tspan><tspan fill="#0f172a">  —  Nana Sahib's general; fought at Kanpur and Gwalior; captured and executed 1859 (recalled)</tspan></text>
+<text x="3435" y="3286.846" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3301.712" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Bakht Khan</tspan><tspan fill="#0f172a">  —  Led Bareilly troops to Delhi; rebel commander under Bahadur Shah (recalled)</tspan></text>
+<text x="3435" y="3308.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3323.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Firangi raj</tspan><tspan fill="#0f172a">  —  Rebels' term for British rule; firangi: foreigner, often derogatory</tspan></text>
+<text x="3435" y="3331.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<rect x="3429.5" y="3537.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3556.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Mutiny = sepoys; revolt = civilian rising (peasants, zamindars, rajas, jagirdars). Calling all of 1857 'a mutiny' misses </tspan></text>
+<text x="3435" y="3574.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the chapter's point.</tspan></text>
+<rect x="3429.5" y="3614.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3633.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Meerut is 10 May; the sepoys reached the Red Fort on 11 May. Bahadur Shah was reluctant and only nominal leader; </tspan></text>
+<text x="3435" y="3651.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">he did not plan the revolt.</tspan></text>
+<rect x="3429.5" y="3691.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3710.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Dalhousie annexed Awadh (1856); Canning was Governor General in the revolt, mocked for clemency. Subsidiary </tspan></text>
+<text x="3435" y="3728.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Alliance: devised 1798, Awadh 1801.</tspan></text>
+<rect x="3429.5" y="3768.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3787.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Relief of Lucknow and In Memoriam are paintings; Justice and Clemency of Canning are Punch cartoons; the </tspan></text>
+<text x="3435" y="3805.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">executions are in Illustrated London News.</tspan></text>
+<rect x="3429.5" y="3845.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3864.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Taluqdar villages fell from 67 to 38 per cent (1856); Awadh revenue demand rose 30 to 70 per cent. Do not swap </tspan></text>
+<text x="3435" y="3882.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">these numbers.</tspan></text>
+<rect x="3429.5" y="3922.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3941.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Campbell's relief: NCERT says 'twenty days later' than 25 Sept, but the usual date is mid-Nov 1857. Give 25 Sept only </tspan></text>
+<text x="3435" y="3959.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">for Outram and Havelock.</tspan></text>
+<rect x="0.5" y="4149.5" width="4399" height="43" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="4176.193" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="15">Study aid built from the NCERT chapter structure. ? items were recalled, not matched with the book: confirm them in your NCERT. Sources/figures: NCERT Themes in Indian History.</tspan></text>
+<rect x="48.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="248.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="516.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="786.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1054.5" y="450.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1324.5" y="661.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1592.5" y="465.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1862.5" y="661.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2130.5" y="465.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2400.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2668.5" y="467.5" width="7" height="93" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2938.5" y="661.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3206.5" y="465.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3476.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3744.5" y="465.5" width="7" height="95" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3948.5" y="661.5" width="7" height="110" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="48.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="598.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1149.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1700.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2250.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2800.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3351.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3902.5" y="980.5" width="7" height="484" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="40.5" y="1677.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1677.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="1945.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1945.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2213.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2213.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2481.5" width="7" height="220" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="1533.5" y="1677.5" width="7" height="134" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1677.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1824.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1842.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1971.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1989.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="3027.5" y="1677.5" width="7" height="251" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1677.5" width="7" height="248" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1956.5" width="7" height="248" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="1959.5" width="7" height="213" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2203.5" width="7" height="213" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2235.5" width="7" height="251" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2447.5" width="7" height="248" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2517.5" width="7" height="234" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="40.5" y="2964.5" width="7" height="185" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3172.5" width="7" height="150" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3345.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3533.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3721.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3909.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="1070.5" y="2964.5" width="7" height="260" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3247.5" width="7" height="243" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3513.5" width="7" height="260" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3796.5" width="7" height="205" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="2391.5" y="2964.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3041.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3118.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3195.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3272.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3349.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3426.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3503.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="3421.5" y="2964.5" width="7" height="416" fill="#475569" stroke="#272f3a" stroke-width="1"/>
+<rect x="3421.5" y="3537.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3614.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3691.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3768.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3845.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3922.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="172.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="442.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="710.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="980.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1248.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1518.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="1786.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2056.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2324.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2594.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="2862.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3132.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3400.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3670.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="3938.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<rect x="4208.5" y="601.5" width="19" height="19" fill="#9f1239" stroke="#570a1f" stroke-width="1"/>
+<path d="M48 611 C2193.695 611 2199.982 611 4333.141 611" fill="none" stroke="#9f1239" stroke-width="7"/>
+<polygon points="4352,611 4325,623.15 4325,598.85" fill="#9f1239"/>
+<path d="M182 611 C182 586 182 586 182 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M452 611 C452 636 452 636 452 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M720 611 C720 586 720 586 720 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M990 611 C990 636 990 636 990 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1258 611 C1258 586 1258 586 1258 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1528 611 C1528 636 1528 636 1528 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M1796 611 C1796 586 1796 586 1796 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2066 611 C2066 636 2066 636 2066 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2334 611 C2334 586 2334 586 2334 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2604 611 C2604 636 2604 636 2604 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M2872 611 C2872 586 2872 586 2872 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3142 611 C3142 636 3142 636 3142 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3410 611 C3410 586 3410 586 3410 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3680 611 C3680 636 3680 636 3680 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M3948 611 C3948 586 3948 586 3948 561" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M4218 611 C4218 636 4218 636 4218 661" fill="none" stroke="#9f1239" stroke-width="2"/>
+<path d="M498 1018.803 C547.436 1018.803 551.614 1018.803 593.4 1018.803" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="606,1018.803 588,1026.903 588,1010.703" fill="#9f1239"/>
+<path d="M1048 1018.803 C1097.939 1018.803 1102.118 1018.803 1144.399 1018.803" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="1157,1018.803 1139,1026.903 1139,1010.703" fill="#9f1239"/>
+<path d="M1599 1018.803 C1648.939 1018.803 1653.118 1018.803 1695.399 1018.803" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="1708,1018.803 1690,1026.903 1690,1010.703" fill="#9f1239"/>
+<path d="M2150 1018.803 C2199.436 1018.803 2203.614 1018.803 2245.4 1018.803" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="2258,1018.803 2240,1026.903 2240,1010.703" fill="#9f1239"/>
+<path d="M2700 1018.803 C2749.436 1018.803 2753.614 1018.803 2795.4 1018.803" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="2808,1018.803 2790,1026.903 2790,1010.703" fill="#9f1239"/>
+<path d="M3250 1018.803 C3299.939 1018.803 3304.118 1018.803 3346.399 1018.803" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="3359,1018.803 3341,1026.903 3341,1010.703" fill="#9f1239"/>
+<path d="M3801 1018.803 C3850.939 1018.803 3855.118 1018.803 3897.399 1018.803" fill="none" stroke="#9f1239" stroke-width="4"/>
+<polygon points="3910,1018.803 3892,1026.903 3892,1010.703" fill="#9f1239"/>
+</svg>

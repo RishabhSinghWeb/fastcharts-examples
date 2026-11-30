@@ -1,0 +1,977 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4840" height="4508" viewBox="-220 -204.9 4840 4508">
+<rect x="-220" y="-204.9" width="4840" height="4508" fill="#ffffff"/>
+<rect x="0.5" y="354.5" width="4399" height="460" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="391.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#166534" font-size="34" font-weight="bold">KEY DATES</tspan></text>
+<text x="6" y="414.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">in time order, not to scale · bold = year · grey = why it matters</tspan></text>
+<rect x="0.5" y="887.5" width="4399" height="641" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="924.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#166534" font-size="34" font-weight="bold">THE STORY IN 8 BLOCKS</tspan></text>
+<text x="6" y="947.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">NCERT section order · bold = keywords · arrow = what leads to what</tspan></text>
+<rect x="0.5" y="1601.5" width="1412" height="1182" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="1638.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#1d4ed8" font-size="34" font-weight="bold">SOURCE BOXES</tspan></text>
+<text x="6" y="1661.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">BLUE · primary-source extracts: 4-mark question material</tspan></text>
+<rect x="1493.5" y="1601.5" width="1412" height="1182" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1499" y="1638.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#6d28d9" font-size="34" font-weight="bold">OTHER NCERT BOXES</tspan></text>
+<text x="1499" y="1661.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">PURPLE · Box items and Discuss... prompts</tspan></text>
+<rect x="2987.5" y="1601.5" width="1412" height="1182" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2993" y="1638.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#0f766e" font-size="34" font-weight="bold">PICTURE QUESTIONS</tspan></text>
+<text x="2993" y="1661.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">TEAL · NCERT figures: identify it, give 3 facts</tspan></text>
+<rect x="0.5" y="2856.5" width="969" height="1167" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="6" y="2893.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#334155" font-size="34" font-weight="bold">3-MARK ANSWERS</tspan></text>
+<text x="6" y="2916.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">three points, one line each: about 60-80 words</tspan></text>
+<rect x="1030.5" y="2856.5" width="1260" height="1167" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="1036" y="2893.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#9d174d" font-size="34" font-weight="bold">8-MARK ANSWERS</tspan></text>
+<text x="1036" y="2916.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">intro line, 5-6 evidence points, conclusion: about 250 words</tspan></text>
+<rect x="2351.5" y="2856.5" width="969" height="1167" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="2357" y="2893.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#a16207" font-size="34" font-weight="bold">RAPID-FIRE MCQ</tspan></text>
+<text x="2357" y="2916.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">one-mark facts: read these last</tspan></text>
+<rect x="3381.5" y="2856.5" width="1018" height="548" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3387" y="2893.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="34" font-weight="bold">TERMS AND PEOPLE</tspan></text>
+<text x="3387" y="2916.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">use these words in answers: examiners look for them</tspan></text>
+<rect x="3381.5" y="3429.5" width="1018" height="594" fill="#fff1f2" stroke="#8c8585" stroke-width="1"/>
+<text x="3387" y="3466.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#b91c1c" font-size="34" font-weight="bold">TRAPS</tspan></text>
+<text x="3387" y="3489.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#475569" font-size="16">where marks are lost</tspan></text>
+<rect x="0.5" y="0.5" width="1759" height="201" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<text x="6" y="32.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">CHAPTER 6   ·   PART II   ·   MEDIEVAL</tspan></text>
+<text x="6" y="43.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="6"> </tspan></text>
+<text x="6" y="102.675" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="62" font-weight="bold">Bhakti-Sufi Traditions</tspan></text>
+<text x="6" y="145.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#ffffff" font-size="30">Changes in Religious Beliefs and Devotional Texts</tspan></text>
+<text x="6" y="161.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#0f172a" font-size="10"> </tspan></text>
+<text x="6" y="186.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#fde68a" font-size="24" font-weight="bold">c. 8th to 18th century</tspan></text>
+<rect x="1840.5" y="0.5" width="1479" height="201" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="1846" y="73.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#a16207" font-size="18" font-weight="bold">THE BIG IDEA</tspan></text>
+<text x="1846" y="81.432" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1846" y="107.437" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">Poet-saints and Sufi shaikhs made religion personal, devotional and regional-language, often critiquing </tspan></text>
+<text x="1846" y="138.867" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="27" xml:space="preserve"><tspan fill="#0f172a" font-size="27">caste and ritual; historians recover them only through texts shaped by later followers.</tspan></text>
+<rect x="3400.5" y="0.5" width="999" height="201" fill="#f1f5f9" stroke="#858789" stroke-width="1"/>
+<text x="3406" y="22.708" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">HOW IT IS ASKED</tspan></text>
+<text x="3406" y="30.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3406" y="47.389" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">8-mark: rulers and Nayanars/sufis; Sufi beliefs and practices; languages of bhakti-sufi thinkers; Kabir/Nanak. </tspan></text>
+<text x="3406" y="67.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="17">4-mark: Sources 1-4, 7, 9-11; Figs. 6.4, 6.5, 6.9-6.12. NCERT end map task exists, not in syllabus.</tspan></text>
+<text x="3406" y="78.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#0f172a" font-size="8"> </tspan></text>
+<text x="3406" y="97.208" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#475569" font-size="18" font-weight="bold">LINKS TO OTHER CHAPTERS</tspan></text>
+<text x="3406" y="116.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#166534" font-size="16" font-weight="bold">→ Ch 4  </tspan><tspan fill="#0f172a" font-size="16">Stupas, monasteries, temples of ch 4 are the starting point; Fig. 6.2 is compared with Fig. 4.26</tspan></text>
+<text x="3406" y="134.93" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#166534" font-size="16" font-weight="bold">→ Ch 5  </tspan><tspan fill="#0f172a" font-size="16">Chapter 5 shows how the term 'Hindu' was used; Chapter 6 shows names for migrant communities</tspan></text>
+<text x="3406" y="153.555" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#166534" font-size="16" font-weight="bold">→ Ch 9  </tspan><tspan fill="#0f172a" font-size="16">Mughals came to see themselves as emperors of all peoples, as Akbar's Khambat farman shows</tspan></text>
+<rect x="0.5" y="226.5" width="4399" height="55" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="260.578" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="19" xml:space="preserve"><tspan fill="#1d4ed8" font-size="19" font-weight="bold">■ BLUE</tspan><tspan fill="#0f172a" font-size="19"> = NCERT Source box        </tspan><tspan fill="#6d28d9" font-size="19" font-weight="bold">■ PURPLE</tspan><tspan fill="#0f172a" font-size="19"> = other NCERT box / Discuss...        </tspan><tspan fill="#0f766e" font-size="19" font-weight="bold">■ TEAL</tspan><tspan fill="#0f172a" font-size="19"> = picture        </tspan><tspan fill="#15803d" font-size="19" font-weight="bold">✓</tspan><tspan fill="#0f172a" font-size="19"> = matched with NCERT-derived text        </tspan><tspan fill="#b45309" font-size="19" font-weight="bold">?</tspan><tspan fill="#0f172a" font-size="19"> = recalled: confirm in your book        </tspan><tspan fill="#0f172a" font-size="19" font-weight="bold">→ BLOCK n</tspan><tspan fill="#0f172a" font-size="19"> = which story card it belongs to</tspan></text>
+<rect x="56.5" y="468.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="62" y="494.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">c. 6th century</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="62" y="513.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Alvars (Vishnu) and Nayanars (Shiva) lead early </tspan></text>
+<text x="62" y="530.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bhakti movements in Tamil country</tspan></text>
+<text x="62" y="546.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Hymns in Tamil; shrines become pilgrimage centres</tspan></text>
+<rect x="256.5" y="664.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="262" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">711</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="262" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Arab general Muhammad Qasim conquers Sind; it </tspan></text>
+<text x="262" y="726.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">joins the Caliph's domain</tspan></text>
+<text x="262" y="742.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Early Islamic rule in the subcontinent</tspan></text>
+<rect x="524.5" y="450.5" width="395" height="113" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="530" y="476.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">10th century</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="530" y="495.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Alvar hymns compiled as Nalayira </tspan></text>
+<text x="530" y="512.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Divyaprabandham; Tevaram compiled and </tspan></text>
+<text x="530" y="530.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">classified by music</tspan></text>
+<text x="530" y="546.059" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ 'Tamil Veda' and Nayanar anthology</tspan></text>
+<rect x="794.5" y="664.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="800" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">c. 945</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="800" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Inscription: Chola king Parantaka I consecrates </tspan></text>
+<text x="800" y="726.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">metal images of Appar, Sambandar, Sundarar</tspan></text>
+<text x="800" y="742.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Royal patronage of Nayanars; images carried in </tspan></text>
+<text x="800" y="757.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">processions</tspan></text>
+<rect x="1062.5" y="453.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1068" y="479.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1039-1073</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1068" y="498.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Hujwiri taken captive across Indus (1039); writes </tspan></text>
+<text x="1068" y="515.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kashf-ul-Mahjub at Lahore; dies 1073</tspan></text>
+<text x="1068" y="531.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Revered as Data Ganj Bakhsh; early Persian treatise on </tspan></text>
+<text x="1068" y="546.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">tasawwuf</tspan></text>
+<rect x="1332.5" y="664.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1338" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1106-1168</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1338" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Lifetime of Basavanna, Brahmana minister at a </tspan></text>
+<text x="1338" y="726.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kalachuri court, leader of the Virashaivas</tspan></text>
+<text x="1338" y="742.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ 12th-century challenge to caste; vachanas in Kannada</tspan></text>
+<rect x="1600.5" y="453.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1606" y="479.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1235</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1606" y="498.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Death of Shaikh Muinuddin Sijzi (Ajmer) and </tspan></text>
+<text x="1606" y="515.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Qutbuddin Bakhtiyar Kaki (Delhi)</tspan></text>
+<text x="1606" y="531.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Ajmer dargah of Gharib Nawaz becomes the most </tspan></text>
+<text x="1606" y="546.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">revered Chishti shrine</tspan></text>
+<rect x="1870.5" y="664.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1876" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1265</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1876" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Death of Shaikh Fariduddin Ganj-i Shakar (Baba </tspan></text>
+<text x="1876" y="726.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Farid) at Ajodhan (now Pakistan)</tspan></text>
+<text x="1876" y="742.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ His local-language verses were included in the Guru </tspan></text>
+<text x="1876" y="757.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">Granth Sahib</tspan></text>
+<rect x="2138.5" y="468.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2144" y="494.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1324-1351</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2144" y="513.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Muhammad bin Tughlaq rules; first Sultan to visit </tspan></text>
+<text x="2144" y="530.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Muinuddin's dargah at Ajmer</tspan></text>
+<text x="2144" y="546.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Sultans courted sufi shrines</tspan></text>
+<rect x="2408.5" y="664.5" width="395" height="110" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2414" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1325</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2414" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Death of Shaikh Nizamuddin Auliya (Delhi) and of </tspan></text>
+<text x="2414" y="726.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Amir Khusrau (b. 1253)</tspan></text>
+<text x="2414" y="742.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Ghiyaspur khanqah; Khusrau gave Chishti sama' the </tspan></text>
+<text x="2414" y="757.731" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">qaul</tspan></text>
+<rect x="2676.5" y="468.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2682" y="494.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1395</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2682" y="513.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Shah Hamadan mosque built at Srinagar on the </tspan></text>
+<text x="2682" y="530.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Jhelum</tspan></text>
+<text x="2682" y="546.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Fig. 6.11: Kashmiri wooden architecture</tspan></text>
+<rect x="2946.5" y="664.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="2952" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1469-1539</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2952" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Baba Guru Nanak, born at Nankana Sahib near the </tspan></text>
+<text x="2952" y="726.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ravi</tspan></text>
+<text x="2952" y="742.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Nirguna bhakti; sangat; Angad named successor</tspan></text>
+<rect x="3214.5" y="468.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3220" y="494.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1568-1580</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3220" y="513.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Akbar gives a huge degh at Ajmer (1568); visits </tspan></text>
+<text x="3220" y="530.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the dargah fourteen times till 1580</tspan></text>
+<text x="3220" y="546.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Mughal patronage of the Chishti shrine</tspan></text>
+<rect x="3484.5" y="664.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3490" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1598</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3490" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Akbar's farman lets Jesuit padris build a church at </tspan></text>
+<text x="3490" y="726.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Khambat, Gujarat (Source 5)</tspan></text>
+<text x="3490" y="742.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Flexible policy towards non-Muslim institutions</tspan></text>
+<rect x="3752.5" y="468.5" width="395" height="95" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3758" y="494.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1604</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="3758" y="513.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Guru Arjan compiles the Adi Granth (hymns of </tspan></text>
+<text x="3758" y="530.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gurus, Farid, Ravidas, Kabir)</tspan></text>
+<text x="3758" y="546.598" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Chapter names Arjan, gives no year; 1604 is recalled</tspan></text>
+<rect x="3956.5" y="664.5" width="395" height="93" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3962" y="690.421" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="22" font-weight="bold">1699</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309" font-weight="bold">?</tspan></text>
+<text x="3962" y="709.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Guru Gobind Singh founds the Khalsa Panth</tspan></text>
+<text x="3962" y="725.137" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">→ Chapter gives no year; Sikhs become a socio-religious </tspan></text>
+<text x="3962" y="740.27" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="13">and military force</tspan></text>
+<rect x="56.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="62" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 1</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 1. A Mosaic of Religious Beliefs and Practices</tspan></text>
+<text x="62" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">A mosaic of beliefs and practices</tspan></text>
+<text x="62" y="1036.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="62" y="1051.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Wide range of gods and goddesses visible in sculpture </tspan></text>
+<text x="62" y="1069.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and texts; Vishnu, Shiva and the goddess, each </tspan></text>
+<text x="62" y="1086.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">visualised in many forms, remained the major deities.</tspan></text>
+<text x="62" y="1093.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1108.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Integration of cults: Puranic texts in simple Sanskrit </tspan></text>
+<text x="62" y="1126.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">verse for women and Shudras; Brahmanas also </tspan></text>
+<text x="62" y="1143.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">reworked others' beliefs ('great' and 'little' traditions).</tspan></text>
+<text x="62" y="1151.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1165.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Puri: local deity, wooden image by tribal specialists, </tspan></text>
+<text x="62" y="1183.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">called Jagannatha, a form of Vishnu, by the 12th c. (Fig. </tspan></text>
+<text x="62" y="1200.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">6.2); local goddesses became wives of Vishnu or Shiva.</tspan></text>
+<text x="62" y="1208.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1222.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Tantric worship, tied to the goddess: open to women </tspan></text>
+<text x="62" y="1240.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and men, ignored caste and class in ritual, influenced </tspan></text>
+<text x="62" y="1257.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Shaivism and Buddhism; Vedic loyalists condemned it.</tspan></text>
+<text x="62" y="1265.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1279.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Vedic gods Agni, Indra, Soma became marginal, yet </tspan></text>
+<text x="62" y="1297.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Vedas stayed authoritative; ties with Buddhism and </tspan></text>
+<text x="62" y="1314.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Jainism were tense. Bhakti already had a thousand-year </tspan></text>
+<text x="62" y="1332.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">history.</tspan></text>
+<text x="62" y="1339.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="62" y="1354.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Integration of cults</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Great/little </tspan></text>
+<text x="62" y="1371.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">traditions</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Tantric</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Jagannatha</tspan></text>
+<rect x="606.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="612" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 2</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2. Poems of Prayer: Early Traditions of Bhakti</tspan></text>
+<text x="612" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Alvars and Nayanars of Tamil </tspan></text>
+<text x="612" y="1052.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Nadu</tspan></text>
+<text x="612" y="1062.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="612" y="1077.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Alvars (immersed in Vishnu's devotion) and Nayanars </tspan></text>
+<text x="612" y="1094.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Shiva's devotees), c. 6th century, sang Tamil hymns </tspan></text>
+<text x="612" y="1112.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">while travelling; their shrines became temples, pilgrim </tspan></text>
+<text x="612" y="1129.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">centres.</tspan></text>
+<text x="612" y="1137.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1151.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Saguna (with attributes: Shiva, Vishnu, avatars, Devi) </tspan></text>
+<text x="612" y="1169.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">vs nirguna (abstract god) bhakti; Brahmanas stayed </tspan></text>
+<text x="612" y="1186.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">intermediaries but women and 'lower castes' were </tspan></text>
+<text x="612" y="1204.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">accepted.</tspan></text>
+<text x="612" y="1211.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1226.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Caste: bhaktas ranged from Brahmanas to artisans, </tspan></text>
+<text x="612" y="1243.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cultivators, 'untouchables'; some historians see protest </tspan></text>
+<text x="612" y="1261.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">or reform (Sources 1, 2); one anthology was called Tamil </tspan></text>
+<text x="612" y="1278.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Veda.</tspan></text>
+<text x="612" y="1286.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1300.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ By the 10th c.: 12 Alvars in the Nalayira </tspan></text>
+<text x="612" y="1318.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Divyaprabandham ('Four Thousand Sacred </tspan></text>
+<text x="612" y="1335.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Compositions'); Appar, Sambandar, Sundarar in the </tspan></text>
+<text x="612" y="1353.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Tevaram, classified by music.</tspan></text>
+<text x="612" y="1360.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1375.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Women: Andal, Vishnu's beloved; Karaikkal Ammaiyar </tspan></text>
+<text x="612" y="1392.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Shiva), extreme ascetic (Source 3, Fig. 6.4); they left </tspan></text>
+<text x="612" y="1410.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">social duties, joined no nuns' order, defied patriarchy.</tspan></text>
+<text x="612" y="1417.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="612" y="1432.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Alvars</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Nayanars</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Nalayira </tspan></text>
+<text x="612" y="1449.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Divyaprabandham</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Tevaram</tspan></text>
+<rect x="1157.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1163" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 3</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 2.4 Relations with the state</tspan></text>
+<text x="1163" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Bhakti and the Chola state</tspan></text>
+<text x="1163" y="1036.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1163" y="1051.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Pallavas and Pandyas (c. 6th-9th c.) ruled; Buddhism </tspan></text>
+<text x="1163" y="1069.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and Jainism had merchant and artisan support but only </tspan></text>
+<text x="1163" y="1086.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">occasional royal patronage.</tspan></text>
+<text x="1163" y="1093.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1108.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Tamil bhakti hymns, especially Nayanar, oppose </tspan></text>
+<text x="1163" y="1126.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Buddhism and Jainism; historians explain this by </tspan></text>
+<text x="1163" y="1143.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">competition for royal patronage.</tspan></text>
+<text x="1163" y="1151.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1165.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Cholas (9th-13th c.) made land grants and built Vishnu </tspan></text>
+<text x="1163" y="1183.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and Shiva temples (Chidambaram, Thanjavur, </tspan></text>
+<text x="1163" y="1200.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gangaikondacholapuram); spectacular Shiva bronzes </tspan></text>
+<text x="1163" y="1218.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Fig. 6.5).</tspan></text>
+<text x="1163" y="1225.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1240.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Vellala peasants revered the saints; Chola kings </tspan></text>
+<text x="1163" y="1257.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">claimed divine support and status through splendid </tspan></text>
+<text x="1163" y="1275.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">temples with stone and metal sculpture recreating the </tspan></text>
+<text x="1163" y="1292.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">saints' visions.</tspan></text>
+<text x="1163" y="1300.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1314.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Kings brought Tamil Shaiva hymns into temples and </tspan></text>
+<text x="1163" y="1332.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">organised the Tevaram; c. 945 inscription: Parantaka I </tspan></text>
+<text x="1163" y="1349.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">consecrated metal images of Appar, Sambandar, </tspan></text>
+<text x="1163" y="1367.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sundarar.</tspan></text>
+<text x="1163" y="1374.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1163" y="1389.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Cholas</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Vellala peasants</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Parantaka I</tspan><tspan fill="#0f172a"> </tspan></text>
+<text x="1163" y="1406.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">· </tspan><tspan fill="#0f172a" font-weight="bold">Nataraja</tspan></text>
+<rect x="1708.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="1714" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 4</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 3. The Virashaiva Tradition in Karnataka</tspan></text>
+<text x="1714" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Virashaivas of Karnataka</tspan></text>
+<text x="1714" y="1036.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="1714" y="1051.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ 12th c. movement led by Basavanna (1106-68), a </tspan></text>
+<text x="1714" y="1069.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Brahmana minister at a Kalachuri court; followers are </tspan></text>
+<text x="1714" y="1086.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Virashaivas (heroes of Shiva) or Lingayats (wearers of </tspan></text>
+<text x="1714" y="1104.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the linga).</tspan></text>
+<text x="1714" y="1111.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1126.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ They worship Shiva as a linga, worn by men in a small </tspan></text>
+<text x="1714" y="1143.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">silver case on a loop over the left shoulder, and revere </tspan></text>
+<text x="1714" y="1161.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the jangama (wandering monks).</tspan></text>
+<text x="1714" y="1168.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1183.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ They believe the devotee merges with Shiva at death </tspan></text>
+<text x="1714" y="1200.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and does not return, so they bury their dead instead of </tspan></text>
+<text x="1714" y="1218.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cremating as the Dharmashastras prescribe.</tspan></text>
+<text x="1714" y="1225.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1240.392" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ They challenged caste, Brahmanical 'pollution' and </tspan></text>
+<text x="1714" y="1257.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rebirth; allowed post-puberty marriage and widow </tspan></text>
+<text x="1714" y="1275.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">remarriage; won followers among the marginalised.</tspan></text>
+<text x="1714" y="1282.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1297.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Knowledge comes from vachanas (sayings) in Kannada </tspan></text>
+<text x="1714" y="1314.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">by women and men of the movement; Source 4: </tspan></text>
+<text x="1714" y="1332.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Basavanna mocks stone-serpent and image worship.</tspan></text>
+<text x="1714" y="1339.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1714" y="1354.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Basavanna</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Lingayat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Vachana</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="1714" y="1371.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Jangama</tspan></text>
+<rect x="2258.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="2264" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 5</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 4 North India ferment; 5 Islamic traditions</tspan></text>
+<text x="2264" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">North Indian ferment; Islamic </tspan></text>
+<text x="2264" y="1052.491" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">traditions</tspan></text>
+<text x="2264" y="1062.321" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2264" y="1077.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ North India: no Alvar-like hymns till 14th c.; Rajput </tspan></text>
+<text x="2264" y="1094.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">states gave Brahmanas key roles; Naths, Jogis, Siddhas </tspan></text>
+<text x="2264" y="1112.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(often weavers) doubted Vedas, used people's </tspan></text>
+<text x="2264" y="1129.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">languages.</tspan></text>
+<text x="2264" y="1137.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1151.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Turks set up the Delhi Sultanate (13th c.), weakening </tspan></text>
+<text x="2264" y="1169.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rajput states and their Brahmanas; Muhammad Qasim </tspan></text>
+<text x="2264" y="1186.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">took Sind in 711; Arab merchants already visited </tspan></text>
+<text x="2264" y="1204.306" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">western ports.</tspan></text>
+<text x="2264" y="1211.557" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1226.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Ulama, shari'a guided rulers in theory; zimmis </tspan></text>
+<text x="2264" y="1243.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(protected non-Muslims, Hindus too) paid jizya; in </tspan></text>
+<text x="2264" y="1261.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">practice land grants to Hindu, Jaina, Christian bodies </tspan></text>
+<text x="2264" y="1278.806" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Sources 5, 6).</tspan></text>
+<text x="2264" y="1286.057" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1300.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Five pillars (shahada, namaz, zakat, sawm, hajj) </tspan></text>
+<text x="2264" y="1318.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">overlaid with sect and custom: Khojah ginans; Malabar </tspan></text>
+<text x="2264" y="1335.845" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Arab traders adopted Malayalam and matriliny.</tspan></text>
+<text x="2264" y="1343.096" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1357.962" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Mosques: universal mihrab, minbar, Mecca-facing; </tspan></text>
+<text x="2264" y="1375.423" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">local roofs, materials (Figs. 6.9-6.11). Migrants: </tspan></text>
+<text x="2264" y="1392.884" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Turushka, Tajika, Parashika; 'Muslim' rarely used </tspan></text>
+<text x="2264" y="1410.345" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(8th-14th c.).</tspan></text>
+<text x="2264" y="1417.596" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2264" y="1432.462" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Zimmi</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Jizya</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Ulama</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Mihrab</tspan></text>
+<rect x="2808.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="2814" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 6</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 6 Growth of Sufism; 7 The Chishtis</tspan></text>
+<text x="2814" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Sufism and the Chishtis</tspan></text>
+<text x="2814" y="1036.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="2814" y="1051.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sufis turned to asceticism and mysticism against the </tspan></text>
+<text x="2814" y="1069.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Caliphate's materialism; stressed devotion, love of God, </tspan></text>
+<text x="2814" y="1086.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Prophet's example and personal reading of the </tspan></text>
+<text x="2814" y="1104.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Qur'an.</tspan></text>
+<text x="2814" y="1111.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1126.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ By the 11th c.: khanqah under a shaikh/pir/murshid, </tspan></text>
+<text x="2814" y="1143.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">with murids and a khalifa; silsilas (chains to the Prophet) </tspan></text>
+<text x="2814" y="1161.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">from c. 12th c.; dargah, ziyarat, urs; cult of the wali.</tspan></text>
+<text x="2814" y="1168.486" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1183.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Be-shari'a mystics (Qalandars, Madaris, Malangs, </tspan></text>
+<text x="2814" y="1200.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Haidaris) defied the shari'a; ba-shari'a sufis complied. </tspan></text>
+<text x="2814" y="1218.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Chishtis (late 12th c.) were most influential: adapted </tspan></text>
+<text x="2814" y="1235.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">locally.</tspan></text>
+<text x="2814" y="1242.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1257.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nizamuddin's Ghiyaspur khanqah: small rooms, big </tspan></text>
+<text x="2814" y="1275.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hall, langar on futuh, visitors of all kinds; local practices: </tspan></text>
+<text x="2814" y="1292.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bowing, water to visitors, head-shaving, yogic exercises.</tspan></text>
+<text x="2814" y="1300.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1314.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Ajmer: Tughlaq first Sultan to visit, Khalji of Malwa </tspan></text>
+<text x="2814" y="1332.353" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">funded the tomb, Akbar came 14 times; zikr, sama' </tspan></text>
+<text x="2814" y="1349.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(qawwali), Hindavi verse; Sultans gave auqaf and inam.</tspan></text>
+<text x="2814" y="1357.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2814" y="1371.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Khanqah</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Silsila</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Ziyarat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Sama'</tspan></text>
+<rect x="3359.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="3365" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 7</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 8. New Devotional Paths: Dialogue and Dissent</tspan></text>
+<text x="3365" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">New devotional paths in the north</tspan></text>
+<text x="3365" y="1036.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3365" y="1051.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Kabir (c. 14th-15th c.): Reality as Allah, Khuda, alakh, </tspan></text>
+<text x="3365" y="1069.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">nirakar, Brahman, from Islam, Vedanta, yoga; sant </tspan></text>
+<text x="3365" y="1086.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bhasha, ulatbansi verse; Source 10 rejects communal </tspan></text>
+<text x="3365" y="1104.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">divides.</tspan></text>
+<text x="3365" y="1111.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1126.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Baba Guru Nanak (1469-1539): nirguna bhakti; </tspan></text>
+<text x="3365" y="1143.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">rejected sacrifices, ritual baths, images, austerities, </tspan></text>
+<text x="3365" y="1161.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Hindu and Muslim scriptures; formless 'rab'; Punjabi </tspan></text>
+<text x="3365" y="1178.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">shabad.</tspan></text>
+<text x="3365" y="1185.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1200.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nanak set up sangat, named Angad successor; no new </tspan></text>
+<text x="3365" y="1218.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">religion intended. Arjan compiled the Adi Granth; Gobind </tspan></text>
+<text x="3365" y="1235.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Singh added Tegh Bahadur's hymns, founded the Khalsa </tspan></text>
+<text x="3365" y="1253.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Panth.</tspan></text>
+<text x="3365" y="1260.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1275.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Mirabai (c. 15th-16th c.): Merta princess married into </tspan></text>
+<text x="3365" y="1292.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mewar's Sisodia clan; took Krishna as lover, defied her </tspan></text>
+<text x="3365" y="1310.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">husband; Raidas her preceptor in some accounts </tspan></text>
+<text x="3365" y="1327.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Source 11).</tspan></text>
+<text x="3365" y="1334.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1349.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shankaradeva (late 15th c., Assam): Bhagavati </tspan></text>
+<text x="3365" y="1367.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dharma, naam kirtan, satras and naam ghars; </tspan></text>
+<text x="3365" y="1384.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kirtana-ghosha.</tspan></text>
+<text x="3365" y="1391.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3365" y="1406.853" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Kabir</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Guru Nanak</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Mirabai</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Adi </tspan></text>
+<text x="3365" y="1424.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Granth</tspan></text>
+<rect x="3910.5" y="983.5" width="441" height="501" fill="#dcfce7" stroke="#798b7f" stroke-width="1"/>
+<text x="3916" y="1002.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-size="15" font-weight="bold">BLOCK 8</tspan><tspan fill="#0f172a">  </tspan><tspan fill="#475569" font-size="12">NCERT: 9 Reconstructing Histories of Religious Traditions</tspan></text>
+<text x="3916" y="1026.882" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="22" font-weight="bold">Reconstructing religious histories</tspan></text>
+<text x="3916" y="1036.711" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3916" y="1051.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sources: sculpture, architecture, hagiographies and </tspan></text>
+<text x="3916" y="1069.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">poet-saints' compositions: oral, regional-language, set to </tspan></text>
+<text x="3916" y="1086.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">music, compiled by disciples after death, later </tspan></text>
+<text x="3916" y="1104.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">elaborated.</tspan></text>
+<text x="3916" y="1111.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1126.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Kabir: Bijak (Kabirpanth, UP), Granthavali (Dadupanth, </tspan></text>
+<text x="3916" y="1143.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Rajasthan), Adi Granth, all compiled after his death; </tspan></text>
+<text x="3916" y="1161.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">17th-c. hagiographies dispute his birth; Ramananda </tspan></text>
+<text x="3916" y="1178.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">doubtful.</tspan></text>
+<text x="3916" y="1185.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1200.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Sufi texts: treatise Kashf-ul-Mahjub, malfuzat </tspan></text>
+<text x="3916" y="1218.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Fawa'id-al-Fu'ad), maktubat (Ahmad Sirhindi), tazkiras </tspan></text>
+<text x="3916" y="1235.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">(Siyar-ul-Auliya, Akhbar-ul-Akhyar) that glorify their </tspan></text>
+<text x="3916" y="1253.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">orders.</tspan></text>
+<text x="3916" y="1260.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1275.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Each genre, from Basavanna's plain vachanas to </tspan></text>
+<text x="3916" y="1292.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mughal Persian farmans, needs different skills; living </tspan></text>
+<text x="3916" y="1310.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">traditions resist the idea of change, so historians need </tspan></text>
+<text x="3916" y="1327.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">care.</tspan></text>
+<text x="3916" y="1334.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3916" y="1349.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#166534" font-weight="bold">KEY TERMS  </tspan><tspan fill="#0f172a" font-weight="bold">Hagiography</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Malfuzat</tspan><tspan fill="#0f172a"> · </tspan><tspan fill="#0f172a" font-weight="bold">Maktubat</tspan><tspan fill="#0f172a"> · </tspan></text>
+<text x="3916" y="1367.275" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Tazkira</tspan></text>
+<rect x="48.5" y="1697.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1716.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 1   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="1738.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The chaturvedin and the 'outcaste' (Tondaradippodi)</tspan></text>
+<text x="54" y="1746.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1761.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Excerpt by Tondaradippodi, an Alvar who was a Brahmana. He tells Vishnu that the </tspan></text>
+<text x="54" y="1778.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Lord likes servants who love his feet, even if born outcastes, more than </tspan></text>
+<text x="54" y="1796.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Chaturvedins who are strangers to his service.</tspan></text>
+<text x="54" y="1804.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1819.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Devotion counted above birth and Vedic learning; a Brahmana himself </tspan></text>
+<text x="54" y="1836.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">criticised Brahmana pride. Whether he opposed caste itself is for the reader to </tspan></text>
+<text x="54" y="1854.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">argue.</tspan></text>
+<text x="54" y="1861.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="1876.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Do you think Tondaradippodi was opposed to the caste system?</tspan></text>
+<text x="54" y="1884.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="1899.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 1. What does Tondaradippodi say about outcastes </tspan></text>
+<text x="54" y="1917.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and chaturvedins? Was he opposed to caste? Give reasons.</tspan></text>
+<rect x="726.5" y="1697.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1716.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 2   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="1738.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Shastras or devotion? (Appar, a Nayanar)</tspan></text>
+<text x="732" y="1746.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1761.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Appar calls those who quote the law books rogues: of what use are gotra and kula? </tspan></text>
+<text x="732" y="1778.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Just bow to the lord of Marperu (Shiva, Thanjavur) as sole refuge.</tspan></text>
+<text x="732" y="1786.797" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1801.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Both put devotion above birth; Appar is sharper, calling law-quoters rogues, </tspan></text>
+<text x="732" y="1819.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">while Tondaradippodi only ranks learned Brahmanas below devoted outcastes.</tspan></text>
+<text x="732" y="1826.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="1841.478" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Any similarities or differences in the attitudes of Tondaradippodi and </tspan></text>
+<text x="732" y="1858.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">Appar towards Brahmanas?</tspan></text>
+<text x="732" y="1867.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="1882.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Identify the saint and his tradition. What does the verse say </tspan></text>
+<text x="732" y="1899.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">about gotra, kula and law books? Compare with Source 1.</tspan></text>
+<rect x="48.5" y="1965.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="1984.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 3   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2006.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">A demon? (Karaikkal Ammaiyar describes herself)</tspan></text>
+<text x="54" y="2014.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2029.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Karaikkal Ammaiyar, a Shiva devotee, calls herself a female pey (demoness): </tspan></text>
+<text x="54" y="2046.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bulging veins, protruding eyes, white and jutting teeth, shrunken stomach, red </tspan></text>
+<text x="54" y="2064.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hair, long shins; she wails in the forest of Alankatu, home of Shiva.</tspan></text>
+<text x="54" y="2072.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2087.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">A woman devotee rejected conventional feminine beauty and household </tspan></text>
+<text x="54" y="2104.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">roles; extreme asceticism as a path to Shiva; Nayanars include women.</tspan></text>
+<text x="54" y="2112.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2126.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">List the ways in which Karaikkal Ammaiyar depicts herself as </tspan></text>
+<text x="54" y="2144.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">presenting a contrast to traditional notions of feminine beauty.</tspan></text>
+<text x="54" y="2152.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2167.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Who was Karaikkal Ammaiyar? How does Source 3 show her </tspan></text>
+<text x="54" y="2185.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">contrast with traditional notions of feminine beauty?</tspan></text>
+<rect x="726.5" y="1965.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="1984.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 4   →  BLOCK 4</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2006.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Rituals and the real world (Basavanna)</tspan></text>
+<text x="732" y="2014.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2029.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">A vachana of Basavanna: people pour milk on a carved stone serpent but cry 'Kill' </tspan></text>
+<text x="732" y="2046.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">at a real serpent; they drive away the servant of the god who could eat, yet offer </tspan></text>
+<text x="732" y="2064.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dishes to the image, which cannot.</tspan></text>
+<text x="732" y="2072.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2087.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Virashaivas attacked image worship and empty ritual and valued the living </tspan></text>
+<text x="732" y="2104.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">devotee; the argument uses vivid contrasts in plain Kannada speech.</tspan></text>
+<text x="732" y="2112.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2126.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Describe Basavanna's attitude towards rituals. How does he attempt to </tspan></text>
+<text x="732" y="2144.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">convince the listener?</tspan></text>
+<text x="732" y="2152.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2167.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Who was Basavanna? Describe his attitude towards rituals and </tspan></text>
+<text x="732" y="2185.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">how he tries to convince the listener.</tspan></text>
+<rect x="48.5" y="2233.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2252.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 7   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2274.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Pilgrimage of the Mughal princess Jahanara, 1643</tspan></text>
+<text x="54" y="2282.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2297.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">From her Munis al Arwah: Jahanara went from Agra with Shah Jahan to Ajmer, </tspan></text>
+<text x="54" y="2314.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">prayed daily, avoided turning her feet or back to the shrine, went barefoot, kissed </tspan></text>
+<text x="54" y="2332.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the ground, circled the tomb seven times, put itar and her scarf on it.</tspan></text>
+<text x="54" y="2340.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2355.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Ziyarat was an act of deep devotion with strict etiquette; the dargah was a </tspan></text>
+<text x="54" y="2372.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">special place; the Mughal family revered the Chishti saint.</tspan></text>
+<text x="54" y="2380.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2394.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What gestures does Jahanara record to show devotion to the Shaikh? </tspan></text>
+<text x="54" y="2412.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">How does she suggest the dargah was a special place?</tspan></text>
+<text x="54" y="2420.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2435.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">From Source 7, list Jahanara's gestures of devotion and explain </tspan></text>
+<text x="54" y="2453.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">how she shows the dargah was special.</tspan></text>
+<rect x="726.5" y="2233.5" width="639" height="255" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2252.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 9   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2274.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Declining a royal gift (Fawa'id-al-Fu'ad, 1313)</tspan></text>
+<text x="732" y="2282.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2297.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Amir Hasan Sijzi records that Nizamuddin refused a ruler's deed to two gardens </tspan></text>
+<text x="732" y="2314.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and land. He recalled that Shaikh Fariduddin took Ulugh Khan's money for </tspan></text>
+<text x="732" y="2332.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dervishes but returned deeds to four villages.</tspan></text>
+<text x="732" y="2340.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2355.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Chishti shaikhs kept austere distance from rulers, taking only unsolicited </tspan></text>
+<text x="732" y="2372.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">cash; communication was through stories (malfuzat) shared by the master with </tspan></text>
+<text x="732" y="2390.283" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">disciples.</tspan></text>
+<text x="732" y="2397.533" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2412.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">Which aspects of the sufi-state relationship does the account show? </tspan></text>
+<text x="732" y="2429.861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">What does it tell of how the Shaikh spoke to his disciples?</tspan></text>
+<text x="732" y="2438.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2453.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 9. Why did Nizamuddin refuse the gift? What does </tspan></text>
+<text x="732" y="2470.603" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">it show about sufis and the state?</tspan></text>
+<rect x="48.5" y="2501.5" width="639" height="237" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="54" y="2520.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 10   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="54" y="2542.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The One Lord (a composition attributed to Kabir)</tspan></text>
+<text x="54" y="2550.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2565.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Kabir asks how there can be two lords of the world. God has many names (Allah, </tspan></text>
+<text x="54" y="2582.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ram, Karim, Keshav, Hari, Hazrat), like gold shaped into rings and bangles. Both </tspan></text>
+<text x="54" y="2600.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sides are mistaken and waste their lives in disputation.</tspan></text>
+<text x="54" y="2608.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2623.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Kabir rejected the distinction between gods of different communities and </tspan></text>
+<text x="54" y="2640.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">drew on Islamic and Hindu terms; his message was against sectarian quarrel.</tspan></text>
+<text x="54" y="2648.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="2662.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What is Kabir's argument against the distinction made between gods </tspan></text>
+<text x="54" y="2680.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9">of different communities?</tspan></text>
+<text x="54" y="2688.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="54" y="2703.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Read Source 10. What is Kabir's argument against the gods of </tspan></text>
+<text x="54" y="2721.142" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">different communities? Which names does he use?</tspan></text>
+<rect x="726.5" y="2519.5" width="639" height="220" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="732" y="2538.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-size="14" font-weight="bold">SOURCE 11   →  BLOCK 7</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="732" y="2560.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Love for the Lord (a song attributed to Mirabai)</tspan></text>
+<text x="732" y="2568.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2583.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mirabai asks for a sandalwood and aloe funeral pyre lit by the Lord's own hand, its </tspan></text>
+<text x="732" y="2600.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ash smeared on his limbs. Another verse asks what the Rana of Mewar can do, </tspan></text>
+<text x="732" y="2618.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">since only God's anger matters.</tspan></text>
+<text x="732" y="2626.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2641.361" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Infer: </tspan><tspan fill="#0f172a">Intense love for Krishna; she defied her Mewar in-laws and royal authority; </tspan></text>
+<text x="732" y="2658.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">saints' songs are in personal, emotional voice.</tspan></text>
+<text x="732" y="2666.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="732" y="2680.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-weight="bold">Discuss…  </tspan><tspan fill="#6d28d9">What does this indicate about Mirabai's attitude towards the king?</tspan></text>
+<text x="732" y="2689.118" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="732" y="2704.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold">Likely 4-mark Q:  </tspan><tspan fill="#0f172a">Who was Mirabai? What does Source 11 show about her love </tspan></text>
+<text x="732" y="2721.681" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">for God and her attitude to the king?</tspan></text>
+<rect x="1541.5" y="1697.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1716.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">SOURCES 5 AND 6   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1738.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Akbar's farman and Aurangzeb's letter</tspan></text>
+<text x="1547" y="1746.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1761.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">S5: Akbar's 1598 farman lets Jesuit padris build a church at Khambat; local </tspan></text>
+<text x="1547" y="1778.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">dignitaries must not obstruct. S6: Aurangzeb's 1661-62 letter to Jogi Anand Nath </tspan></text>
+<text x="1547" y="1796.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">sends cloth and Rs 25, offers service.</tspan></text>
+<rect x="2219.5" y="1697.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1716.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">SOURCE 8   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1738.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Charkhanama: spinning-wheel song</tspan></text>
+<text x="2225" y="1746.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1761.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">A song set to the spinning wheel's rhythm: zikr-i jali while taking cotton, zikr-i qalbi </tspan></text>
+<text x="2225" y="1778.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">while separating it, zikr-i aini while spooling; breaths counted to 24,000; offered to </tspan></text>
+<text x="2225" y="1796.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the pir. Compare with Source 7.</tspan></text>
+<rect x="1541.5" y="1844.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="1863.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">CHISHTI TEACHERS CHART   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="1885.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Major teachers of the Chishti silsila</tspan></text>
+<text x="1547" y="1893.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="1908.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Muinuddin Sijzi 1235 Ajmer; Qutbuddin Bakhtiyar Kaki 1235 Delhi; Fariduddin </tspan></text>
+<text x="1547" y="1925.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ganj-i Shakar 1265 Ajodhan; Nizamuddin Auliya 1325 Delhi; Nasiruddin Chiragh-i </tspan></text>
+<text x="1547" y="1943.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Dehli 1356 Delhi.</tspan></text>
+<rect x="2219.5" y="1844.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="1863.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: DATA GANJ BAKHSH   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="1885.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">The story of Data Ganj Bakhsh</tspan></text>
+<text x="2225" y="1893.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="1908.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">In 1039 Al Hujwiri of Hujwir near Ghazni was taken captive across the Indus, </tspan></text>
+<text x="2225" y="1925.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">settled at Lahore, wrote Kashf-ul-Mahjub in Persian, died 1073. Mahmud's </tspan></text>
+<text x="2225" y="1943.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">grandson built his tomb; Data Darbar today.</tspan></text>
+<rect x="1541.5" y="1991.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="1547" y="2010.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOX: GREAT/LITTLE   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="1547" y="2032.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">'Great' and 'little' traditions</tspan></text>
+<text x="1547" y="2040.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1547" y="2055.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Coined by sociologist Robert Redfield (20th c.) for peasant societies: rituals from </tspan></text>
+<text x="1547" y="2072.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">priests and rulers (great) vs local practices (little); both change through </tspan></text>
+<text x="1547" y="2090.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">interaction. Scholars dislike the hierarchy, hence quotation marks.</tspan></text>
+<rect x="2219.5" y="1991.5" width="639" height="116" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="2225" y="2010.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#6d28d9" font-size="14" font-weight="bold">BOXES: SUFI TERMS   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="2225" y="2032.097" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="19" font-weight="bold">Tasawwuf and names of silsilas</tspan></text>
+<text x="2225" y="2040.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="2225" y="2055.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Tasawwuf may come from suf (wool), safa (purity) or suffa (platform at the </tspan></text>
+<text x="2225" y="2072.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Prophet's mosque). Qadiri is named after Abd'ul Qadir Jilani; Chishti after Chisht in </tspan></text>
+<text x="2225" y="2090.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">central Afghanistan. Suhrawardi and Naqshbandi also linked to rulers.</tspan></text>
+<rect x="3035.5" y="1697.5" width="639" height="230" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1716.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.2   →  BLOCK 1</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1737.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Jagannatha with sister Subhadra and brother Balarama</tspan></text>
+<text x="3041" y="1745.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1759.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Three images in a row: Jagannatha at extreme right, Subhadra centre, </tspan></text>
+<text x="3041" y="1777.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Balarama left; Vishnu is shown very differently from other regions.</tspan></text>
+<text x="3041" y="1784.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="1799.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ A local deity, made in wood by local tribal specialists, was recognised as a form </tspan></text>
+<text x="3041" y="1817.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">of Vishnu at Puri</tspan></text>
+<text x="3041" y="1834.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Called Jagannatha (lord of the world) by the 12th century</tspan></text>
+<text x="3041" y="1851.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Example of Brahmanas reworking local beliefs: dialogue of 'great' and 'little' </tspan></text>
+<text x="3041" y="1869.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">traditions</tspan></text>
+<text x="3041" y="1877.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="1892.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the deity at extreme right. How does the image illustrate the </tspan></text>
+<text x="3041" y="1910.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">integration of cults?</tspan></text>
+<rect x="3712.5" y="1697.5" width="639" height="248" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1716.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.4   →  BLOCK 2</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="1737.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A twelfth-century bronze image of Karaikkal Ammaiyar</tspan></text>
+<text x="3718" y="1745.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1759.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Bronze image of a woman saint of the Nayanar tradition; link it with her </tspan></text>
+<text x="3718" y="1777.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">self-portrait as a pey in Source 3.</tspan></text>
+<text x="3718" y="1784.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="1799.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Devotee of Shiva; took the path of extreme asceticism; her songs were </tspan></text>
+<text x="3718" y="1817.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">preserved in the Nayanar tradition</tspan></text>
+<text x="3718" y="1834.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Renounced social duties without joining a nuns' order, challenging patriarchal </tspan></text>
+<text x="3718" y="1851.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">norms</tspan></text>
+<text x="3718" y="1869.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Chola-period bronzes of Shiva and saints; Parantaka I's saint images were carried </tspan></text>
+<text x="3718" y="1886.876" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">in processions</tspan></text>
+<text x="3718" y="1895.055" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="1910.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the image. How does it reflect the status of women bhaktas in </tspan></text>
+<text x="3718" y="1927.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Tamil region?</tspan></text>
+<rect x="3035.5" y="1958.5" width="639" height="230" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="1977.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.5   →  BLOCK 3</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="1998.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">An image of Shiva as Nataraja (bronze)</tspan></text>
+<text x="3041" y="2006.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2020.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Bronze figure of Shiva as Nataraja; the Chola period produced spectacular </tspan></text>
+<text x="3041" y="2038.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">bronze Shiva images.</tspan></text>
+<text x="3041" y="2045.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2060.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Cholas (9th-13th c.) built Shiva temples at Chidambaram, Thanjavur, </tspan></text>
+<text x="3041" y="2078.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Gangaikondacholapuram</tspan></text>
+<text x="3041" y="2095.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nayanar visions inspired artists to make spectacular Shiva bronzes</tspan></text>
+<text x="3041" y="2112.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Kings used temples with stone and metal sculpture to claim divine support and </tspan></text>
+<text x="3041" y="2130.416" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">status</tspan></text>
+<text x="3041" y="2138.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2153.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the image. Why did Chola rulers patronise such Shiva images </tspan></text>
+<text x="3041" y="2171.158" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">and temples?</tspan></text>
+<rect x="3712.5" y="1976.5" width="639" height="230" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="1995.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.9   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2016.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">A mosque in Kerala, c. thirteenth century</tspan></text>
+<text x="3718" y="2024.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2038.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Look at the shikhara-like roof, as in a temple, not a dome; compare with </tspan></text>
+<text x="3718" y="2056.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Figs. 6.10 and 6.11.</tspan></text>
+<text x="3718" y="2063.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2078.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Universal: orientation towards Mecca, mihrab (prayer niche) and minbar (pulpit)</tspan></text>
+<text x="3718" y="2096.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Local: roof and building materials vary (Figs. 6.9-6.11)</tspan></text>
+<text x="3718" y="2113.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Arab traders on the Malabar coast adopted Malayalam, matriliny and matrilocal </tspan></text>
+<text x="3718" y="2130.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">residence</tspan></text>
+<text x="3718" y="2139.133" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2154.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">How does this mosque reflect a blend of a universal faith and local </tspan></text>
+<text x="3718" y="2171.697" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">traditions?</tspan></text>
+<rect x="3035.5" y="2219.5" width="639" height="234" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2238.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.10-11   →  BLOCK 5</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2259.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Atiya mosque, Bangladesh (1609) and Shah Hamadan </tspan></text>
+<text x="3041" y="2280.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">mosque, Srinagar (1395)</tspan></text>
+<text x="3041" y="2288.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2302.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Atiya: brick mosque, Mymensingh district. Shah Hamadan: wooden, on </tspan></text>
+<text x="3041" y="2320.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the Jhelum, with spire, carved eaves, papier mache.</tspan></text>
+<text x="3041" y="2327.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2342.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Atiya mosque, Mymensingh, was built with brick in 1609</tspan></text>
+<text x="3041" y="2359.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shah Hamadan (1395), 'jewel in the crown' of Kashmir's mosques, is Kashmiri </tspan></text>
+<text x="3041" y="2377.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">wooden architecture</tspan></text>
+<text x="3041" y="2394.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Both keep Mecca orientation, mihrab and minbar</tspan></text>
+<text x="3041" y="2403.086" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2418.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Explain how local materials and traditions shaped the Atiya and Shah </tspan></text>
+<text x="3041" y="2435.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Hamadan mosques.</tspan></text>
+<rect x="3712.5" y="2237.5" width="639" height="234" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2256.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.12   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2277.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">17th-century painting of Nizamuddin Auliya and disciple Amir </tspan></text>
+<text x="3718" y="2298.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Khusrau</tspan></text>
+<text x="3718" y="2306.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2320.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Two figures: the Shaikh and his disciple; NCERT asks how the artist marks </tspan></text>
+<text x="3718" y="2338.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">the difference (look at size, dress, posture).</tspan></text>
+<text x="3718" y="2345.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2360.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Nizamuddin Auliya (d. 1325), Chishti Shaikh of Delhi, had a khanqah at </tspan></text>
+<text x="3718" y="2377.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Ghiyaspur</tspan></text>
+<text x="3718" y="2395.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Amir Khusrau (1253-1325), poet and musician, gave Chishti sama' the qaul</tspan></text>
+<text x="3718" y="2412.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Khusrau, Amir Hasan Sijzi and Barani wrote about the Shaikh</tspan></text>
+<text x="3718" y="2421.086" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2436.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the two persons in the painting. Describe how the artist </tspan></text>
+<text x="3718" y="2453.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">differentiates the Shaikh and the disciple.</tspan></text>
+<rect x="3035.5" y="2484.5" width="639" height="234" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3041" y="2503.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.13   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3041" y="2524.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Shaikhs greeting Jahangir on pilgrimage to Ajmer, by </tspan></text>
+<text x="3041" y="2545.122" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Manohar, c. 1615</tspan></text>
+<text x="3041" y="2553.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2567.947" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Mughal court painting of Ajmer pilgrimage; NCERT asks you to find the </tspan></text>
+<text x="3041" y="2585.408" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">artist's signature on it.</tspan></text>
+<text x="3041" y="2592.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3041" y="2607.525" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Ajmer: dargah of Khwaja Muinuddin 'Gharib Nawaz', the most revered Chishti </tspan></text>
+<text x="3041" y="2624.986" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">shrine</tspan></text>
+<text x="3041" y="2642.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Akbar visited fourteen times till 1580 and gave a degh in 1568; Jahangir's </tspan></text>
+<text x="3041" y="2659.908" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">pilgrimage is shown here</tspan></text>
+<text x="3041" y="2677.369" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Shrine lay on the Delhi-Gujarat trade route, drawing travellers</tspan></text>
+<text x="3041" y="2685.547" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3041" y="2700.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Which shrine is shown? Why did Mughal emperors visit it?</tspan></text>
+<rect x="3712.5" y="2502.5" width="639" height="195" fill="#ccfbf1" stroke="#708a85" stroke-width="1"/>
+<text x="3718" y="2521.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-size="14" font-weight="bold">FIG. 6.15   →  BLOCK 6</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#15803d" font-weight="bold">✓</tspan></text>
+<text x="3718" y="2542.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Dargah of Shaikh Salim Chishti, Fatehpur Sikri</tspan></text>
+<text x="3718" y="2550.127" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2564.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Spot it: </tspan><tspan fill="#0f172a">Tomb-shrine at Akbar's capital Fatehpur Sikri, of a descendant of Baba </tspan></text>
+<text x="3718" y="2582.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Farid.</tspan></text>
+<text x="3718" y="2589.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3718" y="2604.572" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Salim Chishti was a direct descendant of Baba Farid</tspan></text>
+<text x="3718" y="2622.033" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Built at Fatehpur Sikri, Akbar's capital</tspan></text>
+<text x="3718" y="2639.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">▪ Symbolised the bond between the Chishtis and the Mughal state</tspan></text>
+<text x="3718" y="2647.672" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="5"> </tspan></text>
+<text x="3718" y="2662.775" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold">Likely Q:  </tspan><tspan fill="#0f172a">Identify the monument. What does it symbolise about sufis and the </tspan></text>
+<text x="3718" y="2680.236" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Mughal state?</tspan></text>
+<rect x="48.5" y="2952.5" width="873" height="130" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="2970.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="2990.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Explain with examples what historians mean by the integration of cults.</tspan></text>
+<text x="54" y="2997.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3012.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Puranic texts in simple Sanskrit verse spread Brahmanical ideas, open to women and Shudras</tspan></text>
+<text x="54" y="3030.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Brahmanas also accepted and reworked beliefs and practices of other social categories</tspan></text>
+<text x="54" y="3047.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Example: local deity at Puri recognised as Jagannatha, a form of Vishnu; goddess cults became wives of male </tspan></text>
+<text x="54" y="3065.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">gods</tspan></text>
+<rect x="48.5" y="3105.5" width="873" height="132" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3123.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3143.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">To what extent do mosques in the subcontinent combine universal ideals and local </tspan></text>
+<text x="54" y="3162.866" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">traditions?</tspan></text>
+<text x="54" y="3170.588" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3185.455" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Universal: orientation towards Mecca, shown by the mihrab and the minbar</tspan></text>
+<text x="54" y="3202.916" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Local: roofs and materials vary, e.g. Kerala mosque with shikhara-like roof (c. 13th c.)</tspan></text>
+<text x="54" y="3220.376" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Atiya mosque in Bangladesh is of brick (1609); Shah Hamadan mosque, Srinagar (1395), of carved wood</tspan></text>
+<rect x="48.5" y="3260.5" width="873" height="130" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3278.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3298.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">State the similarities and differences between be-shari'a and ba-shari'a sufis.</tspan></text>
+<text x="54" y="3305.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3320.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Similarity: both were sufis who sought God through devotion and mystical experience</tspan></text>
+<text x="54" y="3338.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Be-shari'a (Qalandars, Madaris, Malangs, Haidaris) scorned the khanqah, took to mendicancy and celibacy, </tspan></text>
+<text x="54" y="3355.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ignored rituals and the shari'a</tspan></text>
+<text x="54" y="3373.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Ba-shari'a sufis complied with the shari'a and lived in khanqah communities under shaikhs</tspan></text>
+<rect x="48.5" y="3413.5" width="873" height="148" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3431.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3451.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Discuss how the Alvars, Nayanars and Virashaivas expressed critiques of caste.</tspan></text>
+<text x="54" y="3458.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3473.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Alvar/Nayanar bhaktas ranged from Brahmanas to 'untouchables'; Sources 1 (Tondaradippodi), 2 (Appar) rank </tspan></text>
+<text x="54" y="3491.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">devotion above birth, law books</tspan></text>
+<text x="54" y="3508.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Virashaivas challenged caste, 'pollution' and rebirth; allowed widow remarriage and post-puberty marriage</tspan></text>
+<text x="54" y="3526.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Basavanna's vachanas mocked ritual; historians note the critique was partial as Brahmanas stayed </tspan></text>
+<text x="54" y="3543.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">intermediaries in several forms of bhakti</tspan></text>
+<rect x="48.5" y="3584.5" width="873" height="113" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3602.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3622.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Why was the dargah of Khwaja Muinuddin Chishti at Ajmer so popular?</tspan></text>
+<text x="54" y="3629.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3644.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">Austerity and piety of the Shaikh and the greatness of his spiritual successors</tspan></text>
+<text x="54" y="3662.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Royal patronage: Muhammad bin Tughlaq, Ghiyasuddin Khalji of Malwa, Akbar's fourteen visits</tspan></text>
+<text x="54" y="3679.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">It stood on the trade route linking Delhi and Gujarat, so many travellers came</tspan></text>
+<rect x="48.5" y="3720.5" width="873" height="165" fill="#e2e8f0" stroke="#7c8084" stroke-width="1"/>
+<text x="54" y="3738.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-size="14" font-weight="bold">3 MARKS  ·  1 mark per point</tspan></text>
+<text x="54" y="3758.077" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="17" font-weight="bold">Describe life in the khanqah of Shaikh Nizamuddin Auliya at Delhi.</tspan></text>
+<text x="54" y="3765.799" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="54" y="3780.666" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">1  </tspan><tspan fill="#0f172a">On the Yamuna at Ghiyaspur: small rooms, a big hall (jama'at khana), a veranda; the Shaikh lived in a roof </tspan></text>
+<text x="54" y="3798.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">room</tspan></text>
+<text x="54" y="3815.587" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">2  </tspan><tspan fill="#0f172a">Langar run on futuh; soldiers, slaves, singers, merchants, poets, jogis and qalandars came; Khusrau, Hasan </tspan></text>
+<text x="54" y="3833.048" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sijzi, Barani visited</tspan></text>
+<text x="54" y="3850.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#334155" font-weight="bold">3  </tspan><tspan fill="#0f172a">Practices of local origin: bowing before the Shaikh, offering water to visitors, shaving initiates' heads, yogic </tspan></text>
+<text x="54" y="3867.97" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">exercises</tspan></text>
+<rect x="1078.5" y="2952.5" width="1164" height="257" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="2970.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="2991.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Examine how and why rulers tried to establish connections with the traditions of the Nayanars and the sufis.</tspan></text>
+<text x="1084" y="2998.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3013.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Cholas (9th-13th c.): land grants and temples (Chidambaram, Thanjavur, Gangaikondacholapuram); saints revered by Vellala peasants, whose </tspan></text>
+<text x="1084" y="3031.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">support kings sought</tspan></text>
+<text x="1084" y="3037.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3052.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Temples with stone and metal sculpture recreated saints' visions and let kings claim divine support and status</tspan></text>
+<text x="1084" y="3058.566" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3073.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Tamil Shaiva hymns introduced into temples and organised as the Tevaram; c. 945 Parantaka I consecrated metal images of Appar, Sambandar, </tspan></text>
+<text x="1084" y="3090.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sundarar</tspan></text>
+<text x="1084" y="3096.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3111.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Sultans resisted ulama's push for shari'a as state law, fearing a non-Muslim majority, and sought sufis, who derived authority directly from God</tspan></text>
+<text x="1084" y="3117.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3132.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Sufis gave moral authority: Sultans funded auqaf and inam; Tughlaq and Khalji at Ajmer; Akbar's 14 visits and degh; Salim Chishti's tomb at Fatehpur </tspan></text>
+<text x="1084" y="3150.025" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Sikri</tspan></text>
+<text x="1084" y="3156.347" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3170.978" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Kings wanted tombs near shrines; friction over prostration and titles like sultan-ul-mashaikh; Chishtis kept austerity, declined land gifts (Source 9)</tspan></text>
+<text x="1084" y="3177.3" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3191.931" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Kings sought legitimacy and popular support; saints gained patronage and shrines, but kept moral autonomy.</tspan></text>
+<rect x="1078.5" y="3232.5" width="1164" height="239" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3250.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3271.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Discuss the major beliefs and practices that characterised Sufism.</tspan></text>
+<text x="1084" y="3278.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3293.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Origin: ascetic, mystic protest against the Caliphate's materialism and dogmatic theology; emphasis on devotion, love of God and the Prophet as </tspan></text>
+<text x="1084" y="3311.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">perfect human</tspan></text>
+<text x="1084" y="3317.613" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3332.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Organisation: khanqah under a shaikh/pir/murshid, murids, khalifa; silsilas stretching to the Prophet; initiation with oath, patched garment, shaved </tspan></text>
+<text x="1084" y="3349.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">hair</tspan></text>
+<text x="1084" y="3356.027" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3370.658" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Dargah, ziyarat on the urs; saints united with God at death, hence cult of the wali (barakat, karamat)</tspan></text>
+<text x="1084" y="3376.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3391.611" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Chishtis: Ghiyaspur khanqah, langar, assimilated local customs; zikr and sama' (qawwali, Khusrau's qaul); Ajmer as top shrine</tspan></text>
+<text x="1084" y="3397.933" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3412.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Be-shari'a (Qalandars) defied the shari'a; ba-shari'a complied; Suhrawardi (Sultans), Naqshbandi (Mughals) tied to the state</tspan></text>
+<text x="1084" y="3418.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3433.517" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Sufis used Hindavi, Dakhani, Punjabi and masnavis like Padmavat to carry ideas</tspan></text>
+<text x="1084" y="3439.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3454.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Sufism was a personal, devotional path that adapted to local traditions and so spread widely.</tspan></text>
+<rect x="1078.5" y="3494.5" width="1164" height="205" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3512.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3533.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Analyse, with illustrations, why bhakti and sufi thinkers adopted a variety of languages.</tspan></text>
+<text x="1084" y="3540.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3555.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Alvars and Nayanars sang in Tamil, 'the language of the people'; Tondaradippodi and Appar speak plainly of caste (Sources 1, 2)</tspan></text>
+<text x="1084" y="3562.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3576.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Virashaiva vachanas in Kannada by women and men; Naths, Jogis, Siddhas used languages that grew into today's</tspan></text>
+<text x="1084" y="3583.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3597.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Kabir used sant bhasha and ulatbansi, with terms from Islamic, Vedantic and yogic traditions; Nanak's shabad in Punjabi</tspan></text>
+<text x="1084" y="3604.058" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3618.689" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Chishtis in Delhi conversed in Hindavi; Baba Farid's verses in local language entered the Guru Granth Sahib; Jayasi's Padmavat</tspan></text>
+<text x="1084" y="3625.011" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3639.642" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Bijapur sufis used Dakhani lurinama, shadinama, women's grinding songs, likely inspired by Kannada vachanas and Marathi abhangs of Pandharpur</tspan></text>
+<text x="1084" y="3645.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3660.595" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Khojahs spread Qur'anic ideas via ginans in Punjabi, Multani, Sindhi, Kachchi, Hindi, Gujarati in the Khojaki script</tspan></text>
+<text x="1084" y="3666.917" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3681.548" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Local languages let the message reach ordinary people and made both traditions part of everyday life.</tspan></text>
+<rect x="1078.5" y="3722.5" width="1164" height="257" fill="#fce7f3" stroke="#8b7f86" stroke-width="1"/>
+<text x="1084" y="3740.995" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-size="14" font-weight="bold">8 MARKS  ·  about 5-6 points, then conclude</tspan></text>
+<text x="1084" y="3761.005" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="18" font-weight="bold">Describe the major teachings of Kabir and Baba Guru Nanak and the ways in which they have been transmitted.</tspan></text>
+<text x="1084" y="3768.963" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="1084" y="3783.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">1  </tspan><tspan fill="#0f172a">Kabir: God by many names (Allah, Khuda, Ram, alakh, nirakar); terms from Islam, Vedanta and yoga; zikr and ishq used for nam-simaran (Source 10)</tspan></text>
+<text x="1084" y="3790.152" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3804.783" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">2  </tspan><tspan fill="#0f172a">Kabir's verses are in several languages; sant bhasha and ulatbansi convey mystic experience; unclear which are really his</tspan></text>
+<text x="1084" y="3811.105" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3825.736" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">3  </tspan><tspan fill="#0f172a">Kabir transmission: Bijak (Kabirpanth, UP), Granthavali (Dadupanth, Rajasthan), Adi Granth, all long after his death; hagiographies conflict about his </tspan></text>
+<text x="1084" y="3843.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">birth</tspan></text>
+<text x="1084" y="3849.519" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3864.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">4  </tspan><tspan fill="#0f172a">Nanak: formless 'rab', nirguna bhakti; rejected sacrifices, ritual baths, image worship, austerities, scriptures; remembered the Divine Name</tspan></text>
+<text x="1084" y="3870.472" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3885.103" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">5  </tspan><tspan fill="#0f172a">Nanak: shabad in Punjabi sung to ragas with Mardana's rabab; sangat; Angad as successor; he did not plan a new religion</tspan></text>
+<text x="1084" y="3891.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3906.056" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">6  </tspan><tspan fill="#0f172a">Arjan's Adi Granth (Farid, Ravidas, Kabir) and Gobind Singh's added Tegh Bahadur hymns made the Guru Granth Sahib; Khalsa Panth with five </tspan></text>
+<text x="1084" y="3923.517" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">symbols</tspan></text>
+<text x="1084" y="3929.839" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="3"> </tspan></text>
+<text x="1084" y="3944.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#9d174d" font-weight="bold">Conclude:  </tspan><tspan fill="#0f172a">Both preached a formless God through vernacular verse; Kabir's legacy stayed plural, Nanak's became the Sikh community.</tspan></text>
+<rect x="2399.5" y="2952.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="2971.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Tamil bhakti saints devoted to Vishnu were called</tspan></text>
+<text x="2405" y="2989.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Alvars (Nayanars worshipped Shiva)</tspan></text>
+<rect x="2399.5" y="3029.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3048.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Anthology of Alvar compositions called the 'Tamil Veda'</tspan></text>
+<text x="2405" y="3066.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Nalayira Divyaprabandham</tspan></text>
+<rect x="2399.5" y="3106.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3125.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Basavanna (1106-68) was minister at the court of which ruler?</tspan></text>
+<text x="2405" y="3143.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">A Kalachuri ruler (not Chalukya)</tspan></text>
+<rect x="2399.5" y="3183.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3202.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Which Chola king consecrated metal images of Appar, Sambandar, Sundarar?</tspan></text>
+<text x="2405" y="3220.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Parantaka I (inscription, c. 945)</tspan></text>
+<rect x="2399.5" y="3260.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3279.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Kabir's compositions kept by the Kabirpanth</tspan></text>
+<text x="2405" y="3297.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Kabir Bijak (Granthavali: Dadupanth)</tspan></text>
+<rect x="2399.5" y="3337.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3356.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Who compiled the Adi Granth Sahib?</tspan></text>
+<text x="2405" y="3374.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Guru Arjan, fifth guru</tspan></text>
+<rect x="2399.5" y="3414.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3433.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">First Sultan to visit Muinuddin Chishti's dargah at Ajmer</tspan></text>
+<text x="2405" y="3451.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Muhammad bin Tughlaq (1324-51)</tspan></text>
+<rect x="2399.5" y="3491.5" width="873" height="54" fill="#fef9c3" stroke="#8c896b" stroke-width="1"/>
+<text x="2405" y="3510.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Hujwiri, author of Kashf-ul-Mahjub, is revered at Lahore as</tspan></text>
+<text x="2405" y="3528.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#a16207" font-weight="bold">→  </tspan><tspan fill="#0f172a">Data Ganj Bakhsh</tspan></text>
+<rect x="3429.5" y="2952.5" width="922" height="416" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="3435" y="2971.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Alvars / Nayanars</tspan><tspan fill="#0f172a">  —  Tamil devotees of Vishnu / Shiva who sang Tamil hymns while travelling (from c. 6th century)</tspan></text>
+<text x="3435" y="2979.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="2994.041" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Appar, Sambandar, Sundarar</tspan><tspan fill="#0f172a">  —  Three Nayanar poets whose hymns form the Tevaram; Parantaka I consecrated their </tspan></text>
+<text x="3435" y="3011.501" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">images</tspan></text>
+<text x="3435" y="3018.752" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3033.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Andal / Karaikkal Ammaiyar</tspan><tspan fill="#0f172a">  —  Women saints: Andal (Alvar, beloved of Vishnu); Karaikkal Ammaiyar (Nayanar, </tspan></text>
+<text x="3435" y="3051.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">ascetic, self-called pey)</tspan></text>
+<text x="3435" y="3058.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3073.197" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Nalayira Divyaprabandham</tspan><tspan fill="#0f172a">  —  'Four Thousand Sacred Compositions' of the 12 Alvars, called the Tamil Veda</tspan></text>
+<text x="3435" y="3080.447" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3095.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Basavanna, Lingayat, vachana</tspan><tspan fill="#0f172a">  —  Virashaiva leader (1106-68); wearers of the linga; Kannada sayings</tspan></text>
+<text x="3435" y="3102.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3117.431" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Saguna / Nirguna bhakti</tspan><tspan fill="#0f172a">  —  God with attributes and forms (Shiva, Vishnu, Devi) / abstract formless God (Kabir, </tspan></text>
+<text x="3435" y="3134.892" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Nanak)</tspan></text>
+<text x="3435" y="3142.143" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3157.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Zimmi / jizya</tspan><tspan fill="#0f172a">  —  Protected non-Muslim people of revealed scripture (Arabic zimma) / tax they paid; extended to Hindus</tspan></text>
+<text x="3435" y="3164.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3179.126" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Silsila / khanqah / pir</tspan><tspan fill="#0f172a">  —  Chain from master to disciple; sufi hospice; spiritual guide (shaikh, murshid)</tspan></text>
+<text x="3435" y="3186.377" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3201.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Zikr / sama' / ziyarat / urs</tspan><tspan fill="#0f172a">  —  Repeating God's names; mystic music (qawwali); pilgrimage to a dargah; death </tspan></text>
+<text x="3435" y="3218.705" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">anniversary of a saint</tspan></text>
+<text x="3435" y="3225.955" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3240.822" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Be-shari'a / ba-shari'a</tspan><tspan fill="#0f172a">  —  Sufis who defied / who complied with the shari'a (Qalandars were be-shari'a)</tspan></text>
+<text x="3435" y="3248.072" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3262.939" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Malfuzat / maktubat / tazkira</tspan><tspan fill="#0f172a">  —  Sufi conversations / letters / biographies of saints; sources for historians</tspan></text>
+<text x="3435" y="3270.189" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3285.056" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Kabir; Bijak; Granthavali</tspan><tspan fill="#0f172a">  —  Weaver-poet; Kabirpanth collection (Varanasi, UP); Dadupanth collection (Rajasthan)</tspan></text>
+<text x="3435" y="3292.307" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3307.173" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Guru Nanak; sangat; shabad</tspan><tspan fill="#0f172a">  —  Founder-figure of Sikh tradition; congregational worship; hymns in Punjabi ragas</tspan></text>
+<text x="3435" y="3314.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<text x="3435" y="3329.291" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-weight="bold">Mirabai / Raidas</tspan><tspan fill="#0f172a">  —  Rajput princess poet devoted to Krishna / leather-worker saint, her preceptor in some traditions</tspan></text>
+<text x="3435" y="3336.541" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a" font-size="4"> </tspan></text>
+<rect x="3429.5" y="3525.5" width="922" height="37" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3544.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Alvars = Vishnu, Nayanars = Shiva. Andal is an Alvar; Karaikkal Ammaiyar is a Nayanar.</tspan></text>
+<rect x="3429.5" y="3585.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3604.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Basavanna led Virashaivas (Lingayats, Shiva as linga); he was minister at a Kalachuri, not Chalukya, court; vachanas </tspan></text>
+<text x="3435" y="3622.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">are in Kannada.</tspan></text>
+<rect x="3429.5" y="3662.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3681.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Kabir: Bijak = Kabirpanth (Varanasi, UP); Granthavali = Dadupanth (Rajasthan); verses also in Adi Granth. All </tspan></text>
+<text x="3435" y="3699.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">compiled after his death.</tspan></text>
+<rect x="3429.5" y="3739.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3758.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Guru Arjan compiled the Adi Granth; Tegh Bahadur's hymns were added under Guru Gobind Singh, giving the Guru </tspan></text>
+<text x="3435" y="3776.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">Granth Sahib. Nanak compiled no book.</tspan></text>
+<rect x="3429.5" y="3816.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3835.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Ba-shari'a sufis follow the shari'a; be-shari'a ignore it. Hujwiri (Lahore, d. 1073; c. 1071 elsewhere) is not the Ajmer </tspan></text>
+<text x="3435" y="3853.384" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#0f172a">saint Muinuddin (d. 1235).</tspan></text>
+<rect x="3429.5" y="3893.5" width="922" height="54" fill="#fee2e2" stroke="#8c7c7c" stroke-width="1"/>
+<text x="3435" y="3912.923" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#b91c1c" font-weight="bold">⚠  </tspan><tspan fill="#0f172a">Do not claim Nanak meant to found a new religion; NCERT says his followers later consolidated a distinct community.</tspan></text>
+<rect x="0.5" y="4054.5" width="4399" height="43" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="6" y="4081.193" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" xml:space="preserve"><tspan fill="#475569" font-size="15">Study aid built from the NCERT chapter structure. ? items were recalled, not matched with the book: confirm them in your NCERT. Sources/figures: NCERT Themes in Indian History.</tspan></text>
+<rect x="48.5" y="468.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="248.5" y="664.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="516.5" y="450.5" width="7" height="113" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="786.5" y="664.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1054.5" y="453.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1324.5" y="664.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1592.5" y="453.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1862.5" y="664.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2130.5" y="468.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2400.5" y="664.5" width="7" height="110" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2668.5" y="468.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2938.5" y="664.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3206.5" y="468.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3476.5" y="664.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3744.5" y="468.5" width="7" height="95" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3948.5" y="664.5" width="7" height="93" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="48.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="598.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1149.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1700.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2250.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2800.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3351.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3902.5" y="983.5" width="7" height="501" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="40.5" y="1697.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1697.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="1965.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="1965.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2233.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2233.5" width="7" height="255" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="40.5" y="2501.5" width="7" height="237" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="718.5" y="2519.5" width="7" height="220" fill="#1d4ed8" stroke="#102b77" stroke-width="1"/>
+<rect x="1533.5" y="1697.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1697.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1844.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1844.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="1533.5" y="1991.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="2211.5" y="1991.5" width="7" height="116" fill="#6d28d9" stroke="#3c1677" stroke-width="1"/>
+<rect x="3027.5" y="1697.5" width="7" height="230" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1697.5" width="7" height="248" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="1958.5" width="7" height="230" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="1976.5" width="7" height="230" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2219.5" width="7" height="234" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2237.5" width="7" height="234" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3027.5" y="2484.5" width="7" height="234" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="3704.5" y="2502.5" width="7" height="195" fill="#0f766e" stroke="#08413d" stroke-width="1"/>
+<rect x="40.5" y="2952.5" width="7" height="130" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3105.5" width="7" height="132" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3260.5" width="7" height="130" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3413.5" width="7" height="148" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3584.5" width="7" height="113" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="40.5" y="3720.5" width="7" height="165" fill="#334155" stroke="#1c242f" stroke-width="1"/>
+<rect x="1070.5" y="2952.5" width="7" height="257" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3232.5" width="7" height="239" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3494.5" width="7" height="205" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="1070.5" y="3722.5" width="7" height="257" fill="#9d174d" stroke="#560d2a" stroke-width="1"/>
+<rect x="2391.5" y="2952.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3029.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3106.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3183.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3260.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3337.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3414.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="2391.5" y="3491.5" width="7" height="54" fill="#a16207" stroke="#593604" stroke-width="1"/>
+<rect x="3421.5" y="2952.5" width="7" height="416" fill="#475569" stroke="#272f3a" stroke-width="1"/>
+<rect x="3421.5" y="3525.5" width="7" height="37" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3585.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3662.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3739.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3816.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="3421.5" y="3893.5" width="7" height="54" fill="#b91c1c" stroke="#660f0f" stroke-width="1"/>
+<rect x="172.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="442.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="710.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="980.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1248.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1518.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="1786.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2056.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2324.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2594.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="2862.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3132.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3400.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3670.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="3938.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<rect x="4208.5" y="604.5" width="19" height="19" fill="#166534" stroke="#0c381d" stroke-width="1"/>
+<path d="M48 614 C2193.695 614 2199.982 614 4333.141 614" fill="none" stroke="#166534" stroke-width="7"/>
+<polygon points="4352,614 4325,626.15 4325,601.85" fill="#166534"/>
+<path d="M182 614 C182 589 182 589 182 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M452 614 C452 639 452 639 452 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M720 614 C720 589 720 589 720 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M990 614 C990 639 990 639 990 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M1258 614 C1258 589 1258 589 1258 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M1528 614 C1528 639 1528 639 1528 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M1796 614 C1796 589 1796 589 1796 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2066 614 C2066 639 2066 639 2066 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2334 614 C2334 589 2334 589 2334 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2604 614 C2604 639 2604 639 2604 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M2872 614 C2872 589 2872 589 2872 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3142 614 C3142 639 3142 639 3142 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3410 614 C3410 589 3410 589 3410 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3680 614 C3680 639 3680 639 3680 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M3948 614 C3948 589 3948 589 3948 564" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M4218 614 C4218 639 4218 639 4218 664" fill="none" stroke="#166534" stroke-width="2"/>
+<path d="M498 1023.163 C547.436 1023.163 551.614 1023.163 593.4 1023.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="606,1023.163 588,1031.263 588,1015.063" fill="#166534"/>
+<path d="M1048 1023.163 C1097.939 1023.163 1102.118 1023.163 1144.399 1023.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="1157,1023.163 1139,1031.263 1139,1015.063" fill="#166534"/>
+<path d="M1599 1023.163 C1648.939 1023.163 1653.118 1023.163 1695.399 1023.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="1708,1023.163 1690,1031.263 1690,1015.063" fill="#166534"/>
+<path d="M2150 1023.163 C2199.436 1023.163 2203.614 1023.163 2245.4 1023.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="2258,1023.163 2240,1031.263 2240,1015.063" fill="#166534"/>
+<path d="M2700 1023.163 C2749.436 1023.163 2753.614 1023.163 2795.4 1023.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="2808,1023.163 2790,1031.263 2790,1015.063" fill="#166534"/>
+<path d="M3250 1023.163 C3299.939 1023.163 3304.118 1023.163 3346.399 1023.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="3359,1023.163 3341,1031.263 3341,1015.063" fill="#166534"/>
+<path d="M3801 1023.163 C3850.939 1023.163 3855.118 1023.163 3897.399 1023.163" fill="none" stroke="#166534" stroke-width="4"/>
+<polygon points="3910,1023.163 3892,1031.263 3892,1015.063" fill="#166534"/>
+</svg>

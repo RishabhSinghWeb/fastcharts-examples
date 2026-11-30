@@ -1,0 +1,59 @@
+fastchart 1
+box id=1 x=364 y=0 w=128 h=42 fill=#dbeafe color=#111827 size=16 bold=1 text="Add to cart"
+box id=2 x=316 y=112 w=224 h=72 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Check out[/size][/b]\nAddress and payment method chosen"
+box id=3 x=240 y=948 w=169 h=42 fill=#2563eb color=#ffffff size=16 bold=1 text="Order delivered"
+box id=4 x=225 y=1060 w=197 h=57 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Return requested[/size][/b]\nWithin 30 days of delivery"
+box id=5 x=303 y=254 w=251 h=72 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Authorize card[/size][/b]\nBank holds the amount; nothing is taken yet"
+box id=6 x=362 y=440 w=188 h=42 fill=#dc2626 color=#ffffff size=16 bold=1 text="Payment declined"
+box id=7 x=-0 y=806 w=235 h=72 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Capture payment[/size][/b]\nMoney is taken when the parcel ships"
+box id=8 x=312 y=1314 w=228 h=72 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Refund issued[/size][/b]\nBack to the original card in 3-5 days"
+box id=9 x=76 y=425 w=250 h=72 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Reserve stock[/size][/b]\nItems are held so nobody else can buy the last one"
+box id=10 x=103 y=567 w=151 h=42 fill=#ffedd5 color=#111827 size=16 bold=1 text="Pick and pack"
+box id=11 x=348 y=686 w=137 h=42 fill=#dc2626 color=#ffffff size=16 bold=1 text="Out of stock"
+box id=12 x=111 y=679 w=192 h=57 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Ship parcel[/size][/b]\nTracking number created"
+box id=13 x=271 y=821 w=110 h=42 fill=#ffedd5 color=#111827 size=16 bold=1 text="In transit"
+box id=14 x=229 y=1187 w=188 h=57 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Receive return[/size][/b]\nItems checked on arrival"
+box id=15 x=417 y=806 w=224 h=72 fill=#ede9fe color=#111827 size=13 text="[b][size=16]Contact customer[/size][/b]\nAsk for another card or offer a substitute"
+box id=16 x=459 y=1068 w=141 h=42 fill=#ede9fe color=#111827 size=16 bold=1 text="Cancel order"
+box id=17 x=255 y=356 w=93 h=39 fill=#ffffff color=#374151 size=13 text="approved"
+box id=18 x=384 y=356 w=79 h=39 fill=#ffffff color=#374151 size=13 text="refused"
+box id=19 x=499 y=356 w=90 h=39 fill=#ffffff color=#374151 size=13 text="new card"
+box id=20 x=487 y=950 w=85 h=39 fill=#ffffff color=#374151 size=13 text="gives up"
+box id=21 x=290 y=568 w=88 h=39 fill=#ffffff color=#374151 size=13 text="none left"
+box id=22 x=453 y=1196 w=154 h=39 fill=#ffffff color=#374151 size=13 text="if already charged"
+arrow from=1 fa=0.500,1.000 to=2 ta=0.500,0.000 c0=428,77 c1=428,77 color=#2563eb width=2.4 heads=end
+arrow from=2 fa=0.500,1.000 to=5 ta=0.500,0.000 c0=428,219 c1=428,219 color=#2563eb width=2.4 heads=end
+arrow from=5 fa=0.250,1.000 to=17 ta=0.500,0.000 c0=366,344 c1=302,338 color=#059669 width=2.4 heads=none
+arrow from=17 fa=0.500,1.000 to=9 ta=0.500,0.000 c0=302,413 c1=201,407 color=#059669 width=2.4 heads=end
+arrow from=5 fa=0.500,1.000 to=18 ta=0.500,0.000 c0=428,344 c1=424,338 color=#059669 width=2.4 heads=none
+arrow from=18 fa=0.500,1.000 to=6 ta=0.500,0.000 c0=424,418 c1=456,418 color=#059669 width=2.4 heads=end
+arrow from=6 fa=0.500,1.000 p1=486,588 c0=456,535 c1=486,535 color=#059669 width=2.4 heads=none
+arrow p0=486,588 p1=511,708 c0=486,648 c1=511,648 color=#059669 width=2.4 heads=none
+arrow p0=511,708 to=15 ta=0.500,0.000 c0=511,757 c1=529,757 color=#059669 width=2.4 heads=end
+arrow from=15 fa=0.750,0.000 p1=545,708 c0=585,757 c1=545,757 color=#b45309 width=2 heads=none
+arrow p0=545,708 p1=563,588 c0=545,648 c1=563,648 color=#b45309 width=2 heads=none
+arrow p0=563,588 p1=576,461 c0=563,524 c1=576,524 color=#b45309 width=2 heads=none
+arrow p0=576,461 to=19 ta=0.500,1.000 c0=576,428 c1=544,428 color=#b45309 width=2 heads=none
+arrow from=19 fa=0.500,0.000 to=5 ta=0.750,1.000 c0=544,338 c1=491,344 color=#b45309 width=2 heads=end
+arrow from=15 fa=0.500,1.000 to=20 ta=0.500,0.000 c0=529,914 c1=529,914 color=#7c3aed width=2.4 heads=none
+arrow from=20 fa=0.500,1.000 to=16 ta=0.500,0.000 c0=529,1028 c1=529,1028 color=#7c3aed width=2.4 heads=end
+arrow from=9 fa=0.333,1.000 to=10 ta=0.500,0.000 c0=160,532 c1=179,532 color=#ea580c width=2.4 heads=end
+arrow from=9 fa=0.667,1.000 to=21 ta=0.500,0.000 c0=243,533 c1=334,533 color=#ea580c width=2.4 heads=none
+arrow from=21 fa=0.500,1.000 to=11 ta=0.500,0.000 c0=334,647 c1=416,647 color=#ea580c width=2.4 heads=end
+arrow from=11 fa=0.500,1.000 to=15 ta=0.250,0.000 c0=416,767 c1=473,767 color=#ea580c width=2.4 heads=end
+arrow from=10 fa=0.500,1.000 to=12 ta=0.500,0.000 c0=179,644 c1=207,644 color=#ea580c width=2.4 heads=end
+arrow from=12 fa=0.333,1.000 to=7 ta=0.500,0.000 c0=175,771 c1=117,771 color=#ea580c width=2.4 heads=end
+arrow from=12 fa=0.667,1.000 to=13 ta=0.500,0.000 c0=239,778 c1=326,778 color=#ea580c width=2.4 heads=end
+arrow from=13 fa=0.500,1.000 to=3 ta=0.500,0.000 c0=326,906 c1=325,906 color=#ea580c width=2.4 heads=end
+arrow from=3 fa=0.500,1.000 to=4 ta=0.500,0.000 c0=325,1025 c1=324,1025 color=#2563eb width=2.4 heads=end
+arrow from=4 fa=0.500,1.000 to=14 ta=0.500,0.000 c0=324,1152 c1=323,1152 color=#2563eb width=2.4 heads=end
+arrow from=14 fa=0.500,1.000 to=8 ta=0.333,0.000 c0=323,1279 c1=388,1279 color=#ea580c width=2.4 heads=end
+arrow from=16 fa=0.500,1.000 to=22 ta=0.500,0.000 c0=529,1153 c1=530,1153 color=#7c3aed width=2.4 heads=none
+arrow from=22 fa=0.500,1.000 to=8 ta=0.667,0.000 c0=530,1274 c1=464,1274 color=#7c3aed width=2.4 heads=end
+box x=-0 y=1476 w=150 h=32 fill=#dbeafe color=#111827 size=13 text="Customer"
+box x=162 y=1476 w=150 h=32 fill=#d1fae5 color=#111827 size=13 text="Payment"
+box x=324 y=1476 w=150 h=32 fill=#ffedd5 color=#111827 size=13 text="Warehouse"
+box x=486 y=1476 w=150 h=32 fill=#ede9fe color=#111827 size=13 text="Support"
+box x=648 y=1476 w=150 h=32 fill=#374151 color=#ffffff size=13 text="key idea = darker box"
+box x=810 y=1476 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=972 y=1476 w=150 h=32 fill=#b45309 color=#ffffff size=13 text="loops back"

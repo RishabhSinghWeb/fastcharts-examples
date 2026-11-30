@@ -1,0 +1,94 @@
+fastchart 1
+box id=1 x=674 y=-284 w=534 h=164 fill=#1f2937 color=#ffffff size=16 text="[b][size=34]Rust, Go or Python for log CLI?[/size][/b]\nSame seven criteria, same order, for each language. The Recommendation column gives a default pick and what would change it."
+box id=2 x=0 y=0 w=394 h=100 fill=#2563eb color=#ffffff size=14 text="[b][size=22]Rust[/size][/b]\nCompiled to native code, no garbage collector. You control memory and allocation"
+box id=3 x=30 y=110 w=346 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Raw speed[/size][/b]\nUsually the fastest of the three on tight byte loops, if you avoid per-line allocations"
+box id=4 x=30 y=192 w=346 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Work on one big file in parallel[/size][/b]\nThe rayon crate splits iterator work across cores. Memory-mapping gives threads byte ranges"
+box id=5 x=30 y=286 w=346 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Development effort[/size][/b]\nSteep. Ownership and the borrow checker slow the first weeks"
+box id=6 x=60 y=368 w=326 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Compile times[/size][/b]\nRelease builds take longer than Go builds. Incremental builds soften it"
+box id=7 x=60 y=447 w=326 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Lifetimes[/size][/b]\nBorrowed slices cannot outlive their buffer, so stored records need owned data"
+box id=8 x=30 y=538 w=346 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Bad bytes and long lines[/size][/b]\nRust strings must be valid UTF-8. Read raw bytes when logs may be dirty"
+box id=9 x=60 y=620 w=364 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]lines() fails[/size][/b]\nBufRead::lines returns an error on invalid UTF-8, and a ? stops the run"
+box id=10 x=60 y=699 w=364 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Raw bytes[/size][/b]\nBufRead::read_until fills a Vec of bytes, one line per call"
+box id=11 x=30 y=790 w=346 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Getting it to other machines[/size][/b]\nOne static binary. The musl target gives a fully static build"
+box id=12 x=30 y=884 w=346 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Built-in and library support[/size][/b]\nNo gzip or regex in the standard library. Add flate2, regex, clap and serde_json"
+box id=13 x=60 y=966 w=340 h=54 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]ripgrep[/size][/b]\nA large Rust search tool built on the regex crate"
+box id=14 x=30 y=1042 w=346 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nYou need the last factor of speed and can afford a slow start"
+box id=15 x=504 y=0 w=394 h=100 fill=#059669 color=#ffffff size=14 text="[b][size=22]Go[/size][/b]\nCompiled to native code, garbage collected. Small language built for tools and servers"
+box id=16 x=534 y=110 w=344 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Raw speed[/size][/b]\nFast enough for most log work. Slower than Rust on CPU-heavy parsing, far faster than Python"
+box id=17 x=534 y=192 w=344 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Work on one big file in parallel[/size][/b]\nGoroutines and channels make chunked work short to write"
+box id=18 x=534 y=274 w=344 h=57 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Development effort[/size][/b]\nLow. Small language, fast builds, plain code"
+box id=19 x=534 y=353 w=344 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Bad bytes and long lines[/size][/b]\nGo strings are raw bytes, so bad UTF-8 passes through without an error"
+box id=20 x=564 y=435 w=355 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Scanner line limit[/size][/b]\nbufio.Scanner fails on lines over 64 KB unless you call Buffer"
+box id=21 x=564 y=514 w=355 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Reader alternative[/size][/b]\nbufio.Reader.ReadString reads lines of any length, with more code"
+box id=22 x=534 y=605 w=344 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Getting it to other machines[/size][/b]\nOne static binary. Cross-compile with GOOS and GOARCH"
+box id=23 x=564 y=687 w=350 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Docker, Kubernetes and Terraform[/size][/b]\nLarge tools written in Go; the single-binary model works at scale"
+box id=24 x=534 y=778 w=344 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Built-in and library support[/size][/b]\nStandard library has gzip, regexp (linear time, no backreferences), flag, encoding/json"
+box id=25 x=534 y=860 w=344 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nYou want speed with low effort and one binary to hand out"
+box id=26 x=999 y=0 w=394 h=100 fill=#ea580c color=#ffffff size=14 text="[b][size=22]Python[/size][/b]\nInterpreted. Fastest to write and change, slowest to run"
+box id=27 x=1029 y=110 w=344 h=72 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Raw speed[/size][/b]\nSlowest of the three on per-line loops. Big files may need C-backed helpers or a rewrite"
+box id=28 x=1029 y=192 w=344 h=102 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Work on one big file in parallel[/size][/b]\nThreads do not speed CPU work: the default CPython build runs one thread of Python bytecode at a time. Use multiprocessing over chunks"
+box id=29 x=1029 y=304 w=344 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Development effort[/size][/b]\nLowest. Short code, large standard library, quick to change"
+box id=30 x=1029 y=398 w=344 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Bad bytes and long lines[/size][/b]\nPython strings are Unicode. Read raw bytes when logs may be dirty"
+box id=31 x=1059 y=480 w=347 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Text mode[/size][/b]\nopen() raises UnicodeDecodeError on bad bytes unless errors= is passed"
+box id=32 x=1059 y=559 w=347 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]Binary mode[/size][/b]\nopen(path, 'rb') gives raw bytes; decode only the fields you need"
+box id=33 x=1029 y=650 w=344 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Getting it to other machines[/size][/b]\nTarget needs a Python install, or a bundle from PyInstaller or Nuitka"
+box id=34 x=1029 y=744 w=344 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Built-in and library support[/size][/b]\nStandard library has gzip, re, csv, argparse, json. pandas and polars help with analysis"
+box id=35 x=1059 y=826 w=349 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Regex risk[/size][/b]\nre is a backtracking engine; a crafted pattern can take exponential time"
+box id=36 x=1029 y=917 w=344 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nFiles are modest, runs are rare, or the team is Python-only"
+box id=37 x=1488 y=0 w=394 h=100 fill=#7c3aed color=#ffffff size=14 text="[b][size=22]Recommendation[/size][/b]\nDefault: Go. Rust if measured speed is the bottleneck. Python for modest files or a Python-only team"
+box id=38 x=1518 y=110 w=344 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Raw speed[/size][/b]\nRust is fastest. Pick it only if measurements on your real files show speed is the bottleneck"
+box id=39 x=1518 y=192 w=344 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Work on one big file in parallel[/size][/b]\nGo and Rust both easy. Python needs process pools and chunk alignment"
+box id=40 x=1518 y=274 w=344 h=57 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Development effort[/size][/b]\nPython lowest, Go low, Rust high"
+box id=41 x=1518 y=341 w=344 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Bad bytes and long lines[/size][/b]\nGo and Rust handle raw bytes. Python needs care. Mind Go's 64 KB scanner limit"
+box id=42 x=1518 y=423 w=344 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Getting it to other machines[/size][/b]\nGo and Rust give one binary each. Python needs an interpreter or a bundle"
+box id=43 x=1518 y=505 w=344 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Built-in and library support[/size][/b]\nPython has the most libraries. Go's standard library covers most log tasks"
+box id=44 x=1518 y=599 w=344 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Pick it when[/size][/b]\nGo by default. Change the pick if file sizes or the speed target say otherwise"
+box id=45 x=1548 y=681 w=319 h=69 fill=#ffffff color=#7c3aed size=13 align=left text="[b][size=14]What would change this[/size][/b]\nYour file sizes, your speed target, and who maintains the tool. Measure one real file first"
+arrow from=1 fa=0.5,1 to=2 ta=0.5,0 color=#2563eb width=3 heads=none
+arrow from=1 fa=0.5,1 to=15 ta=0.5,0 color=#059669 width=3 heads=none
+arrow from=1 fa=0.5,1 to=26 ta=0.5,0 color=#ea580c width=3 heads=none
+arrow from=1 fa=0.5,1 to=37 ta=0.5,0 color=#7c3aed width=3 heads=none
+arrow from=2 fa=0.0381,1 to=3 ta=0,0.5 c0=15,146 c1=15,146 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0381,1 to=4 ta=0,0.5 c0=15,228 c1=15,228 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0381,1 to=5 ta=0,0.5 c0=15,322 c1=15,322 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0381,1 to=8 ta=0,0.5 c0=15,574 c1=15,574 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0381,1 to=11 ta=0,0.5 c0=15,826 c1=15,826 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0381,1 to=12 ta=0,0.5 c0=15,920 c1=15,920 color=#2563eb width=1.6 heads=none
+arrow from=2 fa=0.0381,1 to=14 ta=0,0.5 c0=15,1078 c1=15,1078 color=#2563eb width=1.6 heads=none
+arrow from=5 fa=0.0434,1 to=6 ta=0,0.5 c0=45,402 c1=45,402 color=#2563eb width=1.6 heads=none
+arrow from=5 fa=0.0434,1 to=7 ta=0,0.5 c0=45,482 c1=45,482 color=#2563eb width=1.6 heads=none
+arrow from=8 fa=0.0434,1 to=9 ta=0,0.5 c0=45,654 c1=45,654 color=#2563eb width=1.6 heads=none
+arrow from=8 fa=0.0434,1 to=10 ta=0,0.5 c0=45,734 c1=45,734 color=#2563eb width=1.6 heads=none
+arrow from=12 fa=0.0434,1 to=13 ta=0,0.5 c0=45,993 c1=45,993 color=#2563eb width=1.6 heads=none
+arrow from=15 fa=0.0381,1 to=16 ta=0,0.5 c0=519,146 c1=519,146 color=#059669 width=1.6 heads=none
+arrow from=15 fa=0.0381,1 to=17 ta=0,0.5 c0=519,228 c1=519,228 color=#059669 width=1.6 heads=none
+arrow from=15 fa=0.0381,1 to=18 ta=0,0.5 c0=519,302 c1=519,302 color=#059669 width=1.6 heads=none
+arrow from=15 fa=0.0381,1 to=19 ta=0,0.5 c0=519,389 c1=519,389 color=#059669 width=1.6 heads=none
+arrow from=15 fa=0.0381,1 to=22 ta=0,0.5 c0=519,641 c1=519,641 color=#059669 width=1.6 heads=none
+arrow from=15 fa=0.0381,1 to=24 ta=0,0.5 c0=519,814 c1=519,814 color=#059669 width=1.6 heads=none
+arrow from=15 fa=0.0381,1 to=25 ta=0,0.5 c0=519,896 c1=519,896 color=#059669 width=1.6 heads=none
+arrow from=19 fa=0.0436,1 to=20 ta=0,0.5 c0=549,470 c1=549,470 color=#059669 width=1.6 heads=none
+arrow from=19 fa=0.0436,1 to=21 ta=0,0.5 c0=549,548 c1=549,548 color=#059669 width=1.6 heads=none
+arrow from=22 fa=0.0436,1 to=23 ta=0,0.5 c0=549,722 c1=549,722 color=#059669 width=1.6 heads=none
+arrow from=26 fa=0.0381,1 to=27 ta=0,0.5 c0=1014,146 c1=1014,146 color=#ea580c width=1.6 heads=none
+arrow from=26 fa=0.0381,1 to=28 ta=0,0.5 c0=1014,243 c1=1014,243 color=#ea580c width=1.6 heads=none
+arrow from=26 fa=0.0381,1 to=29 ta=0,0.5 c0=1014,340 c1=1014,340 color=#ea580c width=1.6 heads=none
+arrow from=26 fa=0.0381,1 to=30 ta=0,0.5 c0=1014,434 c1=1014,434 color=#ea580c width=1.6 heads=none
+arrow from=26 fa=0.0381,1 to=33 ta=0,0.5 c0=1014,686 c1=1014,686 color=#ea580c width=1.6 heads=none
+arrow from=26 fa=0.0381,1 to=34 ta=0,0.5 c0=1014,780 c1=1014,780 color=#ea580c width=1.6 heads=none
+arrow from=26 fa=0.0381,1 to=36 ta=0,0.5 c0=1014,953 c1=1014,953 color=#ea580c width=1.6 heads=none
+arrow from=30 fa=0.0436,1 to=31 ta=0,0.5 c0=1044,514 c1=1044,514 color=#ea580c width=1.6 heads=none
+arrow from=30 fa=0.0436,1 to=32 ta=0,0.5 c0=1044,594 c1=1044,594 color=#ea580c width=1.6 heads=none
+arrow from=34 fa=0.0436,1 to=35 ta=0,0.5 c0=1044,860 c1=1044,860 color=#ea580c width=1.6 heads=none
+arrow from=37 fa=0.0381,1 to=38 ta=0,0.5 c0=1503,146 c1=1503,146 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=0.0381,1 to=39 ta=0,0.5 c0=1503,228 c1=1503,228 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=0.0381,1 to=40 ta=0,0.5 c0=1503,302 c1=1503,302 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=0.0381,1 to=41 ta=0,0.5 c0=1503,377 c1=1503,377 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=0.0381,1 to=42 ta=0,0.5 c0=1503,459 c1=1503,459 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=0.0381,1 to=43 ta=0,0.5 c0=1503,541 c1=1503,541 color=#7c3aed width=1.6 heads=none
+arrow from=37 fa=0.0381,1 to=44 ta=0,0.5 c0=1503,635 c1=1503,635 color=#7c3aed width=1.6 heads=none
+arrow from=44 fa=0.0436,1 to=45 ta=0,0.5 c0=1533,716 c1=1533,716 color=#7c3aed width=1.6 heads=none
+box x=0 y=1204 w=150 h=32 fill=#facc15 color=#111827 size=13 text="key idea"
+box x=162 y=1204 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=324 y=1204 w=150 h=32 fill=#ffffff color=#7c3aed size=13 text="open question"
+box x=486 y=1204 w=150 h=32 fill=#f3f4f6 color=#4b5563 size=13 text="example"

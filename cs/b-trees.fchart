@@ -1,0 +1,68 @@
+fastchart 1
+box id=1 x=-282 y=-53 w=565 h=106 fill=#1f2937 color=#ffffff size=16 text="[b][size=34]B-tree[/size][/b]\nA balanced search tree whose nodes hold many keys, built so one node equals one disk read"
+box id=2 x=532 y=-1135 w=399 h=51 fill=#2563eb color=#ffffff size=22 bold=1 text="The problem it solves"
+box id=3 x=987 y=-1246 w=339 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Disk is slow in blocks[/size][/b]\nOne read fetches 4-16 KB whether you use 8 bytes or all of it"
+box id=4 x=987 y=-1146 w=339 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Binary trees are too deep[/size][/b]\n1 billion keys need about 30 levels, so about 30 disk reads per lookup"
+box id=5 x=987 y=-1046 w=339 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Fix: fat nodes[/size][/b]\nPut hundreds of keys in one node. 1 billion keys fit in about 4 levels"
+box id=6 x=532 y=-684 w=399 h=51 fill=#059669 color=#ffffff size=22 bold=1 text="Core ideas"
+box id=7 x=987 y=-910 w=346 h=87 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Node with many keys[/size][/b]\nA node holds k sorted keys and k+1 child pointers. Child i covers the range between key i-1 and key i"
+box id=8 x=987 y=-794 w=346 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Order (fanout)[/size][/b]\nThe max children per node. Real databases use 100-1000"
+box id=9 x=987 y=-694 w=346 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Fill rule[/size][/b]\nEvery node except the root stays at least half full, so the tree never gets thin and tall"
+box id=10 x=987 y=-594 w=346 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]All leaves at the same depth[/size][/b]\nThe tree grows at the root, not at the leaves, so every lookup costs the same"
+box id=11 x=987 y=-494 w=346 h=87 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]B+tree variant[/size][/b]\nData lives only in leaves and leaves are linked in a list. Inner nodes hold only keys, so more fit per node"
+box id=12 x=532 y=-143 w=399 h=51 fill=#ea580c color=#ffffff size=22 bold=1 text="How operations work"
+box id=13 x=987 y=-344 w=327 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Search[/size][/b]\nBinary search inside a node to pick a child, go down. Cost: one disk read per level"
+box id=14 x=987 y=-204 w=327 h=57 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Insert[/size][/b]\nFind the leaf and add the key there"
+box id=15 x=1370 y=-244 w=343 h=69 fill=#ffedd5 color=#111827 size=13 align=left text="[b][size=14]Node overflows[/size][/b]\nSplit it in two and push the middle key up to the parent"
+box id=16 x=1370 y=-160 w=343 h=54 fill=#ffedd5 color=#111827 size=13 align=left text="[b][size=14]Split reaches the root[/size][/b]\nA new root is made and the tree grows one level"
+box id=17 x=987 y=-78 w=327 h=87 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Delete[/size][/b]\nRemove the key from its leaf. If the node falls below half full, borrow a key from a sibling or merge with it"
+box id=18 x=987 y=36 w=327 h=72 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=16]Range scan[/size][/b]\nIn a B+tree, find the start key, then walk the leaf list. No climbing back up"
+box id=19 x=532 y=276 w=399 h=51 fill=#7c3aed color=#ffffff size=22 bold=1 text="Cost"
+box id=20 x=987 y=172 w=338 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Lookup, insert, delete[/size][/b]\nO(log n) disk reads, with a base of hundreds, so 3-4 in practice"
+box id=21 x=987 y=272 w=338 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]Random inserts cause splits[/size][/b]\nPages end up about 70% full and writes land all over the disk"
+box id=22 x=987 y=372 w=338 h=57 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Write amplification[/size][/b]\nOne small insert can rewrite a whole page"
+box id=23 x=532 y=606 w=399 h=51 fill=#0d9488 color=#ffffff size=22 bold=1 text="Where it shows up"
+box id=24 x=987 y=494 w=335 h=76 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]PostgreSQL, MySQL InnoDB, SQLite[/size][/b]\nDefault index type, a B+tree variant"
+box id=25 x=987 y=598 w=335 h=72 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]Filesystems[/size][/b]\nNTFS, ext4 (htree), Btrfs, APFS keep directories and extents in B-trees"
+box id=26 x=987 y=698 w=335 h=72 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]LSM trees[/size][/b]\nAlternative for write-heavy loads (RocksDB, Cassandra): appends first, merges later"
+box id=27 x=532 y=944 w=399 h=51 fill=#e11d48 color=#ffffff size=22 bold=1 text="Pitfalls"
+box id=28 x=987 y=834 w=342 h=72 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Random UUID primary keys[/size][/b]\nInserts hit random pages, so splits and cache misses everywhere. Use ordered keys"
+box id=29 x=987 y=934 w=342 h=72 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Too many indexes[/size][/b]\nEach one is another B-tree to update on every write"
+box id=30 x=987 y=1034 w=342 h=72 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=16]Wide keys[/size][/b]\nFewer keys per node means deeper trees. Index a short column or a prefix"
+box id=31 x=532 y=1170 w=399 h=76 fill=#ffffff color=#7c3aed size=22 bold=1 text="Is a B-tree still better than an LSM tree on fast SSDs?"
+arrow from=1 fa=1,0.5 to=2 ta=0,0.5 color=#2563eb width=4 heads=none
+arrow from=1 fa=1,0.5 to=6 ta=0,0.5 color=#059669 width=4 heads=none
+arrow from=1 fa=1,0.5 to=12 ta=0,0.5 color=#ea580c width=4 heads=none
+arrow from=1 fa=1,0.5 to=19 ta=0,0.5 color=#7c3aed width=4 heads=none
+arrow from=1 fa=1,0.5 to=23 ta=0,0.5 color=#0d9488 width=4 heads=none
+arrow from=1 fa=1,0.5 to=27 ta=0,0.5 color=#e11d48 width=4 heads=none
+arrow from=1 fa=1,0.5 to=31 ta=0,0.5 color=#4f46e5 width=4 heads=none
+arrow from=2 fa=1,0.5 to=3 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=4 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=5 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=6 fa=1,0.5 to=7 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=6 fa=1,0.5 to=8 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=6 fa=1,0.5 to=9 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=6 fa=1,0.5 to=10 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=6 fa=1,0.5 to=11 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=12 fa=1,0.5 to=13 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=12 fa=1,0.5 to=14 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=12 fa=1,0.5 to=17 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=12 fa=1,0.5 to=18 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=14 fa=1,0.5 to=15 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=14 fa=1,0.5 to=16 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=19 fa=1,0.5 to=20 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=19 fa=1,0.5 to=21 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=19 fa=1,0.5 to=22 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=23 fa=1,0.5 to=24 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=23 fa=1,0.5 to=25 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=23 fa=1,0.5 to=26 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=27 fa=1,0.5 to=28 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=27 fa=1,0.5 to=29 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=27 fa=1,0.5 to=30 ta=0,0.5 color=#e11d48 width=2.5 heads=none
+arrow from=9 fa=1,0.5 to=15 ta=0.5,0 c0=1518,-658 c1=1541,-429 color=#6b7280 width=1.5
+arrow from=26 fa=1,0.5 to=22 ta=1,0.5 c0=1455,734 c1=1458,401 color=#6b7280 width=1.5
+box x=-282 y=1336 w=150 h=32 fill=#facc15 color=#111827 size=13 text="key idea"
+box x=-120 y=1336 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=42 y=1336 w=150 h=32 fill=#ffffff color=#7c3aed size=13 text="open question"
+box x=204 y=1336 w=150 h=32 fill=#f3f4f6 color=#4b5563 size=13 text="example"

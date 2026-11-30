@@ -1,0 +1,375 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Bricks, Beads and Bones: the Harappan civilisation as a working system (NCERT Class 12 History, theme 1)</title>
+<link rel="stylesheet" href="../../kit/fc.css">
+<style>
+:root{--ink:#1c1917;--mute:#57534e;--line:#d6d3d1;--paper:#fafaf7;
+  --src:#6d28d9;--src-bg:#ede9fe;--box:#1d4ed8;--box-bg:#dbeafe;--fig:#0f766e;--fig-bg:#ccfbf1;
+  --inf:#92400e;--inf-bg:#fef3c7;--bad:#b91c1c;--bad-bg:#fee2e2;--flow:#b45309;--zone:#f1f5f9}
+body{background:var(--paper);color:var(--ink);font-size:20px;line-height:1.36}
+.chart{width:7900px;padding:80px 90px 100px;display:flex;flex-direction:column;gap:80px}
+h1{font-size:150px;line-height:1.02}
+.lede{font-size:40px;line-height:1.25;color:var(--mute);margin-top:14px;max-width:6200px}
+.band{font-size:30px;font-weight:700}
+.band span{font-weight:400;color:var(--mute);font-size:24px}
+.big{font-size:110px;font-weight:700;line-height:1}
+.bigq{font-size:30px;color:var(--mute);margin:4px 0 24px}
+.rule{border-top:6px solid var(--ink);padding-top:14px}
+
+/* nodes */
+.n{border-radius:14px;padding:12px 18px 15px;background:#fff;border:2px solid var(--line)}
+.n s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute);line-height:1.25}
+.n b{display:block;font-size:26px;line-height:1.16;margin:1px 0 5px}
+.n p{font-size:20px;line-height:1.36}
+.n p + p{margin-top:6px}
+.n .fg{display:block;font-size:17px;font-weight:700;color:var(--fig);background:var(--fig-bg);border-radius:8px;padding:3px 9px;margin-top:8px;line-height:1.3}
+.n .bx{display:block;font-size:17px;color:var(--box);background:var(--box-bg);border-radius:8px;padding:5px 9px;margin-top:8px;line-height:1.3}
+.n .no{display:block;font-size:17px;color:var(--bad);background:var(--bad-bg);border-radius:8px;padding:5px 9px;margin-top:8px;line-height:1.3}
+.src{background:var(--src-bg);border-color:var(--src)} .src s{color:var(--src)}
+.box{background:var(--box-bg);border-color:var(--box)} .box s{color:var(--box)}
+.inf{background:var(--inf-bg);border-color:var(--inf)} .inf s{color:var(--inf)}
+.lim{background:var(--bad-bg);border-color:var(--bad)} .lim s{color:var(--bad)}
+.tln{background:#dcfce7;border-color:#15803d} .tln s{color:#15803d}
+.dark{background:var(--ink);border-color:var(--ink);color:#fafaf9} .dark s{color:#fdba74} .dark b{font-size:30px}
+.key{border:5px solid var(--ink)}
+fc-arrow{--fc-width:5;color:var(--flow)}
+fc-arrow.so{color:#b45309;--fc-width:3.5} fc-arrow.th{color:var(--ink);--fc-width:6} fc-arrow.x{color:#64748b;--fc-width:3.5} fc-arrow.bad{color:var(--bad);--fc-width:4}
+.fc-label{font-size:17px;font-weight:700;line-height:1.15;color:var(--flow);max-width:210px}
+.fc-label.th{color:var(--ink)} .fc-label.x{color:#475569} .fc-label.bad{color:var(--bad)}
+
+/* top facts */
+.facts{display:grid;grid-template-columns:2600px 2500px 1fr;gap:70px;align-items:start}
+.span{display:flex;gap:6px;margin-top:14px}
+.span div{border-radius:10px;color:#fff;padding:10px 14px;font-size:20px;line-height:1.25;min-height:120px}
+.span b{display:block;font-size:26px}
+.ticks{display:flex;justify-content:space-between;font-size:20px;color:var(--mute);margin-top:6px}
+.sizes{display:flex;gap:40px;align-items:flex-end;margin-top:14px}
+.sq{background:var(--ink);border-radius:6px}
+.sizes p{font-size:20px;line-height:1.3;margin-top:8px}
+.sizes b{font-size:26px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.legend div{border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.3}
+.legend b{display:block;font-size:24px}
+
+/* the journey: five columns */
+.journey{display:grid;grid-template-columns:1200px 1120px 2020px 980px 1040px;column-gap:340px;align-items:start}
+.col{display:flex;flex-direction:column;gap:20px}
+.col > h2{font-size:66px;line-height:1.05}
+.col > .sub{font-size:24px;color:var(--mute);line-height:1.25;margin:-10px 0 14px;min-height:92px}
+.grp{font-size:30px;font-weight:700;margin-top:26px;border-top:4px solid var(--ink);padding-top:8px}
+.grp span{font-weight:400;font-size:20px;color:var(--mute)}
+.city{background:var(--zone);border:6px solid var(--ink);border-radius:30px;padding:22px 24px 26px;display:flex;flex-direction:column;gap:18px}
+.zones{display:grid;grid-template-columns:1fr 1.25fr;gap:22px;align-items:start}
+.zone{border:4px solid var(--ink);border-radius:22px;padding:14px 16px 18px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.zone > h3{font-size:40px;line-height:1.05}
+.zone > .zs{font-size:20px;color:var(--mute);line-height:1.3;margin-top:-8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.steps{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:8px}
+.steps i{font-style:normal;background:var(--inf-bg);border-radius:8px;padding:3px 10px;font-size:20px;font-weight:700}
+.steps u{text-decoration:none;color:var(--flow);font-weight:700}
+
+/* four debates */
+.debates{display:grid;grid-template-columns:repeat(4,1fr);column-gap:150px;align-items:start}
+.deb{display:flex;flex-direction:column;gap:46px}
+.deb > h2{font-size:66px;line-height:1.05}
+.deb > .sub{font-size:24px;color:var(--mute);line-height:1.25;margin:-36px 0 0;min-height:64px}
+.fork{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;align-items:start}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.pair.wide{column-gap:210px}
+.chain4{display:grid;grid-template-columns:1fr 1fr;gap:100px 240px;align-items:start}
+
+/* discovery strip, to scale: 50px a year from 1873 */
+.tl{position:relative;height:640px;--k:50px}
+.tl > *{position:absolute}
+.at{left:calc((var(--y) - 1873) * var(--k))}
+.ax{top:520px;height:14px;background:var(--ink);border-radius:7px;left:0;width:calc(148 * var(--k))}
+.tk{top:544px;font-size:24px;font-weight:700;width:100px;margin-left:-50px;text-align:center}
+.stem{width:3px;background:var(--ink);top:var(--t);height:calc(520px - var(--t))}
+.e{top:var(--t);width:300px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:6px 11px 8px;font-size:17px;line-height:1.25}
+.e b{display:block;font-size:24px;line-height:1.1}
+.ideas{display:grid;grid-template-columns:repeat(6,1fr);column-gap:230px;align-items:start}
+.kit7{display:grid;grid-template-columns:repeat(7,1fr);gap:22px;align-items:start}
+
+/* exam */
+.qs{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.q{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 20px 16px}
+.q s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute);line-height:1.25}
+.q b{display:block;font-size:26px;line-height:1.2;margin:2px 0 8px}
+.q p{font-size:20px;line-height:1.36}
+.q u{text-decoration:none;font-weight:700;color:var(--inf)}
+.foot{font-size:17px;color:var(--mute)}
+</style></head>
+<body><div class="chart">
+
+<header>
+  <h1>Bricks, Beads and Bones: follow the things</h1>
+  <p class="lede">NCERT Class 12 History, theme 1, the Harappan civilisation. Nobody can read its script, so everything we know was worked out from things. This chart follows those things: from the land and far-off sources, through the workshops, into the planned city, out past seals and weights to lands across the sea. Below that are the four questions the things cannot settle, and how 150 years of digging kept changing the answers.</p>
+</header>
+
+<section class="facts">
+  <div>
+    <p class="band">WHEN <span>· drawn to scale · NCERT box "Terminologies, Places and Time" (2026-27 reprint): the whole span is 6000 BCE to 1300 BCE</span></p>
+    <div class="span">
+      <div style="flex:3400;background:#78716c"><b>Early Harappan · 6000 to 2600 BCE</b>The formative phase. Small settlements, distinctive pottery, farming and herding, some crafts, virtually no large buildings. The culture grew out of early farming communities dated around 7000 BCE.</div>
+      <div style="flex:700;background:#b45309"><b>Mature · 2600 to 1900 BCE</b>The urban phase, the most prosperous.</div>
+      <div style="flex:600;background:#57534e"><b>Late · 1900 to 1300 BCE</b>The decadent phase: decline starts around 1900 BCE.</div>
+    </div>
+    <div class="ticks"><span>6000 BCE</span><span>2600</span><span>1900</span><span>1300 BCE</span></div>
+    <div class="n tln" style="margin-top:16px"><s>NCERT TIMELINE 1 · MAJOR PERIODS IN EARLY INDIAN ARCHAEOLOGY · ALL DATES APPROXIMATE, FOR THE EARLIEST EVIDENCE</s><p>Lower Palaeolithic 2 million BP · Middle Palaeolithic 80,000 · Upper Palaeolithic 35,000 · Mesolithic 12,000 · Neolithic (early agriculturists and pastoralists) 10,000 · Chalcolithic (first use of copper) 6,000 · Harappan civilisation 2600 BCE · Early iron, megalithic burials 1000 BCE · Early Historic 600 BCE-400 CE.</p><p>BP = Before Present · BCE = Before Common Era · CE = Common Era · c. = circa, approximate.</p></div>
+  </div>
+  <div>
+    <p class="band">WHERE AND HOW BIG <span>· NCERT box "Harappan Settlements" · squares drawn to scale by area</span></p>
+    <div class="sizes">
+      <div><div class="sq" style="width:281px;height:281px"></div><p><b>Rakhigarhi</b><br>550 hectares: the biggest Harappan city (Hisar district, Haryana)</p></div>
+      <div><div class="sq" style="width:134px;height:134px"></div><p><b>Mohenjodaro</b><br>125 hectares</p></div>
+      <div><div class="sq" style="width:32px;height:32px"></div><p><b>Chanhudaro</b><br>less than 7 hectares</p></div>
+      <div style="max-width:1150px"><p>More than 2000 Harappan sites are known. Most lie between the Indus and the Saraswati river basins; nearly two-thirds are in the Saraswati basin. Five major cities: <b style="font-size:20px">Rakhigarhi, Mohenjodaro, Harappa, Dholavira, Ganweriwala</b>. The rest are regional centres, agricultural villages, ports and manufacturing centres. Harappan pottery, bricks, seals, weights and beads turn up from Afghanistan and Baluchistan to Jammu and Kashmir, Gujarat and Maharashtra.</p></div>
+    </div>
+  </div>
+  <div class="legend" data-fc-legend>
+    <div style="background:var(--src-bg)"><b style="color:var(--src)">Purple: NCERT Source box, as in the book</b>Where the 4-mark source question comes from.</div>
+    <div style="background:var(--box-bg)"><b style="color:var(--box)">Blue: another NCERT box, as in the book</b>Definitions and side boxes.</div>
+    <div style="background:var(--fig-bg)"><b style="color:var(--fig)">Teal: an NCERT figure</b>Its Fig. number and printed caption, to look up in the book for picture questions.</div>
+    <div style="background:var(--inf-bg)"><b style="color:var(--inf)">Yellow: how archaeologists reason</b>The method or the inference.</div>
+    <div style="background:var(--bad-bg)"><b style="color:var(--bad)">Red: doubt</b>What is not known, or a reading that was overturned.</div>
+    <div style="background:#fff;border:2px solid var(--line)"><b>Arrows</b>Orange thick: a thing moves this way. Thin orange: leads to this conclusion. Black: one step leads to the next. Grey: bears on this debate.</div>
+  </div>
+</section>
+
+<!-- ================================================================ the journey -->
+<section class="rule">
+<p class="big">The journey of things</p>
+<p class="bigq">Read left to right: where food and raw materials came from, where they were worked, the city they supplied, how exchange was controlled, and how far Harappan goods travelled. Codes such as T7 are used in the exam answers at the bottom.</p>
+<div class="journey">
+
+<div class="col">
+  <h2>1 · From the land and far-off sources</h2><p class="sub">Clay was local. Stone, timber and metal had to come from outside the alluvial plain.</p>
+  <p class="grp">RAW MATERIALS <span>· two strategies for procuring them</span></p>
+  <div class="n" id="M1"><s>M1 · STRATEGY 1: SETTLE WHERE THE MATERIAL IS</s><b>Shell: Nageshwar and Balakot</b><p>Settlements set up near the coast, where shell was available.</p></div>
+  <div class="n" id="M2"><s>M2 · STRATEGY 1</s><b>Lapis lazuli: Shortughai</b><p>In far-off Afghanistan, near the best source of lapis lazuli, a blue stone that was apparently very highly valued.</p></div>
+  <div class="n" id="M3"><s>M3 · STRATEGY 2: SEND AN EXPEDITION</s><b>Gold: south India</b><p>Reached by expeditions.</p></div>
+  <div class="n" id="M4"><s>M4 · STRATEGY 1</s><b>Carnelian, steatite, metal: Lothal</b><p>Near sources of carnelian (from Bharuch in Gujarat), steatite (from south Rajasthan and north Gujarat) and metal (from Rajasthan).</p></div>
+  <div class="n" id="M5"><s>M5 · STRATEGY 2</s><b>Copper: the Khetri region of Rajasthan</b><p>Expeditions set up communication with local communities; steatite micro beads found there are signs of the contact. The Ganeshwar-Jodhpura culture of this area, with non-Harappan pottery and an unusual wealth of copper objects, possibly supplied the copper.</p></div>
+  <div class="n" id="M6"><s>M6</s><b>How things travelled</b><p>Terracotta toy models of bullock carts point to land routes. River routes along the Indus and its tributaries, and coastal routes, were probably used as well.</p><span class="fg">Fig. 1.29 a terracotta cart</span></div>
+  <p class="grp">FOOD <span>· known from charred grains and seeds (archaeo-botanists) and animal bones (archaeo-zoologists)</span></p>
+  <div class="n" id="A1"><s>A1</s><b>Plants</b><p>Wheat, barley, lentil, chickpea, sesame. Millets at sites in Gujarat. Finds of rice are relatively rare.</p></div>
+  <div class="n" id="A2"><s>A2</s><b>Animals</b><p>Bones of cattle, sheep, goat, buffalo and pig: domesticated. Also wild boar, deer and gharial, and fish and fowl.</p><span class="no">Not known: did Harappans hunt the wild animals themselves, or get the meat from other hunting communities?</span></div>
+  <div class="n" id="A3"><s>A3</s><b>Ploughing</b><p>The bull appears on seals and in terracotta, so archaeologists extrapolate that oxen pulled ploughs. Terracotta models of the plough come from Cholistan and Banawali (Haryana). A ploughed field at Kalibangan (Rajasthan), from Early Harappan levels, has two sets of furrows at right angles: two different crops were grown together.</p><span class="fg">Fig. 1.3 a terracotta bull · Fig. 1.4 copper tools: were they used for harvesting?</span></div>
+  <div class="n" id="A4"><s>A4</s><b>Water for the fields</b><p>Most sites are in semi-arid lands, so irrigation was probably required. Traces of canals survive at Shortughai in Afghanistan, but not in Punjab or Sind. Wells were probably used too, and the reservoirs at Dholavira (Gujarat) may have stored water for agriculture.</p><span class="fg">Fig. 1.5 reservoir at Dholavira</span></div>
+</div>
+
+<div class="col">
+  <h2>2 · Worked in the workshops</h2><p class="sub">Craft production: what was made, how, and how archaeologists find the place.</p>
+  <div class="n key" id="C1"><s>C1</s><b>Chanhudaro: a town of workshops</b><p>A tiny settlement, almost exclusively devoted to craft production: bead-making, shell-cutting, metal-working, seal-making and weight-making.</p></div>
+  <div class="n" id="C2"><s>C2</s><b>Shell objects</b><p>Nageshwar and Balakot were specialised centres for bangles, ladles and inlay, which were taken to other settlements.</p></div>
+  <div class="n" id="C3"><s>C3</s><b>What beads were made of</b><p>Stones: carnelian (a beautiful red), jasper, crystal, quartz, steatite. Metals: copper, bronze, gold. Also shell, faience and terracotta. Some join two or more stones; some have gold caps. Shapes: disc, cylindrical, spherical, barrel-shaped, segmented.</p><span class="fg">Fig. 1.13 a tool and beads · Fig. 1.2 beads, weights, blades</span></div>
+  <div class="n" id="C4"><s>C4</s><b>Making a carnelian bead</b><p>Archaeologists' experiments show the red colour came from firing the yellowish raw material, and the beads, at various stages.</p><p class="steps"><i>chip the nodule</i><u>→</u><i>flake to shape</i><u>→</u><i>grind</i><u>→</u><i>polish</i><u>→</u><i>drill</i></p><p>Specialised drills have been found at Chanhudaro, Lothal and, more recently, Dholavira.</p></div>
+  <div class="n" id="C5"><s>C5</s><b>Steatite</b><p>A very soft stone, easily worked. Some beads were moulded from a paste of steatite powder, which allowed many shapes.</p><span class="no">Still a puzzle: how the steatite micro bead was made.</span></div>
+  <div class="n" id="C6"><s>C6</s><b>Metal, and workshops in the big cities</b><p>Tiny scraps of waste show that craft production also went on in large cities such as Mohenjodaro and Harappa.</p><span class="fg">Fig. 1.16 copper and bronze vessels</span></div>
+  <div class="n inf" id="C7"><s>HOW A WORKSHOP IS RECOGNISED · C7</s><b>Look for the waste</b><p>Archaeologists look for raw material (stone nodules, whole shells, copper ore), tools, unfinished objects, rejects and waste material. "Waste is one of the best indicators of craft work." Larger pieces were reused; minuscule bits stayed in the work area.</p></div>
+</div>
+
+<div class="col">
+  <h2>3 · The planned city: Mohenjodaro</h2><p class="sub">The best-known site. Harappa was the first to be discovered. "Perhaps the most unique feature of the Harappan civilisation was the development of urban centres."</p>
+  <div class="city">
+    <div class="two">
+      <div class="n dark" id="T1"><s>T1</s><b>One settlement, two walled sections</b><p>One smaller but higher: the Citadel. One much larger but lower: the Lower Town. Each was walled, so the Citadel was physically separated from the Lower Town.</p><span class="fg">Fig. 1.7 layout of Mohenjodaro</span></div>
+      <div class="n" id="T2"><s>T2</s><b>Platforms first</b><p>The Citadel stands on mud-brick platforms; many Lower Town buildings stood on platforms as foundations. At a cubic metre of earth a day per labourer, the foundations alone took four million person-days: labour mobilised on a very large scale.</p></div>
+      <div class="n key" id="T3"><s>T3</s><b>One brick ratio everywhere</b><p>Sun-dried or baked, the bricks keep a standard ratio: length four times the height, breadth twice the height. Such bricks were used at all Harappan settlements.</p></div>
+      <div class="n inf" id="T4"><s>SO · T4</s><b>Planned first, then built</b><p>Once the platforms were in place, all building was restricted to a fixed area on them. Streets with drains seem to have been laid out first, and houses built along them.</p></div>
+    </div>
+    <div class="zones">
+      <div class="zone"><h3>Citadel</h3><p class="zs">Structures probably used for special public purposes.</p>
+        <div class="n" id="T5"><s>T5</s><b>Warehouse</b><p>A massive structure. The lower brick portions remain; the upper portions, probably of wood, decayed long ago.</p></div>
+        <div class="n key" id="T6"><s>T6</s><b>Great Bath</b><p>A large rectangular tank in a courtyard, with a corridor on all four sides and two flights of steps, on the north and south. Made watertight by setting bricks on edge and using a mortar of gypsum. Rooms on three sides, one with a large well; the water drained into a huge drain. Across a lane to the north: a smaller building with eight bathrooms, four on each side of a corridor.</p><p>Scholars suggest it was meant for some kind of special ritual bath.</p><span class="fg">Fig. 1.10 plan of the Citadel</span></div>
+      </div>
+      <div class="zone"><h3>Lower Town</h3><p class="zs">Where people lived: examples of residential buildings.</p>
+        <div class="n key" id="T7"><s>T7</s><b>A grid of streets, a drain along every street</b><p>Roads and streets follow an approximate grid, crossing at right angles. Every house needed at least one wall along a street, so that its waste water could flow into the street drain.</p><span class="fg">Fig. 1.8 a drain in Mohenjodaro</span></div>
+        <div class="n src" id="s2"><s>SOURCE 2 · ERNEST MACKAY, EARLY INDUS CIVILISATION, 1948</s><b>The most ancient system yet discovered</b><p>"It is certainly the most complete ancient system as yet discovered." Every house was connected to the street drains. Main channels were of bricks set in mortar, covered with loose bricks that could be removed for cleaning; some covers were limestone. House drains emptied first into a sump or cesspit. Heaps of sand beside the channels show "that the debris was not always carted away when the drain was cleared". Drains existed in smaller settlements too: at Lothal the houses were of mud bricks but the drains of burnt bricks.</p></div>
+        <div class="n" id="T8"><s>T8</s><b>Houses round a courtyard</b><p>Rooms on all sides of a courtyard, probably the centre of cooking and weaving in hot, dry weather. A concern for privacy: no windows in the walls at ground level, and the main entrance gives no direct view of the interior.</p><span class="fg">Fig. 1.9 isometric drawing of a large house: a well in room no 6</span></div>
+        <div class="n" id="T9"><s>T9</s><b>Bathrooms, stairs, wells</b><p>Every house had its own bathroom paved with bricks, drained through the wall to the street. Some had staircases to a second storey or the roof. Many had wells, often in a room reachable from outside, perhaps for passers-by. About 700 wells in Mohenjodaro.</p></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="n src" id="s1"><s>SOURCE 1 · ERNEST MACKAY, FURTHER EXCAVATIONS AT MOHENJODARO, 1937</s><b>How artefacts are identified</b><p>Saddle querns "seem to have been the only means in use for grinding cereals". Roughly made of hard, gritty rock, with convex bases that must have been set in earth or mud. Two types: one with a smaller stone pushed or rolled to and fro, probably only for grain; one used with a pounder, possibly for herbs and spices. The workmen dubbed these "curry stones", and "our cook asked for the loan of one from the museum".</p><span class="fg">Fig. 1.6 saddle quern</span></div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div class="n box" id="T10"><s>NCERT BOX · CITADELS · T10</s><b>Other cities vary</b><p>Most settlements have a small high western part and a larger lower eastern section. At Dholavira and Lothal (Gujarat) the entire settlement was fortified and sections inside were separated by walls. The Citadel within Lothal was not walled off, but built at a height.</p></div>
+        <div class="n box" id="T11"><s>NCERT BOX · THE PLIGHT OF HARAPPA</s><b>Why Mohenjodaro is the example</b><p>Harappa was badly destroyed by brick robbers. In 1875 Cunningham noted that the brick taken from it was enough to lay "about 100 miles" of the railway line between Lahore and Multan. Mohenjodaro was far better preserved.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col" style="margin-top:330px">
+  <h2>4 · Sealed, written, weighed</h2><p class="sub">The three tools that kept exchange honest over long distances.</p>
+  <div class="n key" id="X1"><s>X1</s><b>Seals and sealings</b><p>Used to facilitate long-distance communication. The mouth of a bag was tied with rope; wet clay was put on the knot and one or more seals pressed into it. A sealing that arrived intact meant the bag had not been tampered with; it also conveyed the identity of the sender.</p><p>A seal usually has a line of writing, probably the owner's name and title, and a motif, generally an animal, that carried meaning for those who could not read. Seals are made of steatite.</p><span class="fg">Fig. 1.1 a Harappan seal · Fig. 1.22 a sealing from Ropar</span></div>
+  <div class="n" id="X2"><s>X2</s><b>An enigmatic script</b><p>Undeciphered to date. Not alphabetical: it has too many signs, between 375 and 400. Most inscriptions are short; the longest has about 26 signs. Written from right to left: some seals show wider spacing on the right and cramping on the left.</p><p>Found on seals, copper tools, rims of jars, copper and terracotta tablets, jewellery, bone rods, even an ancient signboard.</p><span class="fg">Fig. 1.21 the signboard found at Dholavira</span><span class="no">Not known: how widespread literacy was.</span></div>
+  <div class="n key" id="X3"><s>X3</s><b>Weights</b><p>Exchanges were regulated by a precise system of weights, usually of a stone called chert, generally cubical, with no markings. Lower denominations are binary (1, 2, 4, 8, 16, 32); higher ones follow the decimal system (160, 200, 320, 640). The smaller weights were probably for jewellery and beads. Metal scale-pans have also been found.</p></div>
+</div>
+
+<div class="col" style="margin-top:330px">
+  <h2>5 · Across the sea</h2><p class="sub">Contact with distant lands: what was found there, and what their texts say.</p>
+  <div class="n" id="D1"><s>D1</s><b>Oman, the "Magan" of the texts?</b><p>Copper was probably also brought from Oman. Chemical analyses show that Omani copper and Harappan artefacts both carry traces of nickel: a common origin. A large Harappan jar coated with thick black clay, which stops liquids seeping out, has been found at Omani sites: perhaps its contents were exchanged for copper.</p><span class="fg">Fig. 1.17 a Harappan jar found in Oman</span></div>
+  <div class="n" id="D2"><s>D2</s><b>Bahrain, probably "Dilmun"</b><p>The round "Persian Gulf" seal found in Bahrain sometimes carries Harappan motifs. Local "Dilmun" weights followed the Harappan standard.</p><span class="fg">Fig. 1.19 the round "Persian Gulf" seal</span></div>
+  <div class="n key" id="D3"><s>D3</s><b>Mesopotamia, and a land called Meluhha</b><p>Harappan seals, weights, dice and beads have been found there. Mesopotamian texts of the third millennium BCE mention Dilmun, Magan and Meluhha, possibly the Harappan region, and list the products of Meluhha: carnelian, lapis lazuli, copper, gold and varieties of wood. A myth says of Meluhha: "May your bird be the haja-bird, may its call be heard in the royal palace." Some think the haja-bird was the peacock.</p><span class="fg">Fig. 1.18 a Mesopotamian cylinder seal with a humped bull motif from the Indus region</span></div>
+  <div class="n" id="D4"><s>D4</s><b>By sea</b><p>Communication with Oman, Bahrain or Mesopotamia was probably by sea. Mesopotamian texts call Meluhha a land of seafarers, and seals depict ships and boats.</p><span class="fg">Fig. 1.20 seal depicting a boat</span></div>
+</div>
+</div>
+</section>
+
+<fc-arrow from="M1" to="C2" label="shell"></fc-arrow>
+<fc-arrow from="M2" to="C3" label="lapis lazuli"></fc-arrow>
+<fc-arrow from="M3" to="C3" label="gold"></fc-arrow>
+<fc-arrow from="M4" to="C4" label="carnelian"></fc-arrow>
+<fc-arrow from="M4" to="C5" label="steatite"></fc-arrow>
+<fc-arrow from="M5" to="C6" label="copper"></fc-arrow>
+<fc-arrow from="A1" to="s1" label="grain to be ground"></fc-arrow>
+<fc-arrow from="C1" to="T1" label="finished beads"></fc-arrow>
+<fc-arrow from="C2" to="T1" label="shell goods"></fc-arrow>
+<fc-arrow from="T1" to="X1" label="goods leave in sealed bags"></fc-arrow>
+<fc-arrow from="X1" to="X2" sides="b-t" class="th"></fc-arrow>
+<fc-arrow from="X1" to="D3" label="seals found"></fc-arrow>
+<fc-arrow from="X3" to="D2" label="its standard"></fc-arrow>
+<fc-arrow from="X1" to="D1" label="jars for copper"></fc-arrow>
+
+<!-- ================================================================ four debates -->
+<section class="rule">
+<p class="big">Four questions the things cannot settle</p>
+<p class="bigq">The board asks these as "views of archaeologists". For each: what was found, how it was read, and where the doubt lies.</p>
+<div class="debates">
+
+<div class="deb">
+  <h2>Were some people richer?</h2><p class="sub">Two strategies for tracking social differences.</p>
+  <div class="pair">
+    <div class="n" id="S1"><s>S1 · STRATEGY: STUDY BURIALS</s><b>Burials</b><p>The dead were generally laid in pits. Some pits were lined with bricks: a sign of social difference? "We are not sure." Some graves hold pottery and ornaments; jewellery lay with both men and women. At the Harappa cemetery, in the mid-1980s, three shell rings, a jasper bead and hundreds of micro beads were found near the skull of a male. Some were buried with copper mirrors.</p><p>Compare Egypt: many pyramids, some of the same period, were royal burials holding enormous wealth.</p><span class="fg">Fig. 1.30 a Harappan burial · Fig. 1.11 a copper mirror</span></div>
+    <div class="n" id="S2"><s>S2 · STRATEGY: LOOK FOR "LUXURIES"</s><b>Utilitarian or luxury?</b><p>Utilitarian: daily objects of stone or clay, such as querns, pottery, needles and flesh-rubbers, found throughout settlements. Luxuries: rare, or of costly non-local materials, or made with complicated technologies, like little pots of faience. Rare valuable objects cluster in Mohenjodaro and Harappa; small settlements like Kalibangan have no miniature faience pots. All the gold jewellery came from hoards.</p><span class="fg">Fig. 1.12 a faience pot</span><span class="no">Harder case: a spindle whorl, an everyday tool, made of faience.</span></div>
+  </div>
+  <div class="n lim" id="S3"><s>WHAT CAN BE SAID</s><b>Differences existed, but the graves barely show them</b><p>Valuables gather in the largest cities, yet "on the whole, it appears that the Harappans did not believe in burying precious things with the dead". NCERT lists it among the open questions: why do Harappan cemeteries show little social differentiation?</p></div>
+</div>
+
+<div class="deb">
+  <h2>Who was in charge?</h2><p class="sub">Ancient authority: signs of decisions, but no ruler in sight.</p>
+  <div class="pair">
+    <div class="n" id="R1"><s>R1 · FOR A CENTRAL POWER</s><b>Signs that someone decided</b><p>Extraordinary uniformity of pottery, seals, weights and bricks. Bricks, though not made in any single centre, keep one ratio from Jammu to Gujarat. Settlements were set up at strategic locations. Labour was mobilised for bricks and for massive walls and platforms.</p></div>
+    <div class="n lim" id="R2"><s>R2 · AGAINST</s><b>No palace, no certain king</b><p>A large building at Mohenjodaro was labelled a palace, but no spectacular finds came from it. A stone statue is still called the "priest-king", because archaeologists knew the priest-kings of Mesopotamia; yet nobody knows whether those who performed rituals also held political power.</p><span class="fg">Fig. 1.23 a "priest-king"</span></div>
+  </div>
+  <div class="n dark" id="Rq"><s>THE QUESTION</s><b>Who organised these activities?</b><p>"Archaeological records provide no immediate answers." Three views, and the textbook's own line.</p></div>
+  <div class="fork">
+    <div class="n" id="R3"><s>VIEW 1 · R3</s><b>No rulers</b><p>Harappan society had no rulers, and everybody enjoyed equal status.</p></div>
+    <div class="n" id="R4"><s>VIEW 2 · R4</s><b>Several rulers</b><p>No single ruler: Mohenjodaro had a separate ruler, Harappa another, and so forth.</p></div>
+    <div class="n" id="R5"><s>VIEW 3 · R5</s><b>A single state</b><p>Given the similarity in artefacts, the planned settlements, the standardised ratio of brick size, and settlements placed near sources of raw material.</p></div>
+  </div>
+  <div class="n key" id="R6"><s>THE TEXTBOOK'S LINE · 2026-27 REPRINT · R6</s><b>"Some sort of democratic system"</b><p>"It is likely that the Harappans practiced some sort of democratic system." Some structures were apparently created for utilitarian purposes.</p></div>
+</div>
+
+<div class="deb">
+  <h2>What did they believe?</h2><p class="sub">Problems of interpretation are sharpest for religion.</p>
+  <div class="n" id="B1"><s>B1</s><b>Terracotta figurines of women</b><p>Heavily jewelled, some with elaborate head-dresses. Early archaeologists regarded them as mother goddesses.</p><span class="fg">Fig. 1.26 "Was this a mother goddess?"</span></div>
+  <div class="n" id="B2"><s>B2</s><b>The Great Bath and the fire altars</b><p>Structures given ritual significance: the Great Bath, and fire altars found at Kalibangan and Lothal.</p></div>
+  <div class="n" id="B3"><s>B3</s><b>Scenes and creatures on seals</b><p>Some seals seem to show ritual scenes; plant motifs are thought to indicate nature worship; the one-horned animal, often called the "unicorn", seems to be a mythical, composite creature.</p></div>
+  <div class="n" id="B4"><s>B4</s><b>The "proto-Shiva" seal</b><p>A figure seated cross-legged in a "yogic" posture, sometimes surrounded by animals, read as an early form of Shiva.</p><span class="fg">Fig. 1.27 a "proto-Shiva" seal</span><span class="no">But the Rigveda (compiled c. 1500-1000 BCE) names a god Rudra, later a name of Shiva, and Rudra there is neither Pashupati, lord of animals, nor a yogi. Possibly a shaman, some scholars suggest.</span></div>
+  <div class="n" id="B5"><s>B5</s><b>Conical stones</b><p>Classified as lingas.</p><span class="fg">Fig. 1.28 "Gamesmen or lingas?"</span><span class="no">But Mackay: "it is just as possible that they were used in the board-games".</span></div>
+  <div class="n inf" id="B6"><s>THE METHOD AND ITS LIMIT · B6</s><b>From the known to the unknown</b><p>Reconstructions of Harappan religion assume that later traditions give parallels for earlier ones: archaeologists move from the present to the past. That is plausible for stone querns and pots; it "becomes more speculative" when extended to "religious" symbols.</p></div>
+</div>
+
+<div class="deb">
+  <h2>Why did it end?</h2><p class="sub">The end of the civilisation, and the invasion that never was.</p>
+  <div class="n key" id="E1"><s>E1</s><b>What the ground shows</b><p>By c. 1800 BCE most Mature Harappan sites in regions such as Cholistan had been abandoned, while population expanded into new settlements in Gujarat, Haryana and western Uttar Pradesh. In the few sites occupied after 1900 BCE, weights, seals and special beads disappear; so do writing, long-distance trade and craft specialisation. House building deteriorated and large public structures were no longer produced: a rural way of life, the "Late Harappan" or "successor cultures".</p></div>
+  <div class="pair wide">
+    <div class="n" id="E2"><s>E2 · EXPLANATIONS PUT FORWARD</s><b>Five natural causes</b><p>Climatic change · deforestation · excessive floods · the shifting and/or drying up of rivers · overuse of the landscape.</p><span class="no">Some may hold for certain settlements, "but they do not explain the collapse of the entire civilisation".</span></div>
+    <div class="n inf" id="E3"><s>SO · E3</s><b>A unifying element came to an end</b><p>"A strong unifying element, perhaps the Harappan state, came to an end": seals, the script, distinctive beads and pottery vanish; standardised weights give way to local weights; cities decline and are abandoned. New cities appear only over a millennium later, in a completely different region.</p></div>
+  </div>
+  <p class="band" style="margin-top:10px">SOURCE 3 · EVIDENCE OF AN "INVASION" <span>· one source box, four voices, in order</span></p>
+  <div class="chain4">
+    <div class="n src" id="i1"><s>SOURCE 3 · JOHN MARSHALL, 1931 · I1</s><b>Deadman Lane</b><p>A narrow alley, 3 to 6 feet wide. Part of a skull and the bones of the thorax and upper arm of an adult lay at a depth of 4 ft 2 in; fifteen inches to the west, fragments of a tiny skull. Sixteen skeletons, with the ornaments they wore when they died, were found in the same part of Mohenjodaro in 1925.</p></div>
+    <div class="n src" id="i2"><s>SOURCE 3 · R.E.M. WHEELER, 1947 · I2</s><b>"Indra stands accused"</b><p>He tied the skeletons to the Rigveda: pur means rampart, fort or stronghold, and Indra is puramdara, the fort-destroyer. "Men, women, and children, appear to have been massacred there. On circumstantial evidence, Indra stands accused."</p></div>
+    <div class="n src" id="i4" style="grid-column:1;grid-row:2"><s>SOURCE 3 · ARCHAEOGENETIC RESEARCH AT RAKHIGARHI, 2019 · I4</s><b>DNA: "the indigenous people of this region"</b><p>Research by the Deccan College, Pune, with the Centre for Cellular and Molecular Biology, Hyderabad, and the Harvard Medical College. DNA from skeletal remains at Rakhigarhi indicates that "the Harappans are the indigenous people of this region", with genetic roots going back to 10,000 BCE. The continuity "rules out large scale immigration of the so-called Aryans". Reconstructed 3D faces resemble the modern population of Haryana: "unbroken continuity for 5000 years".</p><span class="bx">NCERT box: archaeogenetics is the study of DNA of ancient population.</span></div>
+    <div class="n src" id="i3" style="grid-column:2;grid-row:2"><s>SOURCE 3 · GEORGE DALES, 1964 · I3</s><b>"The Mythical Massacre at Mohenjodaro"</b><p>The skeletons did not belong to the same period. "The bulk of the bones were found in contexts suggesting burials of the sloppiest and most irreverent nature." There is "no destruction level covering the latest period of the city, no sign of extensive burning, no bodies of warriors clad in armour". The citadel "yielded no evidence of a final defence".</p></div>
+  </div>
+  <div class="n inf" id="i5"><s>SO</s><b>Interpretations can be reversed</b><p>"A careful re-examination of the data can sometimes lead to a reversal of earlier interpretations."</p></div>
+</div>
+</div>
+</section>
+
+<fc-arrow class="so" from="S1" to="S3" sides="b-t"></fc-arrow><fc-arrow class="so" from="S2" to="S3" sides="b-t"></fc-arrow>
+<fc-arrow class="th" from="R1" to="Rq" sides="b-t" label="suggests a ruler"></fc-arrow><fc-arrow class="bad" from="R2" to="Rq" sides="b-t" label="but none is found"></fc-arrow>
+<fc-arrow class="th" from="Rq" to="R3" sides="b-t"></fc-arrow><fc-arrow class="th" from="Rq" to="R4" sides="b-t"></fc-arrow><fc-arrow class="th" from="Rq" to="R5" sides="b-t"></fc-arrow>
+<fc-arrow class="th" from="R4" to="R6" sides="b-t"></fc-arrow>
+<fc-arrow class="so" from="B5" to="B6" sides="b-t" label="all five rest on"></fc-arrow>
+<fc-arrow class="th" from="E1" to="E2" sides="b-t" label="why?"></fc-arrow><fc-arrow class="so" from="E2" to="E3" sides="r-l" label="so"></fc-arrow>
+<fc-arrow class="th" from="i1" to="i2" sides="r-l" label="a massacre?"></fc-arrow><fc-arrow class="bad" from="i2" to="i3" sides="b-t" label="re-examined"></fc-arrow><fc-arrow class="th" from="i3" to="i4" sides="l-r" label="then DNA"></fc-arrow>
+<fc-arrow class="so" from="i4" to="i5" sides="b-t"></fc-arrow>
+<fc-arrow class="x" from="T3" to="R1" sides="l-t" label="one brick ratio"></fc-arrow>
+<fc-arrow class="x" from="T6" to="B2" sides="l-l" label="a ritual bath?"></fc-arrow>
+<fc-arrow class="x" from="X3" to="E1" sides="b-t" label="these three vanish"></fc-arrow>
+
+<!-- ================================================================ discovery -->
+<section class="rule" style="display:flex;flex-direction:column;gap:26px">
+<div><p class="big">How it was found, and how the digging changed</p>
+<p class="bigq">The years are drawn to scale (NCERT Timeline 2, with dates from the text). Below the line: six steps in how archaeologists thought and worked.</p></div>
+<div class="tl" id="tl"><div class="ax"></div></div>
+<div class="ideas">
+  <div class="n lim" id="H1"><s>H1 · MID-19TH CENTURY</s><b>Cunningham's confusion</b><p>The first Director-General of the ASI preferred the written word as a guide. His interest was the Early Historic period (c. sixth century BCE to fourth century CE), and he used the accounts of Chinese Buddhist pilgrims of the fourth to seventh centuries CE to locate sites. Harappa was not on their itinerary. An Englishman gave him a Harappan seal; he tried to fit it into the time-frame he knew, because he thought Indian history began with the first cities in the Ganga valley.</p><span class="fg">Fig. 1.24 Cunningham's sketch of the first-known seal from Harappa</span></div>
+  <div class="n" id="H2"><s>H2 · EARLY 20TH CENTURY</s><b>Seals in much older layers</b><p>Daya Ram Sahni found seals at Harappa in layers definitely much older than Early Historic levels. Rakhal Das Banerji found similar seals at Mohenjodaro, which led to the conjecture that the two sites belonged to a single archaeological culture.</p></div>
+  <div class="n key" id="H3"><s>H3 · 1924</s><b>Marshall announces a new civilisation</b><p>John Marshall, Director-General of the ASI, announced the discovery to the world. Similar seals had turned up at Mesopotamian sites, so the civilisation was contemporaneous with Mesopotamia. S.N. Roy: "Marshall left India three thousand years older than he had found her." He was the first professional archaeologist to work in India, with experience of Greece and Crete, and was keen to look for patterns of everyday life.</p></div>
+  <div class="n lim" id="H4"><s>H4 · THE FLAW</s><b>Marshall dug in level slices</b><p>He excavated along regular horizontal units, measured uniformly across the mound, ignoring the stratigraphy. Artefacts from different layers were grouped together, so "valuable information about the context of these finds was irretrievably lost".</p></div>
+  <div class="n key" id="H5"><s>H5 · FROM 1944</s><b>Wheeler follows the layers</b><p>R.E.M. Wheeler, Director-General from 1944, saw that one must follow the stratigraphy of the mound rather than dig mechanically along uniform horizontal lines. An ex-army brigadier, he brought military precision to archaeology.</p><span class="bx">NCERT box "Sites, mounds, layers": generally the lowest layers are the oldest; the study of layers is stratigraphy; "sterile layers" mark abandonment.</span><span class="bx">NCERT box "Wheeler at Harappa", from My Archaeological Mission to India and Pakistan, 1976: he reached the site on "a warm May night in 1944" and had his staff digging by 5.30 the next morning.</span><span class="fg">Fig. 1.25 the stratigraphy of a small mound</span></div>
+  <div class="n" id="H6"><s>H6 · AFTER 1947</s><b>New sites, new questions</b><p>With Partition the major known sites became part of Pakistan, which spurred Indian archaeologists to locate sites in India: a survey in Kutch, explorations in Punjab and Haryana; Kalibangan, Lothal, Rakhi Garhi and, most recently, Dholavira. Since the 1980s, international teams at Harappa and Mohenjodaro use modern scientific techniques, including surface exploration. New questions: the cultural sequence, the logic behind where sites stand, what artefacts were for.</p></div>
+</div>
+<fc-arrow class="th" from="H1" to="H2" label="then"></fc-arrow><fc-arrow class="th" from="H2" to="H3" label="leads to"></fc-arrow><fc-arrow class="bad" from="H3" to="H4" label="but"></fc-arrow>
+<fc-arrow class="th" from="H4" to="H5" label="rectified by"></fc-arrow><fc-arrow class="th" from="H5" to="H6" label="after him"></fc-arrow>
+<p class="band" style="margin-top:30px">THE ARCHAEOLOGIST'S TOOLKIT <span>· NCERT section 11, "Problems of piecing together the past" · how every claim above was reached, and what stays open</span></p>
+<div class="kit7">
+  <div class="n lim" id="K1"><s>K1</s><b>What survives is a sample</b><p>Cloth, leather, wood and reeds decompose; stone, burnt clay and metal survive. Only broken or useless objects were thrown away. Valuable things found intact were lost or hoarded: such finds are "accidental rather than typical".</p></div>
+  <div class="n inf" id="K2"><s>K2</s><b>Classify: material, then function</b><p>First by material: stone, clay, metal, bone, ivory. Then, harder, by function: a tool, an ornament, both, or something for ritual use?</p></div>
+  <div class="n inf" id="K3"><s>K3</s><b>Compare with the present</b><p>Function is often judged by resemblance to present-day things: beads, querns, stone blades, pots. Source 1 is the example.</p></div>
+  <div class="n inf" id="K4"><s>K4</s><b>Look at the context</b><p>Where was it found: in a house, in a drain, in a grave, in a kiln?</p></div>
+  <div class="n inf" id="K5"><s>K5</s><b>Use indirect evidence</b><p>There are traces of cotton at some sites, but for clothing archaeologists depend on depictions in sculpture.</p></div>
+  <div class="n inf" id="K6"><s>K6</s><b>Build a frame of reference</b><p>The first seal could not be understood until there was a cultural sequence to place it in, and finds in Mesopotamia to compare it with.</p></div>
+  <div class="n lim" id="K7"><s>K7 · STILL OPEN</s><b>What nobody knows yet</b><p>Was the Great Bath a ritual structure? How widespread was literacy? Did women make pottery, or only paint pots? What were the female figurines for? How were the Harappans and the Vedic people related? "It is really not clear how much more we would know if the script were to be deciphered."</p></div>
+</div>
+</section>
+
+<!-- ================================================================ exam -->
+<section class="rule" style="display:flex;flex-direction:column;gap:24px">
+  <div><p class="big">In the exam</p><p class="bigq">Every 8-mark, 3-mark and source-based theme set on this chapter in the board papers of 2023 to 2026 and the 2026-27 sample paper, with the years, answered as a path through the chart.</p></div>
+  <div class="qs">
+    <div class="q"><s>8 MARKS · 2024, 2025, 2026, 2026 COMPARTMENT</s><b>Urban centres: planning and architecture of Mohenjodaro</b><p><u>T1 → T2 → T3 → T4</u>, then the Citadel <u>T5, T6</u>, then the Lower Town <u>T7 → T8 → T9</u>. Add <u>T10</u> for how other cities vary.</p></div>
+    <div class="q"><s>3 MARKS · 2023, 2024 (TWO SETS) · SOURCE-BASED 4 MARKS · 2025 (SOURCE 2)</s><b>The drainage system: planned and complete</b><p><u>T7</u> → Source 2 (quote Mackay) → <u>T4</u>: streets with drains came first. The 2026-27 sample paper asks you to compare Harappan town planning with modern planning: use the same path.</p></div>
+    <div class="q"><s>8 MARKS · 2026 · 3 MARKS · 2024, 2025, 2026 (TWO SETS)</s><b>Diet, subsistence, agricultural technology, irrigation</b><p><u>A1 → A2</u> (how the diet is known) → <u>A3</u> ploughing → <u>A4</u> irrigation. Source 1 for how food was ground.</p></div>
+    <div class="q"><s>8 MARKS · 2026 COMPARTMENT · 3 MARKS · 2024, 2026, 2026 COMPARTMENT</s><b>Craft production; how centres of production are identified</b><p><u>C1</u> the workshop town → <u>C3 → C4 → C5</u> beads → <u>C2</u> shell → <u>C6</u> metal → the yellow card <u>C7</u>: how the workshops are recognised.</p></div>
+    <div class="q"><s>3 MARKS · 2024 · NCERT EXERCISE 7</s><b>Strategies for procuring raw materials</b><p>Strategy 1, settle at the source: <u>M1, M2, M4</u>. Strategy 2, expeditions: <u>M3, M5</u>. Transport: <u>M6</u>. Beyond the subcontinent: <u>D1</u>.</p></div>
+    <div class="q"><s>8 MARKS · 2025</s><b>Trade with distant lands (West Asia)</b><p><u>D1 → D2 → D3 → D4</u>, with <u>X1</u> and <u>X3</u> as the tools of exchange.</p></div>
+    <div class="q"><s>3 MARKS · 2023, 2025, 2026</s><b>Seals and sealings: long-distance communication, trade, administration</b><p><u>X1</u>: how a bag was sealed; what an intact sealing proved; what the writing and the motif conveyed. Then <u>D3</u>: seals found in Mesopotamia.</p></div>
+    <div class="q"><s>3 MARKS · 2024 · SAMPLE PAPER 2026-27</s><b>Why is the script enigmatic? How were exchanges regulated by weights?</b><p>Script: <u>X2</u>, four points: undeciphered, 375 to 400 signs, right to left, many kinds of object. Weights: <u>X3</u>.</p></div>
+    <div class="q"><s>8 MARKS · 2025 · 3 MARKS · 2023, 2025, 2026 COMPARTMENT</s><b>Views on the central authority of Harappa</b><p><u>R1</u> for, <u>R2</u> against → the three views <u>R3, R4, R5</u> → <u>R6</u>.</p></div>
+    <div class="q"><s>3 MARKS · 2023, 2024</s><b>Social differences; what burials tell</b><p><u>S1 → S2</u> → the red card: differences existed, but the graves barely show them.</p></div>
+    <div class="q"><s>3 MARKS · 2025</s><b>Views of archaeologists on religious beliefs</b><p><u>B1 → B2 → B3 → B4 → B5</u>, ending on the yellow card <u>B6</u>: why such readings are speculative.</p></div>
+    <div class="q"><s>8 MARKS · 2026 · 3 MARKS · 2025, 2026 COMPARTMENT</s><b>Causes of, and evidence for, the decline</b><p><u>E1</u> the evidence → <u>E2</u> the causes and their limit → <u>E3</u> the end of a unifying element.</p></div>
+    <div class="q"><s>SOURCE-BASED 4 MARKS · 2025</s><b>Archaeogenetic research (printed from the Source 3 box)</b><p><u>I1 → I2 → I3 → I4</u>: say who claimed the massacre, who refuted it and how, and what the DNA of Rakhigarhi indicates.</p></div>
+    <div class="q"><s>8 MARKS · 2024, 2025 · 3 MARKS · 2026 (MARSHALL), 2026 (WHEELER)</s><b>Role of archaeologists; contribution of Marshall and of Wheeler</b><p><u>H1 → H2 → H3 → H4 → H5 → H6</u>. Marshall: <u>H3</u> and <u>H4</u>. Wheeler: <u>H5</u> and <u>I2</u>.</p></div>
+    <div class="q"><s>8 MARKS · 2025, 2026</s><b>How artefacts help reconstruct the past, and why it is difficult</b><p>The toolkit, <u>K1 → K2 → K3 → K4 → K5 → K6</u>, and the open questions <u>K7</u>. Use <u>B6</u> for why religion is hardest.</p></div>
+    <div class="q" style="border-width:5px"><s>1 MARK · THE 108 MCQS SET ON THIS CHAPTER, 2023 TO 2026, ALL SETS</s><b>Words that keep coming back</b><p>Seals and sealings (15 questions) · Kalibangan (14): ploughed field, fire altars, no faience pots · Rakhigarhi (9): the biggest city, the DNA study · the plough (9) · weights (9) · Nageshwar (7): shell · Cunningham (6) · the script (6) · Daya Ram Sahni (5) · Wheeler (5).</p></div>
+    <div class="q"><s>NCERT EXERCISES 1 TO 4 · 100-150 WORDS</s><b>Food; social differences; drainage; beads</b><p>1 food and who provided it: <u>A1, A2</u>. 2 socio-economic differences: <u>S1, S2</u>. 3 drainage and planning: <u>T7</u>, Source 2, <u>T4</u>. 4 bead materials and one process: <u>C3, C4</u>.</p></div>
+    <div class="q"><s>NCERT EXERCISES 6 TO 9 · ESSAYS</s><b>Mohenjodaro; raw materials; reconstructing the past; rulers</b><p>6: <u>T1</u> to <u>T9</u>. 7: <u>M1</u> to <u>M6</u>. 8: <u>K1</u> to <u>K7</u>. 9, functions rulers may have performed: read <u>R1</u> as a list of them (uniform bricks and weights, siting settlements, mobilising labour).</p></div>
+  </div>
+  <p class="foot">Every fact and quotation is from NCERT, Themes in Indian History Part I, theme 1, reprint 2026-27, pp. 1-27; Source, Fig. and Timeline numbers are as printed there. Board questions, years and the MCQ counts are from the CBSE question papers of 2023 to 2026 and the 2026-27 sample paper. Yellow and red cards shorten the textbook's own reasoning; the words on the arrows are ours.</p>
+</section>
+
+</div>
+<script>
+const tl = document.getElementById('tl');
+const add = (cls, style, html) => { const d = document.createElement('div'); d.className = cls; d.style.cssText = style; d.innerHTML = html; tl.appendChild(d); };
+for (let y = 1880; y <= 2020; y += 20) add('tk at', `--y:${y}`, y);
+[[1875, 375, 'Report of Alexander Cunningham on a Harappan seal'], [1921, 375, 'Daya Ram Sahni begins excavations at Harappa'],
+ [1922, 250, 'Excavations begin at Mohenjodaro'], [1924, 125, 'John Marshall announces a new civilisation in the Indus valley'],
+ [1925, 0, 'Sixteen skeletons found at Mohenjodaro'], [1944, 375, 'R.E.M. Wheeler takes over as Director-General of the ASI'],
+ [1946, 250, 'Wheeler excavates at Harappa'], [1947, 125, 'Wheeler blames an invasion; Partition puts the major known sites in Pakistan'],
+ [1955, 375, 'S.R. Rao begins excavations at Lothal'], [1960, 250, 'B.B. Lal and B.K. Thapar begin excavations at Kalibangan'],
+ [1964, 125, 'George Dales: the massacre is a myth'], [1974, 375, 'M.R. Mughal begins explorations in Bahawalpur'],
+ [1980, 250, 'A German and Italian team begins surface explorations at Mohenjodaro'], [1986, 375, 'An American team begins excavations at Harappa'],
+ [1990, 250, 'R.S. Bisht begins excavations at Dholavira'], [1997, 375, 'Amrendra Nath starts excavations at Rakhigarhi'],
+ [2013, 375, 'Vasant Shinde begins archaeogenetic research at Rakhigarhi'], [2019, 250, 'The Rakhigarhi DNA study is published']]
+  .forEach(([y, t, s]) => { add('stem at', `--y:${y};--t:${t}px`, ''); add('e at', `--y:${y};--t:${t}px`, `<b>${y}</b>${s}`); });
+</script>
+<script src="../../kit/fc.js"></script>
+</body></html>

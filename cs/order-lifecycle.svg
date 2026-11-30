@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1234" height="1659" viewBox="-56.1 -75.4 1234 1659">
+<rect x="-56.1" y="-75.4" width="1234" height="1659" fill="#ffffff"/>
+<rect x="364.5" y="0.5" width="127" height="41" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="377.555" y="26.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve" font-weight="bold"><tspan fill="#111827">Add to cart</tspan></text>
+<rect x="316.5" y="112.5" width="223" height="71" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="383.145" y="138.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Check out</tspan></text>
+<text x="329.63" y="154.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Address and payment method </tspan></text>
+<text x="404.825" y="169.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">chosen</tspan></text>
+<rect x="240.5" y="948.5" width="168" height="41" fill="#2563eb" stroke="#143681" stroke-width="1"/>
+<text x="253.496" y="974.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Order delivered</tspan></text>
+<rect x="225.5" y="1060.5" width="196" height="56" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="244.012" y="1086.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Return requested</tspan></text>
+<text x="238.572" y="1102.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Within 30 days of delivery</tspan></text>
+<rect x="303.5" y="254.5" width="250" height="71" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="362.23" y="280.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Authorize card</tspan></text>
+<text x="316.483" y="296.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Bank holds the amount; nothing is </tspan></text>
+<text x="397.857" y="311.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">taken yet</tspan></text>
+<rect x="362.5" y="440.5" width="187" height="41" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="375.691" y="466.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Payment declined</tspan></text>
+<rect x="0.5" y="806.5" width="234" height="71" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="39.453" y="832.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Capture payment</tspan></text>
+<text x="14.005" y="848.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Money is taken when the parcel </tspan></text>
+<text x="100.676" y="863.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">ships</tspan></text>
+<rect x="312.5" y="1314.5" width="227" height="71" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="361.918" y="1340.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Refund issued</tspan></text>
+<text x="325.552" y="1356.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Back to the original card in 3-5 </tspan></text>
+<text x="410.658" y="1371.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">days</tspan></text>
+<rect x="76.5" y="425.5" width="249" height="71" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="137.711" y="451.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Reserve stock</tspan></text>
+<text x="89.456" y="467.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Items are held so nobody else can </tspan></text>
+<text x="148.222" y="482.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">buy the last one</tspan></text>
+<rect x="103.5" y="567.5" width="150" height="41" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="116.254" y="593.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve" font-weight="bold"><tspan fill="#111827">Pick and pack</tspan></text>
+<rect x="348.5" y="686.5" width="136" height="41" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="361.488" y="712.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve" font-weight="bold"><tspan fill="#ffffff">Out of stock</tspan></text>
+<rect x="111.5" y="679.5" width="191" height="56" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="156.309" y="705.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Ship parcel</tspan></text>
+<text x="125.68" y="721.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Tracking number created</tspan></text>
+<rect x="271.5" y="821.5" width="109" height="41" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="284.352" y="847.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve" font-weight="bold"><tspan fill="#111827">In transit</tspan></text>
+<rect x="229.5" y="1187.5" width="187" height="56" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="256.547" y="1213.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Receive return</tspan></text>
+<text x="242.943" y="1229.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Items checked on arrival</tspan></text>
+<rect x="417.5" y="806.5" width="223" height="71" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="449.137" y="832.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Contact customer</tspan></text>
+<text x="430.551" y="848.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Ask for another card or offer a </tspan></text>
+<text x="496.411" y="863.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">substitute</tspan></text>
+<rect x="459.5" y="1068.5" width="140" height="41" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="472.301" y="1094.539" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve" font-weight="bold"><tspan fill="#111827">Cancel order</tspan></text>
+<rect x="255.5" y="356.5" width="92" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="270.787" y="380" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">approved</tspan></text>
+<rect x="384.5" y="356.5" width="78" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="399.052" y="380" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">refused</tspan></text>
+<rect x="499.5" y="356.5" width="89" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="514.258" y="380" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">new card</tspan></text>
+<rect x="487.5" y="950.5" width="84" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="502.024" y="974" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">gives up</tspan></text>
+<rect x="290.5" y="568.5" width="87" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="305.191" y="592" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">none left</tspan></text>
+<rect x="453.5" y="1196.5" width="153" height="38" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="471.014" y="1220" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#374151">if already charged</tspan></text>
+<rect x="0.5" y="1476.5" width="149" height="31" fill="#dbeafe" stroke="#78818c" stroke-width="1"/>
+<text x="43.427" y="1496.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Customer</tspan></text>
+<rect x="162.5" y="1476.5" width="149" height="31" fill="#d1fae5" stroke="#738a7e" stroke-width="1"/>
+<text x="208.543" y="1496.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Payment</tspan></text>
+<rect x="324.5" y="1476.5" width="149" height="31" fill="#ffedd5" stroke="#8c8275" stroke-width="1"/>
+<text x="362.875" y="1496.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Warehouse</tspan></text>
+<rect x="486.5" y="1476.5" width="149" height="31" fill="#ede9fe" stroke="#82808c" stroke-width="1"/>
+<text x="535.305" y="1496.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Support</tspan></text>
+<rect x="648.5" y="1476.5" width="149" height="31" fill="#374151" stroke="#1e242d" stroke-width="1"/>
+<text x="665.078" y="1488.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">key idea = darker </tspan></text>
+<text x="711.25" y="1504.067" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">box</tspan></text>
+<rect x="810.5" y="1476.5" width="149" height="31" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="866.636" y="1496.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">pitfall</tspan></text>
+<rect x="972.5" y="1476.5" width="149" height="31" fill="#b45309" stroke="#632e05" stroke-width="1"/>
+<text x="1012.215" y="1496.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">loops back</tspan></text>
+<path d="M428 42 C428 73.613 428 76.672 428 102.76" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<polygon points="428,112 422.06,98.8 433.94,98.8" fill="#2563eb"/>
+<path d="M428 184 C428 215.614 428 218.672 428.368 244.761" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<polygon points="428.5,254 422.373,240.886 434.252,240.717" fill="#2563eb"/>
+<path d="M365.75 326 C366 344 302 338 301.5 356" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M301.5 395 C301.924 410.255 229.447 408.272 207.33 418.269" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="201,425 208.244,412.468 215.184,422.111" fill="#059669"/>
+<path d="M428.5 326 C428 344 424 338 423.5 356" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M423.5 395 C423.921 414.354 446.645 417.422 453.84 431.016" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="456,440 446.066,429.472 457.292,425.583" fill="#059669"/>
+<path d="M456 482 C456 535 486 535 486 588" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M486 588 C486 648 511 648 511 708" fill="none" stroke="#059669" stroke-width="2.4"/>
+<path d="M511 708 C511 753.71 526.664 756.779 528.767 796.763" fill="none" stroke="#059669" stroke-width="2.4"/>
+<polygon points="529,806 522.586,793.024 534.458,792.594" fill="#059669"/>
+<path d="M585 806 C585 757 545 757 545 708" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M545 708 C545 648 563 648 563 588" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M563 588 C563 524 576 524 576 461" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M576 461 C576 428 544 428 544 395" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M544 356 C544 341.082 507.594 342.649 495.271 333.376" fill="none" stroke="#b45309" stroke-width="2"/>
+<polygon points="491.25,326 503.014,331.896 494.639,338.715" fill="#b45309"/>
+<path d="M529 878 C529 914 529 914 529.5 950" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M529.5 989 C529.042 1024.739 529.003 1027.727 529.385 1058.76" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<polygon points="529.5,1068 523.397,1054.874 535.276,1054.728" fill="#7c3aed"/>
+<path d="M159.249 497 C159.927 528.616 175.497 531.673 178.132 557.767" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="178.5,567 171.732,554.205 183.587,553.449" fill="#ea580c"/>
+<path d="M242.751 497 C243 533 334 533 334 568" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<path d="M334 607 C334 643.631 402.77 646.716 414.737 676.929" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="416.5,686 407.28,674.842 418.736,671.699" fill="#ea580c"/>
+<path d="M416.5 728 C416.043 763.678 463.706 766.717 471.83 796.834" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="473,806 464.77,794.092 476.454,791.943" fill="#ea580c"/>
+<path d="M178.5 609 C178.952 640.625 201.856 643.675 206.269 669.789" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="207,679 199.597,666.561 211.4,665.21" fill="#ea580c"/>
+<path d="M174.936 736 C174.994 767.654 127.559 770.68 118.859 796.861" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="117.5,806 114.544,791.83 126.145,794.39" fill="#ea580c"/>
+<path d="M239.064 736 C239.005 774.796 313.234 777.756 324.559 811.873" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="326,821 317.28,809.446 328.864,806.811" fill="#ea580c"/>
+<path d="M326 863 C326 902.591 325.152 905.73 324.628 938.761" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="324.5,948 318.754,934.715 330.632,934.888" fill="#ea580c"/>
+<path d="M324.5 990 C324.952 1021.614 324.179 1024.672 323.657 1050.761" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<polygon points="323.5,1060 317.801,1046.694 329.679,1046.91" fill="#2563eb"/>
+<path d="M323.5 1117 C323.952 1148.613 323.179 1151.672 323.026 1177.76" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<polygon points="323,1187 317.113,1173.776 328.993,1173.824" fill="#2563eb"/>
+<path d="M323 1244 C323 1275.672 376.226 1278.683 386.292 1304.904" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polygon points="387.923,1314 378.857,1302.716 390.356,1299.731" fill="#ea580c"/>
+<path d="M529.5 1110 C529 1153 530 1153 530 1196" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M530 1235 C530 1270.773 474.471 1273.733 465.34 1304.847" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<polygon points="464.077,1314 460.837,1299.892 472.487,1302.219" fill="#7c3aed"/>
+</svg>

@@ -1,0 +1,65 @@
+fastchart 1
+box id=1 x=318 y=334 w=186 h=57 fill=#2563eb color=#ffffff size=13 text="[b][size=16]Grass[/size][/b]\nFixes sunlight into sugar"
+box id=2 x=135 y=-47 w=133 h=42 fill=#dbeafe color=#111827 size=16 bold=1 text="Wildflowers"
+box id=3 x=-363 y=-350 w=210 h=57 fill=#dbeafe color=#111827 size=13 text="[b][size=16]Algae[/size][/b]\nBase of the pond food chain"
+box id=4 x=181 y=236 w=86 h=42 fill=#d1fae5 color=#111827 size=16 bold=1 text="Rabbit"
+box id=5 x=518 y=7 w=142 h=42 fill=#d1fae5 color=#111827 size=16 bold=1 text="Grasshopper"
+box id=6 x=382 y=161 w=136 h=42 fill=#d1fae5 color=#111827 size=16 bold=1 text="Field mouse"
+box id=7 x=-168 y=-621 w=241 h=57 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Zooplankton[/size][/b]\nTiny animals that graze on algae"
+box id=8 x=35 y=356 w=164 h=57 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Fox[/size][/b]\nTop predator on land"
+box id=9 x=183 y=60 w=77 h=42 fill=#ffedd5 color=#111827 size=16 bold=1 text="Hawk"
+box id=10 x=442 y=-341 w=227 h=72 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Frog[/size][/b]\nEats insects on land and in the pond"
+box id=11 x=330 y=-118 w=82 h=42 fill=#ffedd5 color=#111827 size=16 bold=1 text="Snake"
+box id=12 x=293 y=-578 w=116 h=42 fill=#ffedd5 color=#111827 size=16 bold=1 text="Small fish"
+box id=13 x=85 y=-358 w=164 h=57 fill=#ffedd5 color=#111827 size=13 text="[b][size=16]Heron[/size][/b]\nHunts the pond edge"
+box id=14 x=-360 y=364 w=217 h=72 fill=#7c3aed color=#ffffff size=13 text="[b][size=16]Fungi[/size][/b]\nBreak down dead matter and return nutrients to the soil"
+box id=15 x=-547 y=-110 w=140 h=42 fill=#ede9fe color=#111827 size=16 bold=1 text="Soil bacteria"
+box id=16 x=-168 y=-13 w=189 h=72 fill=#ede9fe color=#111827 size=13 text="[b][size=16]Dead matter[/size][/b]\nFallen leaves, droppings, carcasses"
+box id=17 x=333 y=464 w=88 h=39 fill=#ffffff color=#374151 size=13 text="eaten by"
+box id=18 x=-151 y=235 w=56 h=39 fill=#ffffff color=#374151 size=13 text="dies"
+box id=19 x=86 y=215 w=56 h=39 fill=#ffffff color=#374151 size=13 text="dies"
+box id=20 x=64 y=516 w=89 h=39 fill=#ffffff color=#374151 size=13 text="nutrients"
+box id=21 x=-198 y=-131 w=89 h=39 fill=#ffffff color=#374151 size=13 text="nutrients"
+box id=22 x=-610 y=-288 w=89 h=39 fill=#ffffff color=#374151 size=13 text="nutrients"
+arrow from=1 fa=0.5,1 to=17 ta=0.5,0 c0=411,431 c1=377,424 color=#2563eb width=1.8 heads=none
+arrow from=17 fa=0,0.5 to=4 ta=0.5,1 c0=240,483 c1=224,371 color=#2563eb width=1.8 heads=end
+arrow from=1 fa=1,0.5 to=5 ta=0.5,1 c0=634,363 c1=589,179 color=#2563eb width=1.8 heads=end
+arrow from=1 fa=0.5,0 to=6 ta=0.5,1 c0=411,280 c1=450,258 color=#2563eb width=1.8 heads=end
+arrow from=2 fa=1,0.5 to=5 ta=0,0.5 c0=370,-26 c1=415,28 color=#2563eb width=1.8 heads=end
+arrow from=2 fa=1,0.5 to=4 ta=0.5,0 c0=374,-26 c1=224,130 color=#2563eb width=1.8 heads=end
+arrow from=3 fa=0.5,0 to=7 ta=0,0.5 c0=-258,-453 c1=-272,-592 color=#2563eb width=1.8 heads=end
+arrow from=7 fa=1,0.5 to=12 ta=0,0.5 c0=162,-592 c1=204,-557 color=#059669 width=1.8 heads=end
+arrow from=5 fa=0.5,0 to=10 ta=0.5,1 c0=589,-104 c1=555,-158 color=#059669 width=1.8 heads=end
+arrow from=5 fa=0,0.5 to=6 ta=0.5,0 c0=458,28 c1=450,101 color=#059669 width=1.8 heads=end
+arrow from=6 fa=0.5,0 to=11 ta=0.5,1 c0=450,61 c1=371,24 color=#059669 width=1.8 heads=end
+arrow from=6 fa=0,0.5 to=9 ta=1,0.5 c0=318,182 c1=323,81 color=#059669 width=1.8 heads=end
+arrow from=6 fa=0,0.5 to=8 ta=1,0.5 c0=273,182 c1=308,384 color=#059669 width=1.8 heads=end
+arrow from=4 fa=0.5,1 to=8 ta=1,0.5 c0=224,322 c1=243,384 color=#059669 width=1.8 heads=end
+arrow from=4 fa=0.5,0 to=9 ta=0.5,1 c0=224,183 c1=221,156 color=#059669 width=1.8 heads=end
+arrow from=10 fa=0,0.5 to=11 ta=0.5,0 c0=362,-305 c1=371,-198 color=#ea580c width=1.8 heads=end
+arrow from=10 fa=0,0.5 to=13 ta=1,0.5 c0=364,-305 c1=326,-330 color=#ea580c width=1.8 heads=end
+arrow from=12 fa=0.5,1 to=13 ta=1,0.5 c0=351,-444 c1=341,-330 color=#ea580c width=1.8 heads=end
+arrow from=12 fa=0.5,1 to=10 ta=0,0.5 c0=351,-437 c1=342,-305 color=#ea580c width=1.8 heads=end
+arrow from=11 fa=0.5,1 to=9 ta=1,0.5 c0=371,1 c1=337,81 color=#ea580c width=1.8 heads=end
+arrow from=8 fa=0,0.5 to=18 ta=1,0.5 c0=-38,384 c1=-21,255 color=#ea580c width=1.8 heads=none
+arrow from=18 fa=0.5,0 to=16 ta=0.5,1 c0=-123,162 c1=-74,132 color=#ea580c width=1.8 heads=end
+arrow from=9 fa=0,0.5 to=16 ta=1,0.5 c0=114,81 c1=90,23 color=#ea580c width=1.8 heads=end
+arrow from=13 fa=0.5,1 to=16 ta=0.5,0 c0=167,-151 c1=-74,-163 color=#ea580c width=1.8 heads=end
+arrow from=11 fa=0.5,1 to=16 ta=1,0.5 c0=371,69 c1=166,23 color=#ea580c width=1.8 heads=end
+arrow from=4 fa=0.5,0 to=16 ta=1,0.5 c0=224,118 c1=139,23 color=#059669 width=1.8 heads=end
+arrow from=1 fa=0,0.5 to=19 ta=0.5,1 c0=226,363 c1=114,347 color=#2563eb width=1.8 heads=none
+arrow from=19 fa=0.5,0 to=16 ta=1,0.5 c0=114,130 c1=106,23 color=#2563eb width=1.8 heads=end
+arrow from=3 fa=1,0.5 to=16 ta=0.5,0 c0=-25,-321 c1=-74,-140 color=#2563eb width=1.8 heads=end
+arrow from=16 fa=0.5,1 to=14 ta=0.5,0 c0=-74,200 c1=-252,223 color=#7c3aed width=1.8 heads=end
+arrow from=16 fa=0,0.5 to=15 ta=1,0.5 c0=-274,23 c1=-302,-89 color=#7c3aed width=1.8 heads=end
+arrow from=14 fa=1,0.5 to=20 ta=0,0.5 c0=-44,400 c1=-35,536 color=#7c3aed width=1.8 heads=none
+arrow from=20 fa=1,0.5 to=1 ta=0,0.5 c0=249,536 c1=223,363 color=#7c3aed width=1.8 heads=end
+arrow from=15 fa=1,0.5 to=21 ta=0,0.5 c0=-323,-89 c1=-282,-112 color=#7c3aed width=1.8 heads=none
+arrow from=21 fa=1,0.5 to=2 ta=0,0.5 c0=-6,-112 c1=31,-26 color=#7c3aed width=1.8 heads=end
+arrow from=15 fa=0.5,0 to=22 ta=0.5,1 c0=-477,-176 c1=-565,-183 color=#7c3aed width=1.8 heads=none
+arrow from=22 fa=1,0.5 to=3 ta=0,0.5 c0=-454,-269 c1=-429,-321 color=#7c3aed width=1.8 heads=end
+box x=-610 y=645 w=150 h=32 fill=#dbeafe color=#111827 size=13 text="Producers"
+box x=-448 y=645 w=150 h=32 fill=#d1fae5 color=#111827 size=13 text="Plant eaters"
+box x=-286 y=645 w=150 h=32 fill=#ffedd5 color=#111827 size=13 text="Predators"
+box x=-124 y=645 w=150 h=32 fill=#ede9fe color=#111827 size=13 text="Decomposers"
+box x=38 y=645 w=150 h=32 fill=#374151 color=#ffffff size=13 text="key idea = darker box"

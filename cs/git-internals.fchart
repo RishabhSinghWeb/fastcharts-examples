@@ -1,0 +1,94 @@
+fastchart 1
+box id=1 x=-284 y=-53 w=567 h=106 fill=#1f2937 color=#ffffff size=16 text="[b][size=34]Git internals[/size][/b]\nA content-addressed store of snapshots, plus movable names that point into it"
+box id=2 x=544 y=-1307 w=402 h=83 fill=#2563eb color=#ffffff size=14 text="[b][size=22]Objects[/size][/b]\nImmutable files in .git/objects, each named by the hash of its content"
+box id=3 x=1002 y=-1542 w=333 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Blob[/size][/b]\nThe bytes of one file. No name, no mode: two identical files share one blob"
+box id=4 x=1002 y=-1442 w=333 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Tree[/size][/b]\nOne directory: a list of (mode, name, hash) entries pointing to blobs and other trees"
+box id=5 x=1002 y=-1309 w=333 h=72 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Commit object[/size][/b]\nPoints to one root tree and its parent commits; holds author, date, message"
+box id=6 x=1390 y=-1342 w=356 h=69 fill=#dbeafe color=#111827 size=13 align=left text="[b][size=14]A commit is a full snapshot, not a diff[/size][/b]\nDiffs are computed on demand by comparing two trees"
+box id=7 x=1390 y=-1258 w=356 h=54 fill=#dbeafe color=#111827 size=13 align=left text="[b][size=14]Parents form the history graph[/size][/b]\n0 parents = first commit, 1 = normal, 2+ = merge"
+box id=8 x=1002 y=-1176 w=333 h=72 fill=#bfdbfe color=#111827 size=13 align=left text="[b][size=16]Annotated tag[/size][/b]\nA named, signed pointer to a commit with its own message"
+box id=9 x=1002 y=-1076 w=333 h=87 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Hash = identity[/size][/b]\nChange one byte anywhere and every hash above it changes, so history cannot be edited quietly, only replaced"
+box id=10 x=544 y=-731 w=402 h=83 fill=#059669 color=#ffffff size=14 text="[b][size=22]Refs[/size][/b]\nPlain text files that hold one commit hash. Cheap to create, move, delete"
+box id=11 x=1002 y=-926 w=341 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Branch[/size][/b]\nrefs/heads/NAME. Moves forward by itself when you commit on it"
+box id=12 x=1002 y=-826 w=341 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]HEAD[/size][/b]\nSays where you are. Normally points to a branch, not to a commit"
+box id=13 x=1398 y=-824 w=360 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Detached HEAD[/size][/b]\nHEAD holds a raw hash. New commits belong to no branch and get lost when you switch away"
+box id=14 x=1002 y=-726 w=341 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Remote-tracking branch[/size][/b]\nrefs/remotes/origin/NAME. Your last known copy of the server's branch; only fetch moves it"
+box id=15 x=1002 y=-626 w=341 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Tag[/size][/b]\nrefs/tags/NAME. A ref that is never meant to move"
+box id=16 x=1002 y=-526 w=341 h=72 fill=#a7f3d0 color=#111827 size=13 align=left text="[b][size=16]Reflog[/size][/b]\nLocal diary of every position HEAD and each branch had. Kept about 90 days"
+box id=17 x=1398 y=-524 w=363 h=69 fill=#f3f4f6 color=#4b5563 size=13 align=left text="[b][size=14]git reflog, then git reset --hard HEAD@{2}[/size][/b]\nbrings back a \"lost\" commit after a bad reset or rebase"
+box id=18 x=544 y=-220 w=402 h=83 fill=#ea580c color=#ffffff size=14 text="[b][size=22]The three trees[/size][/b]\nEvery command moves content between these three places"
+box id=19 x=1002 y=-390 w=344 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]Working directory[/size][/b]\nThe files you edit. Git only looks at them when asked"
+box id=20 x=1002 y=-250 w=344 h=57 fill=#facc15 color=#111827 size=13 align=left text="[b][size=16]Index (staging area)[/size][/b]\nThe exact snapshot the next commit will contain"
+box id=21 x=1402 y=-290 w=359 h=54 fill=#ffedd5 color=#111827 size=13 align=left text="[b][size=14]git add = copy file into the index[/size][/b]\nThe blob is written to the object store right then"
+box id=22 x=1402 y=-222 w=359 h=69 fill=#ffedd5 color=#111827 size=13 align=left text="[b][size=14]Why it exists[/size][/b]\nLets one commit contain part of your edits (git add -p)"
+box id=23 x=1002 y=-124 w=344 h=57 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]HEAD commit[/size][/b]\nThe last snapshot you committed on this branch"
+box id=24 x=1002 y=-40 w=344 h=72 fill=#fed7aa color=#111827 size=13 align=left text="[b][size=16]git status = two diffs[/size][/b]\nHEAD vs index (\"staged\") and index vs working directory (\"not staged\")"
+box id=25 x=544 y=423 w=402 h=67 fill=#7c3aed color=#ffffff size=14 text="[b][size=22]Commands decoded[/size][/b]\nWhat they do to objects and refs"
+box id=26 x=1018 y=96 w=343 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]commit[/size][/b]\nWrite trees from the index, write a commit whose parent is HEAD, move the branch to it"
+box id=27 x=1018 y=196 w=343 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]checkout / switch[/size][/b]\nPoint HEAD at another branch, then make index and files match its tree"
+box id=28 x=1018 y=370 w=343 h=57 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]reset[/size][/b]\nMove the current branch to another commit"
+box id=29 x=1416 y=296 w=337 h=54 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]--soft[/size][/b]\nMoves the branch only"
+box id=30 x=1416 y=364 w=337 h=54 fill=#ede9fe color=#111827 size=13 align=left text="[b][size=14]--mixed (default)[/size][/b]\nAlso resets the index"
+box id=31 x=1416 y=432 w=337 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]--hard[/size][/b]\nAlso overwrites your files. Uncommitted work is gone and the reflog cannot bring it back"
+box id=32 x=1018 y=530 w=343 h=87 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]merge[/size][/b]\nNew commit with two parents. Fast-forward case: nothing to merge, so the branch just moves ahead and no commit is made"
+box id=33 x=1018 y=644 w=343 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]rebase[/size][/b]\nReplays your commits on a new base as new commits with new hashes"
+box id=34 x=1416 y=646 w=323 h=70 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Never rebase commits others already pulled[/size][/b]\nThey keep the old ones and history forks"
+box id=35 x=1018 y=744 w=343 h=72 fill=#ddd6fe color=#111827 size=13 align=left text="[b][size=16]cherry-pick[/size][/b]\nReapplies the diff of one commit on top of HEAD as a new commit"
+box id=36 x=544 y=1186 w=402 h=51 fill=#0d9488 color=#ffffff size=22 bold=1 text="Storage and transfer"
+box id=37 x=1012 y=880 w=332 h=72 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]Loose objects[/size][/b]\nOne zlib-compressed file per object, as first written"
+box id=38 x=1012 y=980 w=332 h=87 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]Packfiles[/size][/b]\ngit gc packs objects into one file and stores similar ones as deltas. That is where the space saving comes from, not from commits"
+box id=39 x=1012 y=1096 w=332 h=72 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]Garbage collection[/size][/b]\nObjects no ref or reflog entry can reach are deleted after about 2 weeks"
+box id=40 x=1012 y=1196 w=332 h=87 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]fetch[/size][/b]\nDownloads missing objects, moves remote-tracking branches. Never touches your branches"
+box id=41 x=1012 y=1310 w=332 h=72 fill=#99f6e4 color=#111827 size=13 align=left text="[b][size=16]push[/size][/b]\nUploads missing objects, asks the server to move its branch"
+box id=42 x=1400 y=1312 w=325 h=69 fill=#dc2626 color=#ffffff size=13 align=left text="[b][size=14]Rejected when not a fast-forward[/size][/b]\nThe server refuses to lose commits; fetch and merge or rebase first"
+box id=43 x=1012 y=1410 w=332 h=42 fill=#99f6e4 color=#111827 size=16 align=left text="pull = fetch + merge (or rebase)"
+box id=44 x=1012 y=1480 w=332 h=61 fill=#ffffff color=#7c3aed size=16 align=left text="Does a shallow clone break later rebases?"
+arrow from=1 fa=1,0.5 to=2 ta=0,0.5 color=#2563eb width=4 heads=none
+arrow from=1 fa=1,0.5 to=10 ta=0,0.5 color=#059669 width=4 heads=none
+arrow from=1 fa=1,0.5 to=18 ta=0,0.5 color=#ea580c width=4 heads=none
+arrow from=1 fa=1,0.5 to=25 ta=0,0.5 color=#7c3aed width=4 heads=none
+arrow from=1 fa=1,0.5 to=36 ta=0,0.5 color=#0d9488 width=4 heads=none
+arrow from=2 fa=1,0.5 to=3 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=4 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=5 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=8 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=2 fa=1,0.5 to=9 ta=0,0.5 color=#2563eb width=2.5 heads=none
+arrow from=5 fa=1,0.5 to=6 ta=0,0.5 color=#2563eb width=1.6 heads=none
+arrow from=5 fa=1,0.5 to=7 ta=0,0.5 color=#2563eb width=1.6 heads=none
+arrow from=10 fa=1,0.5 to=11 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=10 fa=1,0.5 to=12 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=10 fa=1,0.5 to=14 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=10 fa=1,0.5 to=15 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=10 fa=1,0.5 to=16 ta=0,0.5 color=#059669 width=2.5 heads=none
+arrow from=12 fa=1,0.5 to=13 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=16 fa=1,0.5 to=17 ta=0,0.5 color=#059669 width=1.6 heads=none
+arrow from=18 fa=1,0.5 to=19 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=18 fa=1,0.5 to=20 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=18 fa=1,0.5 to=23 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=18 fa=1,0.5 to=24 ta=0,0.5 color=#ea580c width=2.5 heads=none
+arrow from=20 fa=1,0.5 to=21 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=20 fa=1,0.5 to=22 ta=0,0.5 color=#ea580c width=1.6 heads=none
+arrow from=25 fa=1,0.5 to=26 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=25 fa=1,0.5 to=27 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=25 fa=1,0.5 to=28 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=25 fa=1,0.5 to=32 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=25 fa=1,0.5 to=33 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=25 fa=1,0.5 to=35 ta=0,0.5 color=#7c3aed width=2.5 heads=none
+arrow from=28 fa=1,0.5 to=29 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=28 fa=1,0.5 to=30 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=28 fa=1,0.5 to=31 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=33 fa=1,0.5 to=34 ta=0,0.5 color=#7c3aed width=1.6 heads=none
+arrow from=36 fa=1,0.5 to=37 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=36 fa=1,0.5 to=38 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=36 fa=1,0.5 to=39 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=36 fa=1,0.5 to=40 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=36 fa=1,0.5 to=41 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=36 fa=1,0.5 to=43 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=36 fa=1,0.5 to=44 ta=0,0.5 color=#0d9488 width=2.5 heads=none
+arrow from=41 fa=1,0.5 to=42 ta=0,0.5 color=#0d9488 width=1.6 heads=none
+arrow from=5 fa=0.5,0 to=4 ta=0.5,1 c0=1168,-1349 c1=1168,-1330 color=#6b7280 width=1.5
+arrow from=11 fa=0,0.5 to=5 ta=0,0.5 c0=848,-890 c1=848,-1273 color=#6b7280 width=1.5
+box x=-284 y=1632 w=150 h=32 fill=#facc15 color=#111827 size=13 text="key idea"
+box x=-122 y=1632 w=150 h=32 fill=#dc2626 color=#ffffff size=13 text="pitfall"
+box x=40 y=1632 w=150 h=32 fill=#ffffff color=#7c3aed size=13 text="open question"
+box x=202 y=1632 w=150 h=32 fill=#f3f4f6 color=#4b5563 size=13 text="example"

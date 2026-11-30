@@ -1,0 +1,800 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="8490" height="5401" viewBox="-60 -60 8490 5401">
+<rect x="-60" y="-60" width="8490" height="5401" fill="#ffffff"/>
+<rect x="0" y="0" width="8370" height="5280.61" fill="#fafaf9"/>
+<text x="90" y="207.929" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="150" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">fastchart: from a change to pixels on screen</tspan></text>
+<text x="90" y="286.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">What happens between a change to the document (a box is dragged, text is typed, a file is opened) and the pixels in the window, and why it stays fast with 1M boxes + 1M arrows. Read the pipeline left to right: each column is one stage of a frame, each row</tspan></text>
+<text x="90" y="325.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">one kind of change that touchBox (column 2) records. White cards are code that runs, blue cards are state that waits, yellow cards say what a decision buys, red cards are the invariants that keep it correct, the pink card is where the fast path stops. Every</tspan></text>
+<text x="90" y="364.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve"><tspan fill="#57534e">card names its file:lines and function in the fastcharts source as first published (2026-11-30); card codes (4a, 6f ...) are used in the walks at the bottom.</tspan></text>
+<rect x="91" y="415" width="808" height="154.06" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="456.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1 · Nothing runs while idle</tspan></text>
+<text x="112" y="490.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">No frames without input (L1). A frame where only the UI changed copies the</tspan></text>
+<text x="112" y="517.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">cached canvas (8). Input runs before the renderer, so a change is on screen</tspan></text>
+<text x="112" y="544.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">in the frame it was made (L2).</tspan></text>
+<rect x="925" y="415" width="808" height="154.06" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="946" y="456.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">2 · A change costs its own bytes</tspan></text>
+<text x="946" y="490.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">touchBox only queues an index (2). Once per frame the changed 32-byte</tspan></text>
+<text x="946" y="517.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">boxes and 64-byte arrows are copied into GPU buffers that hold the whole</tspan></text>
+<text x="946" y="544.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">document (4a). A drag is a shader uniform (7a).</tspan></text>
+<rect x="1759" y="415" width="808" height="154.06" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="1780" y="456.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">3 · Draw lists are reused</tspan></text>
+<text x="1780" y="490.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A view keeps its lists until listVersion, a pan past half a view, a 25% zoom, a</tspan></text>
+<text x="1780" y="517.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">long drag or a cost knob forces a rebuild (5). Text is laid out once per edit</tspan></text>
+<text x="1780" y="544.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and shared by all views (6f).</tspan></text>
+<rect x="2593" y="415" width="808" height="154.06" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2614" y="456.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">4 · Rebuilds work on chunks</tspan></text>
+<text x="2614" y="490.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Culling tests 256-object chunks (6a); a chunk whose objects are all tiny on</tspan></text>
+<text x="2614" y="517.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">screen becomes one index range with no loop over them (6b); every other</tspan></text>
+<text x="2614" y="544.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">object gets the detail its on-screen size needs (6c).</tspan></text>
+<rect x="3427" y="415" width="808" height="154.06" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3448" y="456.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">5 · Auto quality guards the frame rate</tspan></text>
+<text x="3448" y="490.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">While you pan, zoom or drag and frames exceed the budget, the knobs</tspan></text>
+<text x="3448" y="517.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">move toward cheaper values; a quarter second after you stop, a full-quality</tspan></text>
+<text x="3448" y="544.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">frame is drawn (Q1, Q2).</tspan></text>
+<rect x="4261" y="415" width="808" height="154.06" rx="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="4282" y="456.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">Limit · styled boxes</tspan></text>
+<text x="4282" y="490.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">One styled box in reach makes the whole view draw boxes as quads in</tspan></text>
+<text x="4282" y="517.624" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">index order: no box sprites, no box ranges (6d). The 1M bench has no</tspan></text>
+<text x="4282" y="544.824" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">styles; charts compiled by fastcharts-AI/kit style every box.</tspan></text>
+<rect x="5571" y="81" width="2498" height="354.91" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="5596" y="126.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Measured: 1M boxes + 1M arrows</tspan></text>
+<text x="5596" y="155.385" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">README.md, benchmark table · 1920x1014 window, ./fastchart -stress 1000000 -bench: frame cap, vsync and auto quality off (main.cpp:587, 885), panning</tspan></text>
+<text x="5596" y="178.505" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">all the time (main.cpp:285-291)</tspan></text>
+<text x="5596" y="215.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">View</tspan></text>
+<text x="6648.246" y="215.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">GTX 1650</tspan></text>
+<text x="6917.709" y="215.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">UHD 630</tspan></text>
+<text x="5596" y="253.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">whole diagram visible</tspan></text>
+<text x="6655.641" y="253.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">275 fps</tspan></text>
+<text x="6932.34" y="253.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">71 fps</tspan></text>
+<text x="5596" y="291.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">zoom 5%, ~350k objects in reach</tspan></text>
+<text x="6655.641" y="291.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">265 fps</tspan></text>
+<text x="6915.641" y="291.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">100 fps</tspan></text>
+<text x="5596" y="329.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">zoom 40%, text visible</tspan></text>
+<text x="6655.641" y="329.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">329 fps</tspan></text>
+<text x="6915.641" y="329.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">199 fps</tspan></text>
+<text x="5596" y="367.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917">zoom 200%</tspan></text>
+<text x="6655.641" y="367.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">363 fps</tspan></text>
+<text x="6915.641" y="367.029" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">274 fps</tspan></text>
+<text x="5596" y="407.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Saved as text, the 2M-object document is a 158 MB file. It opens in under 2 s and the process peaks at about 520 MB.</tspan></text>
+<text x="90" y="679.946" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">READ THE ARROWS</tspan><tspan fill="#57534e"> · every arrow is a sentence: the card at its tail (verb on the label) the card at its head</tspan></text>
+<rect x="91.5" y="716.36" width="1974" height="83.8" rx="12.5" fill="#ffffff" stroke="#1c1917" stroke-width="3"/>
+<text x="111" y="778.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">calls, queues, is drained by, is drawn by. Follow these from a dark card to column 8.</tspan></text>
+<text x="111" y="752.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Black: the change moves on</tspan></text>
+<rect x="2092.5" y="716.36" width="1974" height="83.8" rx="12.5" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="2112" y="778.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">work that is skipped: the drag that never touches the Doc, the pan that never touches touchBox, the frame that reuses its lists.</tspan></text>
+<text x="2112" y="752.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">Orange: a fast path</tspan></text>
+<rect x="4093.5" y="716.36" width="1974" height="83.8" rx="12.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
+<text x="4113" y="778.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the frame time of one frame lowers or restores the cost knobs of the next, which can force a rebuild.</tspan></text>
+<text x="4113" y="752.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">Purple: auto quality</tspan></text>
+<rect x="6094.5" y="716.36" width="1974" height="83.8" rx="12.5" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="6114" y="778.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the label says what goes wrong in the card it points at if the rule is broken. Pink: a limit, where a fast path stops.</tspan></text>
+<text x="6114" y="752.169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">Red: an invariant</tspan></text>
+<rect x="90" y="2042.86" width="7980" height="4" fill="#d6d3d1"/>
+<rect x="90" y="3413.09" width="7980" height="4" fill="#d6d3d1"/>
+<rect x="90" y="4179.53" width="7980" height="4" fill="#d6d3d1"/>
+<text x="90" y="972.619" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Rows</tspan></text>
+<text x="90" y="1016.156" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">what changed</tspan></text>
+<text x="90" y="1049.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">the dirty state a change creates; a card in</tspan></text>
+<text x="90" y="1075.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">column 1 sits in the row of its main path</tspan></text>
+<text x="730" y="945.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">1</tspan></text>
+<text x="730" y="989.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Something changes</tspan></text>
+<text x="730" y="1022.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">during input handling, inside frame(), before the</tspan></text>
+<text x="730" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">renderer</tspan></text>
+<text x="730" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">canvas.cpp · ui.cpp · main.cpp</tspan></text>
+<text x="1670" y="945.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">2</tspan></text>
+<text x="1670" y="989.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">touchBox records it</tspan></text>
+<text x="1670" y="1022.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">at once, per changed object, O(1), no</tspan></text>
+<text x="1670" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">GPU work</tspan></text>
+<text x="1670" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">doc.cpp:140-172</tspan></text>
+<text x="2450" y="937.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">3</tspan></text>
+<text x="2450" y="980.546" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Dirty state waits in the</tspan></text>
+<text x="2450" y="1015.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Doc</tspan></text>
+<text x="2450" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">until the next frame's upload and build</tspan></text>
+<text x="2450" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">doc.h:186-196</tspan></text>
+<text x="3210" y="971.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">4</tspan></text>
+<text x="3210" y="1015.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">renderUpload(doc)</tspan></text>
+<text x="3210" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">once per frame, before any view</tspan></text>
+<text x="3210" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">render.cpp:1903-1926</tspan></text>
+<text x="4050" y="971.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">5</tspan></text>
+<text x="4050" y="1015.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">needBuild?</tspan></text>
+<text x="4050" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">per view (pane), every frame, in renderView</tspan></text>
+<text x="4050" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">render.cpp:1394-1409</tspan></text>
+<text x="4910" y="971.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">6</tspan></text>
+<text x="4910" y="1015.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">build(): cull and level of detail</tspan></text>
+<text x="4910" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">per view, only when needBuild is true</tspan></text>
+<text x="4910" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">render.cpp:1411-1579</tspan></text>
+<text x="6730" y="971.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">7</tspan></text>
+<text x="6730" y="1015.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The GPU draws</tspan></text>
+<text x="6730" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">per view, per drawn frame</tspan></text>
+<text x="6730" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">render.cpp:50-553 shaders, 1632-1778</tspan></text>
+<text x="7610" y="971.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">8</tspan></text>
+<text x="7610" y="1015.046" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">On screen</tspan></text>
+<text x="7610" y="1048.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#57534e">end of renderView, then the swap</tspan></text>
+<text x="7610" y="1075.545" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">render.cpp:1928-1970 · main.cpp:971</tspan></text>
+<text x="90" y="1288.119" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Object</tspan></text>
+<text x="90" y="1355.439" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">bytes</tspan></text>
+<text x="90" y="1406.276" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">T_GPU = 1</tspan></text>
+<text x="90" y="1448.499" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">the 32-byte Box and 64-byte Arrow,</tspan></text>
+<text x="90" y="1479.699" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">copied to the GPU as they are</tspan></text>
+<text x="90" y="2176.209" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Where</tspan></text>
+<text x="90" y="2243.529" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">things are</tspan></text>
+<text x="90" y="2294.366" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">T_BOUNDS = 2</tspan></text>
+<text x="90" y="2336.589" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">chunk bounds, listVersion and each</tspan></text>
+<text x="90" y="2367.789" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">view's draw lists</tspan></text>
+<text x="90" y="3546.439" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Text</tspan></text>
+<text x="90" y="3597.296" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">T_LAYOUT = 4</tspan></text>
+<text x="90" y="3639.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">the text layout cache, glyph lists</tspan></text>
+<text x="90" y="3670.709" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">and the SDF atlas</tspan></text>
+<text x="90" y="4312.879" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Clock and</tspan></text>
+<text x="90" y="4380.199" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="66" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">cost</tspan></text>
+<text x="90" y="4422.469" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">the frame loop and auto quality,</tspan></text>
+<text x="90" y="4453.669" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">under the stage of the frame in</tspan></text>
+<text x="90" y="4484.869" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#57534e">which each runs</tspan></text>
+<rect x="731" y="1232.77" width="518" height="434.58" rx="11" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="748" y="1259.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1a · canvas.cpp:841-870 startMove, 929-955</tspan></text>
+<text x="748" y="1280.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">onDrag · doc.cpp:719-750 Doc::beginMove</tspan></text>
+<text x="748" y="1309.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Drag a selection</tspan></text>
+<text x="748" y="1341.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Press and move 3 px: beginMove gives each</tspan></text>
+<text x="748" y="1368.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">unlocked selected box F_MOVING (flag 16) and</tspan></text>
+<text x="748" y="1395.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">an undo copy, scans the arrow chunks under</tspan></text>
+<text x="748" y="1422.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">the selection (forArrowsIn) and gives attached</tspan></text>
+<text x="748" y="1449.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">arrows F_MOVE_P0 / F_MOVE_P1. Each mouse</tspan></text>
+<text x="748" y="1477.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">move after that only sets A.dragX, A.dragY:</tspan></text>
+<text x="748" y="1504.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">&quot;drawn by the shaders; applied to the data on</tspan></text>
+<text x="748" y="1531.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">release&quot;.</tspan></text>
+<text x="748" y="1564.514" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Exception: keyboard-made arrows (F_AUTO) are</tspan></text>
+<text x="748" y="1591.714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">re-routed on every mouse move with T_GPU |</tspan></text>
+<text x="748" y="1618.914" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">T_BOUNDS, so a drag that carries them rebuilds</tspan></text>
+<text x="748" y="1646.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">the lists each frame.</tspan></text>
+<rect x="731" y="1709.34" width="518" height="259.52" rx="11" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="748" y="1736.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1b · doc.cpp:330-335 setSelBox, 703-708</tspan></text>
+<text x="748" y="1757.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">setBoxRect, 1105-1130 applyEntry · app.h:179-</tspan></text>
+<text x="748" y="1778.72" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">200 editBoxes</tspan></text>
+<text x="748" y="1807.399" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Select, resize, restyle, undo</tspan></text>
+<text x="748" y="1838.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">All end in the same call. A click flips flag 8:</tspan></text>
+<text x="748" y="1866.044" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">touchBox(i, T_GPU). Resize (setBoxRect) and</tspan></text>
+<text x="748" y="1893.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">undo or redo (applyEntry): T_ALL. Toolbar edits</tspan></text>
+<text x="748" y="1920.444" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">go through editBoxes / editArrows with the bits</tspan></text>
+<text x="748" y="1947.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">they need.</tspan></text>
+<rect x="1671" y="1641.81" width="418" height="327.05" rx="11" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="1688" y="1668.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">INVARIANT · doc.cpp:140-160 touchBox</tspan></text>
+<text x="1688" y="1697.369" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">Every change goes through</tspan></text>
+<text x="1688" y="1725.209" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">touchBox, with the right</tspan></text>
+<text x="1688" y="1753.049" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">bits</tspan></text>
+<text x="1688" y="1784.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Without T_GPU the GPU keeps the old</tspan></text>
+<text x="1688" y="1811.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">bytes; without T_BOUNDS chunk</tspan></text>
+<text x="1688" y="1838.874" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">bounds and the views' lists stay stale,</tspan></text>
+<text x="1688" y="1866.074" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">so objects are culled where they used</tspan></text>
+<text x="1688" y="1893.274" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">to be; without T_LAYOUT the old text</tspan></text>
+<text x="1688" y="1920.474" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">stays. Text edits need T_LAYOUT |</tspan></text>
+<text x="1688" y="1947.674" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">T_BOUNDS.</tspan></text>
+<rect x="2451" y="1232.77" width="458" height="265.45" rx="11" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="2468" y="1259.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">3a · doc.h:187-188 Doc fields · doc.cpp:141-</tspan></text>
+<text x="2468" y="1280.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">144, 154-157 in touchBox / touchArrow</tspan></text>
+<text x="2468" y="1309.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">dirtyBoxes, dirtyArrows</tspan></text>
+<text x="2468" y="1341.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Indices of objects whose bytes changed,</tspan></text>
+<text x="2468" y="1368.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">one per touch. At more than boxes.size() /</tspan></text>
+<text x="2468" y="1395.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">4 + 4096 entries (254,096 at 1M boxes)</tspan></text>
+<text x="2468" y="1422.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the list is dropped and allBoxesDirty is</tspan></text>
+<text x="2468" y="1449.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">set: the next upload sends the whole</tspan></text>
+<text x="2468" y="1477.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">array.</tspan></text>
+<rect x="3211" y="1232.77" width="498" height="429.22" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3228" y="1259.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">4a · render.cpp:1160-1201 ensureCap,</tspan></text>
+<text x="3228" y="1280.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">uploadArray, 1903-1924 renderUpload</tspan></text>
+<text x="3228" y="1309.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Changed bytes go to ssbo[0]</tspan></text>
+<text x="3228" y="1337.419" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">(boxes) and ssbo[1] (arrows)</tspan></text>
+<text x="3228" y="1368.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Sorts the dirty indices, merges those within</tspan></text>
+<text x="3228" y="1396.044" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">64 of each other into runs, one</tspan></text>
+<text x="3228" y="1423.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">glBufferSubData per run; all dirty: the whole</tspan></text>
+<text x="3228" y="1450.444" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">array in one call. A buffer that must grow is</tspan></text>
+<text x="3228" y="1477.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">reallocated with 50% slack and re-sent whole;</tspan></text>
+<text x="3228" y="1504.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">out of GPU memory stops drawing, not the</tspan></text>
+<text x="3228" y="1532.044" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">app. The box style table (ssbo[4]) is sent</tspan></text>
+<text x="3228" y="1559.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">whole when Doc::styleVersion changes, so</tspan></text>
+<text x="3228" y="1586.444" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">after every load. Any upload bumps</tspan></text>
+<text x="3228" y="1613.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">contentVersion, so no view reuses its cached</tspan></text>
+<text x="3228" y="1640.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">image.</tspan></text>
+<rect x="3211" y="1671.98" width="498" height="277.97" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="3228" y="1706.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: the GPU holds the document</tspan></text>
+<text x="3228" y="1734.129" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">itself</tspan></text>
+<text x="3228" y="1765.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Box = 32 B, Arrow = 64 B, byte for byte</tspan></text>
+<text x="3228" y="1792.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(doc.h:64-82): 1M + 1M = 96 MB sent once</tspan></text>
+<text x="3228" y="1819.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">on load, 144 MB held with the slack. After</tspan></text>
+<text x="3228" y="1847.164" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">that a moved or selected box costs 32 B.</tspan></text>
+<text x="3228" y="1874.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Draw lists hold 4-byte indices into these</tspan></text>
+<text x="3228" y="1901.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">buffers (render.cpp:1556-1561); only glyphs</tspan></text>
+<text x="3228" y="1928.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">are copied, 16 B each (6f).</tspan></text>
+<rect x="4911" y="1512.45" width="538" height="456.41" rx="11" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="4928" y="1539.34" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#be185d">6d · LIMIT · render.cpp:1438-1443, 1454, 1466-1469</tspan></text>
+<text x="4928" y="1560.59" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#be185d">build, 1335-1384 segment</tspan></text>
+<text x="4928" y="1589.259" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#be185d">Where the fast path stops: styled</tspan></text>
+<text x="4928" y="1617.099" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#be185d">boxes</tspan></text>
+<text x="4928" y="1648.534" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">If any chunk in reach holds a box with a style</tspan></text>
+<text x="4928" y="1675.734" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(radius, border, bw, pad, lh, wrap, img, fit), the</tspan></text>
+<text x="4928" y="1702.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">whole view draws every box as a quad in index</tspan></text>
+<text x="4928" y="1730.134" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">order: no box sprites, no box ranges (arrow point</tspan></text>
+<text x="4928" y="1757.334" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">ranges stay), and segment() splits the draw</tspan></text>
+<text x="4928" y="1784.534" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">where a translucent box covers text and after</tspan></text>
+<text x="4928" y="1811.734" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">every box with an image, which is drawn over the</tspan></text>
+<text x="4928" y="1838.934" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">boxes and text before it. The 1M stress document</tspan></text>
+<text x="4928" y="1866.134" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">has no styles, so the bench does not cover this.</tspan></text>
+<text x="4928" y="1893.334" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">fastcharts-AI/kit writes bw= on every box</tspan></text>
+<text x="4928" y="1920.534" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(kit/fc.py compile_page; every box of this chart),</tspan></text>
+<text x="4928" y="1947.734" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">so its charts always take this path.</tspan></text>
+<rect x="5791" y="1545.58" width="538" height="423.28" rx="11" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="5808" y="1572.46" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">INVARIANT · doc.h:36, 47, 64-82 struct Box, Arrow ·</tspan></text>
+<text x="5808" y="1593.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">render.cpp:52-58 VS_HEAD, 123 BOX_VS, 391-392</tspan></text>
+<text x="5808" y="1614.96" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">LINE_VS</tspan></text>
+<text x="5808" y="1643.639" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">Box and Arrow bytes = the GLSL</tspan></text>
+<text x="5808" y="1671.479" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">structs</tspan></text>
+<text x="5808" y="1702.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">VS_HEAD declares the same Box and Arrow, and</tspan></text>
+<text x="5808" y="1730.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the shaders test flag bits as literals: 1 alive, 4</tspan></text>
+<text x="5808" y="1757.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">locked, 8 selected, 16 moving, 32 end moving,</tspan></text>
+<text x="5808" y="1784.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and flags &gt;&gt; 13 for a box's style index</tspan></text>
+<text x="5808" y="1811.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(STYLE_SHIFT) or an arrow's dash pattern</tspan></text>
+<text x="5808" y="1838.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(DASH_SHIFT; bits 15 to 31: the phase of a</tspan></text>
+<text x="5808" y="1866.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">dashed chain). Arrow has no spare byte. The</tspan></text>
+<text x="5808" y="1893.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">static_assert checks sizes only: a reordered field</tspan></text>
+<text x="5808" y="1920.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">still compiles. (Heads, bits 64/128, are picked on</tspan></text>
+<text x="5808" y="1947.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the CPU in 6c.)</tspan></text>
+<rect x="6731" y="1232.77" width="538" height="347.66" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="6748" y="1259.65" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">7a · render.cpp:53-73 VS_HEAD, 106-147 BOX_VS,</tspan></text>
+<text x="6748" y="1280.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">346-411 LINE_VS, 1838-1854 setupViewVaos</tspan></text>
+<text x="6748" y="1309.579" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Shaders fetch each object by its</tspan></text>
+<text x="6748" y="1337.419" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">index</tspan></text>
+<text x="6748" y="1368.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">BOX_VS reads boxes[aIdx]; LINE_VS evaluates the</tspan></text>
+<text x="6748" y="1396.044" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Bezier at 2^k + 1 points between the ends kept</tspan></text>
+<text x="6748" y="1423.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">in Arrow::trim and widens them into a strip; a</tspan></text>
+<text x="6748" y="1450.444" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">second build of it with DASH defined cuts dashed</tspan></text>
+<text x="6748" y="1477.644" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and dotted lines. Sprites and arrow points read</tspan></text>
+<text x="6748" y="1504.844" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the same buffers as vertex attributes. Every</tspan></text>
+<text x="6748" y="1532.044" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">shader adds uDrag to an object whose flags hold</tspan></text>
+<text x="6748" y="1559.244" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">16 (32 for an arrow's end).</tspan></text>
+<rect x="6731" y="1590.42" width="538" height="168.58" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="6748" y="1624.729" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: a drag costs one uniform</tspan></text>
+<text x="6748" y="1656.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Dragging any number of boxes changes only</tspan></text>
+<text x="6748" y="1683.374" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">uDrag per frame. Sprites and points use vertex</tspan></text>
+<text x="6748" y="1710.574" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">attributes because per-vertex SSBO reads were</tspan></text>
+<text x="6748" y="1737.774" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">4x slower on Intel (render.cpp:11-12).</tspan></text>
+<rect x="731" y="2120.86" width="518" height="292.64" rx="11" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="748" y="2147.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1c · canvas.cpp:828-839 finishMove ·</tspan></text>
+<text x="748" y="2169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">doc.cpp:752-773 Doc::endMove</tspan></text>
+<text x="748" y="2197.669" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Release the drag</tspan></text>
+<text x="748" y="2229.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">finishMove calls Doc::endMove: adds (dx, dy) to</tspan></text>
+<text x="748" y="2256.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">each box's x, y, clears F_MOVING, and for every</tspan></text>
+<text x="748" y="2283.514" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">attached arrow runs reattach(): new end points,</tspan></text>
+<text x="748" y="2310.714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">then finishArrow's 18-step bisection for each</tspan></text>
+<text x="748" y="2337.914" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">end with a head (up to two) for the line trim</tspan></text>
+<text x="748" y="2365.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">(autoRoute for F_AUTO arrows). One undo step.</tspan></text>
+<text x="748" y="2392.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Only now have the boxes really moved.</tspan></text>
+<rect x="731" y="2455.5" width="518" height="319.83" rx="11" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="748" y="2482.39" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1d · main.cpp:228-242 openFile · doc.cpp:1550-</tspan></text>
+<text x="748" y="2503.64" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1722 Doc::parse, 1749-1784 Doc::load</tspan></text>
+<text x="748" y="2532.309" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Open a file</tspan></text>
+<text x="748" y="2563.754" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Doc::load parses the file into a fresh Doc, so a</tspan></text>
+<text x="748" y="2590.954" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">bad file leaves the open one untouched: a</tspan></text>
+<text x="748" y="2618.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">styleId per box, routeArrow + finishArrow per</tspan></text>
+<text x="748" y="2645.354" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">arrow. The new Doc is moved in with</tspan></text>
+<text x="748" y="2672.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">allBoxesDirty, allArrowsDirty and allLayoutDirty</tspan></text>
+<text x="748" y="2699.754" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">still true (their default), listVersion = old + 1</tspan></text>
+<text x="748" y="2726.954" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">and a new styleVersion. openFile asks for a fit,</tspan></text>
+<text x="748" y="2754.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">which frame() does before the panes draw.</tspan></text>
+<rect x="731" y="2817.33" width="518" height="183.89" rx="11" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="748" y="2844.21" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1e · render.h:10 struct View · render.cpp:1400-</tspan></text>
+<text x="748" y="2865.46" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1405 needBuild</tspan></text>
+<text x="748" y="2894.139" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Pan or zoom</tspan></text>
+<text x="748" y="2925.584" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Changes only the pane's View (cx, cy, zoom).</tspan></text>
+<text x="748" y="2952.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">The Doc is not touched: nothing is queued or</tspan></text>
+<text x="748" y="2979.984" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">uploaded.</tspan></text>
+<rect x="1672.5" y="2122.36" width="415" height="498.66" rx="9.5" fill="#ffffff" stroke="#1c1917" stroke-width="5"/>
+<text x="1691" y="2150.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">2 · doc.cpp:140-160 Doc::touchBox,</tspan></text>
+<text x="1691" y="2172" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">Doc::touchArrow · doc.h:135 T_GPU</tspan></text>
+<text x="1691" y="2193.25" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">T_BOUNDS T_LAYOUT</tspan></text>
+<text x="1691" y="2221.919" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">touchBox(i, what) notes</tspan></text>
+<text x="1691" y="2249.759" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">what changed</tspan></text>
+<text x="1691" y="2281.194" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The one funnel for every change. It</tspan></text>
+<text x="1691" y="2308.394" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">draws nothing; it only queues,</tspan></text>
+<text x="1691" y="2335.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">without deduplicating (a box touched</tspan></text>
+<text x="1691" y="2362.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">twice is queued twice):</tspan></text>
+<text x="1691" y="2395.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917" font-weight="bold">T_GPU</tspan><tspan fill="#1c1917">: the index goes to dirtyBoxes</tspan></text>
+<text x="1691" y="2423.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">/ dirtyArrows.</tspan></text>
+<text x="1691" y="2456.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917" font-weight="bold">T_BOUNDS</tspan><tspan fill="#1c1917"> (for a box also</tspan></text>
+<text x="1691" y="2483.514" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917" font-weight="bold">T_LAYOUT</tspan><tspan fill="#1c1917">): markChunk(i),</tspan></text>
+<text x="1691" y="2510.714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">listVersion++.</tspan></text>
+<text x="1691" y="2543.874" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917" font-weight="bold">T_LAYOUT</tspan><tspan fill="#1c1917">: the index goes to</tspan></text>
+<text x="1691" y="2571.074" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">layoutDirty (boxes only; touchArrow</tspan></text>
+<text x="1691" y="2598.274" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">ignores it).</tspan></text>
+<rect x="2451" y="2120.86" width="458" height="374.2" rx="11" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="2468" y="2147.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">3b · doc.h:189-196, 304-306 Doc fields ·</tspan></text>
+<text x="2468" y="2169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">doc.cpp:162-172 Doc::markChunk</tspan></text>
+<text x="2468" y="2197.669" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Dirty chunks and listVersion</tspan></text>
+<text x="2468" y="2229.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">markChunk flags chunk i &gt;&gt; 8 (256</tspan></text>
+<text x="2468" y="2256.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">objects) once in boxChunkDirty /</tspan></text>
+<text x="2468" y="2283.514" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">arrowChunkDirty; its bounds are</tspan></text>
+<text x="2468" y="2310.714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">recomputed later by refitChunks: at the</tspan></text>
+<text x="2468" y="2337.914" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">start of the next renderUpload</tspan></text>
+<text x="2468" y="2365.114" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(render.cpp:1905), or sooner when</tspan></text>
+<text x="2468" y="2392.314" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">picking or drag setup needs them.</tspan></text>
+<text x="2468" y="2419.514" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">listVersion is a counter: a bump tells</tspan></text>
+<text x="2468" y="2446.714" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">every view that its draw lists may be out</tspan></text>
+<text x="2468" y="2473.914" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">of date.</tspan></text>
+<rect x="2451" y="2537.06" width="458" height="293.28" rx="11" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="2468" y="2563.94" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">INVARIANT · doc.h:166 struct Doc ·</tspan></text>
+<text x="2468" y="2585.19" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">render.cpp:69 boxDepth</tspan></text>
+<text x="2468" y="2613.868" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">Objects are append-only; index</tspan></text>
+<text x="2468" y="2641.708" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">= drawing order</tspan></text>
+<text x="2468" y="2673.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Delete clears F_ALIVE and nothing moves</tspan></text>
+<text x="2468" y="2700.344" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(only swapBoxes trades two). Chunks are</tspan></text>
+<text x="2468" y="2727.544" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">index ranges; dirty lists, undo records,</tspan></text>
+<text x="2468" y="2754.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">arrow attachments, the layout cache and</tspan></text>
+<text x="2468" y="2781.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the GPU buffers are indexed by it; depth</tspan></text>
+<text x="2468" y="2809.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">comes from it (boxDepth).</tspan></text>
+<rect x="4051" y="2120.86" width="518" height="320.47" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4068" y="2147.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">5 · render.cpp:1400-1409 needBuild, 1940</tspan></text>
+<text x="4068" y="2169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">renderView</tspan></text>
+<text x="4068" y="2197.669" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Rebuild the lists only if something</tspan></text>
+<text x="4068" y="2225.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">forces it</tspan></text>
+<text x="4068" y="2256.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">True when listVersion differs from the view's</tspan></text>
+<text x="4068" y="2284.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">builtVersion; the view left its cull rect; the zoom</tspan></text>
+<text x="4068" y="2311.344" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">changed by more than 25% (outside x0.8 to</tspan></text>
+<text x="4068" y="2338.544" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">x1.25); the drag offset drifted more than a</tspan></text>
+<text x="4068" y="2365.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">quarter of the smaller view side; or a build-</tspan></text>
+<text x="4068" y="2392.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">relevant knob changed (sameBuild), which</tspan></text>
+<text x="4068" y="2420.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">includes every change of the auto quality level.</tspan></text>
+<rect x="4051" y="2451.33" width="518" height="250.78" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="4068" y="2485.639" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: pans and drags usually</tspan></text>
+<text x="4068" y="2513.479" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">rebuild nothing</tspan></text>
+<text x="4068" y="2544.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The cull rect reaches cullMargin = 0.5 view past</tspan></text>
+<text x="4068" y="2572.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">every edge, 2 x 2 views (render.h:37,</tspan></text>
+<text x="4068" y="2599.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">render.cpp:1414-1416). A pan of up to half a</tspan></text>
+<text x="4068" y="2626.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">view, a zoom within 25% or a short drag draws</tspan></text>
+<text x="4068" y="2653.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the last lists again: no per-object work on the</tspan></text>
+<text x="4068" y="2680.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">CPU.</tspan></text>
+<rect x="4911" y="2120.86" width="538" height="293.28" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4928" y="2147.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">6a · render.cpp:1413-1444, 1513-1517 build ·</tspan></text>
+<text x="4928" y="2169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">doc.cpp:252-292 Doc::refitChunks</tspan></text>
+<text x="4928" y="2197.669" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Refit dirty chunks, then test chunks</tspan></text>
+<text x="4928" y="2225.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">against the cull rect</tspan></text>
+<text x="4928" y="2256.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">refitChunks (renderUpload has already run it this</tspan></text>
+<text x="4928" y="2284.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">frame) recomputes only the flagged chunks:</tspan></text>
+<text x="4928" y="2311.344" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">bounds, largest box side (boxChunkExt), largest</tspan></text>
+<text x="4928" y="2338.544" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">font (boxChunkFont), styled. Each chunk's rect,</tspan></text>
+<text x="4928" y="2365.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">stretched by the drag offset, is tested against the</tspan></text>
+<text x="4928" y="2392.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">cull rect: one failed test skips 256 objects.</tspan></text>
+<rect x="4911" y="2424.14" width="538" height="223.59" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="4928" y="2458.449" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: 7,814 rectangles, not 2M</tspan></text>
+<text x="4928" y="2486.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">objects</tspan></text>
+<text x="4928" y="2517.724" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1M boxes + 1M arrows are 3,907 + 3,907 chunks.</tspan></text>
+<text x="4928" y="2544.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Over 256 chunks in reach: up to 8 threads (one</tspan></text>
+<text x="4928" y="2572.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">std::thread each per build) take equal slices of</tspan></text>
+<text x="4928" y="2599.324" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the chunk index range; their lists are appended in</tspan></text>
+<text x="4928" y="2626.524" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">order, so draw order stays index order.</tspan></text>
+<rect x="4911" y="2779.73" width="538" height="407.97" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4928" y="2806.62" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">6c · render.cpp:1460-1510 build, per-object loop</tspan></text>
+<text x="4928" y="2835.289" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Every other object: detail by on-</tspan></text>
+<text x="4928" y="2863.129" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">screen size</tspan></text>
+<text x="4928" y="2894.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Alive and inside the cull rect: a box is a quad, or a</tspan></text>
+<text x="4928" y="2921.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">sprite if at most 64 px. An arrow under 2 px is a</tspan></text>
+<text x="4928" y="2948.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">point, unless it is grouped (it may be the arc</tspan></text>
+<text x="4928" y="2976.164" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">between two pieces of a chain); otherwise a strip</tspan></text>
+<text x="4928" y="3003.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">of 2^k segments, k from the curve's on-screen</tspan></text>
+<text x="4928" y="3030.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">bend (1 to 64 segments, within 0.2 px), sorted</tspan></text>
+<text x="4928" y="3057.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">into 7 buckets, or 7 more for dashed and dotted</tspan></text>
+<text x="4928" y="3084.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">arrows. Only strips get heads, if</tspan></text>
+<text x="4928" y="3112.164" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">headLength(width x widthScale) x zoom is at</tspan></text>
+<text x="4928" y="3139.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">least 1.5 px; text only if its largest size x zoom is</tspan></text>
+<text x="4928" y="3166.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">at least 3 px.</tspan></text>
+<rect x="4911" y="3197.7" width="538" height="141.39" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="4928" y="3232.009" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: the work follows the screen</tspan></text>
+<text x="4928" y="3263.454" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">At zoom 5%, ~350k objects in reach (whole</tspan></text>
+<text x="4928" y="3290.654" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">chunks, cull margin included): 265 fps (GTX</tspan></text>
+<text x="4928" y="3317.854" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1650), 100 fps (UHD 630).</tspan></text>
+<rect x="5791" y="2120.86" width="538" height="320.47" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="5808" y="2147.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">6b · render.cpp:1434-1437 addRun, 1454-1459,</tspan></text>
+<text x="5808" y="2169" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">1478-1482 build</tspan></text>
+<text x="5808" y="2197.669" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A chunk of tiny objects becomes one</tspan></text>
+<text x="5808" y="2225.509" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">index range</tspan></text>
+<text x="5808" y="2256.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Largest box at most spriteMaxPx (64 px) on</tspan></text>
+<text x="5808" y="2284.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">screen: the chunk is one range of point sprites,</tspan></text>
+<text x="5808" y="2311.344" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">no loop over its boxes (unless its text is</tspan></text>
+<text x="5808" y="2338.544" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">readable). All arrows under arrowPointPx (2 px):</tspan></text>
+<text x="5808" y="2365.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">one range of points, never with heads.</tspan></text>
+<text x="5808" y="2392.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Neighbouring ranges merge (addRun) and</tspan></text>
+<text x="5808" y="2420.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">glMultiDrawArrays draws them.</tspan></text>
+<rect x="5791" y="2451.33" width="538" height="250.78" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="5808" y="2485.639" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: zoomed out, a rebuild is almost</tspan></text>
+<text x="5808" y="2513.479" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">free</tspan></text>
+<text x="5808" y="2544.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Derived, not measured: at fit-all in a 1920 px</tspan></text>
+<text x="5808" y="2572.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">window every chunk is a range (box chunks 1.25</tspan></text>
+<text x="5808" y="2599.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">px, arrow chunks 1.7 px wide), so a rebuild loops</tspan></text>
+<text x="5808" y="2626.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">over no object; in a 3840 px 4K window the</tspan></text>
+<text x="5808" y="2653.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">diagonal-arrow chunks are 3.4 px, so a rebuild</tspan></text>
+<text x="5808" y="2680.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">loops over those arrows.</tspan></text>
+<rect x="5791" y="2834.11" width="538" height="319.83" rx="11" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="5808" y="2861" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">6e · render.cpp:1052-1087 struct RView, 1519-1569</tspan></text>
+<text x="5808" y="2882.25" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">build (merge, upload)</tspan></text>
+<text x="5808" y="2910.919" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">The view's draw lists</tspan></text>
+<text x="5808" y="2942.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">boxList, spriteList, arrowList by bucket, arrowPts,</tspan></text>
+<text x="5808" y="2969.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">headList go to the view's own VBOs</tspan></text>
+<text x="5808" y="2996.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(GL_STREAM_DRAW) at 4 bytes per object,</tspan></text>
+<text x="5808" y="3023.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">glyphList at 16 per glyph; the sprite and point</tspan></text>
+<text x="5808" y="3051.164" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">ranges stay on the CPU for glMultiDrawArrays.</tspan></text>
+<text x="5808" y="3078.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">builtVersion, cull rect and zoom are kept for the</tspan></text>
+<text x="5808" y="3105.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">next needBuild. Each pane has its own RView;</tspan></text>
+<text x="5808" y="3132.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">GPU buffers, atlas and layout cache are shared.</tspan></text>
+<rect x="6731" y="2120.86" width="538" height="407.97" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="6748" y="2147.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">7b · render.cpp:1632-1778 drawCanvas</tspan></text>
+<text x="6748" y="2176.419" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">drawCanvas: at most 22 draw calls</tspan></text>
+<text x="6748" y="2204.259" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">per view without styles</tspan></text>
+<text x="6748" y="2235.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Grid (one triangle), box quads (instanced), sprite</tspan></text>
+<text x="6748" y="2262.894" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">ranges (glMultiDrawArrays) and sprites, glyphs,</tspan></text>
+<text x="6748" y="2290.094" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">arrow strips (one instanced draw per bucket in</tspan></text>
+<text x="6748" y="2317.294" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">use: up to 7 solid, then up to 7 dashed or dotted</tspan></text>
+<text x="6748" y="2344.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">in their own program), arrow points, arrowheads.</tspan></text>
+<text x="6748" y="2371.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A styled view has no sprite draws and adds a box</tspan></text>
+<text x="6748" y="2398.894" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">draw and a glyph draw per segment, and one</tspan></text>
+<text x="6748" y="2426.094" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">draw per box image. A later index draws on top</tspan></text>
+<text x="6748" y="2453.294" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(depth from boxDepth); the depth test runs only</tspan></text>
+<text x="6748" y="2480.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">when text, or quads mixed with sprites, need it.</tspan></text>
+<text x="6748" y="2507.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Arrows always draw over boxes.</tspan></text>
+<rect x="7612.5" y="2122.36" width="455" height="344.72" rx="9.5" fill="#ffffff" stroke="#1c1917" stroke-width="5"/>
+<text x="7631" y="2150.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">8 · render.cpp:1928-1970 renderView ·</tspan></text>
+<text x="7631" y="2172" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">main.cpp:595-613 frame, 971</tspan></text>
+<text x="7631" y="2193.25" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">SDL_GL_SwapWindow</tspan></text>
+<text x="7631" y="2221.919" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">renderView: draw, or reuse</tspan></text>
+<text x="7631" y="2249.759" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">the canvas</tspan></text>
+<text x="7631" y="2281.194" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Something changed (new lists, uploads,</tspan></text>
+<text x="7631" y="2308.394" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">view, drag, knobs): draw straight into the</tspan></text>
+<text x="7631" y="2335.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">window. Nothing changed: blit the view's</tspan></text>
+<text x="7631" y="2362.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">cached canvas FBO. renderScale under</tspan></text>
+<text x="7631" y="2389.994" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1: draw into a smaller FBO and scale it</tspan></text>
+<text x="7631" y="2417.194" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">up. ImGui draws the UI over it;</tspan></text>
+<text x="7631" y="2444.394" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">SDL_GL_SwapWindow shows the frame.</tspan></text>
+<rect x="7611" y="2478.58" width="458" height="169.22" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="7628" y="2512.889" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: a UI-only frame copies</tspan></text>
+<text x="7628" y="2540.729" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">one image</tspan></text>
+<text x="7628" y="2572.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">After one draw into the FBO, every frame</tspan></text>
+<text x="7628" y="2599.354" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">in which only the UI changed (hover,</tspan></text>
+<text x="7628" y="2626.554" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">toolbar) is a single glBlitFramebuffer.</tspan></text>
+<rect x="731" y="3491.09" width="518" height="217.02" rx="11" fill="#1c1917" stroke="#1c1917" stroke-width="2"/>
+<text x="748" y="3517.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#fdba74">1f · ui.cpp:372-380 commit, 588-604 finishEdit</tspan></text>
+<text x="748" y="3546.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#fafaf9">Type in a box</tspan></text>
+<text x="748" y="3578.094" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">Every keystroke: commit() writes the editor's</tspan></text>
+<text x="748" y="3605.294" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">RichText::markup() into Doc::texts[i], so the box</tspan></text>
+<text x="748" y="3632.494" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">shows the change at once. Ending the edit</tspan></text>
+<text x="748" y="3659.694" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">records one undo step &quot;text&quot;. The 32-byte Box</tspan></text>
+<text x="748" y="3686.894" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#fafaf9">does not change: text never lives in it.</tspan></text>
+<rect x="2451" y="3491.09" width="458" height="238.27" rx="11" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="2468" y="3517.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">3c · doc.h:187-188 Doc fields · doc.cpp:146-</tspan></text>
+<text x="2468" y="3539.23" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#0369a1">149 in touchBox</tspan></text>
+<text x="2468" y="3567.899" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">layoutDirty</tspan></text>
+<text x="2468" y="3599.344" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Indices of boxes whose text layout must</tspan></text>
+<text x="2468" y="3626.544" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">be redone: text edits, bold, alignment,</tspan></text>
+<text x="2468" y="3653.744" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and every T_ALL change such as resize or</tspan></text>
+<text x="2468" y="3680.944" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">undo. Same overflow rule: more than n /</tspan></text>
+<text x="2468" y="3708.144" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">4 + 4096 entries, allLayoutDirty.</tspan></text>
+<rect x="3211" y="3491.09" width="498" height="347.66" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3228" y="3517.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">4c · render.cpp:1203-1217 invalidateLayouts,</tspan></text>
+<text x="3228" y="3539.23" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">1105-1107 layout cache</tspan></text>
+<text x="3228" y="3567.899" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Stale text layouts are dropped,</tspan></text>
+<text x="3228" y="3595.739" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">not redone</tspan></text>
+<text x="3228" y="3627.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Each index in layoutDirty forgets its cached</tspan></text>
+<text x="3228" y="3654.374" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">layout (layStart = UINT32_MAX; its glyphs</tspan></text>
+<text x="3228" y="3681.574" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">become garbage in layPool). allLayoutDirty, a</tspan></text>
+<text x="3228" y="3708.774" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">new document font or a changed image file</tspan></text>
+<text x="3228" y="3735.974" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(layoutsStale), a pool over 8M glyphs, or over</tspan></text>
+<text x="3228" y="3763.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1M garbage glyphs that are more than half:</tspan></text>
+<text x="3228" y="3790.374" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the whole cache is cleared. Nothing is laid out</tspan></text>
+<text x="3228" y="3817.574" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">here.</tspan></text>
+<rect x="4911" y="3491.09" width="538" height="408.03" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="4928" y="3517.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">6f · render.cpp:901-1036 layoutBox, 1303-1325</tspan></text>
+<text x="4928" y="3539.23" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">emitText, 1539-1542 build</tspan></text>
+<text x="4928" y="3567.899" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Layout once, then one instance per</tspan></text>
+<text x="4928" y="3595.739" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">glyph</tspan></text>
+<text x="4928" y="3627.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A box with readable text whose layout was</tspan></text>
+<text x="4928" y="3654.374" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">dropped: layoutBox lays it out (wrapping, rich</tspan></text>
+<text x="4928" y="3681.574" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">text tags, pad, lh, wrap) in world units from the</tspan></text>
+<text x="4928" y="3708.774" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">box corner, into the shared pool. Then one</tspan></text>
+<text x="4928" y="3735.974" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">GlyphInst {box, pen x, y, glyph} per glyph goes</tspan></text>
+<text x="4928" y="3763.174" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">to glyphList, up to maxGlyphs = 4,000,000.</tspan></text>
+<text x="4928" y="3796.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Cost: every rebuild copies each readable glyph in</tspan></text>
+<text x="4928" y="3823.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">reach again, on one thread (&quot;layout cache and</tspan></text>
+<text x="4928" y="3850.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">atlas are single-threaded&quot;), and re-uploads the</tspan></text>
+<text x="4928" y="3877.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">list.</tspan></text>
+<rect x="4911" y="3909.13" width="538" height="196.41" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="4928" y="3943.439" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: text is laid out once per</tspan></text>
+<text x="4928" y="3971.279" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">change</tspan></text>
+<text x="4928" y="4002.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">The layout is relative to its box and shared by all</tspan></text>
+<text x="4928" y="4029.904" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">views, so panning, zooming, moving or dragging</tspan></text>
+<text x="4928" y="4057.104" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">never lays text out again; a keystroke lays out</tspan></text>
+<text x="4928" y="4084.304" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">one box (the editor's carets lay it out once more).</tspan></text>
+<rect x="5791" y="3621.94" width="538" height="483.59" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="5808" y="3648.83" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">6g · render.cpp:795-848 Font::glyph, 1581-1625</tspan></text>
+<text x="5808" y="3670.08" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">uploadFont, 1941 renderView</tspan></text>
+<text x="5808" y="3698.749" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">A new character enters one SDF</tspan></text>
+<text x="5808" y="3726.589" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">atlas</tspan></text>
+<text x="5808" y="3758.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">A codepoint first met in a face (regular or bold,</tspan></text>
+<text x="5808" y="3785.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">each also as monospace for [m]) is rasterized</tspan></text>
+<text x="5808" y="3812.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">once as a signed distance field (40 px em, 5 px</tspan></text>
+<text x="5808" y="3839.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">pad) into a 2048 px wide atlas, from the first font</tspan></text>
+<text x="5808" y="3866.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">that has it: the document font, then the default</tspan></text>
+<text x="5808" y="3894.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">font, then Material Icons (monospace first for</tspan></text>
+<text x="5808" y="3921.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">[m]). A new document font starts the atlas over.</tspan></text>
+<text x="5808" y="3948.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">uploadFont, in renderView after the build, sends</tspan></text>
+<text x="5808" y="3975.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">the new rows and regenerates the mipmaps;</tspan></text>
+<text x="5808" y="4002.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">when the atlas had to double in height (up to</tspan></text>
+<text x="5808" y="4030.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">16384) it sends all of it. The glyph table (ssbo[2])</tspan></text>
+<text x="5808" y="4057.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and rich text styles (ssbo[3]) go whole when they</tspan></text>
+<text x="5808" y="4084.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">change.</tspan></text>
+<rect x="6731" y="3491.09" width="538" height="299.22" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="6748" y="3517.98" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">7c · render.cpp:272-337 · GLYPH_VS, GLYPH_FS</tspan></text>
+<text x="6748" y="3546.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Glyph quads sample the distance</tspan></text>
+<text x="6748" y="3574.489" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">field</tspan></text>
+<text x="6748" y="3605.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">GLYPH_VS places a glyph at box position (+</tspan></text>
+<text x="6748" y="3633.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">uDrag) + pen + glyph rect x size / 40, with rich</tspan></text>
+<text x="6748" y="3660.324" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">text color, size and italic from ssbo[3] (italic</tspan></text>
+<text x="6748" y="3687.524" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">slants the upright glyph by about 11 degrees).</tspan></text>
+<text x="6748" y="3714.724" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">GLYPH_FS turns distance into coverage: sharp at</tspan></text>
+<text x="6748" y="3741.924" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">any zoom from one texture; optional 2x2</tspan></text>
+<text x="6748" y="3769.124" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">supersampling or RGB subpixel.</tspan></text>
+<rect x="731" y="4257.53" width="518" height="299.22" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="748" y="4284.41" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">L1 · main.cpp:935-962 main(), the loop</tspan></text>
+<text x="748" y="4313.088" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Main loop: sleep until something</tspan></text>
+<text x="748" y="4340.928" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">happens</tspan></text>
+<text x="748" y="4372.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Three frames after the last event it blocks in</tspan></text>
+<text x="748" y="4399.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">SDL_WaitEvent. Timed wakes only for status</tspan></text>
+<text x="748" y="4426.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">text expiry, a due backup, the full-quality refine</tspan></text>
+<text x="748" y="4453.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">frame, 1 Hz while Stats or Info is open, and the</tspan></text>
+<text x="748" y="4481.164" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">settings save. Frame cap S.fps = 60 (0 = none)</tspan></text>
+<text x="748" y="4508.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">and vsync on by default (main.cpp:885); -bench</tspan></text>
+<text x="748" y="4535.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">turns both off.</tspan></text>
+<rect x="731" y="4566.75" width="518" height="114.2" rx="11" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="748" y="4601.059" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#92400e">Fast: an idle chart draws nothing</tspan></text>
+<text x="748" y="4632.504" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">No input, no frame; while busy, at most 60</tspan></text>
+<text x="748" y="4659.704" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">frames per second.</tspan></text>
+<rect x="1671" y="4257.53" width="418" height="326.41" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="1688" y="4284.41" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">L2 · main.cpp:549-623 · frame()</tspan></text>
+<text x="1688" y="4313.088" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">frame(): input first, then</tspan></text>
+<text x="1688" y="4340.928" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">the renderer</tspan></text>
+<text x="1688" y="4372.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1 ImGui and canvas input run the</tspan></text>
+<text x="1688" y="4399.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">handlers of column 1: every touchBox</tspan></text>
+<text x="1688" y="4426.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">call happens here. 2</tspan></text>
+<text x="1688" y="4453.964" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">QualityCtl::update sets the quality</tspan></text>
+<text x="1688" y="4481.164" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">level. 3 renderUpload, once. 4</tspan></text>
+<text x="1688" y="4508.364" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">renderView for each pane (1 or 2). 5</tspan></text>
+<text x="1688" y="4535.564" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">ImGui draws the UI. So a change is on</tspan></text>
+<text x="1688" y="4562.764" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">screen in the frame it was made.</tspan></text>
+<rect x="4051" y="4257.53" width="518" height="293.28" rx="11" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="4068" y="4284.41" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">INVARIANT · render.h:12-13 RenderParams ·</tspan></text>
+<text x="4068" y="4305.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">render.cpp:1394-1398 sameBuild</tspan></text>
+<text x="4068" y="4334.338" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">A new cost knob needs sameBuild</tspan></text>
+<text x="4068" y="4362.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">and 4-byte fields</tspan></text>
+<text x="4068" y="4393.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">renderView compares RenderParams with</tspan></text>
+<text x="4068" y="4420.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">memcmp: 4-byte members only, no padding. A</tspan></text>
+<text x="4068" y="4448.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">knob that changes what is culled or emitted</tspan></text>
+<text x="4068" y="4475.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">must be listed in sameBuild(). A quality knob</tspan></text>
+<text x="4068" y="4502.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">also needs a Quality field, a QKNOBS row and</tspan></text>
+<text x="4068" y="4529.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">its line in applyQuality.</tspan></text>
+<rect x="3211" y="4257.53" width="498" height="347.66" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3228" y="4284.41" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">Q2 · settings.cpp:21-38 QKNOBS, 134-146</tspan></text>
+<text x="3228" y="4305.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">applyQuality · main.cpp:87-99 renderParams</tspan></text>
+<text x="3228" y="4334.338" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">applyQuality moves the knobs</tspan></text>
+<text x="3228" y="4362.178" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">toward their fast values</tspan></text>
+<text x="3228" y="4393.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Each knob moves by level toward its QKNOBS</tspan></text>
+<text x="3228" y="4420.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">fast value. At Everyday's deepest level, 0.5:</tspan></text>
+<text x="3228" y="4448.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">text hidden below 13.5 px (3 when still),</tspan></text>
+<text x="3228" y="4475.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">arrows drawn as dots below 5 px (2), heads</tspan></text>
+<text x="3228" y="4502.414" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">hidden below 4.75 px (1.5), curve</tspan></text>
+<text x="3228" y="4529.614" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">smoothness 0.625 (1), render resolution 0.75</tspan></text>
+<text x="3228" y="4556.814" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">(1), text supersampling and borders off.</tspan></text>
+<text x="3228" y="4584.014" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">renderParams() hands them to every view.</tspan></text>
+<rect x="2451" y="4257.53" width="458" height="450.47" rx="11" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2468" y="4284.41" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">Q1 · settings.cpp:148-159</tspan></text>
+<text x="2468" y="4305.66" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">QualityCtl::update · main.cpp:585-587, 613,</tspan></text>
+<text x="2468" y="4326.91" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#57534e">946</tspan></text>
+<text x="2468" y="4355.588" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">QualityCtl::update: auto</tspan></text>
+<text x="2468" y="4383.428" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">quality</tspan></text>
+<text x="2468" y="4414.864" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Fed last frame's workMs: the larger of</tspan></text>
+<text x="2468" y="4442.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">CPU frame time and GPU time (a timer</tspan></text>
+<text x="2468" y="4469.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">query a few frames late). Budget = 1000</tspan></text>
+<text x="2468" y="4496.464" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">/ targetFps (Everyday: 50 fps, 20 ms).</tspan></text>
+<text x="2468" y="4523.664" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">While you pan, zoom or drag: over 1.1 x</tspan></text>
+<text x="2468" y="4550.864" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">budget, degrade + 0.25; under 0.4 x</tspan></text>
+<text x="2468" y="4578.064" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">budget, − 0.05; capped at maxDegrade</tspan></text>
+<text x="2468" y="4605.264" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">0.6. The level is degrade rounded to</tspan></text>
+<text x="2468" y="4632.464" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">quarters, so Everyday stops at 0.5. 0.25 s</tspan></text>
+<text x="2468" y="4659.664" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">after you stop: level 0, and the loop</tspan></text>
+<text x="2468" y="4686.864" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">wakes to redraw.</tspan></text>
+<text x="90" y="4818.886" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="24" xml:space="preserve"><tspan fill="#1c1917" font-size="30" font-weight="bold">FOUR WALKS THROUGH THE CHART</tspan><tspan fill="#57534e"> · the card codes of one change, in order, and what each step costs</tspan></text>
+<rect x="91" y="4890.8" width="1148" height="288.81" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="112" y="4932.686" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Drag 100k boxes</tspan></text>
+<text x="112" y="4968.224" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Press (1a): beginMove flags each box F_MOVING and each attached arrow F_MOVE_P0/P1 → 2 with T_GPU →</tspan></text>
+<text x="112" y="4995.424" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">3a → 4a uploads 32 B a box and 64 B an attached arrow, once.</tspan></text>
+<text x="112" y="5030.594" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Each mouse move: only dragX, dragY change → 5 tests the drift, no rebuild → 7a adds uDrag → 7b → 8. No</tspan></text>
+<text x="112" y="5057.794" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">CPU work per box (snap guides are skipped above 20,000 boxes).</tspan></text>
+<text x="112" y="5092.974" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Drift past a quarter view: one rebuild, 6a to 6e.</tspan></text>
+<text x="112" y="5128.154" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Release (1c): endMove, reattach per attached arrow → 2 with T_GPU | T_BOUNDS → 3a + 3b → 4a; 5 rebuilds</tspan></text>
+<text x="112" y="5155.354" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">once (6a to 6e) → 7b → 8. One undo step.</tspan></text>
+<rect x="1301" y="4890.8" width="1148" height="288.81" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="1322" y="4932.686" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Type one letter</tspan></text>
+<text x="1322" y="4968.224" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1f → 2 with T_LAYOUT | T_BOUNDS: no bytes are uploaded.</tspan></text>
+<text x="1322" y="5003.404" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">3c → 4c drops this box's layout; 3b → 5: listVersion changed, so every pane rebuilds (6a to 6c), refitting one</tspan></text>
+<text x="1322" y="5030.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">chunk.</tspan></text>
+<text x="1322" y="5065.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">6f lays out only this box, and copies every readable glyph in reach into glyphList again → 6g if the letter is</tspan></text>
+<text x="1322" y="5092.984" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">new → 7c → 7b → 8, in the same frame as the keystroke (L2).</tspan></text>
+<rect x="2511" y="4890.8" width="1148" height="288.81" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="2532" y="4932.686" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Open a 2M-object file</tspan></text>
+<text x="2532" y="4968.224" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1d: 158 MB, opens in under 2 s → 2 → 3a, 3b, 3c all dirty.</tspan></text>
+<text x="2532" y="5003.404" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">4a uploads 96 MB whole (for 1M boxes + 1M arrows: 1M x 32 B + 1M x 64 B) into buffers of 144 MB, plus the</tspan></text>
+<text x="2532" y="5030.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">style table; 4c clears the layout cache.</tspan></text>
+<text x="2532" y="5065.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">5: new listVersion and a fitted view → 6a refits every chunk → 6b to 6f lay out only the text that is readable at</tspan></text>
+<text x="2532" y="5092.984" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">that zoom → 7 → 8.</tspan></text>
+<rect x="3721" y="4890.8" width="1148" height="288.81" rx="13" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+<text x="3742" y="4932.686" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Pan</tspan></text>
+<text x="3742" y="4968.224" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">1e → 5: inside the cull rect and within 25% zoom, the last lists are drawn again (7b → 8): GPU work only.</tspan></text>
+<text x="3742" y="5003.404" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Past the cull rect: 6a to 6e again, on up to 8 threads when over 256 chunks are in reach. Slow frames also</tspan></text>
+<text x="3742" y="5030.604" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">raise the auto quality level (Q1): a knob change, so one rebuild even inside the cull rect.</tspan></text>
+<text x="3742" y="5065.784" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" xml:space="preserve"><tspan fill="#1c1917">Bench: 265 to 363 fps on a GTX 1650, 71 to 274 on a UHD 630.</tspan></text>
+<rect x="4931" y="4890.8" width="2978" height="288.81" rx="13" fill="#fafaf9" stroke="#d6d3d1" stroke-width="2"/>
+<text x="4952" y="4932.686" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="30" xml:space="preserve" font-weight="bold"><tspan fill="#1c1917">Sources</tspan></text>
+<text x="4952" y="4965.185" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#57534e">The fastcharts source as first published (2026-11-30): src/doc.h, doc.cpp, render.h, render.cpp, main.cpp, settings.cpp, canvas.cpp, ui.cpp, app.h, and README.md. Line</tspan></text>
+<text x="4952" y="4988.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#57534e">numbers are those of the first public commit of github.com/RishabhSinghWeb/fastcharts; later commits move them, the function names stay.</tspan></text>
+<text x="6445" y="4973.185" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#57534e">Derived here: 3,907 chunks = 1,000,000 / 256 rounded up; 96 MB = 1M x 32 B + 1M x 64 B, 144 MB with ensureCap's 50% slack; 254,096 = 1,000,000 / 4 + 4096; 22</tspan></text>
+<text x="6445" y="4996.305" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#57534e">draw calls = grid + quads + 2 sprite + glyph + 7 solid and 7 dashed strip buckets + 2 point + heads; Everyday's level 0.5 = round(0.6 x 4) / 4, and its knob values =</tspan></text>
+<text x="6445" y="5019.425" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve"><tspan fill="#57534e">default + (QKNOBS fast value − default) x 0.5 (applyQuality), e.g. 13.5 = 3 + (24 − 3) x 0.5; chunk widths at fit-all from Doc::generate's 220 x 120 grid.</tspan></text>
+<text x="1268" y="1419.35" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">touchBox(T_GPU):</tspan></text>
+<text x="1268" y="1438.9" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">flags only</tspan></text>
+<text x="1008" y="1183.06" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">dragX, dragY</tspan></text>
+<text x="1008" y="1202.61" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">become uDrag</tspan></text>
+<text x="1268" y="1266.55" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">drag drift is</tspan></text>
+<text x="1268" y="1286.1" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">tested by</tspan></text>
+<text x="831.5" y="2002.74" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">the bits it</tspan></text>
+<text x="831.5" y="2022.29" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">needs</tspan></text>
+<text x="1280" y="2236.47" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_GPU |</tspan></text>
+<text x="1280" y="2256.02" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_BOUNDS</tspan></text>
+<text x="1278.86" y="2604.26" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_ALL, all dirty</tspan></text>
+<text x="1268" y="2878.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">new View is</tspan></text>
+<text x="1268" y="2898.11" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">tested by</tspan></text>
+<text x="1268" y="3568.88" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_LAYOUT |</tspan></text>
+<text x="1268" y="3588.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_BOUNDS</tspan></text>
+<text x="2108" y="2149.59" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_GPU queues</tspan></text>
+<text x="2108" y="2169.14" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">index</tspan></text>
+<text x="2105" y="2315.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_BOUNDS</tspan></text>
+<text x="2105" y="2335.35" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">marks chunk</tspan></text>
+<text x="2105" y="2517.25" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">T_LAYOUT</tspan></text>
+<text x="2105" y="2536.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">queues index</tspan></text>
+<text x="2922.66" y="1354.33" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">is drained by</tspan></text>
+<text x="2922.65" y="3599.07" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">is drained by</tspan></text>
+<text x="2928" y="2277.25" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">listVersion is</tspan></text>
+<text x="2928" y="2296.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">compared in</tspan></text>
+<text x="2698" y="2071.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">dirty chunks</tspan></text>
+<text x="2698" y="2090.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">are refit by</tspan></text>
+<text x="3728" y="1416.67" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">bytes are read</tspan></text>
+<text x="3728" y="1436.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">by</tspan></text>
+<text x="3728" y="3614.67" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">dropped</tspan></text>
+<text x="3728" y="3634.22" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">layouts are</tspan></text>
+<text x="3728" y="3653.77" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">redone by</tspan></text>
+<text x="4594.57" y="2269.93" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">true: rebuild</tspan></text>
+<text x="4328" y="2050.45" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">false: keeps</tspan></text>
+<text x="4328" y="2070" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b45309">the last lists</tspan></text>
+<text x="5630" y="2185.88" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">all small: one</tspan></text>
+<text x="5630" y="2205.43" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">range</tspan></text>
+<text x="4733.5" y="2606.61" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">other chunks:</tspan></text>
+<text x="4733.5" y="2626.16" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">per object</tspan></text>
+<text x="6356.5" y="2634.71" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">adds ranges to</tspan></text>
+<text x="5462.39" y="2972.55" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">adds indices to</tspan></text>
+<text x="5476.5" y="3256.24" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">readable text</tspan></text>
+<text x="5476.5" y="3275.79" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">goes to</tspan></text>
+<text x="5022" y="2002.69" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#be185d">switches off</tspan></text>
+<text x="5022" y="2022.24" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#be185d">box ranges</tspan></text>
+<text x="5630" y="3813.49" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">new</tspan></text>
+<text x="5630" y="3833.04" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">codepoints go</tspan></text>
+<text x="5630" y="3852.59" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">to</tspan></text>
+<text x="5638" y="3572.24" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">glyphList is</tspan></text>
+<text x="5638" y="3591.79" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">drawn by</tspan></text>
+<text x="6363.98" y="3852.56" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">is sampled by</tspan></text>
+<text x="6348" y="3015.05" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">are drawn by</tspan></text>
+<text x="7296.5" y="1439.48" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">run inside</tspan></text>
+<text x="6895.41" y="3467.42" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">run inside</tspan></text>
+<text x="7450" y="2194.07" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">draws the</tspan></text>
+<text x="7450" y="2213.62" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">canvas for</tspan></text>
+<text x="1280.02" y="4395.99" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">wakes and runs</tspan></text>
+<text x="1721.5" y="4214.32" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">input handlers</tspan></text>
+<text x="1721.5" y="4233.87" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#44403c">call</tspan></text>
+<text x="8096.5" y="2327.6" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">frame time</tspan></text>
+<text x="8096.5" y="2347.15" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">feeds next</tspan></text>
+<text x="8096.5" y="2366.7" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">frame's</tspan></text>
+<text x="2929.59" y="4471.6" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">level drives</tspan></text>
+<text x="3728" y="4330.73" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">new knobs</tspan></text>
+<text x="3728" y="4350.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#6d28d9">force a rebuild</tspan></text>
+<text x="1888.06" y="2040.2" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">else: stale</tspan></text>
+<text x="1888.06" y="2059.75" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">pixels</tspan></text>
+<text x="5902" y="1502.37" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">else: shaders</tspan></text>
+<text x="5902" y="1521.92" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">misread</tspan></text>
+<text x="2522" y="2511.4" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">else: wrong</tspan></text>
+<text x="2522" y="2530.95" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">chunks, order</tspan></text>
+<text x="4048" y="4214.32" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">else: old lists</tspan></text>
+<text x="4048" y="4233.87" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" xml:space="preserve" font-weight="bold"><tspan fill="#b91c1c">stay</tspan></text>
+<path d="M1250 1450.06 C1315 1450.06 1380 1450.06 1445 1450.06 C1453.28 1450.06 1460 1456.78 1460 1465.06 C1460 1649.88 1460 1834.69 1460 2019.51 C1460 2027.79 1466.72 2034.51 1475 2034.51 C1598.12 2034.51 1721.24 2034.51 1844.36 2034.51 C1852.64 2034.51 1859.36 2041.23 1859.36 2049.51 C1859.36 2068.06 1859.36 2086.61 1859.36 2105.16" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="1859.36,2119.86 1849.91,2098.86 1868.81,2098.86" fill="#1c1917"/>
+<path d="M990 1231.77 C990 1228.77 990 1225.77 990 1222.77 C990 1217.8 994.03 1213.77 999 1213.77 C2401 1213.77 3803 1213.77 5205 1213.77 C5213.28 1213.77 5220 1220.49 5220 1228.77 C5220 1276.15 5220 1323.52 5220 1370.9 C5220 1379.18 5226.72 1385.9 5235 1385.9 C5728.433 1385.9 6221.876 1385.9 6715.309 1385.9" fill="none" stroke="#b45309" stroke-width="5" stroke-dasharray="15 10" stroke-dashoffset="16.295"/>
+<polygon points="6730,1385.9 6709,1395.35 6709,1376.45" fill="#b45309"/>
+<path d="M1250 1297.26 C1581.55 1297.26 1913.1 1297.26 2244.65 1297.26 C2252.93 1297.26 2259.65 1303.98 2259.65 1312.26 C2259.65 1548.31 2259.65 1784.36 2259.65 2020.41 C2259.65 2028.69 2266.37 2035.41 2274.65 2035.41 C2913.43 2035.41 3552.22 2035.41 4191 2035.41 C4199.28 2035.41 4206 2042.13 4206 2050.41 C4206 2068.66 4206 2086.91 4206 2105.159" fill="none" stroke="#b45309" stroke-width="5" stroke-dasharray="15 10" stroke-dashoffset="20.411"/>
+<polygon points="4206,2119.86 4196.55,2098.86 4215.45,2098.86" fill="#b45309"/>
+<path d="M990 1969.86 C990 1993.31 990 2016.76 990 2040.21 C990 2048.49 996.72 2055.21 1005 2055.21 C1277.89 2055.21 1550.77 2055.21 1823.66 2055.21 C1831.94 2055.21 1838.66 2061.93 1838.66 2070.21 C1838.66 2081.86 1838.66 2093.51 1838.66 2105.16" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="1838.66,2119.86 1829.21,2098.86 1848.11,2098.86" fill="#1c1917"/>
+<path d="M1250 2267.18 C1315 2267.18 1380 2267.18 1445 2267.18 C1453.28 2267.18 1460 2273.9 1460 2282.18 C1460 2303.57 1460 2324.95 1460 2346.34 C1460 2354.62 1466.72 2361.34 1475 2361.34 C1535.1 2361.34 1595.201 2361.34 1655.301 2361.34" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="1670,2361.34 1649,2370.79 1649,2351.89" fill="#1c1917"/>
+<path d="M1250 2615.42 C1311.55 2615.42 1373.1 2615.42 1434.65 2615.42 C1442.93 2615.42 1449.65 2608.7 1449.65 2600.42 C1449.65 2532.63 1449.65 2464.83 1449.65 2397.04 C1449.65 2388.76 1456.37 2382.04 1464.65 2382.04 C1528.2 2382.04 1591.751 2382.04 1655.301 2382.04" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="1670,2382.04 1649,2391.49 1649,2372.59" fill="#1c1917"/>
+<path d="M1250 2909.27 C1991.78 2909.27 2733.57 2909.27 3475.35 2909.27 C3483.63 2909.27 3490.35 2902.55 3490.35 2894.27 C3490.35 2698.33 3490.35 2502.39 3490.35 2306.45 C3490.35 2298.17 3497.07 2291.45 3505.35 2291.45 C3681.999 2291.45 3858.649 2291.45 4035.298 2291.45" fill="none" stroke="#b45309" stroke-width="5" stroke-dasharray="15 10" stroke-dashoffset="24.755"/>
+<polygon points="4050,2291.45 4029,2300.9 4029,2282" fill="#b45309"/>
+<path d="M1250 3599.6 C1318.45 3599.6 1386.9 3599.6 1455.35 3599.6 C1463.63 3599.6 1470.35 3592.88 1470.35 3584.6 C1470.35 3252.45 1470.35 2920.3 1470.35 2588.15 C1470.35 2579.87 1477.07 2573.15 1485.35 2573.15 C1542 2573.15 1598.65 2573.15 1655.301 2573.15" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="1670,2573.15 1649,2582.6 1649,2563.7" fill="#1c1917"/>
+<path d="M2090 2180.3 C2148.45 2180.3 2206.9 2180.3 2265.35 2180.3 C2273.63 2180.3 2280.35 2173.58 2280.35 2165.3 C2280.35 1903.7 2280.35 1642.1 2280.35 1380.5 C2280.35 1372.22 2287.07 1365.5 2295.35 1365.5 C2342 1365.5 2388.65 1365.5 2435.301 1365.5" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="2450,1365.5 2429,1374.95 2429,1356.05" fill="#1c1917"/>
+<path d="M2090 2346.51 C2149.84 2346.51 2209.69 2346.51 2269.53 2346.51 C2269.79 2346.51 2270 2346.3 2270 2346.05 C2270 2345.79 2270.21 2345.58 2270.47 2345.58 C2325.41 2345.58 2380.359 2345.58 2435.301 2345.58" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="2450,2345.58 2429,2355.03 2429,2336.13" fill="#1c1917"/>
+<path d="M2090 2547.97 C2145 2547.97 2200 2547.97 2255 2547.97 C2263.28 2547.97 2270 2554.69 2270 2562.97 C2270 2907.06 2270 3251.14 2270 3595.23 C2270 3603.51 2276.72 3610.23 2285 3610.23 C2335.1 3610.23 2385.199 3610.23 2435.299 3610.23" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="2450,3610.23 2429,3619.68 2429,3600.78" fill="#1c1917"/>
+<path d="M2910 1365.5 C2955 1365.5 3000 1365.5 3045 1365.5 C3053.28 1365.5 3060 1372.22 3060 1380.5 C3060 1397.79 3060 1415.09 3060 1432.38 C3060 1440.66 3066.72 1447.38 3075 1447.38 C3115.1 1447.38 3155.2 1447.38 3195.3 1447.38" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="3210,1447.38 3189,1456.83 3189,1437.93" fill="#1c1917"/>
+<path d="M2910 3610.23 C2955 3610.23 3000 3610.23 3045 3610.23 C3053.28 3610.23 3060 3616.95 3060 3625.23 C3060 3633.46 3060 3641.69 3060 3649.92 C3060 3658.2 3066.72 3664.92 3075 3664.92 C3115.1 3664.92 3155.2 3664.92 3195.3 3664.92" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="3210,3664.92 3189,3674.37 3189,3655.47" fill="#1c1917"/>
+<path d="M2910 2307.96 C3091.55 2307.96 3273.1 2307.96 3454.65 2307.96 C3462.93 2307.96 3469.65 2301.24 3469.65 2292.96 C3469.65 2290.56 3469.65 2288.15 3469.65 2285.75 C3469.65 2277.47 3476.37 2270.75 3484.65 2270.75 C3668.2 2270.75 3851.75 2270.75 4035.3 2270.75" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="4050,2270.75 4029,2280.2 4029,2261.3" fill="#1c1917"/>
+<path d="M2680 2119.86 C2680 2116.86 2680 2113.86 2680 2110.86 C2680 2105.89 2684.03 2101.86 2689 2101.86 C3367.67 2101.86 4046.33 2101.86 4725 2101.86 C4733.28 2101.86 4740 2108.58 4740 2116.86 C4740 2158.62 4740 2200.39 4740 2242.15 C4740 2250.43 4746.72 2257.15 4755 2257.15 C4801.77 2257.15 4848.532 2257.15 4895.3 2257.15" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="4910,2257.15 4889,2266.6 4889,2247.7" fill="#1c1917"/>
+<path d="M3710 1447.38 C4208.33 1447.38 4706.67 1447.38 5205 1447.38 C5213.28 1447.38 5220 1440.66 5220 1432.38 C5220 1428.79 5220 1425.19 5220 1421.6 C5220 1413.32 5226.72 1406.6 5235 1406.6 C5728.433 1406.6 6221.876 1406.6 6715.309 1406.6" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="6730,1406.6 6709,1416.05 6709,1397.15" fill="#1c1917"/>
+<path d="M3710 3664.92 C3798.53 3664.92 3887.07 3664.92 3975.6 3664.92 C3983.88 3664.92 3990.6 3671.64 3990.6 3679.92 C3990.6 3679.98 3990.6 3680.05 3990.6 3680.11 C3990.6 3688.39 3997.32 3695.11 4005.6 3695.11 C4302.171 3695.11 4598.732 3695.11 4895.303 3695.11" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="4910,3695.11 4889,3704.56 4889,3685.66" fill="#1c1917"/>
+<path d="M4570 2281.1 C4626.12 2281.1 4682.25 2281.1 4738.38 2281.1 C4739.27 2281.1 4740 2280.37 4740 2279.47 C4740 2278.58 4740.73 2277.85 4741.62 2277.85 C4792.849 2277.85 4844.078 2277.85 4895.3 2277.85" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="4910,2277.85 4889,2287.3 4889,2268.4" fill="#1c1917"/>
+<path d="M4310 2119.86 C4310 2111.96 4310 2104.06 4310 2096.16 C4310 2087.88 4316.72 2081.16 4325 2081.16 C5211.67 2081.16 6098.33 2081.16 6985 2081.16 C6993.28 2081.16 7000 2087.88 7000 2096.16 C7000 2099.16 7000 2102.16 7000 2105.16" fill="none" stroke="#b45309" stroke-width="5" stroke-dasharray="15 10" stroke-dashoffset="0.173"/>
+<polygon points="7000,2119.86 6990.55,2098.86 7009.45,2098.86" fill="#b45309"/>
+<path d="M5450 2208.44 C5505.31 2208.44 5560.61 2208.44 5615.92 2208.44 C5618.17 2208.44 5620 2210.27 5620 2212.52 C5620 2214.77 5621.83 2216.6 5624.08 2216.6 C5674.49 2216.6 5724.891 2216.6 5775.3 2216.6" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="5790,2216.6 5769,2226.05 5769,2207.15" fill="#1c1917"/>
+<path d="M4910 2341.32 C4907 2341.32 4904 2341.32 4901 2341.32 C4896.03 2341.32 4892 2345.35 4892 2350.32 C4892 2524.29 4892 2698.25 4892 2872.22 C4892 2877.19 4896.03 2881.22 4901 2881.22" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="4910,2881.22 4889,2890.67 4889,2871.77" fill="#1c1917"/>
+<path d="M6330 2361.71 C6333 2361.71 6336 2361.71 6339 2361.71 C6343.97 2361.71 6348 2365.74 6348 2370.71 C6348 2543.3 6348 2715.89 6348 2888.48 C6348 2893.45 6343.97 2897.48 6339 2897.48" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="6330,2897.48 6351,2888.03 6351,2906.93" fill="#1c1917"/>
+<path d="M5450 2983.72 C5504.95 2983.72 5559.9 2983.72 5614.84 2983.72 C5617.69 2983.72 5620 2986.03 5620 2988.88 C5620 2991.72 5622.31 2994.03 5625.16 2994.03 C5675.201 2994.03 5725.25 2994.03 5775.3 2994.03" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="5790,2994.03 5769,3003.48 5769,2984.58" fill="#1c1917"/>
+<path d="M5450 3106.71 C5453 3106.71 5456 3106.71 5459 3106.71 C5463.97 3106.71 5468 3110.74 5468 3115.71 C5468 3210.5 5468 3305.3 5468 3400.09 C5468 3408.37 5461.28 3415.09 5453 3415.09 C5421 3415.09 5389 3415.09 5357 3415.09 C5348.72 3415.09 5342 3421.81 5342 3430.09 C5342 3445.19 5342 3460.29 5342 3475.39" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="5342,3490.09 5332.55,3469.09 5351.45,3469.09" fill="#1c1917"/>
+<path d="M5180 1969.86 C5180 1990.86 5180 2011.86 5180 2032.86 C5180 2039.49 5185.37 2044.86 5192 2044.86 C5477.33 2044.86 5762.67 2044.86 6048 2044.86 C6054.63 2044.86 6060 2050.23 6060 2056.86 C6060 2073.66 6060 2090.46 6060 2107.26" fill="none" stroke="#be185d" stroke-width="4"/>
+<polygon points="6060,2119.86 6051.9,2101.86 6068.1,2101.86" fill="#be185d"/>
+<path d="M5450 3818.11 C5501.67 3818.11 5553.33 3818.11 5605 3818.11 C5613.28 3818.11 5620 3824.83 5620 3833.11 C5620 3838.32 5620 3843.53 5620 3848.74 C5620 3857.02 5626.72 3863.74 5635 3863.74 C5681.77 3863.74 5728.532 3863.74 5775.3 3863.74" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="5790,3863.74 5769,3873.19 5769,3854.29" fill="#1c1917"/>
+<path d="M5450 3613.1 C5504.97 3613.1 5559.95 3613.1 5614.92 3613.1 C5617.73 3613.1 5620 3610.83 5620 3608.02 C5620 3605.21 5622.27 3602.94 5625.08 3602.94 C5925.45 3602.94 6225.81 3602.94 6526.18 3602.94 C6528.29 3602.94 6530 3604.65 6530 3606.76 C6530 3608.87 6531.71 3610.58 6533.82 3610.58 C6594.31 3610.58 6654.808 3610.58 6715.299 3610.58" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="6730,3610.58 6709,3620.03 6709,3601.13" fill="#1c1917"/>
+<path d="M6330 3863.73 C6391.67 3863.73 6453.33 3863.73 6515 3863.73 C6523.28 3863.73 6530 3857.01 6530 3848.73 C6530 3784.39 6530 3720.04 6530 3655.7 C6530 3647.42 6536.72 3640.7 6545 3640.7 C6601.77 3640.7 6658.532 3640.7 6715.3 3640.7" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="6730,3640.7 6709,3650.15 6709,3631.25" fill="#1c1917"/>
+<path d="M6330 3026.21 C6391.67 3026.21 6453.33 3026.21 6515 3026.21 C6523.28 3026.21 6530 3019.49 6530 3011.21 C6530 2821.59 6530 2631.96 6530 2442.34 C6530 2434.06 6536.72 2427.34 6545 2427.34 C6601.77 2427.34 6658.532 2427.34 6715.3 2427.34" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="6730,2427.34 6709,2436.79 6709,2417.89" fill="#1c1917"/>
+<path d="M7270 1406.6 C7273 1406.6 7276 1406.6 7279 1406.6 C7283.97 1406.6 7288 1410.63 7288 1415.6 C7288 1585.38 7288 1755.15 7288 1924.93 C7288 1933.21 7281.28 1939.93 7273 1939.93 C7250 1939.93 7227 1939.93 7204 1939.93 C7195.72 1939.93 7189 1946.65 7189 1954.93 C7189 2005.01 7189 2055.081 7189 2105.16" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="7189,2119.86 7179.55,2098.86 7198.45,2098.86" fill="#1c1917"/>
+<path d="M7000 3490.09 C7000 3174.899 7000 2859.717 7000 2544.527" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="7000,2529.83 7009.45,2550.83 6990.55,2550.83" fill="#1c1917"/>
+<path d="M7270 2242.85 C7323.65 2242.85 7377.31 2242.85 7430.97 2242.85 C7435.96 2242.85 7440 2238.81 7440 2233.82 C7440 2228.82 7444.04 2224.78 7449.03 2224.78 C7497.789 2224.78 7546.547 2224.78 7595.299 2224.78" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="7610,2224.78 7589,2234.23 7589,2215.33" fill="#1c1917"/>
+<path d="M1250 4407.14 C1317.74 4407.14 1385.47 4407.14 1453.21 4407.14 C1456.96 4407.14 1460 4410.18 1460 4413.93 C1460 4417.69 1463.04 4420.73 1466.79 4420.73 C1529.63 4420.73 1592.46 4420.73 1655.299 4420.73" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="1670,4420.73 1649,4430.18 1649,4411.28" fill="#1c1917"/>
+<path d="M1880 4256.53 C1880 3717.091 1880 3177.661 1880 2638.222" fill="none" stroke="#1c1917" stroke-width="5"/>
+<polygon points="1880,2623.52 1889.45,2644.52 1870.55,2644.52" fill="#1c1917"/>
+<path d="M8070 2294.72 C8073 2294.72 8076 2294.72 8079 2294.72 C8083.97 2294.72 8088 2298.75 8088 2303.72 C8088 3106.48 8088 3909.24 8088 4712 C8088 4720.28 8081.28 4727 8073 4727 C6278.33 4727 4483.67 4727 2689 4727 C2684.03 4727 2680 4722.97 2680 4718" fill="none" stroke="#6d28d9" stroke-width="5"/>
+<polygon points="2680,4709 2689.45,4730 2670.55,4730" fill="#6d28d9"/>
+<path d="M2910 4482.76 C2955 4482.76 3000 4482.76 3045 4482.76 C3053.28 4482.76 3060 4476.04 3060 4467.76 C3060 4460.63 3060 4453.49 3060 4446.36 C3060 4438.08 3066.72 4431.36 3075 4431.36 C3115.1 4431.36 3155.2 4431.36 3195.3 4431.36" fill="none" stroke="#6d28d9" stroke-width="5"/>
+<polygon points="3210,4431.36 3189,4440.81 3189,4421.91" fill="#6d28d9"/>
+<path d="M3710 4361.43 C3805.43 4361.43 3900.87 4361.43 3996.3 4361.43 C4004.58 4361.43 4011.3 4354.71 4011.3 4346.43 C4011.3 3700.61 4011.3 3054.78 4011.3 2408.96 C4011.3 2400.68 4018.02 2393.96 4026.3 2393.96 C4029.3 2393.96 4032.3 2393.96 4035.3 2393.96" fill="none" stroke="#6d28d9" stroke-width="5"/>
+<polygon points="4050,2393.96 4029,2403.41 4029,2384.51" fill="#6d28d9"/>
+<path d="M1880.06 1969.86 C1880.06 2015.66 1880.06 2061.46 1880.06 2107.26" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polygon points="1880.06,2119.86 1871.96,2101.86 1888.16,2101.86" fill="#b91c1c"/>
+<path d="M6060 1544.58 C6060 1509.49 6060 1474.39 6060 1439.3 C6060 1432.67 6065.37 1427.3 6072 1427.3 C6287.13 1427.3 6502.269 1427.3 6717.399 1427.3" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polygon points="6730,1427.3 6712,1435.4 6712,1419.2" fill="#b91c1c"/>
+<path d="M2680 2536.06 C2680 2526.929 2680 2517.794 2680 2508.66" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polygon points="2680,2496.06 2688.1,2514.06 2671.9,2514.06" fill="#b91c1c"/>
+<path d="M4206 4256.53 C4206 4001.63 4206 3746.72 4206 3491.82 C4206 3485.19 4200.63 3479.82 4194 3479.82 C4144 3479.82 4094 3479.82 4044 3479.82 C4037.37 3479.82 4032 3474.45 4032 3467.82 C4032 3096.74 4032 2725.67 4032 2354.59 C4032 2349.62 4036.03 2345.59 4041 2345.59" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polygon points="4050,2345.59 4032,2353.69 4032,2337.49" fill="#b91c1c"/>
+</svg>

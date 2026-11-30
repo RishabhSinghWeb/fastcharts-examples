@@ -1,0 +1,37 @@
+fastchart 1
+box id=1 x=-124 y=-363 w=248 h=87 fill=#2563eb color=#ffffff size=13 text="[b][size=16]Oxaloacetate[/size][/b]\nPicks up acetyl-CoA (2 C) to start each turn; it is regenerated at the end"
+box id=2 x=110 y=-205 w=218 h=72 fill=#d1fae5 color=#111827 size=13 text="[b][size=16]Citrate[/size][/b]\nFirst product: oxaloacetate + acetyl-CoA"
+box id=3 x=254 y=-21 w=113 h=42 fill=#d1fae5 color=#111827 size=16 bold=1 text="Isocitrate"
+box id=4 x=115 y=170 w=209 h=42 fill=#ffedd5 color=#111827 size=16 bold=1 text="Alpha-ketoglutarate"
+box id=5 x=-75 y=249 w=143 h=42 fill=#dbeafe color=#111827 size=16 bold=1 text="Succinyl-CoA"
+box id=6 x=-277 y=170 w=115 h=42 fill=#dbeafe color=#111827 size=16 bold=1 text="Succinate"
+box id=7 x=-367 y=-21 w=114 h=42 fill=#dbeafe color=#111827 size=16 bold=1 text="Fumarate"
+box id=8 x=-263 y=-206 w=88 h=42 fill=#dbeafe color=#111827 size=16 bold=1 text="Malate"
+box id=9 x=49 y=-259 w=140 h=39 fill=#ffffff color=#374151 size=13 text="adds acetyl-CoA"
+box id=10 x=236 y=-117 w=101 h=39 fill=#ffffff color=#374151 size=13 text="isomerizes"
+box id=11 x=228 y=84 w=118 h=39 fill=#ffffff color=#374151 size=13 text="CO2 + NADH"
+box id=12 x=84 y=230 w=118 h=39 fill=#ffffff color=#374151 size=13 text="CO2 + NADH"
+box id=13 x=-188 y=230 w=98 h=39 fill=#ffffff color=#374151 size=13 text="GTP made"
+box id=14 x=-346 y=84 w=118 h=39 fill=#ffffff color=#374151 size=13 text="FADH2 made"
+box id=15 x=-339 y=-123 w=104 h=39 fill=#ffffff color=#374151 size=13 text="adds water"
+box id=16 x=-175 y=-261 w=112 h=39 fill=#ffffff color=#374151 size=13 text="NADH made"
+arrow from=1 fa=0.5,1 to=9 ta=0,0.5 c0=0,-236 c1=9,-240 color=#2563eb width=1.8 heads=none
+arrow from=9 fa=1,0.5 to=2 ta=0.5,0 c0=229,-240 c1=219,-245 color=#2563eb width=1.8 heads=end
+arrow from=2 fa=0.5,1 to=10 ta=0,0.5 c0=219,-93 c1=196,-98 color=#059669 width=1.8 heads=none
+arrow from=10 fa=0.5,1 to=3 ta=0.5,0 c0=287,-38 c1=310,-61 color=#059669 width=1.8 heads=end
+arrow from=3 fa=0.5,1 to=11 ta=0.5,0 c0=310,61 c1=287,44 color=#059669 width=1.8 heads=none
+arrow from=11 fa=0,0.5 to=4 ta=0.5,0 c0=188,103 c1=219,130 color=#059669 width=1.8 heads=end
+arrow from=4 fa=0.5,1 to=12 ta=1,0.5 c0=219,252 c1=242,249 color=#ea580c width=1.8 heads=none
+arrow from=12 fa=0,0.5 to=5 ta=1,0.5 c0=44,249 c1=108,270 color=#ea580c width=1.8 heads=end
+arrow from=5 fa=0,0.5 to=13 ta=0.5,1 c0=-115,270 c1=-139,309 color=#2563eb width=1.8 heads=none
+arrow from=13 fa=0.5,0 to=6 ta=1,0.5 c0=-139,190 c1=-122,191 color=#2563eb width=1.8 heads=end
+arrow from=6 fa=0.5,0 to=14 ta=1,0.5 c0=-219,130 c1=-188,103 color=#2563eb width=1.8 heads=none
+arrow from=14 fa=0.5,0 to=7 ta=0.5,1 c0=-287,44 c1=-310,61 color=#2563eb width=1.8 heads=end
+arrow from=7 fa=0.5,0 to=15 ta=0.5,1 c0=-310,-61 c1=-287,-44 color=#2563eb width=1.8 heads=none
+arrow from=15 fa=1,0.5 to=8 ta=0.5,1 c0=-195,-103 c1=-219,-124 color=#2563eb width=1.8 heads=end
+arrow from=8 fa=0.5,0 to=16 ta=0,0.5 c0=-219,-246 c1=-215,-242 color=#2563eb width=1.8 heads=none
+arrow from=16 fa=1,0.5 to=1 ta=0.5,1 c0=-23,-242 c1=0,-236 color=#2563eb width=1.8 heads=end
+box x=-367 y=381 w=150 h=32 fill=#dbeafe color=#111827 size=13 text="4 carbons"
+box x=-205 y=381 w=150 h=32 fill=#d1fae5 color=#111827 size=13 text="6 carbons"
+box x=-43 y=381 w=150 h=32 fill=#ffedd5 color=#111827 size=13 text="5 carbons"
+box x=119 y=381 w=150 h=32 fill=#374151 color=#ffffff size=13 text="key idea = darker box"

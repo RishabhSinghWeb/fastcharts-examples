@@ -1,0 +1,383 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>fastchart: from a change in the document to pixels on screen, and why it stays fast at 1M boxes + 1M arrows</title>
+<link rel="stylesheet" href="../../kit/fc.css">
+<style>
+:root{--ink:#1c1917;--mute:#57534e;--paper:#fafaf9;--rule:#d6d3d1;
+  --data:#0369a1;--data-bg:#e0f2fe;--fast:#92400e;--fast-bg:#fef3c7;--bad:#b91c1c;--bad-bg:#fee2e2;--loop:#6d28d9;--loop-bg:#ede9fe}
+body{background:var(--paper);color:var(--ink);font-size:20px;line-height:1.36}
+.chart{width:8370px;padding:80px 300px 100px 90px;display:flex;flex-direction:column;gap:80px}
+
+/* header */
+.top{display:grid;grid-template-columns:4980px 2500px;column-gap:500px;align-items:start}
+h1{font-size:150px;line-height:1.02}
+.lede{font-size:30px;line-height:1.3;color:var(--mute);margin-top:24px;max-width:3900px}
+.why{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:40px}
+.why div{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 20px 16px}
+.why b{display:block;font-size:30px;line-height:1.15;margin-bottom:6px}
+.why p{font-size:20px;line-height:1.36}
+.why .lim{background:var(--bad-bg);border-color:var(--bad)}
+.why .lim b{color:var(--bad)}
+.bench{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:18px 24px 20px}
+.bench > b{display:block;font-size:30px;line-height:1.15}
+.bench > small{display:block;font-size:17px;font-weight:700;color:var(--mute);margin:4px 0 12px;max-width:1500px}
+.tab{display:grid;grid-template-columns:900px 260px 260px;row-gap:8px}
+.tab span{font-size:24px;line-height:1.25}
+.tab .h{font-weight:700;color:var(--mute);font-size:20px}
+.tab .v{font-weight:700;text-align:right}
+.bench p{font-size:20px;line-height:1.36;margin-top:14px;max-width:1500px}
+
+/* legend */
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.legend > div{border-radius:14px;padding:12px 18px 14px;font-size:20px;line-height:1.3}
+.legend b{display:block;font-size:24px;line-height:1.2}
+.lg-head{grid-column:1 / -1;font-size:30px;font-weight:700}
+.lg-head span{font-weight:400;color:var(--mute);font-size:24px}
+
+/* the pipeline: columns = the stages of one frame, rows = the three kinds of dirty state + the clock */
+.pipe{display:grid;grid-template-columns:440px 200px 520px 420px 420px 360px 460px 300px 500px 340px 520px 340px 540px 340px 540px 400px 540px 340px 460px;row-gap:150px;position:relative}
+.ch{align-self:end}
+.ch .k{display:block;font-size:66px;font-weight:700;line-height:1}
+.ch b{display:block;font-size:30px;line-height:1.15;margin-top:6px}
+.ch .when{display:block;font-size:20px;line-height:1.3;color:var(--mute);margin-top:6px}
+.ch .file{display:block;font-size:17px;font-weight:700;color:var(--mute);margin-top:4px}
+.rt b{display:block;font-size:66px;line-height:1.02}
+.rt .bit{display:block;font-size:30px;font-weight:700;margin-top:10px}
+.rt p{font-size:24px;line-height:1.3;color:var(--mute);margin-top:8px}
+.rule{grid-column:1 / -1;height:4px;background:var(--rule);align-self:start;margin-top:-77px}
+.cell{display:flex;flex-direction:column;gap:40px}
+.cell.b{gap:130px}
+.cell.low{justify-content:flex-end}
+.unit{display:flex;flex-direction:column;gap:8px}
+
+.n{border-radius:12px;padding:10px 16px 13px;background:#fff;border:2px solid var(--ink)}
+.n small{display:block;font-size:17px;font-weight:700;color:var(--mute);line-height:1.25}
+.n > b{display:block;font-size:24px;line-height:1.16;margin:2px 0 5px}
+.n p{font-size:20px;line-height:1.36}
+.n p + p{margin-top:6px}
+.trig{background:var(--ink);border-color:var(--ink);color:#fafaf9}
+.trig small{color:#fdba74}
+.data{background:var(--data-bg);border-color:var(--data)}
+.data small{color:var(--data)}
+.fast{background:var(--fast-bg);border-color:var(--fast)}
+.fast > b{color:var(--fast)}
+.inv{background:var(--bad-bg);border-color:var(--bad)}
+.inv small,.inv > b{color:var(--bad)}
+.key{border-width:5px}
+.lim{background:#fce7f3;border-color:#be185d}
+.lim small,.lim > b{color:#be185d}
+
+/* walks */
+.walks{display:grid;grid-template-columns:repeat(4,1150px) 2980px;gap:60px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.walks .lg-head{grid-column:1 / -1}
+.walk{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 20px 16px}
+.walk b{display:block;font-size:30px;line-height:1.15;margin-bottom:8px}
+.walk p{font-size:20px;line-height:1.36}
+.walk p + p{margin-top:8px}
+.walk.src{background:var(--paper);border-color:var(--rule)}
+.walk.src p{font-size:17px;color:var(--mute)}
+
+fc-arrow{--fc-width:4;color:var(--ink)}
+fc-arrow.flow{color:var(--ink);--fc-width:5}
+fc-arrow.skip{color:#b45309;--fc-width:5}
+fc-arrow.loop{color:var(--loop);--fc-width:5}
+fc-arrow.guard{color:var(--bad);--fc-width:4}
+fc-arrow.limit{color:#be185d;--fc-width:4}
+.fc-label{font-size:17px;font-weight:700;line-height:1.15;color:#44403c;max-width:150px}
+.fc-label.skip{color:#b45309} .fc-label.loop{color:var(--loop)} .fc-label.guard{color:var(--bad)} .fc-label.limit{color:#be185d}
+</style></head>
+<body data-fc-gap="18"><div class="chart">
+
+<div class="top">
+ <div>
+  <h1>fastchart: from a change to pixels on screen</h1>
+  <p class="lede">What happens between a change to the document (a box is dragged, text is typed, a file is opened) and the pixels in the window, and why it stays fast with 1M boxes + 1M arrows. Read the pipeline left to right: each column is one stage of a frame, each row one kind of change that touchBox (column 2) records. White cards are code that runs, blue cards are state that waits, yellow cards say what a decision buys, red cards are the invariants that keep it correct, the pink card is where the fast path stops. Every card names its file:lines and function in the fastcharts source as first published (2026-11-30); card codes (4a, 6f ...) are used in the walks at the bottom.</p>
+  <div class="why">
+   <div><b>1 · Nothing runs while idle</b><p>No frames without input (L1). A frame where only the UI changed copies the cached canvas (8). Input runs before the renderer, so a change is on screen in the frame it was made (L2).</p></div>
+   <div><b>2 · A change costs its own bytes</b><p>touchBox only queues an index (2). Once per frame the changed 32-byte boxes and 64-byte arrows are copied into GPU buffers that hold the whole document (4a). A drag is a shader uniform (7a).</p></div>
+   <div><b>3 · Draw lists are reused</b><p>A view keeps its lists until listVersion, a pan past half a view, a 25% zoom, a long drag or a cost knob forces a rebuild (5). Text is laid out once per edit and shared by all views (6f).</p></div>
+   <div><b>4 · Rebuilds work on chunks</b><p>Culling tests 256-object chunks (6a); a chunk whose objects are all tiny on screen becomes one index range with no loop over them (6b); every other object gets the detail its on-screen size needs (6c).</p></div>
+   <div><b>5 · Auto quality guards the frame rate</b><p>While you pan, zoom or drag and frames exceed the budget, the knobs move toward cheaper values; a quarter second after you stop, a full-quality frame is drawn (Q1, Q2).</p></div>
+   <div class="lim"><b>Limit · styled boxes</b><p>One styled box in reach makes the whole view draw boxes as quads in index order: no box sprites, no box ranges (6d). The 1M bench has no styles; charts compiled by fastcharts-AI/kit style every box.</p></div>
+  </div>
+ </div>
+ <div class="bench">
+  <b>Measured: 1M boxes + 1M arrows</b>
+  <small>README.md, benchmark table · 1920x1014 window, ./fastchart -stress 1000000 -bench: frame cap, vsync and auto quality off (main.cpp:587, 885), panning all the time (main.cpp:285-291)</small>
+  <div class="tab">
+   <span class="h">View</span><span class="h v">GTX 1650</span><span class="h v">UHD 630</span>
+   <span>whole diagram visible</span><span class="v">275 fps</span><span class="v">71 fps</span>
+   <span>zoom 5%, ~350k objects in reach</span><span class="v">265 fps</span><span class="v">100 fps</span>
+   <span>zoom 40%, text visible</span><span class="v">329 fps</span><span class="v">199 fps</span>
+   <span>zoom 200%</span><span class="v">363 fps</span><span class="v">274 fps</span>
+  </div>
+  <p>Saved as text, the 2M-object document is a 158 MB file. It opens in under 2 s and the process peaks at about 520 MB.</p>
+ </div>
+</div>
+
+<div class="legend" data-fc-legend>
+ <p class="lg-head">READ THE ARROWS <span>· every arrow is a sentence: the card at its tail (verb on the label) the card at its head</span></p>
+ <div style="background:#fff;border:3px solid var(--ink)"><b>Black: the change moves on</b>calls, queues, is drained by, is drawn by. Follow these from a dark card to column 8.</div>
+ <div style="background:var(--fast-bg);border:3px solid #b45309"><b style="color:#b45309">Orange: a fast path</b>work that is skipped: the drag that never touches the Doc, the pan that never touches touchBox, the frame that reuses its lists.</div>
+ <div style="background:var(--loop-bg);border:3px solid var(--loop)"><b style="color:var(--loop)">Purple: auto quality</b>the frame time of one frame lowers or restores the cost knobs of the next, which can force a rebuild.</div>
+ <div style="background:var(--bad-bg);border:3px solid var(--bad)"><b style="color:var(--bad)">Red: an invariant</b>the label says what goes wrong in the card it points at if the rule is broken. Pink: a limit, where a fast path stops.</div>
+</div>
+
+<div class="pipe">
+ <div class="rule" style="grid-row:3"></div><div class="rule" style="grid-row:4"></div><div class="rule" style="grid-row:5"></div>
+
+ <!-- column heads -->
+ <div class="ch" style="grid-row:1;grid-column:1"><span class="k">Rows</span><b>what changed</b><span class="when">the dirty state a change creates; a card in column 1 sits in the row of its main path</span></div>
+ <div class="ch" style="grid-row:1;grid-column:3"><span class="k">1</span><b>Something changes</b><span class="when">during input handling, inside frame(), before the renderer</span><span class="file">canvas.cpp · ui.cpp · main.cpp</span></div>
+ <div class="ch" style="grid-row:1;grid-column:5"><span class="k">2</span><b>touchBox records it</b><span class="when">at once, per changed object, O(1), no GPU work</span><span class="file">doc.cpp:140-172</span></div>
+ <div class="ch" style="grid-row:1;grid-column:7"><span class="k">3</span><b>Dirty state waits in the Doc</b><span class="when">until the next frame's upload and build</span><span class="file">doc.h:186-196</span></div>
+ <div class="ch" style="grid-row:1;grid-column:9"><span class="k">4</span><b>renderUpload(doc)</b><span class="when">once per frame, before any view</span><span class="file">render.cpp:1903-1926</span></div>
+ <div class="ch" style="grid-row:1;grid-column:11"><span class="k">5</span><b>needBuild?</b><span class="when">per view (pane), every frame, in renderView</span><span class="file">render.cpp:1394-1409</span></div>
+ <div class="ch" style="grid-row:1;grid-column:13 / span 3"><span class="k">6</span><b>build(): cull and level of detail</b><span class="when">per view, only when needBuild is true</span><span class="file">render.cpp:1411-1579</span></div>
+ <div class="ch" style="grid-row:1;grid-column:17"><span class="k">7</span><b>The GPU draws</b><span class="when">per view, per drawn frame</span><span class="file">render.cpp:50-553 shaders, 1632-1778</span></div>
+ <div class="ch" style="grid-row:1;grid-column:19"><span class="k">8</span><b>On screen</b><span class="when">end of renderView, then the swap</span><span class="file">render.cpp:1928-1970 · main.cpp:971</span></div>
+
+ <!-- row titles -->
+ <div class="rt" style="grid-row:2;grid-column:1"><b>Object bytes</b><span class="bit">T_GPU = 1</span><p>the 32-byte Box and 64-byte Arrow, copied to the GPU as they are</p></div>
+ <div class="rt" style="grid-row:3;grid-column:1"><b>Where things are</b><span class="bit">T_BOUNDS = 2</span><p>chunk bounds, listVersion and each view's draw lists</p></div>
+ <div class="rt" style="grid-row:4;grid-column:1"><b>Text</b><span class="bit">T_LAYOUT = 4</span><p>the text layout cache, glyph lists and the SDF atlas</p></div>
+ <div class="rt" style="grid-row:5;grid-column:1"><b>Clock and cost</b><p>the frame loop and auto quality, under the stage of the frame in which each runs</p></div>
+
+ <!-- ROW 1: object bytes -->
+ <div class="cell" style="grid-row:2;grid-column:3">
+  <div class="n trig" id="t_move"><small>1a · canvas.cpp:841-870 startMove, 929-955 onDrag · doc.cpp:719-750 Doc::beginMove</small><b>Drag a selection</b>
+   <p>Press and move 3 px: beginMove gives each unlocked selected box F_MOVING (flag 16) and an undo copy, scans the arrow chunks under the selection (forArrowsIn) and gives attached arrows F_MOVE_P0 / F_MOVE_P1. Each mouse move after that only sets A.dragX, A.dragY: "drawn by the shaders; applied to the data on release".</p>
+   <p>Exception: keyboard-made arrows (F_AUTO) are re-routed on every mouse move with T_GPU | T_BOUNDS, so a drag that carries them rebuilds the lists each frame.</p></div>
+  <div class="n trig" id="t_other"><small>1b · doc.cpp:330-335 setSelBox, 703-708 setBoxRect, 1105-1130 applyEntry · app.h:179-200 editBoxes</small><b>Select, resize, restyle, undo</b>
+   <p>All end in the same call. A click flips flag 8: touchBox(i, T_GPU). Resize (setBoxRect) and undo or redo (applyEntry): T_ALL. Toolbar edits go through editBoxes / editArrows with the bits they need.</p></div>
+ </div>
+ <div class="cell low" style="grid-row:2;grid-column:5">
+  <div class="n inv" id="x_touch"><small>INVARIANT · doc.cpp:140-160 touchBox</small><b>Every change goes through touchBox, with the right bits</b>
+   <p>Without T_GPU the GPU keeps the old bytes; without T_BOUNDS chunk bounds and the views' lists stay stale, so objects are culled where they used to be; without T_LAYOUT the old text stays. Text edits need T_LAYOUT | T_BOUNDS.</p></div>
+ </div>
+ <div class="cell" style="grid-row:2;grid-column:7">
+  <div class="n data" id="d_gpu"><small>3a · doc.h:187-188 Doc fields · doc.cpp:141-144, 154-157 in touchBox / touchArrow</small><b>dirtyBoxes, dirtyArrows</b>
+   <p>Indices of objects whose bytes changed, one per touch. At more than boxes.size() / 4 + 4096 entries (254,096 at 1M boxes) the list is dropped and allBoxesDirty is set: the next upload sends the whole array.</p></div>
+ </div>
+ <div class="cell" style="grid-row:2;grid-column:9">
+  <div class="unit">
+   <div class="n" id="u_up"><small>4a · render.cpp:1160-1201 ensureCap, uploadArray, 1903-1924 renderUpload</small><b>Changed bytes go to ssbo[0] (boxes) and ssbo[1] (arrows)</b>
+    <p>Sorts the dirty indices, merges those within 64 of each other into runs, one glBufferSubData per run; all dirty: the whole array in one call. A buffer that must grow is reallocated with 50% slack and re-sent whole; out of GPU memory stops drawing, not the app. The box style table (ssbo[4]) is sent whole when Doc::styleVersion changes, so after every load. Any upload bumps contentVersion, so no view reuses its cached image.</p></div>
+   <div class="n fast" id="f_up"><b>Fast: the GPU holds the document itself</b>
+    <p>Box = 32 B, Arrow = 64 B, byte for byte (doc.h:64-82): 1M + 1M = 96 MB sent once on load, 144 MB held with the slack. After that a moved or selected box costs 32 B. Draw lists hold 4-byte indices into these buffers (render.cpp:1556-1561); only glyphs are copied, 16 B each (6f).</p></div>
+  </div>
+ </div>
+ <div class="cell low" style="grid-row:2;grid-column:13">
+  <div class="n lim" id="styled"><small>6d · LIMIT · render.cpp:1438-1443, 1454, 1466-1469 build, 1335-1384 segment</small><b>Where the fast path stops: styled boxes</b>
+   <p>If any chunk in reach holds a box with a style (radius, border, bw, pad, lh, wrap, img, fit), the whole view draws every box as a quad in index order: no box sprites, no box ranges (arrow point ranges stay), and segment() splits the draw where a translucent box covers text and after every box with an image, which is drawn over the boxes and text before it. The 1M stress document has no styles, so the bench does not cover this. fastcharts-AI/kit writes bw= on every box (kit/fc.py compile_page; every box of this chart), so its charts always take this path.</p></div>
+ </div>
+ <div class="cell low" style="grid-row:2;grid-column:15">
+  <div class="n inv" id="x_struct"><small>INVARIANT · doc.h:36, 47, 64-82 struct Box, Arrow · render.cpp:52-58 VS_HEAD, 123 BOX_VS, 391-392 LINE_VS</small><b>Box and Arrow bytes = the GLSL structs</b>
+   <p>VS_HEAD declares the same Box and Arrow, and the shaders test flag bits as literals: 1 alive, 4 locked, 8 selected, 16 moving, 32 end moving, and flags &gt;&gt; 13 for a box's style index (STYLE_SHIFT) or an arrow's dash pattern (DASH_SHIFT; bits 15 to 31: the phase of a dashed chain). Arrow has no spare byte. The static_assert checks sizes only: a reordered field still compiles. (Heads, bits 64/128, are picked on the CPU in 6c.)</p></div>
+ </div>
+ <div class="cell" style="grid-row:2;grid-column:17">
+  <div class="unit">
+   <div class="n" id="shader"><small>7a · render.cpp:53-73 VS_HEAD, 106-147 BOX_VS, 346-411 LINE_VS, 1838-1854 setupViewVaos</small><b>Shaders fetch each object by its index</b>
+    <p>BOX_VS reads boxes[aIdx]; LINE_VS evaluates the Bezier at 2^k + 1 points between the ends kept in Arrow::trim and widens them into a strip; a second build of it with DASH defined cuts dashed and dotted lines. Sprites and arrow points read the same buffers as vertex attributes. Every shader adds uDrag to an object whose flags hold 16 (32 for an arrow's end).</p></div>
+   <div class="n fast" id="f_shader"><b>Fast: a drag costs one uniform</b>
+    <p>Dragging any number of boxes changes only uDrag per frame. Sprites and points use vertex attributes because per-vertex SSBO reads were 4x slower on Intel (render.cpp:11-12).</p></div>
+  </div>
+ </div>
+
+ <!-- ROW 2: where things are -->
+ <div class="cell" style="grid-row:3;grid-column:3">
+  <div class="n trig" id="t_drop"><small>1c · canvas.cpp:828-839 finishMove · doc.cpp:752-773 Doc::endMove</small><b>Release the drag</b>
+   <p>finishMove calls Doc::endMove: adds (dx, dy) to each box's x, y, clears F_MOVING, and for every attached arrow runs reattach(): new end points, then finishArrow's 18-step bisection for each end with a head (up to two) for the line trim (autoRoute for F_AUTO arrows). One undo step. Only now have the boxes really moved.</p></div>
+  <div class="n trig" id="t_load"><small>1d · main.cpp:228-242 openFile · doc.cpp:1550-1722 Doc::parse, 1749-1784 Doc::load</small><b>Open a file</b>
+   <p>Doc::load parses the file into a fresh Doc, so a bad file leaves the open one untouched: a styleId per box, routeArrow + finishArrow per arrow. The new Doc is moved in with allBoxesDirty, allArrowsDirty and allLayoutDirty still true (their default), listVersion = old + 1 and a new styleVersion. openFile asks for a fit, which frame() does before the panes draw.</p></div>
+  <div class="n trig" id="t_pan"><small>1e · render.h:10 struct View · render.cpp:1400-1405 needBuild</small><b>Pan or zoom</b>
+   <p>Changes only the pane's View (cx, cy, zoom). The Doc is not touched: nothing is queued or uploaded.</p></div>
+ </div>
+ <div class="cell" style="grid-row:3;grid-column:5">
+  <div class="n key" id="touch"><small>2 · doc.cpp:140-160 Doc::touchBox, Doc::touchArrow · doc.h:135 T_GPU T_BOUNDS T_LAYOUT</small><b>touchBox(i, what) notes what changed</b>
+   <p>The one funnel for every change. It draws nothing; it only queues, without deduplicating (a box touched twice is queued twice):</p>
+   <p><b>T_GPU</b>: the index goes to dirtyBoxes / dirtyArrows.</p>
+   <p><b>T_BOUNDS</b> (for a box also <b>T_LAYOUT</b>): markChunk(i), listVersion++.</p>
+   <p><b>T_LAYOUT</b>: the index goes to layoutDirty (boxes only; touchArrow ignores it).</p></div>
+ </div>
+ <div class="cell" style="grid-row:3;grid-column:7">
+  <div class="n data" id="d_chunk"><small>3b · doc.h:189-196, 304-306 Doc fields · doc.cpp:162-172 Doc::markChunk</small><b>Dirty chunks and listVersion</b>
+   <p>markChunk flags chunk i &gt;&gt; 8 (256 objects) once in boxChunkDirty / arrowChunkDirty; its bounds are recomputed later by refitChunks: at the start of the next renderUpload (render.cpp:1905), or sooner when picking or drag setup needs them. listVersion is a counter: a bump tells every view that its draw lists may be out of date.</p></div>
+  <div class="n inv" id="x_append"><small>INVARIANT · doc.h:166 struct Doc · render.cpp:69 boxDepth</small><b>Objects are append-only; index = drawing order</b>
+   <p>Delete clears F_ALIVE and nothing moves (only swapBoxes trades two). Chunks are index ranges; dirty lists, undo records, arrow attachments, the layout cache and the GPU buffers are indexed by it; depth comes from it (boxDepth).</p></div>
+ </div>
+ <div class="cell" style="grid-row:3;grid-column:11">
+  <div class="unit">
+   <div class="n" id="need"><small>5 · render.cpp:1400-1409 needBuild, 1940 renderView</small><b>Rebuild the lists only if something forces it</b>
+    <p>True when listVersion differs from the view's builtVersion; the view left its cull rect; the zoom changed by more than 25% (outside x0.8 to x1.25); the drag offset drifted more than a quarter of the smaller view side; or a build-relevant knob changed (sameBuild), which includes every change of the auto quality level.</p></div>
+   <div class="n fast" id="f_need"><b>Fast: pans and drags usually rebuild nothing</b>
+    <p>The cull rect reaches cullMargin = 0.5 view past every edge, 2 x 2 views (render.h:37, render.cpp:1414-1416). A pan of up to half a view, a zoom within 25% or a short drag draws the last lists again: no per-object work on the CPU.</p></div>
+  </div>
+ </div>
+ <div class="cell b" style="grid-row:3;grid-column:13">
+  <div class="unit">
+   <div class="n" id="refit"><small>6a · render.cpp:1413-1444, 1513-1517 build · doc.cpp:252-292 Doc::refitChunks</small><b>Refit dirty chunks, then test chunks against the cull rect</b>
+    <p>refitChunks (renderUpload has already run it this frame) recomputes only the flagged chunks: bounds, largest box side (boxChunkExt), largest font (boxChunkFont), styled. Each chunk's rect, stretched by the drag offset, is tested against the cull rect: one failed test skips 256 objects.</p></div>
+   <div class="n fast" id="f_refit"><b>Fast: 7,814 rectangles, not 2M objects</b>
+    <p>1M boxes + 1M arrows are 3,907 + 3,907 chunks. Over 256 chunks in reach: up to 8 threads (one std::thread each per build) take equal slices of the chunk index range; their lists are appended in order, so draw order stays index order.</p></div>
+  </div>
+  <div class="unit">
+   <div class="n" id="obj"><small>6c · render.cpp:1460-1510 build, per-object loop</small><b>Every other object: detail by on-screen size</b>
+    <p>Alive and inside the cull rect: a box is a quad, or a sprite if at most 64 px. An arrow under 2 px is a point, unless it is grouped (it may be the arc between two pieces of a chain); otherwise a strip of 2^k segments, k from the curve's on-screen bend (1 to 64 segments, within 0.2 px), sorted into 7 buckets, or 7 more for dashed and dotted arrows. Only strips get heads, if headLength(width x widthScale) x zoom is at least 1.5 px; text only if its largest size x zoom is at least 3 px.</p></div>
+   <div class="n fast" id="f_obj"><b>Fast: the work follows the screen</b>
+    <p>At zoom 5%, ~350k objects in reach (whole chunks, cull margin included): 265 fps (GTX 1650), 100 fps (UHD 630).</p></div>
+  </div>
+ </div>
+ <div class="cell b" style="grid-row:3;grid-column:15">
+  <div class="unit">
+   <div class="n" id="runs"><small>6b · render.cpp:1434-1437 addRun, 1454-1459, 1478-1482 build</small><b>A chunk of tiny objects becomes one index range</b>
+    <p>Largest box at most spriteMaxPx (64 px) on screen: the chunk is one range of point sprites, no loop over its boxes (unless its text is readable). All arrows under arrowPointPx (2 px): one range of points, never with heads. Neighbouring ranges merge (addRun) and glMultiDrawArrays draws them.</p></div>
+   <div class="n fast" id="f_runs"><b>Fast: zoomed out, a rebuild is almost free</b>
+    <p>Derived, not measured: at fit-all in a 1920 px window every chunk is a range (box chunks 1.25 px, arrow chunks 1.7 px wide), so a rebuild loops over no object; in a 3840 px 4K window the diagonal-arrow chunks are 3.4 px, so a rebuild loops over those arrows.</p></div>
+  </div>
+  <div class="n data" id="lists"><small>6e · render.cpp:1052-1087 struct RView, 1519-1569 build (merge, upload)</small><b>The view's draw lists</b>
+   <p>boxList, spriteList, arrowList by bucket, arrowPts, headList go to the view's own VBOs (GL_STREAM_DRAW) at 4 bytes per object, glyphList at 16 per glyph; the sprite and point ranges stay on the CPU for glMultiDrawArrays. builtVersion, cull rect and zoom are kept for the next needBuild. Each pane has its own RView; GPU buffers, atlas and layout cache are shared.</p></div>
+ </div>
+ <div class="cell" style="grid-row:3;grid-column:17">
+  <div class="n" id="draw"><small>7b · render.cpp:1632-1778 drawCanvas</small><b>drawCanvas: at most 22 draw calls per view without styles</b>
+   <p>Grid (one triangle), box quads (instanced), sprite ranges (glMultiDrawArrays) and sprites, glyphs, arrow strips (one instanced draw per bucket in use: up to 7 solid, then up to 7 dashed or dotted in their own program), arrow points, arrowheads. A styled view has no sprite draws and adds a box draw and a glyph draw per segment, and one draw per box image. A later index draws on top (depth from boxDepth); the depth test runs only when text, or quads mixed with sprites, need it. Arrows always draw over boxes.</p></div>
+ </div>
+ <div class="cell" style="grid-row:3;grid-column:19">
+  <div class="unit">
+   <div class="n key" id="frame"><small>8 · render.cpp:1928-1970 renderView · main.cpp:595-613 frame, 971 SDL_GL_SwapWindow</small><b>renderView: draw, or reuse the canvas</b>
+    <p>Something changed (new lists, uploads, view, drag, knobs): draw straight into the window. Nothing changed: blit the view's cached canvas FBO. renderScale under 1: draw into a smaller FBO and scale it up. ImGui draws the UI over it; SDL_GL_SwapWindow shows the frame.</p></div>
+   <div class="n fast" id="f_frame"><b>Fast: a UI-only frame copies one image</b>
+    <p>After one draw into the FBO, every frame in which only the UI changed (hover, toolbar) is a single glBlitFramebuffer.</p></div>
+  </div>
+ </div>
+
+ <!-- ROW 3: text -->
+ <div class="cell" style="grid-row:4;grid-column:3">
+  <div class="n trig" id="t_text"><small>1f · ui.cpp:372-380 commit, 588-604 finishEdit</small><b>Type in a box</b>
+   <p>Every keystroke: commit() writes the editor's RichText::markup() into Doc::texts[i], so the box shows the change at once. Ending the edit records one undo step "text". The 32-byte Box does not change: text never lives in it.</p></div>
+ </div>
+ <div class="cell" style="grid-row:4;grid-column:7">
+  <div class="n data" id="d_lay"><small>3c · doc.h:187-188 Doc fields · doc.cpp:146-149 in touchBox</small><b>layoutDirty</b>
+   <p>Indices of boxes whose text layout must be redone: text edits, bold, alignment, and every T_ALL change such as resize or undo. Same overflow rule: more than n / 4 + 4096 entries, allLayoutDirty.</p></div>
+ </div>
+ <div class="cell" style="grid-row:4;grid-column:9">
+  <div class="n" id="u_lay"><small>4c · render.cpp:1203-1217 invalidateLayouts, 1105-1107 layout cache</small><b>Stale text layouts are dropped, not redone</b>
+   <p>Each index in layoutDirty forgets its cached layout (layStart = UINT32_MAX; its glyphs become garbage in layPool). allLayoutDirty, a new document font or a changed image file (layoutsStale), a pool over 8M glyphs, or over 1M garbage glyphs that are more than half: the whole cache is cleared. Nothing is laid out here.</p></div>
+ </div>
+ <div class="cell" style="grid-row:4;grid-column:13">
+  <div class="unit">
+   <div class="n" id="text"><small>6f · render.cpp:901-1036 layoutBox, 1303-1325 emitText, 1539-1542 build</small><b>Layout once, then one instance per glyph</b>
+    <p>A box with readable text whose layout was dropped: layoutBox lays it out (wrapping, rich text tags, pad, lh, wrap) in world units from the box corner, into the shared pool. Then one GlyphInst {box, pen x, y, glyph} per glyph goes to glyphList, up to maxGlyphs = 4,000,000.</p>
+    <p>Cost: every rebuild copies each readable glyph in reach again, on one thread ("layout cache and atlas are single-threaded"), and re-uploads the list.</p></div>
+   <div class="n fast" id="f_text"><b>Fast: text is laid out once per change</b>
+    <p>The layout is relative to its box and shared by all views, so panning, zooming, moving or dragging never lays text out again; a keystroke lays out one box (the editor's carets lay it out once more).</p></div>
+  </div>
+ </div>
+ <div class="cell low" style="grid-row:4;grid-column:15">
+  <div class="n" id="atlas"><small>6g · render.cpp:795-848 Font::glyph, 1581-1625 uploadFont, 1941 renderView</small><b>A new character enters one SDF atlas</b>
+   <p>A codepoint first met in a face (regular or bold, each also as monospace for [m]) is rasterized once as a signed distance field (40 px em, 5 px pad) into a 2048 px wide atlas, from the first font that has it: the document font, then the default font, then Material Icons (monospace first for [m]). A new document font starts the atlas over. uploadFont, in renderView after the build, sends the new rows and regenerates the mipmaps; when the atlas had to double in height (up to 16384) it sends all of it. The glyph table (ssbo[2]) and rich text styles (ssbo[3]) go whole when they change.</p></div>
+ </div>
+ <div class="cell" style="grid-row:4;grid-column:17">
+  <div class="n" id="glyph"><small>7c · render.cpp:272-337 · GLYPH_VS, GLYPH_FS</small><b>Glyph quads sample the distance field</b>
+   <p>GLYPH_VS places a glyph at box position (+ uDrag) + pen + glyph rect x size / 40, with rich text color, size and italic from ssbo[3] (italic slants the upright glyph by about 11 degrees). GLYPH_FS turns distance into coverage: sharp at any zoom from one texture; optional 2x2 supersampling or RGB subpixel.</p></div>
+ </div>
+
+ <!-- ROW 4: clock and cost -->
+ <div class="cell" style="grid-row:5;grid-column:3">
+  <div class="unit">
+   <div class="n" id="loop"><small>L1 · main.cpp:935-962 main(), the loop</small><b>Main loop: sleep until something happens</b>
+    <p>Three frames after the last event it blocks in SDL_WaitEvent. Timed wakes only for status text expiry, a due backup, the full-quality refine frame, 1 Hz while Stats or Info is open, and the settings save. Frame cap S.fps = 60 (0 = none) and vsync on by default (main.cpp:885); -bench turns both off.</p></div>
+   <div class="n fast" id="f_loop"><b>Fast: an idle chart draws nothing</b>
+    <p>No input, no frame; while busy, at most 60 frames per second.</p></div>
+  </div>
+ </div>
+ <div class="cell" style="grid-row:5;grid-column:5">
+  <div class="n" id="fr"><small>L2 · main.cpp:549-623 · frame()</small><b>frame(): input first, then the renderer</b>
+   <p>1 ImGui and canvas input run the handlers of column 1: every touchBox call happens here. 2 QualityCtl::update sets the quality level. 3 renderUpload, once. 4 renderView for each pane (1 or 2). 5 ImGui draws the UI. So a change is on screen in the frame it was made.</p></div>
+ </div>
+ <div class="cell" style="grid-row:5;grid-column:11">
+  <div class="n inv" id="x_params"><small>INVARIANT · render.h:12-13 RenderParams · render.cpp:1394-1398 sameBuild</small><b>A new cost knob needs sameBuild and 4-byte fields</b>
+   <p>renderView compares RenderParams with memcmp: 4-byte members only, no padding. A knob that changes what is culled or emitted must be listed in sameBuild(). A quality knob also needs a Quality field, a QKNOBS row and its line in applyQuality.</p></div>
+ </div>
+ <div class="cell" style="grid-row:5;grid-column:9">
+  <div class="n" id="qapply"><small>Q2 · settings.cpp:21-38 QKNOBS, 134-146 applyQuality · main.cpp:87-99 renderParams</small><b>applyQuality moves the knobs toward their fast values</b>
+   <p>Each knob moves by level toward its QKNOBS fast value. At Everyday's deepest level, 0.5: text hidden below 13.5 px (3 when still), arrows drawn as dots below 5 px (2), heads hidden below 4.75 px (1.5), curve smoothness 0.625 (1), render resolution 0.75 (1), text supersampling and borders off. renderParams() hands them to every view.</p></div>
+ </div>
+ <div class="cell" style="grid-row:5;grid-column:7">
+  <div class="n" id="qctl"><small>Q1 · settings.cpp:148-159 QualityCtl::update · main.cpp:585-587, 613, 946</small><b>QualityCtl::update: auto quality</b>
+   <p>Fed last frame's workMs: the larger of CPU frame time and GPU time (a timer query a few frames late). Budget = 1000 / targetFps (Everyday: 50 fps, 20 ms). While you pan, zoom or drag: over 1.1 x budget, degrade + 0.25; under 0.4 x budget, − 0.05; capped at maxDegrade 0.6. The level is degrade rounded to quarters, so Everyday stops at 0.5. 0.25 s after you stop: level 0, and the loop wakes to redraw.</p></div>
+ </div>
+</div>
+
+<div class="walks">
+ <p class="lg-head">FOUR WALKS THROUGH THE CHART <span>· the card codes of one change, in order, and what each step costs</span></p>
+ <div class="walk"><b>Drag 100k boxes</b>
+  <p>Press (1a): beginMove flags each box F_MOVING and each attached arrow F_MOVE_P0/P1 → 2 with T_GPU → 3a → 4a uploads 32 B a box and 64 B an attached arrow, once.</p>
+  <p>Each mouse move: only dragX, dragY change → 5 tests the drift, no rebuild → 7a adds uDrag → 7b → 8. No CPU work per box (snap guides are skipped above 20,000 boxes).</p>
+  <p>Drift past a quarter view: one rebuild, 6a to 6e.</p>
+  <p>Release (1c): endMove, reattach per attached arrow → 2 with T_GPU | T_BOUNDS → 3a + 3b → 4a; 5 rebuilds once (6a to 6e) → 7b → 8. One undo step.</p></div>
+ <div class="walk"><b>Type one letter</b>
+  <p>1f → 2 with T_LAYOUT | T_BOUNDS: no bytes are uploaded.</p>
+  <p>3c → 4c drops this box's layout; 3b → 5: listVersion changed, so every pane rebuilds (6a to 6c), refitting one chunk.</p>
+  <p>6f lays out only this box, and copies every readable glyph in reach into glyphList again → 6g if the letter is new → 7c → 7b → 8, in the same frame as the keystroke (L2).</p></div>
+ <div class="walk"><b>Open a 2M-object file</b>
+  <p>1d: 158 MB, opens in under 2 s → 2 → 3a, 3b, 3c all dirty.</p>
+  <p>4a uploads 96 MB whole (for 1M boxes + 1M arrows: 1M x 32 B + 1M x 64 B) into buffers of 144 MB, plus the style table; 4c clears the layout cache.</p>
+  <p>5: new listVersion and a fitted view → 6a refits every chunk → 6b to 6f lay out only the text that is readable at that zoom → 7 → 8.</p></div>
+ <div class="walk"><b>Pan</b>
+  <p>1e → 5: inside the cull rect and within 25% zoom, the last lists are drawn again (7b → 8): GPU work only.</p>
+  <p>Past the cull rect: 6a to 6e again, on up to 8 threads when over 256 chunks are in reach. Slow frames also raise the auto quality level (Q1): a knob change, so one rebuild even inside the cull rect.</p>
+  <p>Bench: 265 to 363 fps on a GTX 1650, 71 to 274 on a UHD 630.</p></div>
+ <div class="walk src"><b>Sources</b>
+  <div class="two">
+  <p>The fastcharts source as first published (2026-11-30): src/doc.h, doc.cpp, render.h, render.cpp, main.cpp, settings.cpp, canvas.cpp, ui.cpp, app.h, and README.md. Line numbers are those of the first public commit of github.com/RishabhSinghWeb/fastcharts; later commits move them, the function names stay.</p>
+  <p>Derived here: 3,907 chunks = 1,000,000 / 256 rounded up; 96 MB = 1M x 32 B + 1M x 64 B, 144 MB with ensureCap's 50% slack; 254,096 = 1,000,000 / 4 + 4096; 22 draw calls = grid + quads + 2 sprite + glyph + 7 solid and 7 dashed strip buckets + 2 point + heads; Everyday's level 0.5 = round(0.6 x 4) / 4, and its knob values = default + (QKNOBS fast value − default) x 0.5 (applyQuality), e.g. 13.5 = 3 + (24 − 3) x 0.5; chunk widths at fit-all from Doc::generate's 220 x 120 grid.</p>
+  </div></div>
+</div>
+
+<!-- connections -->
+<fc-arrow class="flow" from="t_move" to="touch" label="touchBox(T_GPU): flags only"></fc-arrow>
+<fc-arrow class="skip" dash="1" from="t_move" to="shader" label="dragX, dragY become uDrag"></fc-arrow>
+<fc-arrow class="skip" dash="1" from="t_move" to="need" sides="r-t" from-at="0.15" to-at="0.3" label="drag drift is tested by"></fc-arrow>
+<fc-arrow class="flow" from="t_other" to="touch" label="the bits it needs"></fc-arrow>
+<fc-arrow class="flow" from="t_drop" to="touch" label="T_GPU | T_BOUNDS"></fc-arrow>
+<fc-arrow class="flow" from="t_load" to="touch" label="T_ALL, all dirty"></fc-arrow>
+<fc-arrow class="skip" dash="1" from="t_pan" to="need" label="new View is tested by"></fc-arrow>
+<fc-arrow class="flow" from="t_text" to="touch" sides="r-l" to-at="0.9" label="T_LAYOUT | T_BOUNDS"></fc-arrow>
+<fc-arrow class="flow" from="touch" to="d_gpu" sides="r-l" from-at="0.12" label="T_GPU queues index"></fc-arrow>
+<fc-arrow class="flow" from="touch" to="d_chunk" sides="r-l" from-at="0.45" to-at="0.6" label="T_BOUNDS marks chunk"></fc-arrow>
+<fc-arrow class="flow" from="touch" to="d_lay" sides="r-l" from-at="0.85" label="T_LAYOUT queues index"></fc-arrow>
+<fc-arrow class="flow" from="d_gpu" to="u_up" label="is drained by"></fc-arrow>
+<fc-arrow class="flow" from="d_lay" to="u_lay" label="is drained by"></fc-arrow>
+<fc-arrow class="flow" from="d_chunk" to="need" label="listVersion is compared in"></fc-arrow>
+<fc-arrow class="flow" from="d_chunk" to="refit" label="dirty chunks are refit by"></fc-arrow>
+<fc-arrow class="flow" from="u_up" to="shader" label="bytes are read by"></fc-arrow>
+<fc-arrow class="flow" from="u_lay" to="text" label="dropped layouts are redone by"></fc-arrow>
+<fc-arrow class="flow" from="need" to="refit" label="true: rebuild"></fc-arrow>
+<fc-arrow class="skip" dash="1" from="need" to="draw" label="false: keeps the last lists"></fc-arrow>
+<fc-arrow class="flow" from="refit" to="runs" sides="r-l" from-at="0.3" to-at="0.3" label="all small: one range"></fc-arrow>
+<fc-arrow class="flow" from="refit" to="obj" sides="l-l" from-at="0.75" to-at="0.25" label="other chunks: per object"></fc-arrow>
+<fc-arrow class="flow" from="runs" to="lists" sides="r-r" from-at="0.75" to-at="0.2" label="adds ranges to"></fc-arrow>
+<fc-arrow class="flow" from="obj" to="lists" sides="r-l" from-at="0.5" to-at="0.5" label="adds indices to"></fc-arrow>
+<fc-arrow class="flow" from="obj" to="text" sides="r-t" from-at="0.8" to-at="0.8" label="readable text goes to"></fc-arrow>
+<fc-arrow class="limit" from="styled" to="runs" label="switches off box ranges"></fc-arrow>
+<fc-arrow class="flow" from="text" to="atlas" sides="r-l" from-at="0.8" to-at="0.5" label="new codepoints go to"></fc-arrow>
+<fc-arrow class="flow" from="text" to="glyph" sides="r-l" from-at="0.3" to-at="0.4" label="glyphList is drawn by"></fc-arrow>
+<fc-arrow class="flow" from="atlas" to="glyph" label="is sampled by"></fc-arrow>
+<fc-arrow class="flow" from="lists" to="draw" sides="r-l" from-at="0.6" to-at="0.75" label="are drawn by"></fc-arrow>
+<fc-arrow class="flow" from="shader" to="draw" sides="r-t" from-at="0.5" to-at="0.85" label="run inside"></fc-arrow>
+<fc-arrow class="flow" from="glyph" to="draw" label="run inside"></fc-arrow>
+<fc-arrow class="flow" from="draw" to="frame" sides="r-l" from-at="0.3" to-at="0.3" label="draws the canvas for"></fc-arrow>
+<fc-arrow class="flow" from="loop" to="fr" label="wakes and runs"></fc-arrow>
+<fc-arrow class="flow" from="fr" to="touch" label="input handlers call"></fc-arrow>
+<fc-arrow class="loop" from="frame" to="qctl" sides="r-b" from-at="0.5" to-at="0.5" label="frame time feeds next frame's"></fc-arrow>
+<fc-arrow class="loop" from="qctl" to="qapply" sides="r-l" label="level drives"></fc-arrow>
+<fc-arrow class="loop" from="qapply" to="need" sides="r-l" from-at="0.3" to-at="0.85" label="new knobs force a rebuild"></fc-arrow>
+<fc-arrow class="guard" from="x_touch" to="touch" sides="b-t" label="else: stale pixels"></fc-arrow>
+<fc-arrow class="guard" from="x_struct" to="shader" label="else: shaders misread"></fc-arrow>
+<fc-arrow class="guard" from="x_append" to="d_chunk" label="else: wrong chunks, order"></fc-arrow>
+<fc-arrow class="guard" from="x_params" to="need" sides="t-l" from-at="0.3" to-at="0.7" label="else: old lists stay"></fc-arrow>
+
+</div>
+<script src="../../kit/fc.js"></script>
+</body></html>

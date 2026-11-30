@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2070" height="1672" viewBox="-94.1 -360 2070 1672">
+<rect x="-94.1" y="-360" width="2070" height="1672" fill="#ffffff"/>
+<rect x="674.5" y="-283.5" width="533" height="163" fill="#1f2937" stroke="#11171e" stroke-width="1"/>
+<text x="690.814" y="-237.956" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff" font-size="34" font-weight="bold">Rust, Go or Python for log </tspan></text>
+<text x="901.505" y="-198.378" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff" font-size="34" font-weight="bold">CLI?</tspan></text>
+<text x="712.598" y="-175.508" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">Same seven criteria, same order, for each language. The </tspan></text>
+<text x="691.891" y="-156.883" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">Recommendation column gives a default pick and what would </tspan></text>
+<text x="901.113" y="-138.258" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" xml:space="preserve"><tspan fill="#ffffff">change it.</tspan></text>
+<rect x="0.5" y="0.5" width="393" height="99" fill="#2563eb" stroke="#143681" stroke-width="1"/>
+<text x="168.893" y="41.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Rust</tspan></text>
+<text x="18.811" y="59.503" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Compiled to native code, no garbage collector. You </tspan></text>
+<text x="89.635" y="75.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">control memory and allocation</tspan></text>
+<rect x="30.5" y="110.5" width="345" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="36" y="136.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Raw speed</tspan></text>
+<text x="36" y="152.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Usually the fastest of the three on tight byte loops, </tspan></text>
+<text x="36" y="167.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">if you avoid per-line allocations</tspan></text>
+<rect x="30.5" y="192.5" width="345" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="36" y="218.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Work on one big file in parallel</tspan></text>
+<text x="36" y="234.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">The rayon crate splits iterator work across cores. </tspan></text>
+<text x="36" y="249.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Memory-mapping gives threads byte ranges</tspan></text>
+<rect x="30.5" y="286.5" width="345" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="36" y="312.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Development effort</tspan></text>
+<text x="36" y="328.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Steep. Ownership and the borrow checker slow the </tspan></text>
+<text x="36" y="343.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">first weeks</tspan></text>
+<rect x="60.5" y="368.5" width="325" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="66" y="392.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Compile times</tspan></text>
+<text x="66" y="407.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Release builds take longer than Go builds. </tspan></text>
+<text x="66" y="422.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Incremental builds soften it</tspan></text>
+<rect x="60.5" y="447.5" width="325" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="66" y="471.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Lifetimes</tspan></text>
+<text x="66" y="486.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Borrowed slices cannot outlive their buffer, so </tspan></text>
+<text x="66" y="501.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">stored records need owned data</tspan></text>
+<rect x="30.5" y="538.5" width="345" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="36" y="564.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Bad bytes and long lines</tspan></text>
+<text x="36" y="580.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Rust strings must be valid UTF-8. Read raw bytes </tspan></text>
+<text x="36" y="595.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">when logs may be dirty</tspan></text>
+<rect x="60.5" y="620.5" width="363" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="66" y="644.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">lines() fails</tspan></text>
+<text x="66" y="659.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">BufRead::lines returns an error on invalid UTF-8, and </tspan></text>
+<text x="66" y="674.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">a ? stops the run</tspan></text>
+<rect x="60.5" y="699.5" width="363" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="66" y="723.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Raw bytes</tspan></text>
+<text x="66" y="738.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">BufRead::read_until fills a Vec of bytes, one line per </tspan></text>
+<text x="66" y="753.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">call</tspan></text>
+<rect x="30.5" y="790.5" width="345" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="36" y="816.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Getting it to other machines</tspan></text>
+<text x="36" y="832.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One static binary. The musl target gives a fully </tspan></text>
+<text x="36" y="847.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">static build</tspan></text>
+<rect x="30.5" y="884.5" width="345" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="36" y="910.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Built-in and library support</tspan></text>
+<text x="36" y="926.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">No gzip or regex in the standard library. Add flate2, </tspan></text>
+<text x="36" y="941.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">regex, clap and serde_json</tspan></text>
+<rect x="60.5" y="966.5" width="339" height="53" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="66" y="990.28" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">ripgrep</tspan></text>
+<text x="66" y="1005.649" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">A large Rust search tool built on the regex crate</tspan></text>
+<rect x="30.5" y="1042.5" width="345" height="71" fill="#bfdbfe" stroke="#69788c" stroke-width="1"/>
+<text x="36" y="1068.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Pick it when</tspan></text>
+<text x="36" y="1084.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">You need the last factor of speed and can afford a </tspan></text>
+<text x="36" y="1099.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">slow start</tspan></text>
+<rect x="504.5" y="0.5" width="393" height="99" fill="#059669" stroke="#03533a" stroke-width="1"/>
+<text x="684.414" y="41.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Go</tspan></text>
+<text x="524.147" y="59.503" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Compiled to native code, garbage collected. Small </tspan></text>
+<text x="576.268" y="75.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">language built for tools and servers</tspan></text>
+<rect x="534.5" y="110.5" width="343" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="540" y="136.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Raw speed</tspan></text>
+<text x="540" y="152.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Fast enough for most log work. Slower than Rust </tspan></text>
+<text x="540" y="167.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">on CPU-heavy parsing, far faster than Python</tspan></text>
+<rect x="534.5" y="192.5" width="343" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="540" y="218.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Work on one big file in parallel</tspan></text>
+<text x="540" y="234.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Goroutines and channels make chunked work </tspan></text>
+<text x="540" y="249.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">short to write</tspan></text>
+<rect x="534.5" y="274.5" width="343" height="56" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="540" y="300.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Development effort</tspan></text>
+<text x="540" y="316.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Low. Small language, fast builds, plain code</tspan></text>
+<rect x="534.5" y="353.5" width="343" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="540" y="379.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Bad bytes and long lines</tspan></text>
+<text x="540" y="395.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Go strings are raw bytes, so bad UTF-8 passes </tspan></text>
+<text x="540" y="410.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">through without an error</tspan></text>
+<rect x="564.5" y="435.5" width="354" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="570" y="459.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Scanner line limit</tspan></text>
+<text x="570" y="474.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">bufio.Scanner fails on lines over 64 KB unless you </tspan></text>
+<text x="570" y="489.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">call Buffer</tspan></text>
+<rect x="564.5" y="514.5" width="354" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="570" y="538.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Reader alternative</tspan></text>
+<text x="570" y="553.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">bufio.Reader.ReadString reads lines of any length, </tspan></text>
+<text x="570" y="568.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">with more code</tspan></text>
+<rect x="534.5" y="605.5" width="343" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="540" y="631.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Getting it to other machines</tspan></text>
+<text x="540" y="647.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">One static binary. Cross-compile with GOOS and </tspan></text>
+<text x="540" y="662.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">GOARCH</tspan></text>
+<rect x="564.5" y="687.5" width="349" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="570" y="711.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Docker, Kubernetes and Terraform</tspan></text>
+<text x="570" y="726.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">Large tools written in Go; the single-binary model </tspan></text>
+<text x="570" y="741.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">works at scale</tspan></text>
+<rect x="534.5" y="778.5" width="343" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="540" y="804.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Built-in and library support</tspan></text>
+<text x="540" y="820.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Standard library has gzip, regexp (linear time, no </tspan></text>
+<text x="540" y="835.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">backreferences), flag, encoding/json</tspan></text>
+<rect x="534.5" y="860.5" width="343" height="71" fill="#a7f3d0" stroke="#5c8672" stroke-width="1"/>
+<text x="540" y="886.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Pick it when</tspan></text>
+<text x="540" y="902.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">You want speed with low effort and one binary to </tspan></text>
+<text x="540" y="917.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">hand out</tspan></text>
+<rect x="999.5" y="0.5" width="393" height="99" fill="#ea580c" stroke="#813007" stroke-width="1"/>
+<text x="1152.086" y="41.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Python</tspan></text>
+<text x="1014.93" y="59.503" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Interpreted. Fastest to write and change, slowest to </tspan></text>
+<text x="1184.249" y="75.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">run</tspan></text>
+<rect x="1029.5" y="110.5" width="343" height="71" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1035" y="136.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Raw speed</tspan></text>
+<text x="1035" y="152.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Slowest of the three on per-line loops. Big files </tspan></text>
+<text x="1035" y="167.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">may need C-backed helpers or a rewrite</tspan></text>
+<rect x="1029.5" y="192.5" width="343" height="101" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1035" y="225.84" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="16" font-weight="bold">Work on one big file in parallel</tspan></text>
+<text x="1035" y="241.68" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">Threads do not speed CPU work: the default </tspan></text>
+<text x="1035" y="256.813" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">CPython build runs one thread of Python bytecode </tspan></text>
+<text x="1035" y="271.946" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">at a time. Use multiprocessing over chunks</tspan></text>
+<rect x="1029.5" y="304.5" width="343" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1035" y="330.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Development effort</tspan></text>
+<text x="1035" y="346.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Lowest. Short code, large standard library, quick </tspan></text>
+<text x="1035" y="361.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">to change</tspan></text>
+<rect x="1029.5" y="398.5" width="343" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1035" y="424.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Bad bytes and long lines</tspan></text>
+<text x="1035" y="440.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Python strings are Unicode. Read raw bytes when </tspan></text>
+<text x="1035" y="455.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">logs may be dirty</tspan></text>
+<rect x="1059.5" y="480.5" width="346" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1065" y="504.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Text mode</tspan></text>
+<text x="1065" y="519.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">open() raises UnicodeDecodeError on bad bytes </tspan></text>
+<text x="1065" y="534.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">unless errors= is passed</tspan></text>
+<rect x="1059.5" y="559.5" width="346" height="68" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="1065" y="583.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563" font-size="14" font-weight="bold">Binary mode</tspan></text>
+<text x="1065" y="598.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">open(path, 'rb') gives raw bytes; decode only the </tspan></text>
+<text x="1065" y="613.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">fields you need</tspan></text>
+<rect x="1029.5" y="650.5" width="343" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1035" y="676.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Getting it to other machines</tspan></text>
+<text x="1035" y="692.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Target needs a Python install, or a bundle from </tspan></text>
+<text x="1035" y="707.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">PyInstaller or Nuitka</tspan></text>
+<rect x="1029.5" y="744.5" width="343" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1035" y="770.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Built-in and library support</tspan></text>
+<text x="1035" y="786.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Standard library has gzip, re, csv, argparse, json. </tspan></text>
+<text x="1035" y="801.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">pandas and polars help with analysis</tspan></text>
+<rect x="1059.5" y="826.5" width="348" height="68" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="1065" y="850.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff" font-size="14" font-weight="bold">Regex risk</tspan></text>
+<text x="1065" y="865.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">re is a backtracking engine; a crafted pattern can </tspan></text>
+<text x="1065" y="880.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">take exponential time</tspan></text>
+<rect x="1029.5" y="917.5" width="343" height="71" fill="#fed7aa" stroke="#8c765e" stroke-width="1"/>
+<text x="1035" y="943.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Pick it when</tspan></text>
+<text x="1035" y="959.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Files are modest, runs are rare, or the team is </tspan></text>
+<text x="1035" y="974.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Python-only</tspan></text>
+<rect x="1488.5" y="0.5" width="393" height="99" fill="#7c3aed" stroke="#442082" stroke-width="1"/>
+<text x="1577.062" y="41.319" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff" font-size="22" font-weight="bold">Recommendation</tspan></text>
+<text x="1495.132" y="59.503" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Default: Go. Rust if measured speed is the bottleneck. </tspan></text>
+<text x="1523.648" y="75.8" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" xml:space="preserve"><tspan fill="#ffffff">Python for modest files or a Python-only team</tspan></text>
+<rect x="1518.5" y="110.5" width="343" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1524" y="136.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Raw speed</tspan></text>
+<text x="1524" y="152.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Rust is fastest. Pick it only if measurements on </tspan></text>
+<text x="1524" y="167.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">your real files show speed is the bottleneck</tspan></text>
+<rect x="1518.5" y="192.5" width="343" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1524" y="218.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Work on one big file in parallel</tspan></text>
+<text x="1524" y="234.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Go and Rust both easy. Python needs process </tspan></text>
+<text x="1524" y="249.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">pools and chunk alignment</tspan></text>
+<rect x="1518.5" y="274.5" width="343" height="56" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1524" y="300.473" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Development effort</tspan></text>
+<text x="1524" y="316.313" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Python lowest, Go low, Rust high</tspan></text>
+<rect x="1518.5" y="341.5" width="343" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1524" y="367.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Bad bytes and long lines</tspan></text>
+<text x="1524" y="383.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Go and Rust handle raw bytes. Python needs care. </tspan></text>
+<text x="1524" y="398.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Mind Go's 64 KB scanner limit</tspan></text>
+<rect x="1518.5" y="423.5" width="343" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1524" y="449.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Getting it to other machines</tspan></text>
+<text x="1524" y="465.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Go and Rust give one binary each. Python needs </tspan></text>
+<text x="1524" y="480.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">an interpreter or a bundle</tspan></text>
+<rect x="1518.5" y="505.5" width="343" height="71" fill="#ddd6fe" stroke="#7a768c" stroke-width="1"/>
+<text x="1524" y="531.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Built-in and library support</tspan></text>
+<text x="1524" y="547.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Python has the most libraries. Go's standard </tspan></text>
+<text x="1524" y="562.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">library covers most log tasks</tspan></text>
+<rect x="1518.5" y="599.5" width="343" height="71" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="1524" y="625.406" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827" font-size="16" font-weight="bold">Pick it when</tspan></text>
+<text x="1524" y="641.247" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">Go by default. Change the pick if file sizes or the </tspan></text>
+<text x="1524" y="656.379" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">speed target say otherwise</tspan></text>
+<rect x="1548.5" y="681.5" width="318" height="68" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="1554" y="705.214" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed" font-size="14" font-weight="bold">What would change this</tspan></text>
+<text x="1554" y="720.583" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">Your file sizes, your speed target, and who </tspan></text>
+<text x="1554" y="735.715" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">maintains the tool. Measure one real file first</tspan></text>
+<rect x="0.5" y="1204.5" width="149" height="31" fill="#facc15" stroke="#8a700c" stroke-width="1"/>
+<text x="47.642" y="1224.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#111827">key idea</tspan></text>
+<rect x="162.5" y="1204.5" width="149" height="31" fill="#dc2626" stroke="#791515" stroke-width="1"/>
+<text x="218.636" y="1224.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#ffffff">pitfall</tspan></text>
+<rect x="324.5" y="1204.5" width="149" height="31" fill="#ffffff" stroke="#8c8c8c" stroke-width="1"/>
+<text x="352.63" y="1224.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#7c3aed">open question</tspan></text>
+<rect x="486.5" y="1204.5" width="149" height="31" fill="#f3f4f6" stroke="#868687" stroke-width="1"/>
+<text x="533.023" y="1224.5" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13" xml:space="preserve"><tspan fill="#4b5563">example</tspan></text>
+<path d="M941 -120 C941 -60 197 -60 197 0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M941 -120 C941 -60 701 -60 701 0" fill="none" stroke="#059669" stroke-width="3"/>
+<path d="M941 -120 C941 -60 1196 -60 1196 0" fill="none" stroke="#ea580c" stroke-width="3"/>
+<path d="M941 -120 C941 -60 1685 -60 1685 0" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M15.013 100 C15 146 15 146 30 146" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M15.013 100 C15 228 15 228 30 228" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M15.013 100 C15 322 15 322 30 322" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M15.013 100 C15 574 15 574 30 574" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M15.013 100 C15 826 15 826 30 826" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M15.013 100 C15 920 15 920 30 920" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M15.013 100 C15 1078 15 1078 30 1078" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M45.016 358 C45 402 45 402 60 402.5" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M45.016 358 C45 482 45 482 60 481.5" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M45.016 610 C45 654 45 654 60 654.5" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M45.016 610 C45 734 45 734 60 733.5" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M45.016 956 C45 993 45 993 60 993" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M519.013 100 C519 146 519 146 534 146" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M519.013 100 C519 228 519 228 534 228" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M519.013 100 C519 302 519 302 534 302.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M519.013 100 C519 389 519 389 534 389" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M519.013 100 C519 641 519 641 534 641" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M519.013 100 C519 814 519 814 534 814" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M519.013 100 C519 896 519 896 534 896" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M548.997 425 C549 470 549 470 564 469.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M548.997 425 C549 548 549 548 564 548.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M548.997 677 C549 722 549 722 564 721.5" fill="none" stroke="#059669" stroke-width="1.6"/>
+<path d="M1014.013 100 C1014 146 1014 146 1029 146" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1014.013 100 C1014 243 1014 243 1029 243" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1014.013 100 C1014 340 1014 340 1029 340" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1014.013 100 C1014 434 1014 434 1029 434" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1014.013 100 C1014 686 1014 686 1029 686" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1014.013 100 C1014 780 1014 780 1029 780" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1014.013 100 C1014 953 1014 953 1029 953" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1043.997 470 C1044 514 1044 514 1059 514.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1043.997 470 C1044 594 1044 594 1059 593.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1043.997 816 C1044 860 1044 860 1059 860.5" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M1503.013 100 C1503 146 1503 146 1518 146" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1503.013 100 C1503 228 1503 228 1518 228" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1503.013 100 C1503 302 1503 302 1518 302.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1503.013 100 C1503 377 1503 377 1518 377" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1503.013 100 C1503 459 1503 459 1518 459" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1503.013 100 C1503 541 1503 541 1518 541" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1503.013 100 C1503 635 1503 635 1518 635" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1532.997 671 C1533 716 1533 716 1548 715.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+</svg>

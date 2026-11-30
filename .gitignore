@@ -1,0 +1,5 @@
+.preview/
+.fcbuild-*
+*-sources/
+*-check.md
+*-nodes.txt

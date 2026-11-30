@@ -1,0 +1,415 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Through the Eyes of Travellers: three outsiders, three ways of seeing (NCERT Class 12 History, theme 5)</title>
+<link rel="stylesheet" href="../../kit/fc.css">
+<style>
+:root{--ink:#1c1917;--mute:#57534e;--line:#d6d3d1;--paper:#fafaf7;
+  --src:#6d28d9;--src-bg:#ede9fe;--box:#1d4ed8;--box-bg:#dbeafe;--fig:#3f6212;--fig-bg:#ecfccb;
+  --inf:#92400e;--inf-bg:#fef3c7;--bad:#b91c1c;--bad-bg:#fee2e2;--lat:#334155;--lat-bg:#e2e8f0;--sh:#c2410c;--yes:#15803d}
+body{background:var(--paper);color:var(--ink);font-size:20px;line-height:1.36}
+/* page: a 640 px header column on the left, then the matrix: 3 traveller columns of 1620 and 2 comparison channels of 860 */
+.chart{width:7480px;padding:80px 90px 100px;display:flex;flex-direction:column;gap:80px}
+h1{font-size:170px;line-height:1.02}
+.lede{font-size:40px;line-height:1.25;color:var(--mute);margin-top:16px;max-width:6000px}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:34px}
+.how div{border-radius:16px;padding:14px 20px;font-size:24px;line-height:1.3}
+.how b{display:block;font-size:30px}
+.legend{font-size:30px;font-weight:700;margin-top:26px}
+.legend span{font-weight:400;color:var(--mute);font-size:24px}
+
+.row{display:grid;grid-template-columns:640px 6580px;column-gap:80px;border-top:4px solid #a8a29e;padding-top:30px}
+.rt h2{font-size:110px;line-height:1}
+.rt p{font-size:30px;line-height:1.3;color:var(--mute);margin-top:20px}
+.cells{display:grid;grid-template-columns:600px 420px 600px 860px 600px 420px 600px 860px 600px 420px 600px;row-gap:70px;align-items:center}
+.aL{grid-column:1} .aR{grid-column:3} .aW{grid-column:1 / 4}
+.bL{grid-column:5} .bR{grid-column:7} .bW{grid-column:5 / 8}
+.cL{grid-column:9} .cR{grid-column:11} .cW{grid-column:9 / 12}
+.x1{grid-column:4;justify-self:center;width:380px} .x2{grid-column:8;justify-self:center;width:380px}
+.strip{display:flex;gap:260px;align-items:center} .strip > .n{width:880px;flex:none}
+.colhead{display:grid;grid-template-columns:640px 1620px 860px 1620px 860px 1620px;column-gap:0;align-items:end}
+.colhead div b{display:block;font-size:170px;line-height:1}
+.colhead div span{display:block;font-size:30px;color:var(--mute);line-height:1.25;margin-top:12px}
+
+/* time strip: to scale, 7.5 px a year from 902, so that each traveller's column below sits under his own century */
+.tl{position:relative;height:830px}
+.tl > *{position:absolute}
+.at{left:calc((var(--y) - 902) * 7.5px)}
+.axis{left:0;width:6580px;top:400px;height:40px;background:var(--ink);border-radius:6px}
+.tick{top:6px;width:80px;margin-left:-40px;text-align:center;font-size:24px;font-weight:700;color:#fafaf9;line-height:1.2}
+.life{top:330px;height:64px;border-radius:10px;color:#fff;padding:0 14px;display:flex;align-items:center;font-size:30px;font-weight:700;width:calc((var(--b) - var(--y)) * 7.5px)}
+.stem{width:3px;background:var(--ink);top:var(--t);height:calc(330px - var(--t))}
+.e{top:var(--t);width:320px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:6px 11px 8px;font-size:17px;line-height:1.25}
+.e b{display:block;font-size:24px;line-height:1.1}
+.stem2{width:3px;background:var(--lat);top:440px;height:calc(var(--t) - 440px)}
+.o{top:var(--t);width:250px;background:var(--lat-bg);border-radius:10px;padding:6px 11px 8px;font-size:17px;line-height:1.25}
+.o b{display:block;font-size:24px;line-height:1.1;color:var(--lat)}
+
+.n{border-radius:14px;padding:12px 18px 15px;background:#fff;border:2px solid var(--line)}
+.n s{display:block;text-decoration:none;font-size:17px;font-weight:700;color:var(--mute);line-height:1.25}
+.n b{display:block;font-size:26px;line-height:1.16;margin:1px 0 5px}
+.n p{font-size:20px;line-height:1.36}
+.n p + p{margin-top:6px}
+.n s em{font-style:normal;font-size:24px;color:var(--ink)} .cmp s em{color:#fafaf9}
+.n p.ask{font-size:17px;font-weight:700;line-height:1.3;color:var(--src)}
+.src{background:var(--src-bg);border-color:var(--src)} .src s{color:var(--src)}
+.box{background:var(--box-bg);border-color:var(--box)} .box s{color:var(--box)}
+.fig{background:var(--fig-bg);border-color:var(--fig)} .fig s{color:var(--fig)} .fig p.ask{color:var(--fig)}
+.inf{background:var(--inf-bg);border-color:var(--inf)} .inf s{color:var(--inf)}
+.lim{background:var(--bad-bg);border-color:var(--bad)} .lim s{color:var(--bad)} .lim p.ask{color:var(--bad)}
+.lat{background:var(--lat-bg);border-color:var(--lat)} .lat s{color:var(--lat)}
+.cmp{background:var(--ink);border-color:var(--ink);color:#fafaf9} .cmp s{color:#fdba74}
+.q{background:#fff;border:2px solid var(--ink)}
+.q u{text-decoration:none;font-weight:700;color:var(--sh)}
+.examhead{font-size:30px;font-weight:700;line-height:1.2}
+.examhead span{display:block;font-weight:400;font-size:24px;color:var(--mute)}
+
+/* edge classes are prefixed e-: the label of an edge gets the edge's classes, so they must not reuse node classes */
+fc-arrow{--fc-width:3.5;color:#64748b}
+fc-arrow.e-ev{color:#64748b;--fc-width:3.5}
+fc-arrow.e-sh{color:var(--sh);--fc-width:4.5}
+fc-arrow.e-cmp{color:var(--ink);--fc-width:6}
+fc-arrow.e-yes{color:var(--yes);--fc-width:4.5}
+fc-arrow.e-no{color:var(--bad);--fc-width:4.5}
+fc-arrow.e-lat{color:var(--lat);--fc-width:5}
+.fc-label{font-size:17px;font-weight:700;line-height:1.15;color:#475569;max-width:150px}
+.fc-label.e-sh{color:var(--sh)} .fc-label.e-cmp{color:var(--ink);max-width:150px} .fc-label.e-yes{color:var(--yes)} .fc-label.e-no{color:var(--bad)} .fc-label.e-lat{color:var(--lat)}
+.fc-label.nx{max-width:95px}
+.foot{font-size:20px;color:var(--mute);max-width:6000px}
+</style></head>
+<body><div class="chart">
+
+<header>
+  <h1>Through the Eyes of Travellers: three outsiders, three ways of seeing</h1>
+  <p class="lede">NCERT Class 12, Themes in Indian History Part II, theme 5 (c. tenth to seventeenth century), reprint 2026-27, pp. 115-139. Read DOWN a column to follow one traveller: who he was, why he wrote, how he made sense of India, what he saw, what historians make of it. Read ACROSS a row to compare them: the black boxes between the columns are the comparisons the 8-mark answers ask for. Each traveller's exam questions sit at the foot of his column.</p>
+  <div class="how">
+    <div style="background:var(--src-bg)"><b style="color:var(--src)">Purple = NCERT Source box</b>Numbered as printed (Source 1 to 16). The 4-mark source question is set from these; NCERT's own question for each is printed at its end.</div>
+    <div style="background:var(--box-bg)"><b style="color:var(--box)">Blue = other NCERT box</b>The chapter's side boxes. Green = NCERT pictures, with the Fig. number and the book's question.</div>
+    <div style="background:#fff;border:2px solid var(--line)"><b>White = what the chapter states</b>Codes: A = Al-Biruni, B = Ibn Battuta, C = Bernier, G = all travellers, X = a comparison. The exam answers use them.</div>
+    <div style="background:var(--inf-bg)"><b style="color:var(--inf)">Yellow = historians use it · Red = historians correct it</b>Red also marks what the travellers missed. Slate = later European thinkers who built on Bernier.</div>
+  </div>
+  <p class="legend" data-fc-legend>READ THE ARROWS <span>· grey: his own words or a picture prove the point · orange: one step of a traveller's story leads to the next (background, aim, method, what he saw) · thick black: this traveller's side of a comparison · green: historians build on it · red dashed: historians correct it, or the traveller missed it · slate: later thinkers built on Bernier · within a column, left and right only keep the arrows short</span></p>
+</header>
+
+<div class="row">
+  <div class="rt"><h2>Dates</h2><p>To scale, 7.5 px a year. Above the axis: the three travellers and their key years. Below: other travellers named in the NCERT Timeline (p.137) and the text. Each column of the chart sits under its traveller's century.</p></div>
+  <div class="tl" id="tl"></div>
+</div>
+
+<div class="row">
+  <div class="rt"><h2>All of them</h2><p>What the chapter says about every traveller: its opening and closing argument (pp.115-116, 136), and who else wrote.</p></div>
+  <div class="strip">
+    <div class="n" id="G1"><s><em>G1</em> · p.116</s><b>Outsiders notice the everyday</b><p>Coming from vastly different social and cultural environments, travellers were often more attentive to everyday activities and practices that indigenous writers took for granted as routine, not worth recording. "It is this difference in perspective that makes the accounts of travellers interesting."</p></div>
+    <div class="n lim" id="G2"><s><em>G2</em> · THE CONCLUSION · p.136</s><b>But they saw through their own contexts</b><p>Their accounts give "a tantalising glimpse" of the lives of men and women, but their observations were often shaped by the contexts from which they came, and there were many aspects of social life they did not notice. Still relatively unknown: what men (and possibly women) from the subcontinent who travelled abroad saw and heard.</p></div>
+    <div class="n" id="G3"><s><em>G3</em> · p.115</s><b>Who travelled, and who wrote it down</b><p>Women and men travelled in search of work, to escape natural disasters, as traders, merchants, soldiers, priests, pilgrims, or for adventure. Many tried to adapt to what was different; "others, somewhat exceptional", noted it carefully, recording what they found unusual or remarkable. We have practically no accounts of travel left by women, though we know that they travelled.</p></div>
+    <div class="n fig" id="G6"><s><em>G6</em> · FIG. 5.5, 5.13, 5.14</s><b>Pictures of travellers</b><p>5.5 (p.121): an 18th-century painting of travellers gathered around a campfire. 5.13 (p.136): a sculpted panel from Mathura depicting travellers. 5.14 (p.139): a painting of travellers at rest.</p><p class="ask">NCERT asks (Fig. 5.13): What are the various modes of transport that are shown?</p></div>
+    <div class="n" id="G4"><s><em>G4</em> · p.115</s><b>Accounts differ in what they look at</b><p>Some deal with affairs of the court, others with religion, or architecture and monuments: one of the most important descriptions of Vijayanagara in the 15th century comes from Abdur Razzaq Samarqandi, a diplomat from Herat. Some travellers did not go to distant lands: in the Mughal Empire administrators sometimes travelled within the empire and recorded their observations; some looked at the popular customs, folklore and traditions of their own land.</p></div>
+    <div class="n box" id="G5"><s><em>G5</em> · BLUE BOX · p.129</s><b>A strange nation?</b><p>Abdur Razzaq's travelogue (1440s) is "an interesting mixture of emotions and perceptions". He disliked the port of Calicut (Kozhikode), peopled by "a people the likes of whom I had never imagined": "a strange nation". Near Mangalore he admired a temple ("idol-house") covered with cast bronze, with a gold statue whose eyes were two red rubies: "What craft and artisanship!"</p></div>
+  </div>
+</div>
+
+<div class="colhead">
+  <div></div>
+  <div id="hA"><b>Al-Biruni</b><span>11th century · 973-1048 · from Khwarizm (present-day Uzbekistan) · Kitab-ul-Hind, in Arabic · a scholar who read India through Sanskrit books</span></div><div></div>
+  <div id="hB"><b>Ibn Battuta</b><span>14th century · 1304-77 · from Tangier, Morocco, north-western Africa · the Rihla, in Arabic · a globe-trotter excited by the unfamiliar</span></div><div></div>
+  <div id="hC"><b>François Bernier</b><span>17th century · 1620-88 · from France · Travels in the Mughal Empire · a doctor who measured India against Europe</span></div>
+</div>
+
+<div class="row">
+ <div class="rt"><h2>At a glance</h2><p>Each traveller in five lines, one per row below: read across for the three-way comparison, then down for the evidence.</p></div>
+ <div class="cells">
+    <div class="n aW" id="GA" style="grid-row:1"><s><em>AT A GLANCE</em> · AL-BIRUNI</s><b>The scholar who read India through Sanskrit books</b><p><strong>1 Came</strong> · taken to Ghazni as a hostage (1017); years among Brahmana scholars, learning Sanskrit.</p><p><strong>2 Wrote</strong> · the Kitab-ul-Hind, in Arabic, 80 chapters: a help for those who would discuss religion with the Hindus.</p><p><strong>3 Method</strong> · named three barriers; leaned on Brahmanas' books; question, description, comparison.</p><p><strong>4 Saw</strong> · caste through Sanskrit texts; compared it with Persia; rejected pollution.</p><p><strong>Historians</strong> · a normative picture: real life was less rigid. Nothing from him in rows 5-6.</p></div>
+    <div class="n bW" id="GB" style="grid-row:1"><s><em>AT A GLANCE</em> · IBN BATTUTA</s><b>The globe-trotter who highlighted the unfamiliar</b><p><strong>1 Came</strong> · by choice, from Tangier; qazi of Delhi under Muhammad bin Tughlaq; envoy to China (1342).</p><p><strong>2 Wrote</strong> · the Rihla, dictated on his ruler's order: "curious particulars" to educate and entertain.</p><p><strong>3 Method</strong> · highlighted the unfamiliar; likened coconut and paan to other things: date-palm, head, grape-vine, nutmeg.</p><p><strong>4-6 Saw</strong> · slaves sold and gifted; two crops a year; great cities, bazaars, trade, the postal system.</p><p><strong>Historians</strong> · use him for urban life; he took inequality as natural.</p></div>
+    <div class="n cW" id="GC" style="grid-row:1"><s><em>AT A GLANCE</em> · FRANÇOIS BERNIER</s><b>The doctor who measured India against Europe</b><p><strong>1 Came</strong> · for opportunity; physician to Dara Shukoh; in India 1656-68.</p><p><strong>2 Wrote</strong> · Travels in the Mughal Empire, dedicated to Louis XIV; printed and reprinted across Europe.</p><p><strong>3 Method</strong> · binary opposition: India the inverse of Europe, and ranked lower.</p><p><strong>4-6 Saw</strong> · sati; crown ownership of land, ruined peasants, no middle state, camp towns, karkhanas.</p><p><strong>Historians</strong> · oversimplified: Mughal records and the towns say otherwise. Montesquieu and Marx built on him.</p></div>
+ </div>
+</div>
+
+<!-- ROW 1 -->
+<div class="row">
+ <div class="rt"><h2>1 · Who he was</h2><p>and how he reached India. What a traveller knew before he came decided what he noticed: follow the orange arrows down each column.</p></div>
+ <div class="cells">
+    <div class="n fig aL" id="A6" style="grid-row:1"><s><em>A6</em> · FIG. 5.2 · p.117</s><b>Solon in an Arabic manuscript</b><p>An illustration from a 13th-century Arabic manuscript shows the Athenian statesman and poet Solon (6th century BCE) addressing his students. "Notice the clothes they are shown in."</p><p class="ask">NCERT asks: Are these clothes Greek or Arabian?</p></div>
+    <div class="n box aL" id="A5" style="grid-row:2"><s><em>A5</em> · BLUE BOX · p.116</s><b>Translating texts, sharing ideas</b><p>His expertise in several languages allowed him to compare languages and translate texts. He translated several Sanskrit works, including Patanjali's work on grammar, into Arabic. For his Brahmana friends he translated the works of Euclid (a Greek mathematician) into Sanskrit.</p></div>
+    <div class="n aR" id="A1" style="grid-row:1"><s><em>A1</em> · §1.1 FROM KHWARIZM TO THE PUNJAB · p.116</s><b>Born 973 in Khwarizm, a centre of learning</b><p>He received the best education available at the time and knew Syriac, Arabic, Persian, Hebrew and Sanskrit. He did not know Greek, but had read Plato and other Greek philosophers in Arabic translations.</p></div>
+    <div class="n aR" id="A2" style="grid-row:2"><s><em>A2</em> · p.116</s><b>1017: carried off to Ghazni</b><p>When Sultan Mahmud invaded Khwarizm he took several scholars and poets back to his capital, Ghazni; Al-Biruni was one of them. He arrived as a hostage, gradually came to like the city, and spent the rest of his life there, until his death at the age of 70.</p></div>
+    <div class="n aR" id="A3" style="grid-row:3"><s><em>A3</em> · p.116</s><b>Why India? Not unusual in Ghazni</b><p>Sanskrit works on astronomy, mathematics and medicine had been translated into Arabic from the eighth century onwards. When the Punjab became part of the Ghaznavid empire, contacts with the local population "helped create an environment of mutual trust and understanding".</p></div>
+    <div class="n aR" id="A4" style="grid-row:4"><s><em>A4</em> · p.116</s><b>Years among Brahmana priests and scholars</b><p>He spent years in their company, learning Sanskrit and studying religious and philosophical texts. His itinerary is not clear; it is likely that he travelled widely in the Punjab and parts of northern India.</p></div>
+    <div class="n cmp x1" id="X1" style="grid-row:2 / span 2"><s><em>X1</em> · COMPARE · pp.116, 118, 122</s><b>Captive or volunteer</b><p>Al-Biruni reached Ghazni as a hostage and learned about India there and, it is likely, in the Punjab. Ibn Battuta set out by choice and was lured to Delhi by the Sultan's reputation as a generous patron. (Bernier, like many others, came in search of opportunities.)</p></div>
+    <div class="n bL" id="B4" style="grid-row:1"><s><em>B4</em> · p.118</s><b>A family of experts in Islamic law</b><p>Born in Tangier into one of the most respectable and educated families, known for their expertise in Islamic religious law, the shari'a. True to family tradition, he received literary and scholastic education when quite young.</p></div>
+    <div class="n bL" id="B5" style="grid-row:2"><s><em>B5</em> · §2.1 AN EARLY GLOBE-TROTTER · p.118</s><b>Experience over books</b><p>Unlike most members of his class, he held experience gained through travel to be a more important source of knowledge than books. Before India he had made pilgrimage trips to Mecca and travelled in Syria, Iraq, Persia, Yemen, Oman and trading ports on the coast of East Africa.</p></div>
+    <div class="n bL" id="B6" style="grid-row:3"><s><em>B6</em> · p.118</s><b>1333: Sind, then Delhi</b><p>Travelling overland through Central Asia he reached Sind in 1333 and, lured by Sultan Muhammad bin Tughlaq's reputation as a generous patron of arts and letters, went to Delhi via Multan and Uch. The Sultan, impressed by his scholarship, made him qazi (judge) of Delhi for several years; he fell out of favour and was thrown into prison, then restored.</p></div>
+    <div class="n bL" id="B7" style="grid-row:4"><s><em>B7</em> · pp.118-119</s><b>1342: the Sultan's envoy to China</b><p>Ordered to China as envoy to the Mongol ruler: to the Malabar coast through central India, the Maldives (18 months as qazi), Sri Lanka, Malabar and the Maldives again, Bengal and Assam, by ship to Sumatra, then Zaytun (now Quanzhou) and as far as Beijing. In 1347 he decided to return home.</p></div>
+    <div class="n bL" id="B8" style="grid-row:5 / span 2"><s><em>B8</em> · pp.119-120</s><b>Travel was slow and dangerous</b><p>Multan to Delhi took forty days; Sind to Delhi about fifty; Daulatabad to Delhi forty; Gwalior to Delhi ten. Robbers attacked him several times. He preferred a caravan, but on the way from Multan to Delhi his caravan was attacked: many died, and the survivors, including him, were severely wounded.</p></div>
+    <div class="n src bR" id="B1" style="grid-row:2"><s><em>B1</em> · SOURCE 2 · PURPLE BOX · p.118</s><b>The bird leaves its nest</b><p>"My departure from Tangier, my birthplace, took place on Thursday ... I set out alone, having neither fellow-traveller ... nor caravan whose party I might join, but swayed by an overmastering impulse within me and a desire long-cherished in my bosom to visit these illustrious sanctuaries ... and forsook my home as birds forsake their nests ... My age at that time was twenty-two years."</p><p>He returned home in 1354, about 30 years after he had set out.</p></div>
+    <div class="n box bR" id="B2" style="grid-row:5"><s><em>B2</em> · BLUE BOX · p.119</s><b>The lonely traveller</b><p>Robbers were not the only hazard: a traveller could feel homesick, or fall ill. "I was attacked by the fever, and I actually tied myself on the saddle with a turban-cloth in case I should fall off". At Tunis nobody greeted him, "since there was none of them I knew"; he "wept bitterly" until one of the pilgrims came up to him with a greeting.</p></div>
+    <div class="n fig bR" id="B3" style="grid-row:6"><s><em>B3</em> · FIG. 5.3 · p.118 · FIG. 5.4 · p.119</s><b>Pictures of the road's dangers</b><p>5.3: robbers attacking travellers, a 16th-century Mughal painting. 5.4: a boat carrying passengers, a terracotta sculpture from a temple in Bengal (c. 17th-18th centuries).</p><p class="ask">NCERT asks: How can you distinguish the travellers from the robbers? Why do you think some of the passengers are carrying arms?</p></div>
+    <div class="n cL" id="C3" style="grid-row:1"><s><em>C3</em> · p.122</s><b>One European among many</b><p>The Portuguese arrived in about 1500 and wrote detailed accounts of social customs and religious practices; the Jesuit Roberto Nobili translated Indian texts into European languages; Duarte Barbosa wrote on trade and society in south India. After 1600 came growing numbers of Dutch, English and French: the jeweller Jean-Baptiste Tavernier (at least six visits), fascinated with India's trading conditions, compared India to Iran and the Ottoman empire; the Italian doctor Manucci settled in India.</p></div>
+    <div class="n cL" id="C1" style="grid-row:2"><s><em>C1</em> · §3 A DOCTOR WITH A DIFFERENCE · p.122</s><b>Doctor, political philosopher, historian</b><p>A Frenchman who, like many others, came to the Mughal Empire in search of opportunities. He was in India for twelve years, from 1656 to 1668.</p></div>
+    <div class="n fig cR" id="C5" style="grid-row:1"><s><em>C5</em> · FIG. 5.6, 5.7 · p.122</s><b>Two Frenchmen, two costumes</b><p>5.6: a 17th-century painting depicting Bernier in European clothes. 5.7: a painting depicting Tavernier in Indian clothes.</p></div>
+    <div class="n cR" id="C2" style="grid-row:2"><s><em>C2</em> · pp.122-123</s><b>Close to the Mughal court</b><p>Physician to Prince Dara Shukoh, eldest son of Emperor Shah Jahan; later an intellectual and scientist with Danishmand Khan, an Armenian noble at the Mughal court. He travelled to several parts of the country, and often with the army.</p></div>
+    <div class="n src cR" id="C4" style="grid-row:3"><s><em>C4</em> · SOURCE 4 · PURPLE BOX · p.123</s><b>Travelling with the Mughal army</b><p>On the march to Kashmir: "I am expected to keep two good Turkoman horses, and I also take with me a powerful Persian camel and driver, a groom for my horses, a cook and a servant to go before my horse with a flask of water". Also a tent, a carpet, a portable bed of canes, a pillow, a mattress, round leather table-cloths, napkins of dyed cloth, three small bags of culinary utensils, rice, sweet biscuits flavoured with anise, limes and sugar, and a linen bag for draining dahi: "nothing being considered so refreshing in this country as lemonade and dahi."</p><p class="ask">NCERT asks: What are the things from Bernier's list that you would take on a journey today?</p></div>
+ </div>
+</div>
+
+<!-- ROW 2 -->
+<div class="row">
+ <div class="rt"><h2>2 · Why he wrote</h2><p>for whom, and who read it. "Who did these travellers write for? As we will see, the answers vary from one instance to the next." (p.116)</p></div>
+ <div class="cells">
+    <div class="n box aL" id="A10" style="grid-row:1"><s><em>A10</em> · BLUE BOX · p.117</s><b>Hindu</b><p>From an Old Persian word, used c. 6th-5th centuries BCE for the region east of the river Sindhu (Indus). The Arabs called the region "al-Hind" and its people "Hindi"; later the Turks called the people "Hindu", their land "Hindustan" and their language "Hindavi". None of these indicated a religious identity; that sense came much later.</p></div>
+    <div class="n aL" id="A7" style="grid-row:2"><s><em>A7</em> · §1.2 THE KITAB-UL-HIND · p.117</s><b>The Kitab-ul-Hind</b><p>Written in Arabic, "simple and lucid". A voluminous text in 80 chapters on religion and philosophy, festivals, astronomy, alchemy, manners and customs, social life, weights and measures, iconography, laws and metrology (the science of measurement).</p></div>
+    <div class="n aL" id="A13" style="grid-row:3"><s><em>A13</em> · p.117</s><b>Question, description, comparison</b><p>Generally (though not always) each chapter begins with a question, follows with a description based on Sanskritic traditions, and ends with a comparison with other cultures. Some present-day scholars say this "almost geometric structure" owed much to his mathematical orientation.</p></div>
+    <div class="n src aR" id="A9" style="grid-row:1 / span 2"><s><em>A9</em> · SOURCE 1 · PURPLE BOX · p.116</s><b>Al-Biruni's objectives</b><p>He described his work as "a help to those who want to discuss religious questions with them (the Hindus), and as a repertory of information to those who want to associate with them."</p><p class="ask">NCERT asks: Read Source 5 and discuss whether his work met these objectives.</p></div>
+    <div class="n aR" id="A8" style="grid-row:3"><s><em>A8</em> · pp.116-117</s><b>Written for the frontier, perhaps read abroad</b><p>He probably intended it for peoples living along the frontiers of the subcontinent. Travel literature was already an accepted part of Arabic literature, dealing with lands from the Sahara to the River Volga. Few people in India would have read him before 1500; many outside India may have.</p></div>
+    <div class="n cmp x1" id="X2" style="grid-row:1"><s><em>X2</em> · COMPARE · NCERT DISCUSS p.121</s><b>To inform, or to edify and entertain</b><p>Al-Biruni wrote a reference work: a help for those who would discuss religion with the Hindus and a repertory of information for those who would associate with them. Ibn Battuta dictated, on his ruler's order, cities, rulers, scholars and saints, full of "curious particulars" and "marvellous things": Source 3 is titled "Education and entertainment".</p></div>
+    <div class="n src bL" id="B9" style="grid-row:1"><s><em>B9</em> · SOURCE 3 · PURPLE BOX · p.121</s><b>Education and entertainment</b><p>Ibn Juzayy, deputed to write what Ibn Battuta dictated: the ruler directed that he "should dictate an account of the cities which he had seen in his travel, and of the interesting events which had clung to his memory", of rulers, "their distinguished men of learning, and their pious saints". The narrative "gave entertainment to the mind and delight to the ears and eyes, with a variety of curious particulars ... and of marvellous things".</p></div>
+    <div class="n box bL" id="B11" style="grid-row:2"><s><em>B11</em> · BLUE BOX · p.121</s><b>In the footsteps of Ibn Battuta</b><p>Between 1400 and 1800 visitors to India wrote travelogues in Persian, and Indians visiting Central Asia, Iran and the Ottoman empire wrote too. They followed Al-Biruni and Ibn Battuta and had sometimes read them: Abdur Razzaq Samarqandi (south India, 1440s); Mahmud Wali Balkhi (1620s), who became "a sort of sanyasi" for a time; Shaikh Ali Hazin (north India, 1740s), disappointed, having expected "a red carpet treatment". Most saw India as a land of wonders.</p></div>
+    <div class="n bR" id="B10" style="grid-row:1"><s><em>B10</em> · §2.2 THE "ENJOYMENT OF CURIOSITIES" · pp.118-120</s><b>The Rihla: dictated on the ruler's order</b><p>When he returned to Morocco the local ruler issued instructions that his stories be recorded. The Rihla, written in Arabic, gives "extremely rich and interesting details" of social and cultural life in the subcontinent in the 14th century. "His account is often compared with that of Marco Polo", who visited China (and also India) from Venice in the late 13th century.</p></div>
+    <div class="n cmp x2" id="X3" style="grid-row:1 / span 2"><s><em>X3</em> · COMPARE · p.123</s><b>Manuscript or print</b><p>Accounts in Arabic and Persian circulated as manuscripts and were generally not published before 1800. Bernier's were printed in France in 1670-71 and translated into English, Dutch, German and Italian within five years: "in marked contrast".</p></div>
+    <div class="n cL" id="C6" style="grid-row:1"><s><em>C6</em> · pp.122, 130</s><b>Written to sway Europe's policy-makers</b><p>He dedicated his major writing to Louis XIV, king of France; many other works were letters to influential officials and ministers. "His idea seems to have been to influence policy-makers and the intelligentsia" to make what he considered the "right" decisions.</p></div>
+    <div class="n cL" id="C7" style="grid-row:2"><s><em>C7</em> · pp.122-123</s><b>Printed, translated, reprinted</b><p>Published in France in 1670-71; translated into English, Dutch, German and Italian within five years; reprinted eight times in French between 1670 and 1725, and three times in English by 1684. His writings became extremely popular.</p></div>
+    <div class="n box cR" id="C8" style="grid-row:2"><s><em>C8</em> · BLUE BOX · p.123</s><b>The creation and circulation of ideas about India</b><p>The printed books of European travellers helped produce an image of India for Europeans. After 1750, Indians such as Shaikh Itisamuddin and Mirza Abu Talib visited Europe, confronted this image, and tried to influence it by producing their own version.</p></div>
+ </div>
+</div>
+
+<!-- ROW 3 -->
+<div class="row">
+ <div class="rt"><h2>3 · How he made sense</h2><p>of an alien world. All of them compared what they saw with what they knew, but "each traveller adopted distinct strategies to understand what they observed" (p.124).</p></div>
+ <div class="cells">
+    <div class="n box aL" id="A14" style="grid-row:1"><s><em>A14</em> · BLUE BOX · p.124</s><b>A language with an enormous range</b><p>"If you want to conquer this difficulty (i.e. to learn Sanskrit), you will not find it easy, because the language is of an enormous range, both in words and inflections, something like the Arabic, calling one and the same thing by various names ... and using one and the same word for a variety of subjects".</p></div>
+    <div class="n box aL" id="A15" style="grid-row:2"><s><em>A15</em> · BLUE BOX · p.124</s><b>God knows best!</b><p>Travellers did not always believe what they were told. Told of a wooden idol said to have lasted 216,432 years, he asks: "How, then, could wood have lasted such a length of time, and particularly in a place where the air and the soil are rather wet? God knows best!"</p></div>
+    <div class="n aR" id="A11" style="grid-row:1"><s><em>A11</em> · §4.1 OVERCOMING BARRIERS TO UNDERSTANDING · p.124</s><b>Three barriers to understanding</b><p>He named them himself: (1) language: Sanskrit was so different from Arabic and Persian that ideas and concepts could not easily be translated; (2) differences in religious beliefs and practices; (3) the "self-absorption and consequent insularity" of the local population.</p></div>
+    <div class="n aR" id="A12" style="grid-row:2"><s><em>A12</em> · pp.124, 117</s><b>Yet he leaned almost wholly on Brahmanas' books</b><p>He depended almost exclusively on the works of Brahmanas, often citing the Vedas, the Puranas, the Bhagavad Gita, the works of Patanjali and the Manusmriti. He knew Arabic translations of Sanskrit, Pali and Prakrit texts, from fables to astronomy and medicine, but was critical of how they were written and wanted to improve on them.</p></div>
+    <div class="n src bL" id="B12" style="grid-row:1"><s><em>B12</em> · SOURCE 6 · PURPLE BOX · p.126</s><b>Nuts like a man's head</b><p>Coconut trees "look exactly like date-palms" except that one bears nuts and the other dates. "The nut of a coconut tree resembles a man's head, for in it are what look like two eyes and a mouth, and the inside of it when it is green looks like the brain, and attached to it is a fibre which looks like hair." Cords made from it sew up ships "instead of (using) iron nails".</p><p class="ask">NCERT asks: What comparisons does he make? Are they appropriate? How does he convey that this fruit is unusual? How accurate is he?</p></div>
+    <div class="n src bL" id="B13" style="grid-row:2"><s><em>B13</em> · SOURCE 7 · PURPLE BOX · p.126</s><b>The paan</b><p>"The betel is a tree which is cultivated in the same manner as the grape-vine; ... The betel has no fruit and is grown only for the sake of its leaves". One first chews areca nut, "like a nutmeg", broken into pellets, then the betel leaves with "a little chalk".</p><p class="ask">NCERT asks: Why do you think this attracted his attention? What would you add?</p></div>
+    <div class="n fig bL" id="B14" style="grid-row:3"><s><em>B14</em> · FIG. 5.1a, 5.1b · p.115</s><b>Paan leaves and a coconut</b><p>"The coconut and the paan were things that struck many travellers as unusual."</p></div>
+    <div class="n bR" id="B15" style="grid-row:1"><s><em>B15</em> · §5 THE EXCITEMENT OF THE UNFAMILIAR · pp.126, 119</s><b>A world of shared stories</b><p>By the 14th century the subcontinent was part of a global network of communication from China to north-west Africa and Europe. He travelled through it visiting sacred shrines, spending time with learned men and rulers, often officiating as qazi. In cosmopolitan towns people speaking Arabic, Persian, Turkish and other languages shared stories of men noted for their piety, "kings who could be both cruel and generous", and the lives of ordinary men and women; "anything that was unfamiliar was particularly highlighted" so that the listener or reader was suitably impressed. He "meticulously recorded" new cultures, peoples, beliefs and values.</p></div>
+    <div class="n bR" id="B16" style="grid-row:2"><s><em>B16</em> · §5.1 THE COCONUT AND THE PAAN · p.126</s><b>Coconut and paan: his "strategies of representation"</b><p>"Some of the best examples" of how he described things: two kinds of plant produce "completely unfamiliar to his audience". He likens each to something else: a date-palm, a man's head, a grape-vine, a nutmeg.</p></div>
+    <div class="n cmp x2" id="X4" style="grid-row:1"><s><em>X4</em> · COMPARE · EXERCISE Q2 · p.130</s><b>Novelty or comparison</b><p>"If Ibn Battuta chose to describe everything that impressed and excited him because of its novelty, François Bernier belonged to a different intellectual tradition": comparing and contrasting India with Europe, France in particular, and dwelling on situations he considered depressing.</p></div>
+    <div class="n cL" id="C9" style="grid-row:1"><s><em>C9</em> · §6 BERNIER AND THE "DEGENERATE" EAST · p.130</s><b>India as the inverse of Europe</b><p>He constantly compared Mughal India with contemporary Europe, generally emphasising the superiority of the latter. His representation works on "the model of binary opposition": India is presented as the inverse of Europe, and the differences are ordered hierarchically, so that India appears inferior to the Western world.</p></div>
+    <div class="n cR" id="C10" style="grid-row:1"><s><em>C10</em> · §3.1 COMPARING "EAST" AND "WEST" · pp.122, 130</s><b>Detailed, critical, and bleak</b><p>His Travels in the Mughal Empire is marked by detailed observations, critical insights and reflection, and tries to place Mughal history within "some sort of a universal framework". Yet in virtually every instance he described what he saw as a bleak situation compared with Europe: "this assessment was not always accurate".</p></div>
+ </div>
+</div>
+
+<!-- ROW 4 -->
+<div class="row">
+ <div class="rt"><h2>4 · Caste, slaves, women</h2><p>Each wrote about inequality. What did he see, what did he take for granted, and what did historians find?</p></div>
+ <div class="cells">
+    <div class="n src aL" id="A19" style="grid-row:1"><s><em>A19</em> · SOURCE 5 · PURPLE BOX · p.125</s><b>The system of varnas</b><p>"The highest caste are the Brahmana, of whom the books of the Hindus tell us that they were created from the head of Brahman. And as the Brahman is only another name for the force called nature, and the head is the highest part of the … body, the Brahmana are the choice part of the whole genus. Therefore the Hindus consider them as the very best of mankind." The Kshatriya from "the shoulders and hands", "not much below"; the Vaishya from the thigh; the Shudra from the feet. "Between the latter two classes there is no very great distance. Much, however, as these classes differ from each other, they live together in the same towns and villages, mixed together in the same houses and lodgings."</p><p class="ask">NCERT asks: Compare with Source 6, Chapter 3. Did Al-Biruni depend only on Sanskrit texts for his understanding of Indian society?</p></div>
+    <div class="n lim aL" id="A18" style="grid-row:2"><s><em>A18</em> · HISTORIANS · p.125</s><b>A rule-book picture, not real life</b><p>His description was deeply influenced by normative Sanskrit texts that laid down the rules from the point of view of the Brahmanas. In real life the system was not quite as rigid: the antyaja ("born outside the system") were often expected to provide inexpensive labour to peasants and zamindars: socially oppressed, yet included within economic networks.</p></div>
+    <div class="n aR" id="A16" style="grid-row:1"><s><em>A16</em> · §4.2 HIS DESCRIPTION OF THE CASTE SYSTEM · p.124</s><b>Caste is not unique to India</b><p>He explained caste by looking for parallels in other societies: ancient Persia recognised four social categories: knights and princes; monks, fire-priests and lawyers; physicians, astronomers and other scientists; peasants and artisans. So social divisions were not unique to India. At the same time he pointed out that within Islam all men were considered equal, differing only in their observance of piety.</p></div>
+    <div class="n aR" id="A17" style="grid-row:2"><s><em>A17</em> · pp.124-125</s><b>Pollution goes against nature</b><p>He accepted the Brahmanical description of caste but disapproved of the notion of pollution: everything impure strives and succeeds in regaining its purity; the sun cleanses the air, the salt in the sea keeps the water from pollution; otherwise life on earth would be impossible. Social pollution, intrinsic to caste, was "contrary to the laws of nature".</p></div>
+    <div class="n cmp x1" id="X5" style="grid-row:1"><s><em>X5</em> · COMPARE AL-BIRUNI WITH BERNIER · pp.124, 130</s><b>Two uses of comparison</b><p>Al-Biruni set India's castes beside ancient Persia's four social categories to suggest that social divisions were not unique to India, while pointing out that within Islam all men were considered equal. Bernier set India beside Europe and ordered the differences hierarchically, so that India appeared inferior to the West.</p></div>
+    <div class="n lim bL" id="G7" style="grid-row:1"><s><em>G7</em> · THE CHAPTER, ON ALL TRAVELLERS · p.135</s><b>Inequality taken as "natural"</b><p>The travellers who left accounts were generally men, interested and sometimes intrigued by the condition of women. "Sometimes they took social inequities for granted as a 'natural' state of affairs": slaves sold in markets like any other commodity is the chapter's example.</p></div>
+    <div class="n src bL" id="B17" style="grid-row:2"><s><em>B17</em> · SOURCE 15 · PURPLE BOX · p.135</s><b>Slave women</b><p>"It is the habit of the emperor ... to keep with every noble, great or small, one of his slaves who spies on the nobles. He also appoints female scavengers who enter the houses unannounced; and to them the slave girls communicate all the information they possess."</p><p>Most female slaves were captured in raids and expeditions.</p></div>
+    <div class="n bR" id="B18" style="grid-row:1"><s><em>B18</em> · p.135</s><b>Slaves sold and given like goods</b><p>Slaves were openly sold in markets like any other commodity and regularly exchanged as gifts. In Sind he bought "horses, camels and slaves" as gifts for Muhammad bin Tughlaq; at Multan he gave the governor "a slave and horse together with raisins and almonds". Pleased with a sermon, the Sultan gave the preacher Nasiruddin "a hundred thousand tankas (coins) and two hundred slaves".</p></div>
+    <div class="n bR" id="B19" style="grid-row:2"><s><em>B19</em> · p.135</s><b>Slaves were not all alike</b><p>"Considerable differentiation among slaves": some female slaves of the Sultan were experts in music and dance (he enjoyed their performance at the wedding of the Sultan's sister); others kept watch on the nobles. Most did domestic labour; he found them indispensable for carrying people in palanquins (dola). Female domestic slaves were very cheap: most families who could afford it kept at least one or two.</p></div>
+    <div class="n lim x2" id="X6" style="grid-row:2"><s><em>X6</em> · WHAT BOTH MISSED · NCERT DISCUSS p.136</s><b>Women's lives held much else</b><p>Women's lives revolved around much else besides sati. Their labour was crucial in agricultural and non-agricultural production; women from merchant families took part in commerce, sometimes taking mercantile disputes to court. It seems unlikely that women were confined to their homes.</p><p class="ask">NCERT asks: Why did the lives of ordinary women workers not attract the attention of Ibn Battuta and Bernier?</p></div>
+    <div class="n cL" id="C11" style="grid-row:2"><s><em>C11</em> · §7 WOMEN: SLAVES, SATI AND LABOURERS · p.135</s><b>Women as the marker of difference</b><p>European travellers and writers often highlighted the treatment of women as a crucial marker of difference between Western and Eastern societies. "Not surprisingly, Bernier chose the practice of sati for detailed description." He noted that some women seemed to embrace death cheerfully, while others were forced to die.</p></div>
+    <div class="n src cR" id="C12" style="grid-row:2"><s><em>C12</em> · SOURCE 16 · PURPLE BOX · p.135</s><b>The child sati</b><p>"At Lahore I saw a most beautiful young widow sacrificed, who could not, I think, have been more than twelve years of age." She "trembled and wept bitterly; but three or four of the Brahmanas, assisted by an old woman who held her under the arm, forced the unwilling victim toward the fatal spot, seated her on the wood, tied her hands and feet ... and ... the innocent creature was burnt alive." He found it hard to hold back "clamorous and unavailing rage".</p></div>
+ </div>
+</div>
+
+<!-- ROW 5 -->
+<div class="row">
+ <div class="rt"><h2>5 · Land and peasants</h2><p>Fertile or ruined? Ibn Battuta found two crops a year; Bernier blamed crown ownership of land for ruin, and later European thinkers built theories on his picture.</p></div>
+ <div class="cells">
+    <div class="n inf bR" id="B22" style="grid-row:6 / span 2"><s><em>B22</em> · HISTORIANS · p.128</s><b>Towns lived on the villages' surplus</b><p>He was not particularly concerned with explaining the prosperity of towns, but historians have used his account to suggest that towns derived a significant portion of their wealth through the appropriation of surplus from villages.</p></div>
+    <div class="n lim aW" id="A20" style="grid-row:1"><s><em>A20</em> · CAREFUL IN MCQs</s><b>No Al-Biruni in rows 5 and 6</b><p>The chapter quotes Al-Biruni on his aims, language, religion and caste. Delhi, Daulatabad, the postal system, muslins and two crops a year are Ibn Battuta's; crown land, the poor peasant, karkhanas and camp towns are Bernier's.</p></div>
+    <div class="n bR" id="B21" style="grid-row:3 / span 2"><s><em>B21</em> · p.128</s><b>Two crops a year</b><p>He found Indian agriculture very productive because of the fertility of the soil, which allowed farmers to cultivate two crops a year.</p></div>
+    <div class="n cmp x2" id="X7" style="grid-row:3 / span 2"><s><em>X7</em> · COMPARE · EXERCISE Q8</s><b>Fertile or ruined?</b><p>Not the same time: Ibn Battuta saw the 14th-century Sultanate, Bernier the 17th-century Mughal Empire. Ibn Battuta found agriculture very productive: two crops a year. Bernier drew uniform ruin from crown ownership of land (Sources 11, 12), yet in Source 13 he himself calls "a large portion" "extremely fertile", Bengal surpassing Egypt.</p></div>
+    <div class="n cL" id="C13" style="grid-row:1"><s><em>C13</em> · §6.1 THE QUESTION OF LANDOWNERSHIP · p.130</s><b>No private property in land</b><p>For him, "one of the fundamental differences between Mughal India and Europe". A firm believer in the virtues of private property, he thought the emperor owned all the land and distributed it among his nobles, with disastrous consequences for economy and society. This perception is found in most travellers' accounts of the 16th and 17th centuries.</p></div>
+    <div class="n cL" id="C14" style="grid-row:3 / span 2"><s><em>C14</em> · pp.130-131</s><b>So, he argued, ruin</b><p>Landholders could not pass their land to their children, so they avoided long-term investment in production; no class of "improving" landlords arose, as in Western Europe. The result, he claimed: uniform ruination of agriculture, excessive oppression of the peasantry, and continuous decline in the living standards of all except the ruling aristocracy.</p></div>
+    <div class="n cL" id="C15" style="grid-row:5"><s><em>C15</em> · p.131</s><b>"There is no middle state in India"</b><p>As an extension, he described Indian society as undifferentiated masses of impoverished people, subjugated by a small minority of a very rich and powerful ruling class, with no social group or class worth the name in between.</p></div>
+    <div class="n lim cL" id="C19" style="grid-row:6"><s><em>C19</em> · HISTORIANS · pp.132-133</s><b>Rural society was highly differentiated</b><p>This picture "was far from true". In the 16th and 17th centuries rural society had considerable social and economic differentiation: big zamindars with superior rights in land at one end, "untouchable" landless labourers at the other; in between, the big peasant who used hired labour and engaged in commodity production, and the smaller peasant who could barely produce for his subsistence.</p></div>
+    <div class="n src cL" id="C23" style="grid-row:7"><s><em>C23</em> · SOURCE 13 · PURPLE BOX · p.133</s><b>A different socio-economic scenario</b><p>"A large portion is extremely fertile"; Bengal surpasses Egypt in rice, corn and necessaries, and in silks, cotton and indigo. Where land is "pretty well tilled", the artisan, "although naturally indolent", is "compelled by necessity" to make carpets, brocades, embroideries, gold and silver cloths, and silk and cotton goods "used in the country or exported abroad". Gold and silver "come at length to be swallowed up ... in Hindustan."</p><p class="ask">NCERT asks: In what ways is this different from Source 11?</p></div>
+    <div class="n src cR" id="C22" style="grid-row:1"><s><em>C22</em> · SOURCE 12 · PURPLE BOX · p.132</s><b>A warning for Europe</b><p>If European kings followed the Mughal model, "They would soon be kings of deserts and solitudes, of beggars and barbarians"; the great cities "rendered uninhabitable because of ill air", "the fields overspread with bushes, or fill'd with pestilential marishes". The chapter: all this "because of one reason: crown ownership of land".</p><p class="ask">NCERT asks: How does Bernier depict a scenario of doom?</p></div>
+    <div class="n lim cR" id="C16" style="grid-row:2"><s><em>C16</em> · HISTORIANS · p.132</s><b>Mughal documents say otherwise</b><p>None of the Mughal official documents suggests that the state was the sole owner of land. Abu'l Fazl, Akbar's official chronicler, calls land revenue "remunerations of sovereignty": a claim for the protection the ruler gave, not rent on land he owned. Europeans may have taken it for rent because revenue demands were often very high. It was not a rent, or even a land tax, but a tax on the crop.</p></div>
+    <div class="n src cR" id="C21" style="grid-row:3"><s><em>C21</em> · SOURCE 11 · PURPLE BOX · p.131</s><b>The poor peasant</b><p>Much of Hindustan is "little more than sand, or barren mountains, badly cultivated, and thinly populated"; good land "remains untilled for want of labourers", many of whom "perish in consequence of the bad treatment they experience from Governors". Peasants who cannot pay their "rapacious lords" lose their children, "carried away as slaves", and "abandon the country". He meant it as a warning, in Europe's debates on state and society, to those who did not see the "merits" of private property.</p><p class="ask">NCERT asks: What problems did peasants face, according to Bernier? Would this description strengthen his case?</p></div>
+    <div class="n box cR" id="C20" style="grid-row:4"><s><em>C20</em> · BLUE BOX · p.130</s><b>Widespread poverty</b><p>Pelsaert, a Dutch traveller in the early decades of the 17th century, was, like Bernier, shocked by "poverty so great and miserable that the life of the people can be depicted or accurately described only as the home of stark want and the dwelling place of bitter woe". He blamed the state: "So much is wrung from the peasants that even dry bread is scarcely left to fill their stomachs."</p></div>
+    <div class="n lat cR" id="C17" style="grid-row:5"><s><em>C17</em> · LATER READERS · p.132</s><b>Montesquieu: oriental despotism</b><p>Bernier's descriptions influenced Western theorists from the 18th century. The French philosopher Montesquieu used his account to develop the idea of oriental despotism: rulers in Asia enjoyed absolute authority over subjects kept in subjugation and poverty; all land belonged to the king; private property was non-existent; everybody except the emperor and his nobles barely managed to survive.</p></div>
+    <div class="n lat cR" id="C18" style="grid-row:6"><s><em>C18</em> · LATER READERS · p.132</s><b>Marx: the Asiatic mode of production</b><p>Karl Marx developed the idea further in the 19th century: in India before colonialism the state appropriated the surplus. This led to the emergence of a society of many autonomous and internally egalitarian village communities, ruled by a court that respected their autonomy as long as the surplus flowed. It was regarded as a stagnant system.</p></div>
+    <div class="n fig cR" id="C24" style="grid-row:7"><s><em>C24</em> · FIG. 5.11 · p.131</s><b>An unchanging village?</b><p>A 19th-century drawing. "Drawings such as this ... often reinforced the notion of an unchanging rural society."</p></div>
+ </div>
+</div>
+
+<!-- ROW 6 -->
+<div class="row">
+ <div class="rt"><h2>6 · Towns, trade, crafts</h2><p>Great cities or camp towns? Ibn Battuta saw crowded, prosperous cities and goods sold across Asia; Bernier saw towns that lived off the court, though his own pages admire the craftsmen.</p></div>
+ <div class="cells">
+    <div class="n bR" id="B23" style="grid-row:2"><s><em>B23</em> · §5.2 IBN BATTUTA AND INDIAN CITIES · p.127</s><b>Cities full of opportunity</b><p>For those with the drive, resources and skills: densely populated and prosperous, except for occasional disruptions by wars and invasions, with crowded streets and bright, colourful markets stacked with goods. Delhi was a vast city with a great population, the largest in India; Daulatabad (in Maharashtra) "easily rivalled Delhi in size".</p></div>
+    <div class="n bR" id="B30" style="grid-row:3"><s><em>B30</em> · p.128</s><b>Bazaars: hubs of social life</b><p>Places not only of economic transactions but of social and cultural activities. Most bazaars had a mosque and a temple, and some had spaces for public performances by dancers, musicians and singers.</p></div>
+    <div class="n bR" id="B24" style="grid-row:4"><s><em>B24</em> · p.128</s><b>Indian goods in demand across Asia</b><p>The subcontinent was well integrated with inter-Asian networks of trade: Indian manufactures were in great demand in West Asia and Southeast Asia, fetching huge profits for artisans and merchants. Above all textiles: cotton cloth, fine muslins, silks, brocade and satin. Some fine muslins were so expensive that only nobles and the very rich could wear them.</p></div>
+    <div class="n bR" id="B31" style="grid-row:5"><s><em>B31</em> · §5.3 A UNIQUE SYSTEM OF COMMUNICATION · p.129</s><b>The state looked after merchants</b><p>Almost all trade routes were supplied with inns and guest houses. He was amazed by the postal system, which let merchants send information and remit credit over long distances and dispatch goods at short notice. Sind to Delhi took fifty days, but spies' news reports reached the Sultan by post in just five.</p></div>
+    <div class="n fig bL" id="B26" style="grid-row:1"><s><em>B26</em> · FIG. 5.8, 5.9 · p.127</s><b>Tughlakabad</b><p>5.8: an arch in Tughlakabad, Delhi. 5.9: part of the fortification wall of the settlement.</p></div>
+    <div class="n src bL" id="B25" style="grid-row:2"><s><em>B25</em> · SOURCE 8 · PURPLE BOX · p.127</s><b>Dehli</b><p>"The rampart round the city is without parallel. The breadth of its wall is eleven cubits"; inside it, houses for the night sentry and gate-keepers, store-houses for edibles, magazines, ammunition, ballistas and siege machines, and grain that lasts long "without rotting". "In the interior of the rampart, horsemen as well as infantrymen move from one end of the city to another." It "is pierced through by windows which open on the side of the city", letting in light. The lower part is stone, the upper part brick, with many towers. "There are twenty eight gates of this city which are called darwaza": the Budaun darwaza the greatest, a grain market inside the Mandwi darwaza, an orchard by the Gul darwaza. A fine cemetery, graves with domes or arches, flowers in all seasons.</p><p class="ask">NCERT asks: What architectural features did he note? Compare with Figs. 5.8 and 5.9.</p></div>
+    <div class="n src bL" id="B27" style="grid-row:3"><s><em>B27</em> · SOURCE 9 · PURPLE BOX · p.128</s><b>Music in the market</b><p>In Daulatabad, Tarababad, a market for male and female singers, "one of the greatest and most beautiful bazaars": carpeted shops, each with a door into the owner's house and a swing for the female singer. Every Thursday after the dawn prayers the chief of the musicians sits in a large cupola, "accompanied by his servants and slaves", while the singers sing and dance until dusk. There are mosques in the bazaar. "One of the Hindu rulers" stopped at the cupola every time he passed. "Even some Muslim rulers did the same."</p><p class="ask">NCERT asks: Why do you think he highlighted these activities?</p></div>
+    <div class="n fig bL" id="B28" style="grid-row:4"><s><em>B28</em> · FIG. 5.10 · p.128</s><b>Ikat weaving</b><p>Ikat patterns "were adopted and modified at several coastal production centres in the subcontinent and in Southeast Asia".</p></div>
+    <div class="n src bL" id="B29" style="grid-row:5"><s><em>B29</em> · SOURCE 10 · PURPLE BOX · p.129</s><b>On horse and on foot</b><p>"In India the postal system is of two kinds." The horse-post, uluq: royal horses stationed every four miles. The foot-post, dawa ("one-third of a mile"): three stations a mile, each by a well-populated village; a runner with a rod two cubits long, copper bells at the top, hands the letter to the next man. "This foot-post is quicker than the horse-post"; it often carries the fruits of Khurasan.</p><p class="ask">NCERT asks: Could the foot-post have operated throughout the subcontinent?</p></div>
+    <div class="n cmp x2" id="X8" style="grid-row:3"><s><em>X8</em> · COMPARE · EXERCISES Q3, Q7</s><b>Great cities or camp towns?</b><p>Three centuries apart. Ibn Battuta: Delhi the largest city in India, Daulatabad its rival, markets crowded and bright. Bernier: Mughal cities were "camp towns" that rose and fell with the court. Historians: about 15 per cent of the 17th-century population lived in towns of every kind.</p></div>
+    <div class="n cL" id="C25" style="grid-row:1 / span 3"><s><em>C25</em> · §6.2 A MORE COMPLEX SOCIAL REALITY · p.133</s><b>His tyranny picture, and what undercuts it</b><p>"Bernier's preoccupation with projecting the Mughal state as tyrannical is obvious", yet his descriptions "occasionally hint at a more complex social reality". He felt artisans had no incentive to improve their goods, since the state took the profits, so manufactures were "everywhere in decline". Yet he conceded that vast quantities of the world's precious metals flowed into India in exchange for exported manufactures, and he noticed a prosperous merchant community engaged in long-distance exchange.</p></div>
+    <div class="n cL" id="C26" style="grid-row:4"><s><em>C26</em> · p.134</s><b>Mughal cities as "camp towns"</b><p>Towns that owed their existence and survival to the imperial camp: they came up when the court moved in and declined rapidly when it moved out, with no viable social and economic foundations, dependent on imperial patronage.</p></div>
+    <div class="n lim cL" id="C27" style="grid-row:5"><s><em>C27</em> · HISTORIANS · p.134</s><b>An oversimplified picture</b><p>About 15 per cent of the 17th-century population lived in towns: on average more than in Western Europe at the time. There were manufacturing towns, trading towns, port-towns, sacred centres and pilgrimage towns, "an index of the prosperity of merchant communities and professional classes".</p></div>
+    <div class="n inf cL" id="C28" style="grid-row:6"><s><em>C28</em> · HISTORIANS · p.134</s><b>Merchants and professionals</b><p>Merchants had strong community or kin ties and caste-cum-occupational bodies: mahajans in western India, led by the sheth; in Ahmedabad the nagarsheth represented them all. Professional classes: physicians (hakim or vaid), teachers (pundit or mulla), lawyers (wakil), painters, architects, musicians, calligraphers: some lived on imperial patronage, many on other patrons or on ordinary people in the bazaars.</p></div>
+    <div class="n fig cR" id="C29" style="grid-row:1"><s><em>C29</em> · FIG. 5.12 · p.133</s><b>A gold spoon</b><p>Studded with emeralds and rubies: "an example of the dexterity of Mughal artisans".</p></div>
+    <div class="n src cR" id="C30" style="grid-row:2"><s><em>C30</em> · SOURCE 14 · PURPLE BOX · p.134</s><b>The imperial karkhanas</b><p>"Bernier is perhaps the only historian" to describe these workshops in detail: halls of embroiderers under a master, goldsmiths, painters, varnishers in lacquer-work, joiners, turners, tailors and shoe-makers, manufacturers of "silk, brocade and fine muslins". Artisans come every morning and go home in the evening: "their time glides away; no one aspiring for any improvement in the condition of life wherein he happens to be born."</p><p class="ask">NCERT asks: How does he convey that although there was a great deal of activity, there was little progress?</p></div>
+    <div class="n src cR" id="C31" style="grid-row:3"><s><em>C31</em> · BERNIER, IN EXERCISE Q9 · p.138</s><b>He admires the workmanship</b><p>"Numerous are the instances of handsome pieces of workmanship made by persons destitute of tools"; they imitate European articles so perfectly "that the difference between the original and copy can hardly be discerned"; "the Indians make excellent muskets, and fowling-pieces, and such beautiful gold ornaments" that no European goldsmith may exceed them; "I have often admired the beauty, softness, and delicacy of their paintings."</p></div>
+ </div>
+</div>
+
+<!-- EXAM ROW: each traveller's questions at the foot of his column -->
+<div class="row">
+ <div class="rt"><h2>Exam paths</h2><p>All the exercises (pp.138-139) and the Discuss boxes, answered as paths: each traveller's questions sit under his column; follow the codes up that column. Comparison questions sit between the columns.</p></div>
+ <div class="cells" style="align-items:start">
+    <div class="n q aL" id="q1" style="grid-row:1"><s>EXERCISE Q1 · 100-150 WORDS · p.138</s><b>Write a note on the Kitab-ul-Hind.</b><p><u>A7</u> language, style, 80 chapters, subjects → <u>A13</u> question, description, comparison; the mathematical mind → <u>A9</u> his objectives (Source 1) → <u>A8</u> written for the frontier, read outside India → <u>A12</u> built on Brahmanas' books, improving earlier translations. Example: the caste chapter, <u>A19</u>.</p></div>
+    <div class="n q aR" id="q6" style="grid-row:1"><s>EXERCISE Q6 · 250-300 WORDS · p.138</s><b>Discuss Al-Biruni's understanding of the caste system.</b><p><u>A11</u>, <u>A12</u> barriers, and reliance on Brahmana texts → <u>A19</u> Source 5: four varnas from Brahman's body, the Brahmana "the very best of mankind", yet all living mixed together → <u>A16</u> Persia's four categories: divisions not unique to India; within Islam all considered equal → <u>A17</u> pollution against the laws of nature → <u>A18</u> normative, not real life: the antyaja. Contrast with Bernier in <u>X5</u>.</p></div>
+    <div class="n q aL" id="q125" style="grid-row:2"><s>NCERT DISCUSS · p.125</s><b>How important is knowing the local language for a traveller?</b><p><u>A11</u> barrier 1 and <u>A14</u> Sanskrit's "enormous range" → <u>A4</u> he spent years learning Sanskrit → <u>A5</u> it let him translate both ways → <u>A12</u> he could cite the texts themselves. The other side: <u>B15</u>, the towns where people speaking Arabic, Persian and Turkish shared stories.</p></div>
+    <div class="n q aR" id="q117" style="grid-row:2"><s>NCERT DISCUSS · p.117</s><b>If Al-Biruni lived today, where could he easily be understood?</b><p>Start from <u>A1</u>: Syriac, Arabic, Persian, Hebrew and Sanskrit. The chapter does not say where these are spoken today: that part of the answer is your own geography.</p></div>
+    <div class="n q aL" id="qsb" style="grid-row:3"><s>SOURCE-BASED · 4 MARKS</s><b>Any purple box, in three steps</b><p>1. Who is speaking, when, and for whom: his column, rows 1 and 2. 2. What the box says, in his own words, and the point its grey arrow proves. 3. What it shows and what it leaves out: the yellow or red nodes in the same row (Sources 5, 8, 11, 12, 15, 16 lead to one). Practise NCERT's own question printed in each box first.</p><p>Source 1 <u>A9</u> · 2 <u>B1</u> · 3 <u>B9</u> · 4 <u>C4</u> · 5 <u>A19</u> · 6 <u>B12</u> · 7 <u>B13</u> · 8 <u>B25</u> · 9 <u>B27</u> · 10 <u>B29</u> · 11 <u>C21</u> · 12 <u>C22</u> · 13 <u>C23</u> · 14 <u>C30</u> · 15 <u>B17</u> · 16 <u>C12</u></p></div>
+    <div class="n q aR" id="qpic" style="grid-row:3"><s>PICTURE QUESTIONS</s><b>Which figure, which point</b><p>5.1a, 5.1b paan, coconut <u>B14</u> · 5.2 Solon <u>A6</u> · 5.3 robbers, 5.4 armed passengers <u>B3</u> · 5.5, 5.13, 5.14 travellers <u>G6</u> · 5.6 Bernier in European clothes, 5.7 Tavernier in Indian clothes <u>C5</u> · 5.8 arch, 5.9 wall, Tughlakabad <u>B26</u> · 5.10 ikat <u>B28</u> · 5.11 unchanging village <u>C24</u> · 5.12 gold spoon <u>C29</u>. Map 1 (p.120) shows places Ibn Battuta visited in Afghanistan, Sind and Punjab; it is not drawn here.</p></div>
+    <div class="n q x1" id="q121" style="grid-row:1"><s>NCERT DISCUSS · p.121</s><b>Compare the objectives of Al-Biruni and Ibn Battuta.</b><p><u>A9</u> Source 1 and <u>B9</u> Source 3 meet in <u>X2</u>; add who each wrote for: <u>A8</u> and <u>B10</u>.</p></div>
+    <div class="n q bL" id="q4" style="grid-row:1"><s>EXERCISE Q4 · 100-150 WORDS</s><b>Analyse the evidence for slavery provided by Ibn Battuta.</b><p><u>B18</u> sold in markets and given as gifts: his own gifts in Sind and Multan, the Sultan's two hundred slaves to Nasiruddin → <u>B19</u> differentiation: singers and dancers, spies, domestic and palanquin labour, cheap → <u>B17</u> Source 15: slaves who spy on nobles; captured in raids → <u>G7</u> he took it as "natural".</p></div>
+    <div class="n q bL" id="q10" style="grid-row:2"><s>EXERCISE Q10 · MAP WORK (NO MAP HERE)</s><b>The countries Ibn Battuta visited</b><p>In the chapter's order (<u>B5</u>, <u>B6</u>, <u>B7</u>, <u>B1</u>, <u>B2</u>): Morocco (Tangier); Tunis on the way; Mecca; Syria, Iraq, Persia, Yemen, Oman, East African ports; Central Asia and Afghanistan (Map 1, p.120: Balkh, Kabul, Ghazna, Qandahar); Sind, Multan, Uch, Delhi; central India, Malabar; the Maldives; Sri Lanka; Bengal, Assam; Sumatra; China: Zaytun (Quanzhou), Beijing; home in 1354. He "may even have visited Russia". The seas are not named in the chapter: use an atlas.</p><p>Map 1 asks for the distance from Multan to Delhi in miles (use its scale); <u>B8</u>: the journey took forty days.</p></div>
+    <div class="n q bR" id="q7" style="grid-row:1"><s>EXERCISE Q7 · 250-300 WORDS</s><b>Is Ibn Battuta's account useful for understanding life in contemporary urban centres?</b><p>Yes: <u>B23</u> with <u>B25</u> Source 8 and <u>B26</u> (Delhi, Daulatabad); <u>B30</u> with <u>B27</u> Source 9 (bazaars as social hubs, mosque and temple, rulers who stopped to listen); <u>B24</u>, <u>B28</u> trade and textiles; <u>B31</u> with <u>B29</u> Source 10 (inns, post); <u>B22</u> historians use it. Limits: <u>B15</u>, <u>B9</u> chosen to impress, dictated from memory; <u>G7</u>, <u>X6</u> inequality taken as natural, women workers unseen.</p></div>
+    <div class="n q bR" id="q129" style="grid-row:2"><s>NCERT DISCUSS · p.129</s><b>How did Ibn Battuta describe things his readers had never seen?</b><p><u>B16</u> he likens each to something else: the coconut to a date-palm and a man's head (<u>B12</u>, Source 6), betel to a grape-vine and areca to a nutmeg (<u>B13</u>, Source 7); <u>B15</u> the unfamiliar was highlighted to impress.</p></div>
+    <div class="n q x2" id="q2" style="grid-row:1"><s>EXERCISE Q2 · 100-150 WORDS</s><b>Compare and contrast the perspectives of Ibn Battuta and Bernier.</b><p>Who they were: <u>B4</u>, <u>B6</u> (a family of shari'a experts, qazi) against <u>C1</u>, <u>C2</u> (physician, political philosopher, at court). How they saw: <u>X4</u> novelty or comparison, from <u>B15</u>, <u>B16</u> and <u>C9</u>, <u>C10</u>; <u>C13</u> a firm believer in private property. Why they wrote: <u>B9</u>, <u>B10</u> curiosities on the ruler's order, against <u>C6</u> to sway Europe's policy-makers. Reach: <u>X3</u>, <u>C8</u>. Results: <u>X7</u>, <u>X8</u>. Close with <u>G2</u>.</p></div>
+    <div class="n q x2" id="q136" style="grid-row:2"><s>NCERT DISCUSS · p.136</s><b>Why did ordinary women workers not catch the eye of Ibn Battuta and Bernier?</b><p><u>X6</u> women's labour was everywhere, with <u>G7</u> men who took inequality as natural, <u>C11</u> Bernier looked for markers of difference, so sati, and <u>G2</u> they saw through their own contexts.</p></div>
+    <div class="n q cL" id="q3" style="grid-row:1"><s>EXERCISE Q3 · 100-150 WORDS</s><b>Discuss the picture of urban centres that emerges from Bernier's account.</b><p><u>C26</u> "camp towns" tied to the court, and <u>C22</u> Source 12: cities ruined by "ill air" → <u>C27</u> oversimplified: 15 per cent urban, towns of every kind → <u>C28</u> mahajans, sheth, nagarsheth, professional classes. His own hints: <u>C25</u>, <u>C30</u> Source 14, the karkhanas.</p></div>
+    <div class="n q cL" id="q8" style="grid-row:2"><s>EXERCISE Q8 · 250-300 WORDS</s><b>How far does Bernier's account let historians reconstruct rural society?</b><p>His picture: <u>C13</u> → <u>C14</u> with <u>C21</u> Source 11 and <u>C22</u> Source 12 → <u>C15</u> "no middle state"; <u>C20</u> Pelsaert agrees on poverty. The checks: <u>C16</u> a tax on the crop, not rent; <u>C19</u> zamindars, big and small peasants, landless labourers; <u>C23</u> Source 13, fertile Bengal, and <u>X7</u>. Why it was skewed: <u>C6</u>, <u>C9</u>. Why it mattered: <u>C17</u>, <u>C18</u>, <u>C24</u>.</p></div>
+    <div class="n q cL" id="q134" style="grid-row:3"><s>NCERT DISCUSS · p.134</s><b>Why did scholars like Bernier compare India with Europe?</b><p>Travellers "often compared what they saw in the subcontinent with practices with which they were familiar" (p.124). For Bernier: <u>C6</u> he wrote to influence Europe's policy-makers → <u>C9</u> binary opposition → <u>C21</u> a warning in Europe's debates on private property → <u>C22</u> Source 12, "A warning for Europe". Also <u>C11</u>: European writers made the treatment of women a marker of difference; and <u>C8</u>: print made Europe's image of India.</p></div>
+    <div class="n q cR" id="q5" style="grid-row:1"><s>EXERCISE Q5 · 100-150 WORDS</s><b>What elements of the practice of sati drew Bernier's attention?</b><p><u>C12</u> Source 16: a widow of about twelve at Lahore; her terror; Brahmanas and an old woman force her; hands and feet tied; burnt alive; his own rage → <u>C11</u> some went cheerfully, others were forced; women as Europe's marker of difference, from <u>C9</u>. Limit: <u>X6</u>.</p></div>
+    <div class="n q cR" id="q9" style="grid-row:2"><s>EXERCISE Q9 · 250-300 WORDS</s><b>List the crafts in Bernier's excerpt and compare them with the chapter.</b><p><u>C31</u> muskets, fowling-pieces, gold ornaments, paintings, perfect copies of European goods. Compare: <u>C30</u> Source 14 (embroidery, gold, painting, lacquer, joinery, turning, tailoring, shoes, silk, brocade, muslin); <u>C23</u> Source 13 (carpets, brocades, embroideries, gold and silver cloth, silk and cotton goods); <u>C29</u> the gold spoon; <u>B24</u>, <u>B28</u> Ibn Battuta's textiles and ikat; <u>G5</u> Abdur Razzaq, "What craft and artisanship!". Note the tension with <u>C25</u>: "no incentive", "in decline".</p></div>
+ </div>
+</div>
+
+<p class="foot">Every fact, quotation, Source number and Fig. number is from NCERT, Themes in Indian History Part II, theme 5, reprint 2026-27, pp. 115-139. Box colours as printed in that book: Source boxes purple, side boxes blue. Black COMPARE boxes set two statements of the chapter side by side; edge labels are short summaries of how the chapter links the two boxes. The dates on the strip are the Timeline's (p.137) and the text's; NCERT gives Al-Biruni 973-1048 on p.137 and "his death at the age of 70" on p.116.</p>
+
+<!-- intro -->
+<fc-arrow class="e-no" dash="1" from="G1" to="G2" label="is limited by"></fc-arrow>
+<fc-arrow class="e-ev" from="G6" to="G3" label="pictures such travellers"></fc-arrow>
+<fc-arrow class="e-ev" from="G4" to="G5" label="he also wrote"></fc-arrow>
+<!-- row 1 -->
+<fc-arrow class="e-ev" from="A6" to="A1" label="shows Greek learning in an Arabic book"></fc-arrow>
+<fc-arrow class="e-sh" from="A1" to="A5" label="his languages let him"></fc-arrow>
+<fc-arrow class="e-sh" from="A1" to="A2" sides="b-t" label="taken as a scholar"></fc-arrow>
+<fc-arrow class="e-sh" from="A2" to="A3" sides="b-t" label="in Ghazni turns to"></fc-arrow>
+<fc-arrow class="e-sh" from="A3" to="A4" sides="b-t" label="trust leads to"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="A2" to="X1" label="came as a hostage"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="B6" to="X1" label="was lured by a patron"></fc-arrow>
+<fc-arrow class="e-ev" from="B1" to="B5" sides="l-r" label="tells in his own words"></fc-arrow>
+<fc-arrow class="e-sh" from="B4" to="B6" sides="l-l" label="scholarship makes him qazi"></fc-arrow>
+<fc-arrow class="e-sh" from="B5" to="B6" sides="b-t" label="takes him to Sind"></fc-arrow>
+<fc-arrow class="e-sh" from="B6" to="B7" sides="b-t" label="restored, sent as envoy"></fc-arrow>
+<fc-arrow class="e-ev" from="B2" to="B8" sides="l-r" to-at="0.3" label="adds fever and loneliness"></fc-arrow>
+<fc-arrow class="e-ev" from="B3" to="B8" sides="l-r" to-at="0.75" label="pictures the danger"></fc-arrow>
+<fc-arrow class="e-sh" from="C3" to="C1" sides="b-t" label="like many, came for opportunity"></fc-arrow>
+<fc-arrow class="e-ev" from="C5" to="C1" label="pictures him in European dress"></fc-arrow>
+<fc-arrow class="e-sh" from="C1" to="C2" label="serves the court as"></fc-arrow>
+<fc-arrow class="e-ev" from="C4" to="C2" sides="t-b" label="marches with the army"></fc-arrow>
+<!-- row 1 to the rows below -->
+<fc-arrow class="e-sh" from="A4" to="A12" label="studied the texts he cites"></fc-arrow>
+<fc-arrow class="e-sh" from="B5" to="B15" sides="r-t" from-at="0.85" label="records what he sees"></fc-arrow>
+<fc-arrow class="e-sh" from="C1" to="C6" label="dedicates his book to Louis XIV"></fc-arrow>
+<!-- row 2 -->
+<fc-arrow class="e-ev" from="A9" to="A7" label="states the aims of"></fc-arrow>
+<fc-arrow class="e-sh" from="A7" to="A8" label="in Arabic, probably for"></fc-arrow>
+<fc-arrow class="e-sh" from="A7" to="A13" sides="b-t" label="each chapter follows"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="A9" to="X2" label="aims to inform"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="B9" to="X2" label="aims to edify, entertain"></fc-arrow>
+<fc-arrow class="e-ev" from="B9" to="B10" label="Ibn Juzayy's preface to"></fc-arrow>
+<fc-arrow class="e-sh" from="A8" to="B11" label="followed and read by"></fc-arrow>
+<fc-arrow class="e-sh" from="B10" to="B11" label="followed and read by"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="B10" to="X3" label="stays in manuscript"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="C7" to="X3" label="printed in five languages"></fc-arrow>
+<fc-arrow class="e-sh" from="C6" to="C7" sides="b-t" label="becomes extremely popular"></fc-arrow>
+<fc-arrow class="e-sh" from="C7" to="C8" label="builds Europe's image of India"></fc-arrow>
+<fc-arrow class="e-sh" from="C6" to="C9" sides="r-t" label="persuades by contrast"></fc-arrow>
+<!-- row 3 -->
+<fc-arrow class="e-ev" from="A14" to="A11" label="barrier 1 in his words"></fc-arrow>
+<fc-arrow class="e-sh" from="A11" to="A12" sides="b-t" label="aware of these, yet"></fc-arrow>
+<fc-arrow class="e-ev" from="B12" to="B16" label="likens the coconut to a head"></fc-arrow>
+<fc-arrow class="e-ev" from="B13" to="B16" label="likens betel to a grape-vine"></fc-arrow>
+<fc-arrow class="e-ev" from="B14" to="B16" label="pictures both"></fc-arrow>
+<fc-arrow class="e-sh" from="B15" to="B16" sides="b-t" label="highlights, for example"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="B15" to="X4" label="is excited by novelty"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="C9" to="X4" label="judges by Europe"></fc-arrow>
+<fc-arrow class="e-sh" from="C9" to="C10" label="makes India look bleak"></fc-arrow>
+<!-- rows 2-3 to rows 4-5 -->
+<fc-arrow class="e-sh" from="A12" to="A19" label="supplies the varnas of"></fc-arrow>
+<fc-arrow class="e-sh" from="A13" to="A16" label="compares caste with Persia"></fc-arrow>
+<fc-arrow class="e-sh" from="C9" to="C11" sides="b-t" label="so he picks sati"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="C9" to="X5" label="ranks India lower"></fc-arrow>
+<fc-arrow class="e-sh" from="C9" to="C13" label="sees a fundamental difference in"></fc-arrow>
+<!-- row 4 -->
+<fc-arrow class="e-sh" from="A19" to="A17" label="accepts this, yet rejects"></fc-arrow>
+<fc-arrow class="e-no" dash="1" from="A19" to="A18" sides="b-t" label="but life was less rigid"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="A16" to="X5" label="finds parallels in Persia"></fc-arrow>
+<fc-arrow class="e-ev" from="B17" to="B19" label="shows slave girls as spies"></fc-arrow>
+<fc-arrow class="e-sh" from="B18" to="B19" sides="b-t" label="yet slaves differed"></fc-arrow>
+<fc-arrow class="e-no" dash="1" from="B18" to="G7" label="is taken as natural"></fc-arrow>
+<fc-arrow class="e-no nx" dash="1" from="B19" to="X6" sides="r-l" label="misses women workers"></fc-arrow>
+<fc-arrow class="e-no nx" dash="1" from="C11" to="X6" sides="l-r" label="sati was not all"></fc-arrow>
+<fc-arrow class="e-ev" from="C12" to="C11" label="describes a child sati at Lahore"></fc-arrow>
+<!-- row 5: Ibn Battuta -->
+<fc-arrow class="e-cmp nx" from="B21" to="X7" label="finds the soil very fertile"></fc-arrow>
+<fc-arrow class="e-yes" from="B23" to="B22" sides="t-b" label="historians use it to argue"></fc-arrow>
+<fc-arrow class="e-ev" from="B25" to="B23" label="describes Delhi's walls and gates"></fc-arrow>
+<fc-arrow class="e-ev" from="B26" to="B25" sides="b-t" label="are compared with"></fc-arrow>
+<fc-arrow class="e-ev" from="B27" to="B30" label="shows Daulatabad's music market"></fc-arrow>
+<fc-arrow class="e-ev" from="B28" to="B24" label="shows designs shared with SE Asia"></fc-arrow>
+<fc-arrow class="e-ev" from="B29" to="B31" label="describes uluq and dawa"></fc-arrow>
+<fc-arrow class="e-sh" from="B23" to="B30" sides="b-t" label="whose bazaars are hubs"></fc-arrow>
+<fc-arrow class="e-sh" from="B31" to="B24" sides="t-b" label="served the merchants of"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="B23" to="X8" label="sees great, prosperous cities"></fc-arrow>
+<fc-arrow class="e-cmp" from="B24" to="C25" heads="both" label="both see goods sold abroad"></fc-arrow>
+<!-- row 5: Bernier -->
+<fc-arrow class="e-cmp nx" from="C14" to="X7" label="sees uniform ruin"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="C23" to="X7" label="yet calls it fertile"></fc-arrow>
+<fc-arrow class="e-cmp nx" from="C26" to="X8" label="sees 'camp towns'"></fc-arrow>
+<fc-arrow class="e-ev" from="C22" to="C13" label="blames everything on"></fc-arrow>
+<fc-arrow class="e-no" dash="1" from="C13" to="C16" label="but Mughal records disagree"></fc-arrow>
+<fc-arrow class="e-sh" from="C13" to="C14" sides="b-t" label="so, he argued"></fc-arrow>
+<fc-arrow class="e-ev" from="C21" to="C14" label="paints the ruin"></fc-arrow>
+<fc-arrow class="e-ev" from="C20" to="C14" label="agrees on poverty"></fc-arrow>
+<fc-arrow class="e-sh" from="C14" to="C15" sides="b-t" label="as an extension, claims"></fc-arrow>
+<fc-arrow class="e-lat" from="C13" to="C17" label="used by Montesquieu"></fc-arrow>
+<fc-arrow class="e-lat" from="C17" to="C18" sides="b-t" label="developed further by Marx"></fc-arrow>
+<fc-arrow class="e-ev" from="C24" to="C18" sides="t-b" label="pictures an unchanging village"></fc-arrow>
+<fc-arrow class="e-no" dash="1" from="C18" to="C19" label="but was far from true"></fc-arrow>
+<fc-arrow class="e-no" dash="1" from="C15" to="C19" sides="b-t" label="yet 'in between' stood"></fc-arrow>
+<fc-arrow class="e-ev" from="C23" to="C21" label="differs from"></fc-arrow>
+<fc-arrow class="e-ev" from="C23" to="C25" sides="b-t" label="hints at"></fc-arrow>
+<fc-arrow class="e-ev" from="C29" to="C25" label="shows artisans' dexterity"></fc-arrow>
+<fc-arrow class="e-ev" from="C30" to="C25" label="shows work without improvement"></fc-arrow>
+<fc-arrow class="e-ev" from="C31" to="C25" label="admires their workmanship"></fc-arrow>
+<fc-arrow class="e-no" dash="1" from="C25" to="C15" label="prosperous merchants complicate"></fc-arrow>
+<fc-arrow class="e-no" dash="1" from="C26" to="C27" sides="b-t" label="oversimplified, say historians"></fc-arrow>
+<fc-arrow class="e-yes" from="C27" to="C28" sides="b-t" label="index of the prosperity of"></fc-arrow>
+
+</div>
+<script>
+// the time strip is data: every item is placed by its year (x = (year - 902) * 7.5 px)
+const tl = document.getElementById('tl');
+const add = (cls, style, html) => { const d = document.createElement('div'); d.className = cls; d.style.cssText = style; d.innerHTML = html; tl.appendChild(d); };
+tl.insertAdjacentHTML('beforeend', '<div class="axis" id="axis"></div>');
+const ax = document.getElementById('axis');
+for (let y = 1000; y <= 1700; y += 100) { const d = document.createElement('div'); d.className = 'tick at'; d.style.cssText = `--y:${y};position:absolute`; d.textContent = y; ax.appendChild(d); }
+[[973, 1048, 'AL-BIRUNI 973-1048', '#0f766e'], [1304, 1377, 'IBN BATTUTA 1304-77', '#c2410c'], [1620, 1688, 'BERNIER 1620-88', '#4338ca']]
+  .forEach(([a, b, n, c]) => add('life at', `--y:${a};--b:${b};background:${c}`, n));
+// above the axis: earlier events higher, so no stem crosses a card
+[[973, 20, '973', 'born in Khwarizm (present-day Uzbekistan)'], [1017, 130, '1017', 'Sultan Mahmud takes him to Ghazni as a hostage'],
+ [1333, 20, '1332-33 · 1333', 'sets off for India · reaches Sind, then Delhi: qazi'], [1342, 120, '1342', 'sent to China as the Sultan\'s envoy'],
+ [1354, 220, '1347 · 1354', 'decides to return · back home, about 30 years after setting out'],
+ [1656, 20, '1656-68', 'twelve years in India: Dara Shukoh, then Danishmand Khan'], [1670, 120, '1670-71', 'published in France; in 5 years in English, Dutch, German, Italian'],
+ [1684, 220, 'by 1684', 'three English reprints; eight French ones 1670-1725']]
+  .forEach(([y, t, d, s]) => { add('stem at', `--y:${y};--t:${t}px`, ''); add('e at', `--y:${y};--t:${t}px`, `<b>${d}</b>${s}`); });
+// below the axis: earlier events deeper, so no stem crosses a card (tiers 460, 575, 690)
+const T = [460, 575, 690];
+[[902, 0, '8th century (off the scale)', 'from then, Sanskrit astronomy, maths and medicine translated into Arabic'], [1254, 0, '1254-1323', 'Marco Polo, Italy: China and India; often compared with Ibn Battuta'],
+ [1400, 1, '1400-1800', 'Persian travelogues by visitors to India; Indians abroad write too'], [1413, 0, '1413-82', 'Abdur Razzaq Samarqandi, Samarqand: south India in the 1440s'],
+ [1466, 1, '1466-72', 'Afanasii Nikitin, Russia: years spent in India'], [1500, 0, 'about 1500', 'the Portuguese arrive; Duarte Barbosa visits 1518'],
+ [1536, 1, '1536-1600', 'Antonio Monserrate, Spain'], [1562, 0, '1562', 'Seydi Ali Reis, Turkey: year of death'],
+ [1600, 2, '1600-67', 'Peter Mundy, England · after 1600 more Dutch, English, French'], [1605, 1, '1605-89', 'Jean-Baptiste Tavernier, France: at least six visits'],
+ [1626, 0, '1626-31', 'Mahmud Wali Balkhi, Balkh: years spent in India'], [1740, 1, '1740s', 'Shaikh Ali Hazin in north India'],
+ [1750, 0, 'after 1750', 'Itisamuddin, Abu Talib in Europe']]
+  .forEach(([y, k, d, s]) => { add('stem2 at', `--y:${y};--t:${T[k]}px`, ''); add('o at', `--y:${y};--t:${T[k]}px;${y >= 1750 ? 'width:220px' : ''}`, `<b>${d}</b>${s}`); });
+</script>
+<script src="../../kit/fc.js"></script>
+</body></html>
